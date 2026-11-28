@@ -8,6 +8,10 @@ struct GuideView: View {
     @State private var scanning: RouteSegment?
     @State private var confirmingEnd = false
     @State private var showPast = false
+    /// 카메라 창을 접었는가. 접으면 노선 색 띠 하나로 남는다 (한국길찾기와 같다)
+    @State private var cameraHidden = false
+    /// 타고 가는 동안 지금 역 바로잡기
+    @State private var fixingHere = false
 
     var body: some View {
         if let guide = session.guide, let step = session.step {
@@ -94,86 +98,182 @@ struct GuideView: View {
         }
     }
 
+    /// 탑승 전: 어느 쪽 열차인지 하나만. 방면 표지판 → 카메라 창 → (나뉘는 열차면) 탈 칸.
     private func board(_ leg: TripGuide.Leg, number: Int, of total: Int) -> some View {
         let seg = leg.first
-        return VStack(alignment: .leading, spacing: 20) {
-            stepTitle(total > 1 ? "\(number)번째 열차 · 타는 곳으로" : "타는 곳으로",
-                      "\(seg.line.nameKo) 승강장으로 가세요")
-            lineHeader(seg.line)
-            VStack(alignment: .leading, spacing: 8) {
-                Text("표지판에서 이 글자를 찾으세요")
-                    .font(.caption.weight(.bold))
-                    .foregroundStyle(Theme.inkSoft)
-                DirectionSign(segment: seg)
-            }
+        return VStack(alignment: .leading, spacing: 16) {
+            statusPill(total > 1 ? "\(number)번째 열차 · 탑승 전" : "탑승 전", icon: "clock", line: seg.line)
+            DirectionSign(segment: seg)
+            cameraPane(seg)
             if let split = leg.cars {
                 CarAdvice(split: split)
             }
-            DestinationMap(segment: seg, through: leg.segments.count > 1 ? leg.segments[1] : nil)
-                .card()
-            Button { scanning = seg } label: {
-                Label("승강장에서 열차 비춰 보기", systemImage: "camera.viewfinder")
-                    .font(.subheadline.weight(.bold))
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 12)
-            }
-            .buttonStyle(.bordered)
-            .tint(Theme.indigo)
         }
     }
 
+    @ViewBuilder private func cameraPane(_ seg: RouteSegment) -> some View {
+        if cameraHidden {
+            Button {
+                withAnimation(.easeInOut(duration: 0.2)) { cameraHidden = false }
+            } label: {
+                Label("카메라로 열차 확인", systemImage: "camera.viewfinder")
+                    .font(.callout.weight(.bold))
+                    .foregroundStyle(seg.line.swiftColor)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 14).padding(.vertical, 12)
+                    .background(seg.line.swiftColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            }
+            .buttonStyle(.plain)
+        } else {
+            InlineBoardScanner(segment: seg)
+                .overlay(alignment: .topTrailing) {
+                    Button {
+                        withAnimation(.easeInOut(duration: 0.2)) { cameraHidden = true }
+                    } label: {
+                        Image(systemName: "eye.slash.fill")
+                            .font(.footnote.weight(.bold))
+                            .foregroundStyle(.white)
+                            .padding(9)
+                            .background(.black.opacity(0.45), in: Circle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("카메라 접기")
+                    .padding(8)
+                }
+        }
+    }
+
+    /// 탑승 중: 지금 역 · 다음 역 · 남은 정거장 · 내릴 역. 역 목록은 바로잡을 때만 연다.
     private func ride(_ leg: TripGuide.Leg) -> some View {
         TimelineView(.periodic(from: .now, by: 10)) { context in
             let clock = session.clock ?? RideClock(index: 0, at: context.date)
             let here = clock.stopIndex(on: leg, at: context.date)
             let left = leg.stops.count - 1 - here
             let minutes = max(Int((clock.arrival(at: leg.stops.count - 1, on: leg).timeIntervalSince(context.date) / 60).rounded(.up)), 0)
-            VStack(alignment: .leading, spacing: 20) {
-                rideHeadline(left: left, minutes: minutes, leg: leg)
-                stopList(leg, here: here)
-                Text("차내 화면의 역 이름과 다르면 지금 역을 눌러 맞춰 주세요. 지하에서는 시간으로 어림해요")
-                    .font(.caption)
-                    .foregroundStyle(Theme.inkSoft)
-                    .fixedSize(horizontal: false, vertical: true)
+            let line = leg.stops[here].line
+            VStack(alignment: .leading, spacing: 16) {
+                statusPill("탑승 중", icon: "tram.fill", line: leg.first.line)
+                hereCard(leg, here: here)
+                HStack(alignment: .firstTextBaseline) {
+                    Text(left == 0 ? "도착" : "\(left)정거장 남음")
+                        .font(.title2.weight(.black))
+                        .foregroundStyle(Theme.ink)
+                        .contentTransition(.numericText())
+                    Spacer()
+                    if left > 0 {
+                        Text(minutes <= 1 ? "곧" : "약 \(minutes)분")
+                            .font(.headline.weight(.heavy))
+                            .foregroundStyle(line.swiftColor)
+                    }
+                }
+                alightCard(leg, left: left)
             }
             .sensoryFeedback(.warning, trigger: left <= 1)
+            .animation(.spring(response: 0.4), value: here)
+        }
+        .sheet(isPresented: $fixingHere) {
+            NavigationStack {
+                ScrollView {
+                    stopList(leg, here: session.clock.map { $0.stopIndex(on: leg, at: .now) } ?? 0)
+                        .padding(16)
+                }
+                .background(Theme.paper.ignoresSafeArea())
+                .navigationTitle("지금 어느 역이에요?")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .confirmationAction) { Button("닫기") { fixingHere = false } }
+                }
+            }
+            .presentationDetents([.medium, .large])
         }
     }
 
-    private func rideHeadline(left: Int, minutes: Int, leg: TripGuide.Leg) -> some View {
-        let soon = left <= 1
-        let stop = leg.alighting.station
-        return VStack(alignment: .leading, spacing: 10) {
-            Text(left == 0 ? "내릴 역이에요" : left == 1 ? "다음 역에서 내려요" : "\(left)정거장 남았어요")
-                .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                .foregroundStyle(soon ? Theme.vermilion : Theme.ink)
-                .contentTransition(.numericText())
-            VStack(alignment: .leading, spacing: 2) {
-                Text("내릴 역")
-                    .font(.caption.weight(.bold))
-                    .foregroundStyle(Theme.inkSoft)
-                StationName(ko: stop.ko, ja: stop.ja, en: stop.en,
-                            marks: [Place.Mark(code: stop.code, color: leg.alighting.line.swiftColor, lineID: leg.alighting.line.id)],
-                            large: true)
+    /// 현재 역(작게) · 다음 역(크게, 노선 색). 누르면 지금 역을 바로잡는다.
+    private func hereCard(_ leg: TripGuide.Leg, here: Int) -> some View {
+        let now = leg.stops[here]
+        let next = leg.stops[min(here + 1, leg.stops.count - 1)]
+        let color = now.line.swiftColor
+        return Button { fixingHere = true } label: {
+            HStack(alignment: .top, spacing: 12) {
+                VStack(spacing: 0) {
+                    Circle().fill(color).frame(width: 14, height: 14)
+                    Rectangle().fill(color).frame(width: 3).frame(maxHeight: .infinity)
+                    Circle().strokeBorder(color, lineWidth: 3).frame(width: 14, height: 14)
+                }
+                .padding(.vertical, 6)
+                VStack(alignment: .leading, spacing: 14) {
+                    HStack(spacing: 8) {
+                        tag("현재 역", color: color, filled: false)
+                        Text(now.station.ko).font(.headline).foregroundStyle(Theme.inkSoft)
+                    }
+                    VStack(alignment: .leading, spacing: 2) {
+                        tag(here == leg.stops.count - 1 ? "내릴 역" : "다음 역", color: color, filled: true)
+                        Text(next.station.ko)
+                            .font(.system(size: 30, weight: .black))
+                            .foregroundStyle(color)
+                            .minimumScaleFactor(0.6)
+                            .lineLimit(1)
+                        Text(next.station.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+                    }
+                    .id(next.station.ja)
+                    .transition(.push(from: .bottom))
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "mappin.and.ellipse").font(.body.weight(.bold)).foregroundStyle(Theme.inkSoft)
             }
-            if left > 0 {
-                Text(minutes <= 1 ? "곧 도착해요" : "약 \(minutes)분 뒤 도착해요")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Theme.inkSoft)
-            }
-            if soon {
-                Label("문 쪽으로 가 있으세요", systemImage: "door.left.hand.open")
-                    .font(.subheadline.weight(.bold))
-                    .foregroundStyle(Theme.vermilion)
-            }
+            .padding(16)
+            .background(color.opacity(0.08), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(color.opacity(0.25)))
         }
-        .padding(18)
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityHint("지금 역이 다르면 눌러 바로잡습니다")
+    }
+
+    /// 내릴 역: 가까워질수록 색이 짙어지고 커진다 (4곳 이상 차분 · 2~3 주황 · 1 빨강 · 0 초록).
+    private func alightCard(_ leg: TripGuide.Leg, left: Int) -> some View {
+        let stop = leg.alighting.station
+        let color: Color = left == 0 ? .green : left == 1 ? Theme.vermilion : left <= 3 ? .orange : Theme.inkSoft
+        return VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text("내릴 역").font(.caption.weight(.heavy)).foregroundStyle(color)
+                Spacer()
+                if left == 1 {
+                    Label("문 쪽으로", systemImage: "door.left.hand.open")
+                        .font(.caption.weight(.heavy)).foregroundStyle(color)
+                }
+            }
+            Text(stop.ko)
+                .font(.system(size: left <= 1 ? 40 : 26, weight: .black))
+                .foregroundStyle(left <= 3 ? color : Theme.ink)
+                .minimumScaleFactor(0.5)
+                .lineLimit(1)
+            Text(stop.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+        }
+        .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(soon ? Theme.vermilion.opacity(0.08) : Theme.card,
-                    in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous)
-            .strokeBorder(soon ? Theme.vermilion : Theme.hairline, lineWidth: soon ? 2 : 1))
-        .animation(.default, value: left)
+        .background(color.opacity(left <= 3 ? 0.08 : 0), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(Theme.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
+            .strokeBorder(left <= 3 ? color.opacity(0.6) : Theme.hairline, lineWidth: left <= 3 ? 2 : 1))
+        .animation(.spring(response: 0.4), value: left)
+    }
+
+    private func tag(_ text: String, color: Color, filled: Bool) -> some View {
+        Text(text)
+            .font(.caption2.weight(.heavy))
+            .foregroundStyle(filled ? .white : color)
+            .padding(.horizontal, 7).padding(.vertical, 3)
+            .background(filled ? color : color.opacity(0.12), in: Capsule())
+    }
+
+    /// "⏱ 탑승 전 · 야마노테선": 지금 어느 단계인지 한 줄.
+    private func statusPill(_ text: String, icon: String, line: RailLine) -> some View {
+        Label("\(text) · \(line.nameKo)", systemImage: icon)
+            .font(.subheadline.weight(.heavy))
+            .foregroundStyle(line.swiftColor)
+            .padding(.horizontal, 12).padding(.vertical, 7)
+            .background(line.swiftColor.opacity(0.15), in: Capsule())
     }
 
     /// 탄 역부터 내릴 역까지 한 줄. 지금 역에 점, 누르면 거기로 맞춘다.
@@ -194,7 +294,7 @@ struct GuideView: View {
                 .buttonStyle(.plain)
             }
             ForEach(Array(leg.stops.enumerated()).filter { $0.offset >= from }, id: \.offset) { i, stop in
-                Button { session.setHere(i) } label: {
+                Button { session.setHere(i); fixingHere = false } label: {
                     HStack(spacing: 12) {
                         ZStack {
                             Rectangle()
@@ -246,7 +346,7 @@ struct GuideView: View {
 
     private func change(from: TripGuide.Leg, to: TripGuide.Leg) -> some View {
         VStack(alignment: .leading, spacing: 20) {
-            stepTitle("갈아타기", "\(from.alighting.station.ko)에서 내려 \(to.first.line.nameKo) 타는 곳으로 가요")
+            stepTitle("갈아타기", "\(to.first.line.nameKo) 타는 곳으로")
             TransferInstructions(from: from.last, to: to.first)
                 .card()
         }
@@ -256,7 +356,7 @@ struct GuideView: View {
         let stop = leg.alighting.station
         let exits = RailNetwork.shared.exits(at: leg.last.line.placeID(stop), preferring: leg.last.line.id)
         return VStack(alignment: .leading, spacing: 20) {
-            stepTitle("도착했어요", "개찰구를 나가면 끝이에요")
+            stepTitle("도착", "개찰구로 나가세요")
             StationName(ko: stop.ko, ja: stop.ja, en: stop.en, large: true)
                 .card()
             if !exits.isEmpty {
@@ -279,47 +379,89 @@ struct GuideView: View {
         }
     }
 
-    private func lineHeader(_ line: RailLine) -> some View {
-        HStack(spacing: 10) {
-            LineBadge(line: line, size: 34)
-            VStack(alignment: .leading, spacing: 0) {
-                Text(line.nameKo).font(.headline.weight(.heavy)).foregroundStyle(Theme.ink)
-                Text("\(line.nameJa) · \(line.nameEn)").font(.caption).foregroundStyle(Theme.inkSoft)
-            }
-        }
-    }
-
+    /// 다음 단계는 밀어서: 주머니 속에서 잘못 눌리지 않게 (한국길찾기와 같다).
     private func footer(_ step: TripGuide.Step) -> some View {
         let (title, icon): (String, String) = switch step {
-        case .board: ("탔어요", "tram.fill")
-        case .ride: ("내렸어요", "figure.walk.departure")
-        case .change: ("갈아탈 승강장에 왔어요", "arrow.right")
-        case .leave: ("안내 끝내기", "checkmark")
+        case .board: ("밀어서 탔어요", "tram.fill")
+        case .ride: ("밀어서 내렸어요", "figure.walk.departure")
+        case .change: ("밀어서 승강장 도착", "arrow.right")
+        case .leave: ("밀어서 안내 끝내기", "checkmark")
+        }
+        let color: Color = switch step {
+        case .board, .ride: session.leg?.first.line.swiftColor ?? Theme.indigo
+        case .change, .leave: Theme.indigo
         }
         return HStack(spacing: 10) {
             if session.stepIndex > 0 {
                 Button { session.back() } label: {
                     Image(systemName: "chevron.left")
                         .font(.body.weight(.bold))
-                        .frame(width: 52, height: 52)
+                        .frame(width: 44, height: 54)
                 }
-                .buttonStyle(.bordered)
                 .tint(Theme.inkSoft)
                 .accessibilityLabel("이전 단계")
             }
-            Button { session.next() } label: {
-                Label(title, systemImage: icon)
-                    .font(.headline.weight(.heavy))
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 52)
-            }
-            .buttonStyle(.borderedProminent)
-            .tint(Theme.indigo)
+            SlideToConfirm(title: title, icon: icon, color: color) { session.next() }
+                .id(session.stepIndex)   // 단계가 바뀌면 손잡이를 처음 자리로
         }
-        .padding(.horizontal, 20)
+        .padding(.horizontal, 16)
         .padding(.top, 12)
         .padding(.bottom, 8)
         .background(Theme.card.shadow(.drop(color: .black.opacity(0.06), radius: 8, y: -2)), ignoresSafeAreaEdges: .bottom)
+    }
+}
+
+/// 밀어서 넘기기. 72% 넘게 밀면 실행, 미는 동안 톡톡 진동. VoiceOver 에서는 그냥 버튼.
+struct SlideToConfirm: View {
+    let title: String
+    let icon: String
+    let color: Color
+    let action: () -> Void
+
+    @State private var offset: CGFloat = 0
+    @State private var tick = 0
+    private let knob: CGFloat = 46
+
+    var body: some View {
+        GeometryReader { geo in
+            let track = max(geo.size.width - knob - 8, 1)
+            ZStack(alignment: .leading) {
+                Capsule().fill(color.opacity(0.15))
+                Capsule().fill(color.opacity(0.35)).frame(width: offset + knob + 8)
+                Text(title)
+                    .font(.headline.weight(.heavy))
+                    .foregroundStyle(color)
+                    .frame(maxWidth: .infinity)
+                    .padding(.leading, knob)
+                    .opacity(1 - offset / track)
+                Image(systemName: icon)
+                    .font(.body.weight(.heavy))
+                    .foregroundStyle(.white)
+                    .frame(width: knob, height: knob)
+                    .background(color, in: Circle())
+                    .shadow(color: color.opacity(0.4), radius: 6, y: 2)
+                    .offset(x: 4 + offset)
+                    .gesture(DragGesture()
+                        .onChanged { g in
+                            offset = min(max(g.translation.width, 0), track)
+                            tick = Int(offset / track * 4)
+                        }
+                        .onEnded { _ in
+                            if offset > track * 0.72 {
+                                offset = track
+                                action()
+                            } else {
+                                withAnimation(.spring(response: 0.3)) { offset = 0 }
+                            }
+                        })
+            }
+            .sensoryFeedback(.selection, trigger: tick)
+        }
+        .frame(height: 54)
+        .accessibilityElement()
+        .accessibilityLabel(title.replacingOccurrences(of: "밀어서 ", with: ""))
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction { action() }
     }
 }
 

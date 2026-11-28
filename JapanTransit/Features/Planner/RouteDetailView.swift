@@ -64,6 +64,7 @@ struct RouteDetailView: View {
                 stat("\(route.estimatedMinutes)", "분")
                 stat("\(route.stopCount)", "정거장")
                 stat("\(route.transferCount)", "번 환승")
+                if route.throughCount > 0 { stat("\(route.throughCount)", "번 직통") }
                 Spacer()
             }
             RouteStrip(route: route, height: 10)
@@ -297,6 +298,11 @@ private struct TransferBlock: View {
                     Text("\(from.alighting.ko)에서 끝나는 열차면 내려서 \(to.headingSign) 열차로 갈아타세요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
+                    if from.line.operator != to.line.operator {
+                        Text("요금은 두 회사 합산 · IC 카드면 저절로 계산돼요")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(Theme.inkSoft)
+                    }
                 }
                 .padding(.vertical, 12)
             }

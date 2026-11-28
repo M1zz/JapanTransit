@@ -194,19 +194,28 @@ struct StationName: View {
                 .foregroundStyle(Theme.inkSoft)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
-            // 일본어 옆에 로마자: 한 줄을 아낀다
-            HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(ja)
-                    .font(.system(size: large ? jaLargeSize : jaSize, weight: .bold))
-                    .foregroundStyle(Theme.ink)
-                    .layoutPriority(1)
-                Text(en)
-                    .font(large ? .subheadline.weight(.medium) : .caption.weight(.medium))
-                    .foregroundStyle(Theme.inkSoft)
+            // 일본어 옆에 로마자: 한 줄을 아낀다. 다 들어가지 않으면 로마자를 자르지 않고 아래 줄로
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: 8) { jaText; enText }
+                VStack(alignment: .leading, spacing: 0) { jaText; enText }
             }
+        }
+    }
+
+    private var jaText: some View {
+        Text(ja)
+            .font(.system(size: large ? jaLargeSize : jaSize, weight: .bold))
+            .foregroundStyle(Theme.ink)
             .lineLimit(1)
             .minimumScaleFactor(0.6)
-        }
+    }
+
+    private var enText: some View {
+        Text(en)
+            .font(large ? .subheadline.weight(.medium) : .caption.weight(.medium))
+            .foregroundStyle(Theme.inkSoft)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
     }
 
     private var accessibilityText: String {
@@ -296,47 +305,3 @@ struct RouteStrip: View {
     }
 }
 
-// MARK: - Eyebrow
-
-/// Small label above a field: "출발".
-struct Eyebrow: View {
-    let text: String
-
-    var body: some View {
-        Text(text).font(.caption.weight(.bold)).foregroundStyle(Theme.indigo)
-    }
-}
-
-// MARK: - Region bar
-
-/// 도시 고르기: 도쿄 · 요코하마 · 오사카 … (only cities that have lines).
-struct RegionBar: View {
-    @Binding var selection: String
-
-    var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: 8) {
-                ForEach(RailNetwork.shared.regions) { r in
-                    let on = selection == r.id
-                    Button {
-                        withAnimation(.snappy) { selection = r.id }
-                    } label: {
-                        HStack(spacing: 4) {
-                            Text(r.ko).font(.subheadline.weight(.bold))
-                            Text(r.ja).font(.caption)
-                        }
-                        .padding(.horizontal, 14).padding(.vertical, 8)
-                        .foregroundStyle(on ? .white : Theme.ink)
-                        .background(on ? Theme.indigoFill : Theme.card, in: Capsule())
-                        .overlay(Capsule().stroke(Theme.hairline))
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityAddTraits(on ? .isSelected : [])
-                }
-            }
-            .padding(.horizontal, 16)
-            .padding(.vertical, 8)
-        }
-        .background(Theme.paper)
-    }
-}

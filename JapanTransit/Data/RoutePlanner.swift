@@ -61,7 +61,18 @@ struct Route: Hashable, Identifiable {
 
     var id: String { segments.map(\.id).joined(separator: "|") }
     var stopCount: Int { segments.map(\.stopCount).reduce(0, +) }
-    var transferCount: Int { max(segments.count - 1, 0) }
+    /// Real changes: getting off and onto another train. A through-service
+    /// boundary (the same train carrying on into the next line) is not one.
+    var transferCount: Int { max(segments.count - 1, 0) - throughCount }
+    /// Boundaries where you stay seated as the train runs on into another line (직통).
+    var throughCount: Int {
+        zip(segments, segments.dropFirst()).filter { staysOnTrain(between: $0, and: $1) }.count
+    }
+    /// The company changes only across through-service: one ride, the fares of both added together.
+    var faresAddedOnTrain: Bool {
+        let changes = zip(segments, segments.dropFirst()).filter { $0.line.operator != $1.line.operator }
+        return !changes.isEmpty && changes.allSatisfy { staysOnTrain(between: $0, and: $1) }
+    }
     /// Rough minutes: riding time from distance, ~8 min a change (walk + wait).
     var estimatedMinutes: Int {
         Int((segments.map(\.rideMinutes).reduce(0, +) + Double(transferCount) * RoutePlanner.transferMinutes).rounded())

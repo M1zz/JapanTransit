@@ -119,20 +119,9 @@ struct BoardScannerView: View {
         }
     }
 
-    private var verdictTitle: String {
-        switch model.verdict {
-        case .board: "타세요"
-        case .wrongDirection(let matched) where segment.endsShort(at: matched): "여기까지 안 가요"
-        case .wrongDirection: "반대 방향이에요"
-        case .skipsStop: "이 열차는 타지 마세요"
-        case .ambiguous: "양쪽 역 이름이 다 보여요"
-        case nil: "행선지를 찾는 중…"
-        }
-    }
+    private var verdictTitle: String { segment.verdictTitle(model.verdict) }
 
-    private func reading(_ ja: String) -> String? {
-        RailNetwork.shared.place(segment.line.placeID(named: ja))?.ko
-    }
+    private func reading(_ ja: String) -> String? { segment.reading(ja) }
 
     private func card(icon: String, title: String, detail: String, color: Color) -> some View {
         HStack(spacing: 14) {
@@ -151,6 +140,25 @@ struct BoardScannerView: View {
         .background(color.opacity(0.2))
         .clipShape(RoundedRectangle(cornerRadius: 20))
         .accessibilityElement(children: .combine)
+    }
+}
+
+extension RouteSegment {
+    /// 판정 한 마디: 전체 화면 스캐너와 안내 화면의 카메라 창이 같은 말을 쓴다.
+    func verdictTitle(_ verdict: TrainBoardJudge.Verdict?) -> String {
+        switch verdict {
+        case .board: "타세요"
+        case .wrongDirection(let matched) where endsShort(at: matched): "여기까지 안 가요"
+        case .wrongDirection: "반대 방향이에요"
+        case .skipsStop: "이 열차는 타지 마세요"
+        case .ambiguous: "양쪽 역 이름이 다 보여요"
+        case nil: "행선지를 찾는 중…"
+        }
+    }
+
+    /// 표지판의 일본어 역 이름 → 한국어 읽기
+    func reading(_ ja: String) -> String? {
+        RailNetwork.shared.place(line.placeID(named: ja))?.ko
     }
 }
 

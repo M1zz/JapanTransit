@@ -41,6 +41,7 @@ struct StationPickerView: View {
         }
     }
     @StateObject private var location = LocationFinder()
+    @AppStorage(Region.homeKey) private var home = Region.tokyo.id
 
     private let network = RailNetwork.shared
 
@@ -54,7 +55,6 @@ struct StationPickerView: View {
                         .id(region)   // recentre when the city changes
                 }
             }
-            .safeAreaInset(edge: .top, spacing: 0) { RegionBar(selection: $region) }
             .navigationTitle(purpose.title)
             // 출발역은 대개 지금 있는 역이다. 위치 권한이 이미 있으면 열자마자 근처 역을 찾는다.
             .task {
@@ -78,13 +78,33 @@ struct StationPickerView: View {
 
     private var list: some View {
         // With a query, look in every city: someone typing 도톤보리 while 도쿄 is
-        // selected still finds it. Without one, list the selected city.
+        // selected still finds it. Without one, the selected city's lines: 노선 → 역.
         let spots = network.searchSpots(query)
-        let places = query.isEmpty ? network.search("", region: region) : network.search(query, preferring: region)
+        let places = query.isEmpty ? [] : network.search(query, preferring: region)
         return List {
             if query.isEmpty {
                 Section { nearbyRow } header: {
                     if purpose == .departure { Text("지금 있는 역") }
+                }
+                // 도시를 먼저 고르지 않고 노선을 바로 고른다: 지금 도시 노선이 맨 위, 다른 도시는 접어 둔다
+                Section("\(Region.named(region)?.ko ?? "") 노선") {
+                    ForEach(lines(in: region)) { line in
+                        NavigationLink { stations(of: line) } label: { lineRow(line) }
+                    }
+                }
+                Section("다른 도시") {
+                    ForEach(network.regions.filter { $0.id != region }) { r in
+                        DisclosureGroup {
+                            ForEach(lines(in: r.id)) { line in
+                                NavigationLink { stations(of: line) } label: { lineRow(line) }
+                            }
+                        } label: {
+                            HStack(spacing: 6) {
+                                Text(r.ko).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
+                                Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
+                            }
+                        }
+                    }
                 }
             }
             if !spots.isEmpty {
@@ -105,8 +125,7 @@ struct StationPickerView: View {
                     .buttonStyle(.plain)
                 }
             } header: {
-                if query.isEmpty { Text("\(Region.named(region)?.ko ?? "") 모든 역 (가나다순)") }
-                else if !places.isEmpty { Text("역") }
+                if !places.isEmpty { Text("역") }
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
@@ -115,7 +134,38 @@ struct StationPickerView: View {
         .background(Theme.paper)
     }
 
+    private func lineRow(_ line: RailLine) -> some View {
+        HStack(spacing: 12) {
+            LineBadge(line: line, size: 30)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(line.nameKo).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
+                Text("\(line.operatorKo) · \(line.nameJa)").font(.caption).foregroundStyle(Theme.inkSoft)
+            }
+        }
+    }
+
+    /// 한 노선의 역을 노선 순서대로: 표지판에서 보는 차례 그대로.
+    private func stations(of line: RailLine) -> some View {
+        var seen = Set<String>()
+        let places = line.stations
+            .compactMap { network.place(line.placeID($0)) }
+            .filter { seen.insert($0.id).inserted }
+        return List(places) { place in
+            Button { pick(place) } label: { row(place) }
+                .buttonStyle(.plain)
+        }
+        .scrollContentBackground(.hidden)
+        .background(Theme.paper)
+        .navigationTitle(line.nameKo)
+    }
+
+    private func lines(in region: String) -> [RailLine] {
+        network.lines.filter { $0.regionIDs.contains(region) }
+    }
+
     private func pick(_ place: Place) {
+        // 고른 역의 도시를 기억한다: 다음엔 그 도시 노선이 맨 위
+        home = place.region
         onPick(place)
         dismiss()
     }

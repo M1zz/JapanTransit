@@ -17,6 +17,8 @@ struct PlannerView: View {
     }
 
     private let network = RailNetwork.shared
+    @AppStorage(Region.homeKey) private var home = Region.tokyo.id
+    @State private var showSettings = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
 
@@ -82,16 +84,6 @@ struct PlannerView: View {
                         // 펴면 결과 쪽 판에 선다.
                         tips
                     }
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다. 앱에 설정 화면이 없어 첫 화면 맨 아래에 둔다.
-                    LeeoTipJarLink<JapanTransitSpec>(tipJar: JapanTransitSpec.tipJar)
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(Theme.inkSoft)
-                    // 백업 및 복원 — 설정 화면이 없어 팁 아래에 둔다.
-                    NavigationLink { LeeoVaultView(appName: JapanTransitSpec.displayName) } label: {
-                        Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
-                    }
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Theme.inkSoft)
                 }
                 .padding(.horizontal, 16)
                 .padding(.bottom, 24)
@@ -105,17 +97,29 @@ struct PlannerView: View {
                 if args.contains("-openFirstRoute"), path.isEmpty, let r = routes.first {
                     path = [r]
                 }
+                // `-openGuide <단계>` 로 첫 경로의 길 안내를 그 단계에서 연다 (스크린샷용)
+                if let i = args.firstIndex(of: "-openGuide"), let r = routes.first {
+                    TripSession.shared.start(r)
+                    let step = i + 1 < args.count ? Int(args[i + 1]) ?? 0 : 0
+                    for _ in 0..<step { TripSession.shared.next() }
+                }
             }
             .task {
                 // `-openPicker` 로 도착역, `-openPickerFrom` 으로 출발역 고르기를 연다 (스크린샷용). 첫 화면이 뜬 뒤에.
                 let args = ProcessInfo.processInfo.arguments
+                if args.contains("-openSettings") {   // 스크린샷용
+                    try? await Task.sleep(for: .milliseconds(600))
+                    showSettings = true
+                    return
+                }
                 guard args.contains("-openPicker") || args.contains("-openPickerFrom") else { return }
                 try? await Task.sleep(for: .milliseconds(600))
                 picking = args.contains("-openPickerFrom") ? .from : .to
             }
+            .sheet(isPresented: $showSettings) { SettingsView() }
             .sheet(item: $picking) { field in
                 StationPickerView(purpose: field == .from ? .departure : .arrival,
-                                  region: (field == .from ? to ?? from : from ?? to)?.region ?? Region.tokyo.id) { place in
+                                  region: (field == .from ? to ?? from : from ?? to)?.region ?? home) { place in
                     if field == .from { fromJa = place.id } else { toJa = place.id }
                 }
             }
@@ -123,11 +127,21 @@ struct PlannerView: View {
     }
 
     private var header: some View {
-        Text("어디로 갈까요?")
-            .font(.title.weight(.heavy))
-            .accessibilityAddTraits(.isHeader)
-            .foregroundStyle(Theme.ink)
-            .padding(.top, 8)
+        HStack {
+            Text("어디로 갈까요?")
+                .font(.title.weight(.heavy))
+                .accessibilityAddTraits(.isHeader)
+                .foregroundStyle(Theme.ink)
+            Spacer()
+            Button { showSettings = true } label: {
+                Image(systemName: "gearshape.fill")
+                    .font(.title3.weight(.semibold))
+                    .foregroundStyle(Theme.inkSoft)
+                    .frame(width: 44, height: 44)
+            }
+            .accessibilityLabel("설정")
+        }
+        .padding(.top, 8)
     }
 
     // MARK: Ticket
@@ -192,23 +206,26 @@ struct PlannerView: View {
         Button {
             picking = field
         } label: {
-            VStack(alignment: .leading, spacing: 4) {
+            VStack(alignment: .leading, spacing: 8) {
+                let line = highlight.flatMap { network.line($0) }
                 HStack(spacing: 6) {
-                    Eyebrow(text: eyebrow)
-                    // 이 역에서 탈(내릴) 노선: 출발 오른쪽에 이름을 노선 색으로
-                    if let line = highlight.flatMap({ network.line($0) }) {
-                        Circle().fill(line.swiftColor).frame(width: 8, height: 8)
-                        let ko = Text(line.nameKo).font(.caption.weight(.bold)).foregroundStyle(Theme.ink)
+                    // 출발은 동그라미, 도착은 핀: 지도에서 익숙한 모양. 탈(내릴) 노선이 서면 그 노선 색을 입는다
+                    Image(systemName: field == .from ? "smallcircle.filled.circle" : "mappin.circle.fill")
+                        .font(.body.weight(.bold))
+                        .foregroundStyle(line?.swiftColor ?? Theme.indigo)
+                        .accessibilityHidden(true)
+                    if let line {
+                        let ko = Text(line.nameKo).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
                         // 자리가 모자라면(작은 화면 · 큰 글자) 영어 이름을 자르지 않고 통째로 뺀다
                         ViewThatFits(in: .horizontal) {
-                            ko + Text(" \(line.nameEn)").font(.caption2.weight(.medium)).foregroundStyle(Theme.inkSoft)
+                            ko + Text(" \(line.nameEn)").font(.caption.weight(.medium)).foregroundStyle(Theme.inkSoft)
                             ko
                         }
                         .lineLimit(1)
                     }
                 }
                 if let place {
-                    StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks, highlight: highlight)
+                    StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks, large: true, highlight: highlight)
                 } else {
                     Text(field == .from ? "출발역 고르기" : "도착역 고르기")
                         .font(.title3.weight(.bold))
@@ -216,10 +233,10 @@ struct PlannerView: View {
                         .frame(minHeight: 44, alignment: .leading)
                 }
             }
-            .padding(.leading, 16)
+            .padding(.leading, 18)
             // 오른쪽은 바꾸기 버튼(38 + 여백 22) 자리를 비워 둔다: 노선 이름이 버튼에 가리지 않게
             .padding(.trailing, 64)
-            .padding(.vertical, 12)
+            .padding(.vertical, 16)
             .frame(maxWidth: .infinity, alignment: .leading)
             .contentShape(Rectangle())
         }
@@ -350,7 +367,9 @@ struct RouteSummaryCard: View {
     private var summary: String {
         var parts = ["\(route.stopCount)정거장"]
         parts.append(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
-        if route.operatorChanges > 0 { parts.append("회사가 바뀌어 요금이 따로") }
+        if route.throughCount > 0 { parts.append("직통으로 그대로 가요") }
+        if route.faresAddedOnTrain { parts.append("요금은 두 회사 합산") }
+        else if route.operatorChanges > 0 { parts.append("회사가 바뀌어 요금이 따로") }
         return parts.joined(separator: " · ")
     }
 }

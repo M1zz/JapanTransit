@@ -346,6 +346,8 @@ struct Region: Identifiable, Hashable {
     let ja: String
 
     static let tokyo = Region(id: "tokyo", ko: "도쿄", ja: "東京")
+    /// 지금 있는 도시. 한 번 고르면 노선 목록 · 역 고르기가 함께 따른다 (도쿄에 있다가 오사카로 넘어갈 일은 드물다).
+    static let homeKey = "home.region"
     static let all: [Region] = [
         tokyo,
         Region(id: "yokohama", ko: "요코하마", ja: "横浜"),

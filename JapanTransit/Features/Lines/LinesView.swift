@@ -4,7 +4,7 @@ import LeeoKit
 /// 노선: 회사별 노선 목록과 노선마다 역 순서.
 struct LinesView: View {
     private let network = RailNetwork.shared
-    @AppStorage("lines.region") private var region = Region.tokyo.id
+    @AppStorage(Region.homeKey) private var region = Region.tokyo.id
     @State private var path: [RailLine] = []
     /// 아이폰 듀오를 폈을 때 결과 쪽 판에 펼친 노선. 없거나 다른 도시면 그 도시 첫 노선.
     @State private var shownLine: RailLine?
@@ -94,8 +94,8 @@ struct LinesView: View {
             }
             .scrollContentBackground(.hidden)
             .background(Theme.paper)
-            .safeAreaInset(edge: .top, spacing: 0) { RegionBar(selection: $region) }
-            .navigationTitle("노선")
+            // 도시는 설정에서 고른다 (길찾기 ▸ 톱니바퀴)
+            .navigationTitle("\(Region.named(region)?.ko ?? "") 노선")
             .navigationDestination(for: RailLine.self) { LineDetailView(line: $0) }
         }
     }
