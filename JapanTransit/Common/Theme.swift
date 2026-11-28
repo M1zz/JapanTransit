@@ -134,8 +134,8 @@ struct LineChip: View {
 
 /// The sign's Japanese name big, the Korean reading above it, and every line's
 /// number mark below — 新宿 has seven, so they wrap rather than get cut.
-/// With `highlight` (the line you ride from here), that mark comes first with
-/// the line's name alone: 新宿 [JY17] 야마노테선 → 原宿 [JY19] 야마노테선.
+/// With `highlight` (the line you ride from here), only that line's mark stands:
+/// 新宿 [JY17] → 原宿 [JY19]. The line's name sits beside the field's eyebrow.
 struct StationName: View {
     let ko: String
     let ja: String
@@ -183,14 +183,6 @@ struct StationName: View {
                 FlowRow(spacing: 4) {
                     ForEach(ordered, id: \.code) { m in
                         StationMark(code: m.code, color: m.color, size: large ? 32 : 26)
-                        if let line = highlightedLine, m.lineID == line.id {
-                            (Text(line.nameKo).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
-                             + Text("  \(line.nameEn)").font(.caption.weight(.medium)).foregroundStyle(Theme.inkSoft))
-                                .lineLimit(1)
-                                .fixedSize()
-                                .padding(.trailing, 6)
-                                .frame(minHeight: large ? 32 : 26)
-                        }
                     }
                 }
             }
