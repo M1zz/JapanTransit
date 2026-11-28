@@ -6,6 +6,8 @@ struct JapanTransitApp: App {
     init() {
         // 백업 금고: 예약된 복원 · 업데이트 직전 백업을 저장소가 열리기 전에 한다
         LeeoVault.start(JapanTransitSpec.self)
+        // 애플 워치에 지금 열차를 보낼 길을 연다
+        WatchLink.shared.activate()
     }
 
     var body: some Scene {

@@ -95,6 +95,7 @@ final class TripSession: NSObject {
         clock = nil
         isShowing = false
         UserDefaults.standard.removeObject(forKey: Self.savedKey)
+        WatchLink.shared.publish(nil)
     }
 
     /// A step begins: start the clock when boarding is done, stop it after.
@@ -114,7 +115,24 @@ final class TripSession: NSObject {
     private func rideChanged() {
         scheduleAlert()
         updateActivity()
+        WatchLink.shared.publish(watchRide())
         save()
+    }
+
+    // MARK: Apple Watch
+
+    /// The ride the watch counts down on its own: every stop and when the train reaches it.
+    private func watchRide() -> RideSnapshot? {
+        guard let guide, case .ride(let i) = step, let leg, let clock else { return nil }
+        let line = leg.first.line
+        return RideSnapshot(
+            id: "\(guide.route.id)#\(i)",
+            line: line.nameKo,
+            lineColorHex: line.color,
+            stations: leg.stops.map(\.station.ko),
+            stationsJa: leg.stops.map(\.station.ja),
+            arrivals: leg.stops.indices.map { clock.arrival(at: $0, on: leg) },
+            transfers: i < guide.legs.count - 1)
     }
 
     // MARK: The alert before your stop
@@ -197,6 +215,7 @@ final class TripSession: NSObject {
         started = saved.started
         isShowing = true
         activity = Activity<TripActivityAttributes>.activities.first
+        WatchLink.shared.publish(watchRide())
     }
 }
 
