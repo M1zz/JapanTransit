@@ -160,7 +160,9 @@ struct PlannerView: View {
                 .disabled(from == nil && to == nil)
                 .accessibilityLabel("출발역과 도착역 바꾸기")
             }
-            // 버튼은 절취선 위에 얹는다: 줄 하나를 따로 차지하지 않게
+            // 버튼은 절취선 위에 얹는다: 줄 하나를 따로 차지하지 않게.
+            // 점선이 없어도(경로가 서면) 표 너비 전체를 써서 버튼이 오른쪽 끝에 선다.
+            .frame(maxWidth: .infinity, alignment: .trailing)
             .frame(height: 1)
             .zIndex(1)
             ticketRow(.to, place: to, eyebrow: "도착", highlight: route?.segments.last?.line.id)
@@ -189,9 +191,13 @@ struct PlannerView: View {
                     // 이 역에서 탈(내릴) 노선: 출발 오른쪽에 이름을 노선 색으로
                     if let line = highlight.flatMap({ network.line($0) }) {
                         Circle().fill(line.swiftColor).frame(width: 8, height: 8)
-                        (Text(line.nameKo).font(.caption.weight(.bold)).foregroundStyle(Theme.ink)
-                         + Text(" \(line.nameEn)").font(.caption2.weight(.medium)).foregroundStyle(Theme.inkSoft))
-                            .lineLimit(1)
+                        let ko = Text(line.nameKo).font(.caption.weight(.bold)).foregroundStyle(Theme.ink)
+                        // 자리가 모자라면(작은 화면 · 큰 글자) 영어 이름을 자르지 않고 통째로 뺀다
+                        ViewThatFits(in: .horizontal) {
+                            ko + Text(" \(line.nameEn)").font(.caption2.weight(.medium)).foregroundStyle(Theme.inkSoft)
+                            ko
+                        }
+                        .lineLimit(1)
                     }
                 }
                 if let place {
@@ -203,7 +209,9 @@ struct PlannerView: View {
                         .frame(minHeight: 44, alignment: .leading)
                 }
             }
-            .padding(.horizontal, 16)
+            .padding(.leading, 16)
+            // 오른쪽은 바꾸기 버튼(38 + 여백 22) 자리를 비워 둔다: 노선 이름이 버튼에 가리지 않게
+            .padding(.trailing, 64)
             .padding(.vertical, 12)
             .frame(maxWidth: .infinity, alignment: .leading)
             .contentShape(Rectangle())
