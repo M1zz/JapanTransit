@@ -138,47 +138,54 @@ struct PlannerView: View {
         let route = routes.first
         return VStack(spacing: 0) {
             ticketRow(.from, place: from, eyebrow: "출발", highlight: route?.segments.first?.line.id)
-            ZStack(alignment: .trailing) {
-                // 경로가 서면 가운데는 두 칸의 노선 색 선이 대신한다
-                if route == nil {
-                    Perforation()
-                        .stroke(Theme.hairline, style: StrokeStyle(lineWidth: 1.5, dash: [5, 5]))
-                        .frame(height: 1)
-                        .padding(.horizontal, 18)
-                }
-                Button {
-                    withAnimation(.snappy) { swap(&fromJa, &toJa) }
-                } label: {
-                    Image(systemName: "arrow.up.arrow.down")
-                        .font(.system(size: 15, weight: .bold))
-                        .foregroundStyle(.white)
-                        .frame(width: 38, height: 38)
-                        .background(Theme.indigoFill, in: Circle())
-                        .overlay(Circle().stroke(Theme.card, lineWidth: 3))
-                }
-                .padding(.trailing, 22)
-                .disabled(from == nil && to == nil)
-                .accessibilityLabel("출발역과 도착역 바꾸기")
-            }
-            // 버튼은 절취선 위에 얹는다: 줄 하나를 따로 차지하지 않게.
-            // 점선이 없어도(경로가 서면) 표 너비 전체를 써서 버튼이 오른쪽 끝에 선다.
-            .frame(maxWidth: .infinity, alignment: .trailing)
-            .frame(height: 1)
-            .zIndex(1)
+                .background { ticketHalf(top: true, line: route?.segments.first?.line) }
             ticketRow(.to, place: to, eyebrow: "도착", highlight: route?.segments.last?.line.id)
-        }
-        .background {
-            // 출발 칸은 탈 노선 색, 도착 칸은 내릴 노선 색으로 따로 두른다: 가운데는 두 선이 나란히 선다.
-            // 테두리는 뒤에 그려 바꾸기 버튼이 선 위에 온다.
-            TicketShape(notchY: 0.5).fill(Theme.card)
-            if let first = route?.segments.first?.line, let last = route?.segments.last?.line {
-                TicketHalf(top: true).stroke(first.swiftColor, lineWidth: 2)
-                TicketHalf(top: false).stroke(last.swiftColor, lineWidth: 2)
-            } else {
-                TicketShape(notchY: 0.5).stroke(Theme.hairline)
-            }
+                .background { ticketHalf(top: false, line: route?.segments.last?.line) }
+                // 바꾸기 버튼은 두 칸의 경계에 얹는다: 줄 하나를 따로 차지하지 않고, 칸 높이가 달라도 경계를 따라간다
+                .overlay(alignment: .top) { seam(perforated: route == nil) }
         }
         .shadow(color: Theme.ink.opacity(0.06), radius: 14, y: 6)
+    }
+
+    /// 표의 한 칸: 경로가 서면 그 칸의 노선 색으로 두르고, 가운데는 위 · 아래 칸 선이 나란히 선다.
+    private func ticketHalf(top: Bool, line: RailLine?) -> some View {
+        let shape = TicketHalf(top: top, closed: line != nil)
+        // 바탕은 경계까지 빈틈없이 칠한다 (선만 경계에서 물러난다)
+        return TicketHalf(top: top, gap: 0).fill(Theme.card)
+            .overlay {
+                if let line {
+                    shape.stroke(line.swiftColor, lineWidth: 2)
+                } else {
+                    shape.stroke(Theme.hairline)
+                }
+            }
+    }
+
+    /// 두 칸의 경계: 경로가 없으면 절취선, 오른쪽 끝에 바꾸기 버튼.
+    private func seam(perforated: Bool) -> some View {
+        ZStack(alignment: .trailing) {
+            if perforated {
+                Perforation()
+                    .stroke(Theme.hairline, style: StrokeStyle(lineWidth: 1.5, dash: [5, 5]))
+                    .frame(height: 1)
+                    .padding(.horizontal, 18)
+            }
+            Button {
+                withAnimation(.snappy) { swap(&fromJa, &toJa) }
+            } label: {
+                Image(systemName: "arrow.up.arrow.down")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(.white)
+                    .frame(width: 38, height: 38)
+                    .background(Theme.indigoFill, in: Circle())
+                    .overlay(Circle().stroke(Theme.card, lineWidth: 3))
+            }
+            .padding(.trailing, 22)
+            .disabled(from == nil && to == nil)
+            .accessibilityLabel("출발역과 도착역 바꾸기")
+        }
+        .frame(maxWidth: .infinity, alignment: .trailing)
+        .frame(height: 0)
     }
 
     private func ticketRow(_ field: Field, place: Place?, eyebrow: String, highlight: String?) -> some View {
@@ -350,50 +357,20 @@ struct RouteSummaryCard: View {
 
 // MARK: - Shapes & layout
 
-/// A ticket: rounded card with a half-circle notch cut into both sides.
-struct TicketShape: Shape {
-    var notchY: CGFloat
-    var radius: CGFloat = Theme.corner
-    var notch: CGFloat = 11
-
-    func path(in r: CGRect) -> Path {
-        let y = r.minY + r.height * notchY
-        var p = Path()
-        p.move(to: CGPoint(x: r.minX + radius, y: r.minY))
-        p.addLine(to: CGPoint(x: r.maxX - radius, y: r.minY))
-        p.addArc(center: CGPoint(x: r.maxX - radius, y: r.minY + radius), radius: radius,
-                 startAngle: .degrees(-90), endAngle: .degrees(0), clockwise: false)
-        p.addLine(to: CGPoint(x: r.maxX, y: y - notch))
-        p.addArc(center: CGPoint(x: r.maxX, y: y), radius: notch,
-                 startAngle: .degrees(-90), endAngle: .degrees(90), clockwise: true)
-        p.addLine(to: CGPoint(x: r.maxX, y: r.maxY - radius))
-        p.addArc(center: CGPoint(x: r.maxX - radius, y: r.maxY - radius), radius: radius,
-                 startAngle: .degrees(0), endAngle: .degrees(90), clockwise: false)
-        p.addLine(to: CGPoint(x: r.minX + radius, y: r.maxY))
-        p.addArc(center: CGPoint(x: r.minX + radius, y: r.maxY - radius), radius: radius,
-                 startAngle: .degrees(90), endAngle: .degrees(180), clockwise: false)
-        p.addLine(to: CGPoint(x: r.minX, y: y + notch))
-        p.addArc(center: CGPoint(x: r.minX, y: y), radius: notch,
-                 startAngle: .degrees(90), endAngle: .degrees(-90), clockwise: true)
-        p.addLine(to: CGPoint(x: r.minX, y: r.minY + radius))
-        p.addArc(center: CGPoint(x: r.minX + radius, y: r.minY + radius), radius: radius,
-                 startAngle: .degrees(180), endAngle: .degrees(270), clockwise: false)
-        p.closeSubpath()
-        return p
-    }
-}
-
-/// 표의 한 칸(위 · 아래) 테두리. 가운데 변은 한가운데에서 `gap` 만큼 물러나
-/// 위 칸 선과 아래 칸 선이 겹치지 않고 나란히 선다.
+/// 기차표의 한 칸(위 · 아래). 두 칸이 만나는 변 양 끝에 반달 홈이 파인다.
+/// 가운데 변은 경계에서 `gap` 만큼 물러나 위 칸 선과 아래 칸 선이 겹치지 않고 나란히 선다.
+/// `closed` 가 아니면 가운데 변을 긋지 않는다 (절취선이 대신한다).
 struct TicketHalf: Shape {
     var top: Bool
+    var closed = true
     var gap: CGFloat = 1
     var radius: CGFloat = Theme.corner
     var notch: CGFloat = 11
 
     func path(in r: CGRect) -> Path {
-        let y = r.midY
-        let a = asin(min(gap / notch, 1))   // 가운데 변이 홈(notch)과 만나는 각
+        // 위 칸으로 그리고, 아래 칸은 위아래로 뒤집는다. 경계는 위 칸의 아랫변.
+        let y = r.maxY
+        let a = asin(min(gap / notch, 1))   // 가운데 변이 홈과 만나는 각
         var p = Path()
         p.move(to: CGPoint(x: r.minX, y: y - notch))
         p.addLine(to: CGPoint(x: r.minX, y: r.minY + radius))
@@ -405,12 +382,15 @@ struct TicketHalf: Shape {
         p.addLine(to: CGPoint(x: r.maxX, y: y - notch))
         p.addArc(center: CGPoint(x: r.maxX, y: y), radius: notch,
                  startAngle: .degrees(-90), endAngle: .radians(-.pi + a), clockwise: true)
-        p.addLine(to: CGPoint(x: r.minX + notch * cos(a), y: y - gap))
+        if closed {
+            p.addLine(to: CGPoint(x: r.minX + notch * cos(a), y: y - gap))
+        } else {
+            p.move(to: CGPoint(x: r.minX + notch * cos(a), y: y - gap))
+        }
         p.addArc(center: CGPoint(x: r.minX, y: y), radius: notch,
                  startAngle: .radians(-a), endAngle: .degrees(-90), clockwise: true)
-        p.closeSubpath()
-        // 아래 칸은 위 칸을 가운데 기준으로 뒤집은 것
-        return top ? p : p.applying(CGAffineTransform(a: 1, b: 0, c: 0, d: -1, tx: 0, ty: 2 * y))
+        if closed { p.closeSubpath() }
+        return top ? p : p.applying(CGAffineTransform(a: 1, b: 0, c: 0, d: -1, tx: 0, ty: r.minY + r.maxY))
     }
 }
 

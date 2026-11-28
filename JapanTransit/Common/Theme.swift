@@ -134,8 +134,8 @@ struct LineChip: View {
 
 /// The sign's Japanese name big, the Korean reading above it, and every line's
 /// number mark below — 新宿 has seven, so they wrap rather than get cut.
-/// With `highlight` (the line you ride from here), only that line's mark stands:
-/// 新宿 [JY17] → 原宿 [JY19]. The line's name sits beside the field's eyebrow.
+/// With `highlight` (the line you ride from here), only that line's mark stands,
+/// left of the name like the sign: [JY17] 新宿. The line's name sits beside the field's eyebrow.
 struct StationName: View {
     let ko: String
     let ja: String
@@ -161,28 +161,22 @@ struct StationName: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            VStack(alignment: .leading, spacing: 0) {
-                Text(ko)
-                    .font(large ? .subheadline.weight(.semibold) : .caption.weight(.semibold))
-                    .foregroundStyle(Theme.inkSoft)
-                // 일본어 옆에 로마자: 한 줄을 아낀다
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(ja)
-                        .font(.system(size: large ? jaLargeSize : jaSize, weight: .bold))
-                        .foregroundStyle(Theme.ink)
-                        .layoutPriority(1)
-                    Text(en)
-                        .font(large ? .subheadline.weight(.medium) : .caption.weight(.medium))
-                        .foregroundStyle(Theme.inkSoft)
+        Group {
+            if highlightedLine != nil, let mark = ordered.first {
+                // 탈 노선 마크 하나면 역 표지판처럼 이름 왼쪽에 세운다: 마크만 쓰던 줄이 사라진다
+                HStack(spacing: 10) {
+                    StationMark(code: mark.code, color: mark.color, size: large ? 40 : 36)
+                    names
                 }
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
-            }
-            if !marks.isEmpty {
-                FlowRow(spacing: 4) {
-                    ForEach(ordered, id: \.code) { m in
-                        StationMark(code: m.code, color: m.color, size: large ? 32 : 26)
+            } else {
+                VStack(alignment: .leading, spacing: 4) {
+                    names
+                    if !marks.isEmpty {
+                        FlowRow(spacing: 4) {
+                            ForEach(ordered, id: \.code) { m in
+                                StationMark(code: m.code, color: m.color, size: large ? 32 : 26)
+                            }
+                        }
                     }
                 }
             }
@@ -190,6 +184,29 @@ struct StationName: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityText)
+    }
+
+    /// 한국어 읽기 위, 일본어 · 로마자 아래
+    private var names: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text(ko)
+                .font(large ? .subheadline.weight(.semibold) : .caption.weight(.semibold))
+                .foregroundStyle(Theme.inkSoft)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            // 일본어 옆에 로마자: 한 줄을 아낀다
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(ja)
+                    .font(.system(size: large ? jaLargeSize : jaSize, weight: .bold))
+                    .foregroundStyle(Theme.ink)
+                    .layoutPriority(1)
+                Text(en)
+                    .font(large ? .subheadline.weight(.medium) : .caption.weight(.medium))
+                    .foregroundStyle(Theme.inkSoft)
+            }
+            .lineLimit(1)
+            .minimumScaleFactor(0.6)
+        }
     }
 
     private var accessibilityText: String {
