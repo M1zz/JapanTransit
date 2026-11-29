@@ -255,9 +255,6 @@ struct PlannerView: View {
                 .card()
         } else {
             VStack(alignment: .leading, spacing: 10) {
-                Text("경로")
-                    .font(.headline)
-                    .foregroundStyle(Theme.ink)
                 ForEach(routes) { route in
                     NavigationLink(value: route) {
                         RouteSummaryCard(route: route, label: RoutePlanner.label(for: route, in: routes))
