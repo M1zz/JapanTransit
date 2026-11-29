@@ -35,6 +35,7 @@ struct InlineBoardScanner: View {
         }
         .task {
             let judge = segment.boardJudge()
+            let model = model
             camera.onRows = { [weak model] rows in
                 let v = judge.judge(rows: rows)
                 DispatchQueue.main.async { model?.update(v) }
