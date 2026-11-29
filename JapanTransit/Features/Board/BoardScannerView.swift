@@ -62,9 +62,6 @@ struct BoardScannerView: View {
     private var header: some View {
         HStack(alignment: .top) {
             VStack(alignment: .leading, spacing: 4) {
-                Text("열차 앞이나 전광판을 비추세요")
-                    .font(.callout.weight(.semibold))
-                    .foregroundStyle(.white.opacity(0.9))
                 HStack(spacing: 8) {
                     LineBadge(line: segment.line, size: 26)
                     Text(segment.headingSign)
