@@ -20,10 +20,10 @@ struct DestinationMap: View {
     var body: some View {
         let guide = segment.destinationGuide
         VStack(alignment: .leading, spacing: 12) {
-            GuideHeading(title: "행선지를 확인하세요", detail: "같은 승강장에 다른 곳으로 가는 열차도 와요")
+            GuideHeading(title: "행선지")
             Diagram(segment: segment, guide: guide)
                 .frame(height: guide.junction == nil ? 62 : 96)
-                .accessibilityHidden(true)
+                .accessibilityLabel("\(segment.alighting.ko)까지 \(segment.stopCount)정거장")
             board(guide)
             avoid(guide)
         }
@@ -137,13 +137,19 @@ struct DestinationMap: View {
                 anchored(endsHere ? "끝까지 가면 ○" : "여기까지 가면 ○", color: Theme.indigo,
                          x: endsHere ? xe : (xa + xe) / 2, y: 8, alignment: endsHere ? .trailing : .center)
 
+                // 지나는 역: 글자 대신 점으로. 점을 세면 몇 정거장인지 보인다.
+                let between = max(segment.stopCount - 1, 0)
+                ForEach(0..<between, id: \.self) { i in
+                    Circle().fill(Theme.card).frame(width: 6, height: 6)
+                        .position(x: x0 + (xa - x0) * CGFloat(i + 1) / CGFloat(between + 1), y: y)
+                }
+
                 // 탄 역, 내릴 역
                 Circle().fill(Theme.card).frame(width: 12, height: 12).position(x: x0, y: y)
                 Circle().strokeBorder(color, lineWidth: 4).frame(width: 16, height: 16).position(x: x0, y: y)
                 Circle().fill(Theme.vermilionFill).frame(width: 18, height: 18).position(x: xa, y: y)
                 Circle().fill(.white).frame(width: 6, height: 6).position(x: xa, y: y)
-                anchored(segment.boarding.ko, color: Theme.inkSoft, x: x0 - 8, y: y + 20, alignment: .leading)
-                anchored("\(segment.alighting.ko) 내림", color: Theme.vermilion, weight: .heavy,
+                anchored(segment.alighting.ko, color: Theme.vermilion, weight: .heavy,
                          x: endsHere ? xe + 8 : xa, y: y + 20, alignment: endsHere ? .trailing : .center)
             }
         }
@@ -207,12 +213,12 @@ private struct Verdict: View {
 
 struct GuideHeading: View {
     let title: String
-    let detail: String
+    var detail: String?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(title).font(.subheadline.weight(.heavy)).foregroundStyle(Theme.ink)
-            Text(detail).font(.caption).foregroundStyle(Theme.inkSoft)
+            if let detail { Text(detail).font(.caption).foregroundStyle(Theme.inkSoft) }
         }
     }
 }
@@ -228,16 +234,8 @@ struct ServiceChart: View {
         let options = segment.serviceOptions
         if !options.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
-                GuideHeading(title: "열차 종류를 확인하세요", detail: "종류마다 서는 역이 달라요. 점이 서는 역이에요")
+                GuideHeading(title: "열차 종류")
                 ForEach(options) { row($0) }
-                HStack {
-                    Text(segment.boarding.ko)
-                    Spacer()
-                    Text(segment.alighting.ko)
-                }
-                .font(.caption2.weight(.bold))
-                .foregroundStyle(Theme.inkSoft)
-                .accessibilityHidden(true)
                 if options.contains(where: { $0.verdict != .board }), let local = options.first,
                    local.stopsAt.allSatisfy({ $0 }) {
                     Text("모르겠으면 \(local.sign) 열차를 타세요. 모든 역에 서요")

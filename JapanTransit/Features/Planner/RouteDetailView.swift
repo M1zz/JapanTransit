@@ -27,14 +27,14 @@ struct RouteDetailView: View {
                         TransferBlock(from: prev, to: seg,
                                       staysOnTrain: route.staysOnTrain(between: prev, and: seg))
                     } else {
-                        StopNode(station: seg.boarding, line: seg.line, title: "\(seg.boarding.ko)에서 타요", kind: .start,
+                        StopNode(station: seg.boarding, line: seg.line, title: "타는 곳", kind: .start,
                                  below: (seg.line.swiftColor, .ride))
                     }
                     let next = i + 1 < route.segments.count ? route.segments[i + 1] : nil
                     RideBlock(segment: seg, through: next.flatMap { route.staysOnTrain(between: seg, and: $0) ? $0 : nil }) { scanning = seg }
                 }
                 if let last = route.segments.last {
-                    StopNode(station: last.alighting, line: last.line, title: "\(last.alighting.ko)에서 내려요", kind: .end,
+                    StopNode(station: last.alighting, line: last.line, title: "내리는 곳", kind: .end,
                              above: (last.line.swiftColor, .ride))
                     let exits = RailNetwork.shared.exits(at: last.line.placeID(last.alighting), preferring: last.line.id)
                     if !exits.isEmpty {
@@ -60,11 +60,11 @@ struct RouteDetailView: View {
 
     private var summary: some View {
         VStack(alignment: .leading, spacing: 14) {
-            HStack(alignment: .firstTextBaseline, spacing: 18) {
+            HStack(alignment: .firstTextBaseline, spacing: 12) {
                 stat("\(route.estimatedMinutes)", "분")
-                stat("\(route.stopCount)", "정거장")
-                stat("\(route.transferCount)", "번 환승")
-                if route.throughCount > 0 { stat("\(route.throughCount)", "번 직통") }
+                Text(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Theme.inkSoft)
                 Spacer()
             }
             RouteStrip(route: route, height: 10)
@@ -144,6 +144,11 @@ private struct StopNode: View {
                         .font(.title2.weight(.heavy))
                         .foregroundStyle(Theme.ink)
                     StationMark(code: station.code, color: line.swiftColor, size: 28)
+                    Text(station.ko)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.inkSoft)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
                 }
             }
             .padding(.vertical, 8)
@@ -161,7 +166,7 @@ private struct StopNode: View {
             node.frame(width: railWidth)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(title). \(station.ja), 역 번호 \(station.code)")
+        .accessibilityLabel("\(title). \(station.ko), \(station.ja), 역 번호 \(station.code)")
     }
 
     @ViewBuilder private func railPiece(_ piece: (Color, Rail.Style)?) -> some View {
@@ -189,26 +194,14 @@ private struct RideBlock: View {
     /// 이 열차가 그대로 이어 달리는 다음 구간 (직통)
     var through: RouteSegment?
     let onScan: () -> Void
-    @State private var showStops = false
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
             Rail(color: segment.line.swiftColor)
             VStack(alignment: .leading, spacing: 12) {
-                HStack {
-                    LineChip(line: segment.line)
-                    Spacer()
-                    Text(segment.line.operatorKo)
-                        .font(.caption2.weight(.semibold))
-                        .foregroundStyle(Theme.inkSoft)
-                }
+                LineChip(line: segment.line)
 
-                VStack(alignment: .leading, spacing: 6) {
-                    Text("표지판에서 이 글자를 찾으세요")
-                        .font(.caption.weight(.bold))
-                        .foregroundStyle(Theme.inkSoft)
-                    DirectionSign(segment: segment)
-                }
+                DirectionSign(segment: segment)
 
                 if let split = TripGuide.Leg(segments: [segment] + (through.map { [$0] } ?? [])).cars {
                     CarAdvice(split: split)
@@ -217,8 +210,6 @@ private struct RideBlock: View {
                 DestinationMap(segment: segment, through: through)
 
                 ServiceChart(segment: segment)
-
-                stops
 
                 Button(action: onScan) {
                     HStack(spacing: 8) {
@@ -235,47 +226,6 @@ private struct RideBlock: View {
             }
             .card()
             .padding(.vertical, 6)
-        }
-    }
-
-    private var stops: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Button {
-                withAnimation(.snappy) { showStops.toggle() }
-            } label: {
-                HStack {
-                    Text("\(segment.stopCount)정거장")
-                        .font(.subheadline.weight(.bold))
-                        .foregroundStyle(Theme.ink)
-                    Text("\(segment.alighting.ko)까지")
-                        .font(.subheadline)
-                        .foregroundStyle(Theme.inkSoft)
-                    Spacer()
-                    Image(systemName: "chevron.down")
-                        .font(.caption.weight(.bold))
-                        .rotationEffect(.degrees(showStops ? 180 : 0))
-                        .foregroundStyle(Theme.inkSoft)
-                }
-                .contentShape(Rectangle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityValue(showStops ? "펼침" : "접힘")
-
-            if showStops {
-                VStack(alignment: .leading, spacing: 0) {
-                    ForEach(Array(segment.stations.enumerated()), id: \.element.code) { i, s in
-                        HStack(spacing: 10) {
-                            StationMark(code: s.code, color: segment.line.swiftColor, size: 24)
-                            Text(s.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.ink)
-                            Text(s.ko).font(.caption).foregroundStyle(Theme.inkSoft)
-                            Spacer()
-                        }
-                        .padding(.vertical, 4)
-                        .opacity(i == 0 || i == segment.stations.count - 1 ? 1 : 0.85)
-                    }
-                }
-                .transition(.opacity)
-            }
         }
     }
 }
@@ -308,7 +258,7 @@ private struct TransferBlock: View {
             }
         } else {
             VStack(alignment: .leading, spacing: 0) {
-                StopNode(station: from.alighting, line: from.line, title: "\(from.alighting.ko)에서 내려 갈아타요", kind: .transfer,
+                StopNode(station: from.alighting, line: from.line, title: "갈아타는 곳", kind: .transfer,
                          above: (from.line.swiftColor, .ride), below: (Theme.inkSoft, .walk))
                 HStack(alignment: .top, spacing: 12) {
                     Rail(color: Theme.inkSoft, style: .walk)

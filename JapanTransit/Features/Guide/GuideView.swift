@@ -189,16 +189,20 @@ struct GuideView: View {
     }
 
     /// 현재 역(작게) · 다음 역(크게, 노선 색). 누르면 지금 역을 바로잡는다.
+    /// 다음 역이 곧 내릴 역이면(한 정거장 남음 · 도착) 아래 '내릴 역' 카드가 크게 말하므로 현재 역만 보인다.
     private func hereCard(_ leg: TripGuide.Leg, here: Int) -> some View {
         let now = leg.stops[here]
         let next = leg.stops[min(here + 1, leg.stops.count - 1)]
+        let showsNext = here + 1 < leg.stops.count - 1
         let color = now.line.swiftColor
         return Button { fixingHere = true } label: {
             HStack(alignment: .top, spacing: 12) {
                 VStack(spacing: 0) {
                     Circle().fill(color).frame(width: 14, height: 14)
-                    Rectangle().fill(color).frame(width: 3).frame(maxHeight: .infinity)
-                    Circle().strokeBorder(color, lineWidth: 3).frame(width: 14, height: 14)
+                    if showsNext {
+                        Rectangle().fill(color).frame(width: 3).frame(maxHeight: .infinity)
+                        Circle().strokeBorder(color, lineWidth: 3).frame(width: 14, height: 14)
+                    }
                 }
                 .padding(.vertical, 6)
                 VStack(alignment: .leading, spacing: 14) {
@@ -206,17 +210,19 @@ struct GuideView: View {
                         tag("현재 역", color: color, filled: false)
                         Text(now.station.ko).font(.headline).foregroundStyle(Theme.inkSoft)
                     }
-                    VStack(alignment: .leading, spacing: 2) {
-                        tag(here == leg.stops.count - 1 ? "내릴 역" : "다음 역", color: color, filled: true)
-                        Text(next.station.ko)
-                            .font(.system(size: 30, weight: .black))
-                            .foregroundStyle(color)
-                            .minimumScaleFactor(0.6)
-                            .lineLimit(1)
-                        Text(next.station.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+                    if showsNext {
+                        VStack(alignment: .leading, spacing: 2) {
+                            tag("다음 역", color: color, filled: true)
+                            Text(next.station.ko)
+                                .font(.system(size: 30, weight: .black))
+                                .foregroundStyle(color)
+                                .minimumScaleFactor(0.6)
+                                .lineLimit(1)
+                            Text(next.station.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+                        }
+                        .id(next.station.ja)
+                        .transition(.push(from: .bottom))
                     }
-                    .id(next.station.ja)
-                    .transition(.push(from: .bottom))
                 }
                 Spacer(minLength: 0)
                 Image(systemName: "mappin.and.ellipse").font(.body.weight(.bold)).foregroundStyle(Theme.inkSoft)
