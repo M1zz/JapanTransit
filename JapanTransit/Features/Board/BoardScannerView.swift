@@ -37,6 +37,14 @@ struct BoardScannerView: View {
             }
         }
         .animation(.easeOut(duration: 0.2), value: model.verdict)
+        // 화면을 보지 않아도 손으로 안다: 타도 되면 톡, 아니면 드르륵
+        .sensoryFeedback(trigger: model.verdict) { _, new in
+            switch new {
+            case .board: .success
+            case .wrongDirection, .skipsStop: .error
+            case .ambiguous, nil: nil
+            }
+        }
         // 화면을 볼 수 없어도 판정이 바뀌면 VoiceOver 가 바로 읽어 준다
         .onChange(of: model.verdict) { _, verdict in
             guard verdict != nil else { return }

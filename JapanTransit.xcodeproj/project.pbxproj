@@ -11,6 +11,7 @@
 		013BEF3B3D9AB0B0EDEC43CF /* BoardTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6834FC7750DBADC2BBCE4FFB /* BoardTestView.swift */; };
 		07C892041C1D79FBBFF3D88E /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 269090ED22B2941A1F8F96E1 /* LeeoKit */; };
 		0B44007B3DEC7E082D5DE58E /* JapanTransitSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7952A9ECDBD2CDE3CD2B624D /* JapanTransitSpec.swift */; };
+		0DB53E9B0A2CE02DBA057FFC /* Shake.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE9823C375C371DA874957A6 /* Shake.swift */; };
 		17B695E5EC01F3A86863D645 /* spots in Resources */ = {isa = PBXBuildFile; fileRef = 4805C2DACBC370EF45B5E615 /* spots */; };
 		190426973C769A26A4886452 /* RouteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 851DA975B85EC05B380C81CD /* RouteDetailView.swift */; };
 		1A08CD220BAA5F6840661D00 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A02F88BF7013DE7380F26A44 /* Assets.xcassets */; };
@@ -149,6 +150,7 @@
 		E1274C58CDE5F77132107958 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		EC16B83266BF5D0E65533DDF /* WatchLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
 		ECB5E3ED5C62BBB63BAB1900 /* JapanTransitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JapanTransitTests.swift; sourceTree = "<group>"; };
+		EE9823C375C371DA874957A6 /* Shake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shake.swift; sourceTree = "<group>"; };
 		EEEBD776A2CFDA0556386B9A /* RideSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSnapshot.swift; sourceTree = "<group>"; };
 		F330307932AADDC0D630B912 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		F51109CF791000911BDE0AEB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -224,6 +226,7 @@
 			isa = PBXGroup;
 			children = (
 				CD04B12F93CB68B179AD658F /* Components.swift */,
+				EE9823C375C371DA874957A6 /* Shake.swift */,
 				880CB79DCE8264A710FB9FFD /* Theme.swift */,
 			);
 			path = Common;
@@ -596,6 +599,7 @@
 				42AEEDE031CF4D1F781EBB56 /* RouteGuides.swift in Sources */,
 				24FD7F1D56B3435DF4A55A6D /* RoutePlanner.swift in Sources */,
 				8A5AD5717916EF887D15D92C /* SettingsView.swift in Sources */,
+				0DB53E9B0A2CE02DBA057FFC /* Shake.swift in Sources */,
 				B0B4EF87B935F0F82B2DE805 /* SpotCard.swift in Sources */,
 				BE20CB81F8E74AC10AAFA416 /* Spots.swift in Sources */,
 				F4D0065AB9AF85CF206468D4 /* StationPickerView.swift in Sources */,

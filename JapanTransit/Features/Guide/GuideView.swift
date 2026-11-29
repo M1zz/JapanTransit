@@ -28,6 +28,14 @@ struct GuideView: View {
                 footer(step)
             }
             .background(Theme.paper.ignoresSafeArea())
+            // 타기 전에 폰을 흔들면 카메라가 화면 가득 열린다
+            .onShake {
+                guard scanning == nil else { return }
+                switch step {
+                case .board, .change: scanning = session.leg?.first
+                case .ride, .leave: break
+                }
+            }
             .fullScreenCover(item: $scanning) { seg in
                 BoardScannerView(segment: seg).foldConfined()
             }

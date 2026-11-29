@@ -25,6 +25,14 @@ struct InlineBoardScanner: View {
         .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
             .strokeBorder(model.verdictColor ?? .white.opacity(0.3), lineWidth: 6))
         .animation(.easeOut(duration: 0.2), value: model.verdict)
+        // 화면을 보지 않아도 손으로 안다: 타도 되면 톡, 아니면 드르륵
+        .sensoryFeedback(trigger: model.verdict) { _, new in
+            switch new {
+            case .board: .success
+            case .wrongDirection, .skipsStop: .error
+            case .ambiguous, nil: nil
+            }
+        }
         .onChange(of: model.verdict) { _, verdict in
             guard verdict != nil else { return }
             AccessibilityNotification.Announcement(segment.verdictTitle(verdict)).post()

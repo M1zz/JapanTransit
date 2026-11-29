@@ -51,6 +51,10 @@ struct RouteDetailView: View {
         .background(Theme.paper.ignoresSafeArea())
         .navigationTitle("\(route.segments.first?.boarding.ko ?? "") → \(route.segments.last?.alighting.ko ?? "")")
         .navigationBarTitleDisplayMode(.inline)
+        // 흔들면 첫 열차의 카메라. 길 안내가 떠 있으면 그쪽이 받는다.
+        .onShake {
+            if scanning == nil, !TripSession.shared.isShowing { scanning = route.segments.first }
+        }
         .fullScreenCover(item: $scanning) { seg in
             BoardScannerView(segment: seg)
                 // 아이폰 듀오를 펴면 카메라는 고르는 쪽 판에만 선다.
@@ -203,6 +207,22 @@ private struct RideBlock: View {
 
                 DirectionSign(segment: segment)
 
+                // 카메라는 표지판 바로 아래: 승강장에서 가장 먼저 찾는 것. 폰을 흔들어도 열린다.
+                Button(action: onScan) {
+                    VStack(spacing: 2) {
+                        Label("카메라로 열차 확인", systemImage: "camera.viewfinder")
+                            .font(.headline.weight(.heavy))
+                        Text("폰을 흔들어도 열려요")
+                            .font(.caption.weight(.semibold))
+                            .opacity(0.8)
+                    }
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 12)
+                    .background(Theme.indigoFill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                }
+                .buttonStyle(.plain)
+
                 if let split = TripGuide.Leg(segments: [segment] + (through.map { [$0] } ?? [])).cars {
                     CarAdvice(split: split)
                 }
@@ -211,18 +231,6 @@ private struct RideBlock: View {
 
                 ServiceChart(segment: segment)
 
-                Button(action: onScan) {
-                    HStack(spacing: 8) {
-                        Image(systemName: "camera.viewfinder")
-                        Text("승강장에서 열차 비춰 보기")
-                    }
-                    .font(.subheadline.weight(.bold))
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 13)
-                    .background(Theme.indigoFill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-                }
-                .buttonStyle(.plain)
             }
             .card()
             .padding(.vertical, 6)
