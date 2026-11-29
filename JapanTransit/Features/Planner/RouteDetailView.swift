@@ -21,6 +21,18 @@ struct RouteDetailView: View {
                 LeeoTipAskSlot<JapanTransitSpec>(tipJar: JapanTransitSpec.tipJar,
                                                  reached: JapanTransitTipMoments.reached(boardedCount: boardedCount))
                     .padding(.bottom, 16)
+                // 여기부터는 가는 길 전체를 미리 보는 자리라는 것을 말해 준다.
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("가는 길 미리 보기")
+                        .font(.headline.weight(.heavy))
+                        .foregroundStyle(Theme.ink)
+                    Text("타는 곳부터 내리는 곳까지 순서대로예요")
+                        .font(.footnote)
+                        .foregroundStyle(Theme.inkSoft)
+                }
+                .accessibilityElement(children: .combine)
+                .accessibilityAddTraits(.isHeader)
+                .padding(.bottom, 10)
                 ForEach(Array(route.segments.enumerated()), id: \.element.id) { i, seg in
                     if i > 0 {
                         let prev = route.segments[i - 1]
@@ -48,6 +60,8 @@ struct RouteDetailView: View {
             .padding(.horizontal, 16)
             .padding(.vertical, 12)
         }
+        // 스크린샷용: -detailBottom 을 주면 맨 아래부터 보인다
+        .defaultScrollAnchor(ProcessInfo.processInfo.arguments.contains("-detailBottom") ? .bottom : .top)
         .background(Theme.paper.ignoresSafeArea())
         .navigationTitle("\(route.segments.first?.boarding.ko ?? "") → \(route.segments.last?.alighting.ko ?? "")")
         .navigationBarTitleDisplayMode(.inline)
@@ -104,6 +118,8 @@ private struct Rail: View {
     enum Style { case ride, walk }
     let color: Color
     var style: Style = .ride
+    /// 타고 지나는 역 수: 선 위에 작은 역 표시로 그린다. 세어 보면 몇 정거장인지 보인다.
+    var passing = 0
 
     var body: some View {
         GeometryReader { geo in
@@ -114,6 +130,14 @@ private struct Rail: View {
             .stroke(color, style: style == .ride
                     ? StrokeStyle(lineWidth: 6, lineCap: .round)
                     : StrokeStyle(lineWidth: 3, lineCap: .round, dash: [1, 7]))
+            ForEach(0..<passing, id: \.self) { i in
+                Circle()
+                    .fill(Theme.card)
+                    .strokeBorder(color, lineWidth: 3)
+                    .frame(width: 14, height: 14)
+                    .position(x: geo.size.width / 2,
+                              y: geo.size.height * CGFloat(i + 1) / CGFloat(passing + 1))
+            }
         }
         .frame(width: railWidth)
         .accessibilityHidden(true)
@@ -201,7 +225,7 @@ private struct RideBlock: View {
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            Rail(color: segment.line.swiftColor)
+            Rail(color: segment.line.swiftColor, passing: max(segment.stopCount - 1, 0))
             VStack(alignment: .leading, spacing: 12) {
                 LineChip(line: segment.line)
 

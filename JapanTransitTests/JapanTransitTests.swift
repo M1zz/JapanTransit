@@ -143,6 +143,21 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(narita.estimatedMinutes, 45)
     }
 
+    func testAlternativesAreRealAndLabelled() throws {
+        // 도쿄 한복판은 길이 여럿이다: 추천 말고도 다른 길이 나온다.
+        let routes = planner.routes(from: "新宿", to: "東京")
+        XCTAssertGreaterThan(routes.count, 1)
+        XCTAssertEqual(Set(routes).count, routes.count)
+        for r in routes { check(r, from: r.segments.first!.boarding.ja, to: r.segments.last!.alighting.ja) }
+        XCTAssertEqual(RoutePlanner.label(for: routes[0], in: routes), "추천")
+        for r in routes.dropFirst() {
+            XCTAssertLessThanOrEqual(r.estimatedMinutes, routes[0].estimatedMinutes + RoutePlanner.detourMinutes + 1)
+            let label = RoutePlanner.label(for: r, in: routes)
+            if label.hasPrefix("요금") { XCTAssertLessThan(r.operatorChanges, routes[0].operatorChanges) }
+            if label == "환승 적게" { XCTAssertLessThan(r.transferCount, routes[0].transferCount) }
+        }
+    }
+
     func testRouteWithTransfer() throws {
         let routes = planner.routes(from: "池袋", to: "銀座")
         XCTAssertFalse(routes.isEmpty)

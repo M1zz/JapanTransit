@@ -61,7 +61,10 @@ final class TripSession: NSObject {
         started = .now
         isShowing = true
         enter()
-        Task { _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) }
+        // 스크린샷용으로 띄운 안내(-openGuide)는 권한 창이 화면을 가리지 않게 묻지 않는다.
+        if !ProcessInfo.processInfo.arguments.contains("-openGuide") {
+            Task { _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) }
+        }
         if location.authorizationStatus == .notDetermined { location.requestWhenInUseAuthorization() }
     }
 

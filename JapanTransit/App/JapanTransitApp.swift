@@ -25,7 +25,8 @@ struct JapanTransitApp: App {
 
 struct RootView: View {
     private enum Tab { case planner, lines }
-    @State private var tab = Tab.planner
+    // `-linesTab` 으로 노선 탭에서 연다 (스크린샷용)
+    @State private var tab = ProcessInfo.processInfo.arguments.contains("-linesTab") ? Tab.lines : Tab.planner
     @Bindable private var router = TransitRouter.shared
     @Bindable private var trip = TripSession.shared
 

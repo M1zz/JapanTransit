@@ -97,29 +97,51 @@ struct RoutePlanner {
     /// A change of trains: walking to the other platform and waiting.
     static let transferMinutes: Double = 8
 
-    /// Fastest route and, when different, the one with the fewest transfers.
+    /// Fastest route, then the ones that differ from it: fewest transfers, fewest
+    /// company changes (each company charges its own fare), and a way that does
+    /// not use the fastest route's main line.
     /// `from` and `to` are place ids. Cities connect only where a line runs between them.
-    /// `avoiding` leaves lines out (line ids) — the way round a line that has stopped running.
+    /// `avoiding` leaves lines out (line ids): the way round a line that has stopped running.
     func routes(from: String, to: String, avoiding: Set<String> = []) -> [Route] {
         guard let a = network.place(from), let b = network.place(to), a.id != b.id else { return [] }
         let from = a.id, to = b.id
         var result: [Route] = []
-        for transferCost in [Self.transferMinutes, 30] {
-            if let r = shortest(from: from, to: to, transferCost: transferCost, avoiding: avoiding), !result.contains(r) {
-                result.append(r)
-            }
+        func add(_ r: Route?) {
+            if let r, !result.contains(r) { result.append(r) }
+        }
+        add(shortest(from: from, to: to, transferCost: Self.transferMinutes, avoiding: avoiding))
+        guard let fastest = result.first else { return [] }
+        add(shortest(from: from, to: to, transferCost: 30, avoiding: avoiding))
+        // 회사를 덜 바꾸는 길: 회사마다 요금을 따로 내므로 대개 더 싸다. 실제로 덜 바꿀 때만.
+        if fastest.operatorChanges > 0,
+           let r = shortest(from: from, to: to, transferCost: Self.transferMinutes, operatorCost: 40, avoiding: avoiding),
+           r.operatorChanges < fastest.operatorChanges {
+            add(r)
+        }
+        // 다른 길: 가장 오래 타는 노선을 빼고. 너무 돌아가면 내놓지 않는다.
+        if let main = fastest.segments.max(by: { $0.rideMinutes < $1.rideMinutes }),
+           let r = shortest(from: from, to: to, transferCost: Self.transferMinutes, avoiding: avoiding.union([main.line.id])),
+           r.estimatedMinutes <= fastest.estimatedMinutes + Self.detourMinutes {
+            add(r)
         }
         return result.sorted { ($0.estimatedMinutes, $0.transferCount) < ($1.estimatedMinutes, $1.transferCount) }
     }
 
+    /// A different way is worth showing only when it costs at most this much more time.
+    static let detourMinutes = 15
+
     /// Label for a route in a list sorted by `routes(from:to:)`: the first is the
-    /// pick; a later one earns "환승 적게" only if it really has fewer transfers.
+    /// pick; a later one says what it really does better.
     static func label(for route: Route, in routes: [Route]) -> String {
         guard let first = routes.first, route != first else { return "추천" }
-        return route.transferCount < first.transferCount ? "환승 적게" : "다른 길"
+        if route.transferCount < first.transferCount { return "환승 적게" }
+        if route.operatorChanges < first.operatorChanges {
+            return route.operatorChanges == 0 ? "요금 한 번" : "요금 덜 나뉨"
+        }
+        return "다른 길"
     }
 
-    private func shortest(from: String, to: String, transferCost: Double, avoiding: Set<String>) -> Route? {
+    private func shortest(from: String, to: String, transferCost: Double, operatorCost: Double = 0, avoiding: Set<String>) -> Route? {
         let lines = network.lines
         guard network.place(from) != nil, network.place(to) != nil else { return nil }
         let lineIndex = Dictionary(lines.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { a, _ in a })
@@ -163,7 +185,8 @@ struct RoutePlanner {
                 let walk = (other == name ? 0 : 2.0) + (network.isOutsideTransfer(from: name, to: other) ? 4 : 0)
                 for s in network.place(other)?.stops ?? [] {
                     guard !avoiding.contains(s.lineID), let li = lineIndex[s.lineID], li != n.line || other != name else { continue }
-                    out.append((Node(line: li, index: s.index), transferCost + walk))
+                    let fare = lines[li].operator == line.operator ? 0 : operatorCost
+                    out.append((Node(line: li, index: s.index), transferCost + walk + fare))
                 }
             }
             return out

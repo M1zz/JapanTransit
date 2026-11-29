@@ -174,6 +174,7 @@ struct GuideView: View {
                             .foregroundStyle(line.swiftColor)
                     }
                 }
+                if left > 0 { stopsStrip(left: left, color: line.swiftColor) }
                 alightCard(leg, left: left)
             }
             .sensoryFeedback(.warning, trigger: left <= 1)
@@ -226,7 +227,7 @@ struct GuideView: View {
                                 .foregroundStyle(color)
                                 .minimumScaleFactor(0.6)
                                 .lineLimit(1)
-                            Text(next.station.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+                            Text("\(next.station.ja) · \(next.station.en)").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
                         }
                         .id(next.station.ja)
                         .transition(.push(from: .bottom))
@@ -262,7 +263,7 @@ struct GuideView: View {
                 .foregroundStyle(left <= 3 ? color : Theme.ink)
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
-            Text(stop.ja).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
+            Text("\(stop.ja) · \(stop.en)").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
         }
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -271,6 +272,34 @@ struct GuideView: View {
         .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
             .strokeBorder(left <= 3 ? color.opacity(0.6) : Theme.hairline, lineWidth: left <= 3 ? 2 : 1))
         .animation(.spring(response: 0.4), value: left)
+    }
+
+    /// 남은 정거장을 그림으로: 지금 열차 ●━○━○━◉ 내릴 역. 역 하나를 지날 때마다 점이 하나 준다.
+    private func stopsStrip(left: Int, color: Color) -> some View {
+        GeometryReader { geo in
+            let y = geo.size.height / 2
+            let x0: CGFloat = 13, x1 = geo.size.width - 11
+            Path { p in
+                p.move(to: CGPoint(x: x0, y: y))
+                p.addLine(to: CGPoint(x: x1, y: y))
+            }
+            .stroke(color, style: .init(lineWidth: 5, lineCap: .round))
+            ForEach(1..<max(left, 1), id: \.self) { i in
+                Circle().fill(Theme.paper).strokeBorder(color, lineWidth: 3)
+                    .frame(width: 13, height: 13)
+                    .position(x: x0 + (x1 - x0) * CGFloat(i) / CGFloat(left), y: y)
+            }
+            Image(systemName: "tram.fill")
+                .font(.system(size: 12, weight: .bold))
+                .foregroundStyle(.white)
+                .frame(width: 26, height: 26)
+                .background(color, in: Circle())
+                .position(x: x0, y: y)
+            Circle().fill(Theme.vermilionFill).frame(width: 22, height: 22).position(x: x1, y: y)
+            Circle().fill(.white).frame(width: 7, height: 7).position(x: x1, y: y)
+        }
+        .frame(height: 28)
+        .accessibilityHidden(true)
     }
 
     private func tag(_ text: String, color: Color, filled: Bool) -> some View {
