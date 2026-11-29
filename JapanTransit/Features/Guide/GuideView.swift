@@ -274,7 +274,7 @@ struct GuideView: View {
         .animation(.spring(response: 0.4), value: left)
     }
 
-    /// 남은 정거장을 그림으로: 지금 열차 ●━○━○━◉ 내릴 역. 역 하나를 지날 때마다 점이 하나 준다.
+    /// 남은 정거장을 그림으로: 지금 열차 ●━○━○━◉ 내릴 역. 3정거장보다 많이 남으면 가운데는 ⋯.
     private func stopsStrip(left: Int, color: Color) -> some View {
         GeometryReader { geo in
             let y = geo.size.height / 2
@@ -284,10 +284,20 @@ struct GuideView: View {
                 p.addLine(to: CGPoint(x: x1, y: y))
             }
             .stroke(color, style: .init(lineWidth: 5, lineCap: .round))
-            ForEach(1..<max(left, 1), id: \.self) { i in
-                Circle().fill(Theme.paper).strokeBorder(color, lineWidth: 3)
-                    .frame(width: 13, height: 13)
-                    .position(x: x0 + (x1 - x0) * CGFloat(i) / CGFloat(left), y: y)
+            if left > 3 {
+                // 아직 멀면 가운데를 ⋯ 로 줄인다. 3정거장부터 역이 하나씩 보인다.
+                Text(verbatim: "⋯")
+                    .font(.system(size: 24, weight: .black))
+                    .foregroundStyle(color)
+                    .padding(.horizontal, 10)
+                    .background(Theme.paper)
+                    .position(x: (x0 + x1) / 2, y: y)
+            } else {
+                ForEach(1..<max(left, 1), id: \.self) { i in
+                    Circle().fill(Theme.paper).strokeBorder(color, lineWidth: 3)
+                        .frame(width: 13, height: 13)
+                        .position(x: x0 + (x1 - x0) * CGFloat(i) / CGFloat(left), y: y)
+                }
             }
             Image(systemName: "tram.fill")
                 .font(.system(size: 12, weight: .bold))
