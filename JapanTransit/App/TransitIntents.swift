@@ -22,6 +22,8 @@ final class TransitRouter {
     static let shared = TransitRouter()
     /// 늘어날 때마다 첫 화면이 길찾기 탭으로 간다.
     var showPlannerRequest = 0
+    /// 첫 실행 안내 끝의 "도착역 고르기": 길찾기 화면이 뜨면 도착역 고르기를 연다.
+    var pendingArrivalPick = false
 }
 
 // MARK: - 역

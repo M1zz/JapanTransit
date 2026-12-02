@@ -3,6 +3,9 @@ import LeeoKit
 
 @main
 struct JapanTransitApp: App {
+    /// 처음 연 사람에게만 안내를 띄운다. 그동안 앱 화면(감사 인사 같은 첫 실행 알림 포함)은 아직 만들지 않는다.
+    @State private var showOnboarding = Onboarding.shouldShow()
+
     init() {
         // 백업 금고: 예약된 복원 · 업데이트 직전 백업을 저장소가 열리기 전에 한다
         LeeoVault.start(JapanTransitSpec.self)
@@ -12,7 +15,18 @@ struct JapanTransitApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView()
+            Group {
+                if showOnboarding {
+                    OnboardingView { completed in
+                        UserDefaults.standard.set(true, forKey: Onboarding.seenKey)
+                        Onboarding.track(completed: completed)
+                        withAnimation(.easeInOut(duration: 0.35)) { showOnboarding = false }
+                    }
+                    .transition(.opacity)
+                } else {
+                    RootView()
+                }
+            }
                 // 글자를 늘 크게: 기본이 xxLarge, 사용자가 더 키우면 그대로 따른다
                 .dynamicTypeSize(.xxLarge...)
                 // 아이폰 듀오: 접힘을 재서 아래로 흘리고, 시트 · 알림창이 접힌 선을 비키게 한다.

@@ -54,6 +54,7 @@
 		DE5148790FD8139E32B33B3B /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0DD0216DA3F447CAA92AE93D /* AppShortcuts.xcstrings */; };
 		E4AF358A3758CAA012958D85 /* lines in Resources */ = {isa = PBXBuildFile; fileRef = 4A94026393C4A0B10B50F65A /* lines */; };
 		F4D0065AB9AF85CF206468D4 /* StationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC4AD5D7938AF9CE492F19A /* StationPickerView.swift */; };
+		F68FC6DA4FCBCBA2E0B827CB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F25D439D21B222A7CC97E5 /* OnboardingView.swift */; };
 		FC0551E79A30DFB38C5290C0 /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AF8E4DF64F4D236A9FFAB4 /* GuideView.swift */; };
 /* End PBXBuildFile section */
 
@@ -120,6 +121,7 @@
 		487FA3D6A5EE047A7C3DD0C7 /* JapanTransitWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JapanTransitWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		49DC0D02DC72605A48EA063A /* TransitIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitIntents.swift; sourceTree = "<group>"; };
 		4A94026393C4A0B10B50F65A /* lines */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lines; path = data/lines; sourceTree = SOURCE_ROOT; };
+		55F25D439D21B222A7CC97E5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		56726C11F43C75B58AD6B5B1 /* JapanTransitWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JapanTransitWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		60054896A1EE43E042637149 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		605A0302AD194EF3756CB267 /* TripSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSession.swift; sourceTree = "<group>"; };
@@ -248,6 +250,7 @@
 				9FAC0E2FC971B37E02C31C3E /* Board */,
 				5846EFF32058BE8E91DA66AB /* Guide */,
 				D2500179D611B31A7E765B06 /* Lines */,
+				EC06EAF34ADF370C5D359551 /* Onboarding */,
 				C831678C9D23FD262E2C88F1 /* Planner */,
 				8739CAAF496F3F9E254923BB /* Settings */,
 			);
@@ -375,6 +378,14 @@
 				C46B6FB8AEADAA2B0CE811A0 /* TripActivity.swift */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		EC06EAF34ADF370C5D359551 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				55F25D439D21B222A7CC97E5 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
 			sourceTree = "<group>";
 		};
 		F51AEBBF80D5991960069CBC /* JapanTransitTests */ = {
@@ -592,6 +603,7 @@
 				0B44007B3DEC7E082D5DE58E /* JapanTransitSpec.swift in Sources */,
 				24C0AACD11E27AF8906BD4BC /* LinesView.swift in Sources */,
 				803B9ACA4AD42D1DAA583B03 /* MapPickerView.swift in Sources */,
+				F68FC6DA4FCBCBA2E0B827CB /* OnboardingView.swift in Sources */,
 				3534EA86D8372C7FAD0F5D42 /* PlannerView.swift in Sources */,
 				CB5402643D9C2447B58A8981 /* RailNetwork.swift in Sources */,
 				A64F446CF6AAE75C597A18FD /* RideSnapshot.swift in Sources */,
