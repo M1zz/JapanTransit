@@ -21,6 +21,10 @@ enum Onboarding {
     /// 앱을 열 때 한 번. 안내를 띄울지 정하고, 이미 쓰던 사람이면 본 것으로 적어 둔다.
     @MainActor static func shouldShow(_ defaults: UserDefaults = .standard) -> Bool {
         let info = ProcessInfo.processInfo
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if info.arguments.contains("-ForceOnboarding") { return true }
+        #endif
         if info.environment["XCTestConfigurationFilePath"] != nil
             || !automationFlags.isDisjoint(with: info.arguments) { return false }
         guard !defaults.bool(forKey: seenKey) else { return false }
