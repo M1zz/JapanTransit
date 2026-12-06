@@ -213,8 +213,11 @@ final class TripSession: NSObject {
             return
         }
         guide = TripGuide(route: route)
-        stepIndex = min(saved.step, (guide?.steps.count ?? 1) - 1)
-        clock = saved.clock
+        stepIndex = max(0, min(saved.step, (guide?.steps.count ?? 1) - 1))
+        // The clock indexes this leg's stops; a save from an older build may not fit (leg.stops[index] would trap).
+        if case .ride = step, let leg, let savedClock = saved.clock, leg.stops.indices.contains(savedClock.index) {
+            clock = savedClock
+        }
         started = saved.started
         isShowing = true
         activity = Activity<TripActivityAttributes>.activities.first
