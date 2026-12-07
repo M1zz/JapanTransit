@@ -105,6 +105,13 @@ struct PlannerView: View {
                 }
             }
             .task {
+                // 첫 실행 안내를 "도착역 고르기" 로 마쳤으면 바로 고르게 한다.
+                if TransitRouter.shared.pendingArrivalPick {
+                    TransitRouter.shared.pendingArrivalPick = false
+                    try? await Task.sleep(for: .milliseconds(400))
+                    picking = .to
+                    return
+                }
                 // `-openPicker` 로 도착역, `-openPickerFrom` 으로 출발역 고르기를 연다 (스크린샷용). 첫 화면이 뜬 뒤에.
                 let args = ProcessInfo.processInfo.arguments
                 if args.contains("-openSettings") {   // 스크린샷용

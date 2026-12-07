@@ -99,22 +99,12 @@ struct BoardScannerView: View {
                  detail: "설정 ▸ 일본길찾기 ▸ 카메라를 켜 주세요", color: .orange)
         } else {
             switch model.verdict {
-            case .board(let matched):
-                card(icon: "checkmark.circle.fill", title: verdictTitle,
-                     detail: reading(matched).map { "\(matched) (\($0)) 방향이 맞아요" } ?? "\(matched) 방향이 맞아요",
-                     color: .green)
-            case .wrongDirection(let matched) where segment.endsShort(at: matched):
-                card(icon: "xmark.octagon.fill", title: verdictTitle,
-                     detail: "\(reading(matched) ?? matched)에서 끝나는 열차예요. \(segment.alighting.ko)까지 가지 않아요",
-                     color: .red)
-            case .wrongDirection(let matched):
-                card(icon: "xmark.octagon.fill", title: verdictTitle,
-                     detail: reading(matched).map { "\(matched) (\($0)) 쪽으로 가는 열차예요" } ?? "\(matched) 쪽으로 가는 열차예요",
-                     color: .red)
-            case .skipsStop(let word, let station):
-                card(icon: "forward.fill", title: verdictTitle,
-                     detail: "\(word) 열차는 \(reading(station) ?? station)에서 탈 수 없어요. 各停(각역정차)을 타세요",
-                     color: .red)
+            case .board:
+                card(icon: "checkmark.circle.fill", title: verdictTitle, detail: verdictDetail, color: .green)
+            case .wrongDirection:
+                card(icon: "xmark.octagon.fill", title: verdictTitle, detail: verdictDetail, color: .red)
+            case .skipsStop:
+                card(icon: "forward.fill", title: verdictTitle, detail: verdictDetail, color: .red)
             case .ambiguous:
                 card(icon: "questionmark.circle", title: verdictTitle,
                      detail: "열차 앞의 행선지나 전광판을 비춰 주세요", color: .white)
@@ -126,8 +116,7 @@ struct BoardScannerView: View {
     }
 
     private var verdictTitle: String { segment.verdictTitle(model.verdict) }
-
-    private func reading(_ ja: String) -> String? { segment.reading(ja) }
+    private var verdictDetail: String { segment.verdictDetail(model.verdict) ?? "" }
 
     private func card(icon: String, title: String, detail: String, color: Color) -> some View {
         HStack(spacing: 14) {
@@ -159,6 +148,22 @@ extension RouteSegment {
         case .skipsStop: "이 열차는 타지 마세요"
         case .ambiguous: "양쪽 역 이름이 다 보여요"
         case nil: "행선지를 찾는 중…"
+        }
+    }
+
+    /// 판정의 까닭 한 줄. 전체 화면 스캐너와 첫 실행 안내(샘플 전광판)가 같은 말을 쓴다.
+    func verdictDetail(_ verdict: TrainBoardJudge.Verdict?) -> String? {
+        switch verdict {
+        case .board(let matched):
+            reading(matched).map { "\(matched) (\($0)) 방향이 맞아요" } ?? "\(matched) 방향이 맞아요"
+        case .wrongDirection(let matched) where endsShort(at: matched):
+            "\(reading(matched) ?? matched)에서 끝나는 열차예요. \(alighting.ko)까지 가지 않아요"
+        case .wrongDirection(let matched):
+            reading(matched).map { "\(matched) (\($0)) 쪽으로 가는 열차예요" } ?? "\(matched) 쪽으로 가는 열차예요"
+        case .skipsStop(let word, let station):
+            "\(word) 열차는 \(reading(station) ?? station)에서 탈 수 없어요. 各停(각역정차)을 타세요"
+        case .ambiguous, nil:
+            nil
         }
     }
 
