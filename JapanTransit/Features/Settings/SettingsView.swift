@@ -40,6 +40,10 @@ struct SettingsView: View {
                     NavigationLink { LeeoVaultView(appName: JapanTransitSpec.displayName) } label: {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
                     }
+                    // 새 디자인 미리 써 보기 스위치가 여기 있다
+                    NavigationLink { LeeoRoadmapView<JapanTransitSpec>() } label: {
+                        Label(LeeoRoadmapText.entry, systemImage: "sparkles")
+                    }
                 }
             }
             .scrollContentBackground(.hidden)

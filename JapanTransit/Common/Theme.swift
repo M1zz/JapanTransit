@@ -19,20 +19,24 @@ enum Theme {
     /// 朱 as a fill under white text.
     static let vermilionFill = Color("ShuFill")
     /// 和紙 — page background.
-    static let paper = Color(light: 0xF4_F1_EA, dark: 0x0E_13_1E)
+    /// 새 짜임(`NewDesign`)에서는 시스템 묶음 바탕: 종이색 · 둥근 카드를 쓰지 않는다.
+    static var paper: Color { NewDesign.isOn ? Color(.systemGroupedBackground) : Color(light: 0xF4_F1_EA, dark: 0x0E_13_1E) }
     /// Cards on the paper.
-    static let card = Color(light: 0xFF_FF_FF, dark: 0x18_20_30)
+    static var card: Color { NewDesign.isOn ? Color(.secondarySystemGroupedBackground) : Color(light: 0xFF_FF_FF, dark: 0x18_20_30) }
     static let ink = Color(light: 0x1A_22_33, dark: 0xEC_EE_F3)
     static let inkSoft = Color("Sumi")
-    static let hairline = Color(light: 0xE4_DF_D4, dark: 0x27_30_42)
+    static var hairline: Color { NewDesign.isOn ? Color(.separator) : Color(light: 0xE4_DF_D4, dark: 0x27_30_42) }
     /// Platform direction signs: white type on deep navy, like the real ones.
     static let signBoard = Color(light: 0x1B_27_44, dark: 0x22_2F_4F)
     /// 黄金 — 주의 · 막차 표시 글자 (시스템 주황 대신).
     static let caution = Color("Kogane")
     /// 発車 초록 — "지금 내려요", 맞는 열차 (시스템 초록 대신).
     static let go = Color("Midori")
+    /// 発車 초록을 흰 글자 바탕으로 (카메라 판정 판). Midori 의 밝은 모양 값 그대로, 흰 글자 대비 5.6:1.
+    static let goFill = Color(light: 0x23_76_31, dark: 0x23_76_31)
 
-    static let corner: CGFloat = 18
+    /// 새 짜임에서는 표지판 철판처럼 모서리를 거의 세운다.
+    static var corner: CGFloat { NewDesign.isOn ? 8 : 18 }
 }
 
 extension Color {
@@ -49,13 +53,15 @@ extension Color {
 /// White card on paper with a soft edge.
 struct CardStyle: ViewModifier {
     var padding: CGFloat = 14
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     func body(content: Content) -> some View {
         content
             .padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(Theme.card, in: RoundedRectangle(cornerRadius: Theme.corner, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).stroke(Theme.hairline))
+            // 새 짜임은 테두리 없이 바탕 차이로만 나눈다 (시스템 묶음 목록과 같다)
+            .overlay(RoundedRectangle(cornerRadius: Theme.corner, style: .continuous).stroke(newDesign ? .clear : Theme.hairline))
     }
 }
 
@@ -248,8 +254,53 @@ extension Place {
 struct DirectionSign: View {
     let segment: RouteSegment
     @ScaledMetric(relativeTo: .largeTitle) private var signSize: CGFloat = 30
+    @ScaledMetric(relativeTo: .largeTitle) private var bigSignSize: CGFloat = 46
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
+        Group {
+            if newDesign { platformSign } else { legacySign }
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("표지판에서 \(segment.headingSign) 를 찾으세요. \(segment.headingKo)")
+    }
+
+    /// 새 짜임: 승강장 표지판 그대로. 맨 위에 노선 색 띠, 그 아래 방면 글자가 판 가득 선다.
+    private var platformSign: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            segment.line.swiftColor.frame(height: 12)
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 10) {
+                    StationMark(code: segment.stations.count > 1 ? segment.stations[1].code : segment.boarding.code,
+                                color: segment.line.swiftColor, size: 34)
+                    // 표지판에 적힌 그대로: 노선의 일본어 이름 (순환선은 안쪽 · 바깥쪽 돌기)
+                    Text(segment.loopSign ?? segment.line.nameJa)
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(.white.opacity(0.85))
+                    Spacer(minLength: 0)
+                    Image(systemName: "arrow.right")
+                        .font(.system(size: 24, weight: .heavy))
+                        .foregroundStyle(.white)
+                }
+                Text(segment.headingSign)
+                    .font(.system(size: bigSignSize, weight: .heavy))
+                    .foregroundStyle(.white)
+                    .minimumScaleFactor(0.35)
+                    .lineLimit(1)
+                Text("\(segment.headingKo) · 역 번호가 \(segment.step > 0 ? "커지는" : "작아지는") 쪽")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.white.opacity(0.8))
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.75)
+            }
+            .padding(16)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.signBoard)
+        .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
+    }
+
+    private var legacySign: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 12) {
                 StationMark(code: segment.stations.count > 1 ? segment.stations[1].code : segment.boarding.code,
@@ -278,8 +329,6 @@ struct DirectionSign: View {
         }
         .padding(16)
         .background(Theme.signBoard, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel("표지판에서 \(segment.headingSign) 를 찾으세요. \(segment.headingKo)")
     }
 }
 

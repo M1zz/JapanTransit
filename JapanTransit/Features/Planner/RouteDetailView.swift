@@ -7,6 +7,7 @@ struct RouteDetailView: View {
     let route: Route
     @State private var scanning: RouteSegment?
     @AppStorage(JapanTransitTipMoments.boardedKey) private var boardedCount = 0
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
         ScrollView {
@@ -21,7 +22,8 @@ struct RouteDetailView: View {
                 LeeoTipAskSlot<JapanTransitSpec>(tipJar: JapanTransitSpec.tipJar,
                                                  reached: JapanTransitTipMoments.reached(boardedCount: boardedCount))
                     .padding(.bottom, 16)
-                // 여기부터는 가는 길 전체를 미리 보는 자리라는 것을 말해 준다.
+                // 여기부터는 가는 길 전체를 미리 보는 자리라는 것을 말해 준다. 새 짜임에서는 설명 글을 뺀다.
+                if !newDesign {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("가는 길 미리 보기")
                         .font(.headline.weight(.heavy))
@@ -33,6 +35,7 @@ struct RouteDetailView: View {
                 .accessibilityElement(children: .combine)
                 .accessibilityAddTraits(.isHeader)
                 .padding(.bottom, 10)
+                }
                 ForEach(Array(route.segments.enumerated()), id: \.element.id) { i, seg in
                     if i > 0 {
                         let prev = route.segments[i - 1]
@@ -227,7 +230,8 @@ private struct RideBlock: View {
         HStack(alignment: .top, spacing: 12) {
             Rail(color: segment.line.swiftColor, passing: max(segment.stopCount - 1, 0))
             VStack(alignment: .leading, spacing: 12) {
-                LineChip(line: segment.line)
+                // 새 짜임에서는 표지판이 노선 이름까지 말한다
+                if !NewDesign.isOn { LineChip(line: segment.line) }
 
                 DirectionSign(segment: segment)
 
@@ -236,9 +240,11 @@ private struct RideBlock: View {
                     VStack(spacing: 2) {
                         Label("카메라로 열차 확인", systemImage: "camera.viewfinder")
                             .font(.headline.weight(.heavy))
-                        Text("폰을 흔들어도 열려요")
-                            .font(.caption.weight(.semibold))
-                            .opacity(0.8)
+                        if !NewDesign.isOn {
+                            Text("폰을 흔들어도 열려요")
+                                .font(.caption.weight(.semibold))
+                                .opacity(0.8)
+                        }
                     }
                     .foregroundStyle(.white)
                     .frame(maxWidth: .infinity)

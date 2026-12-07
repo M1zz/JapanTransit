@@ -12,6 +12,7 @@ struct GuideView: View {
     @State private var cameraHidden = false
     /// 타고 가는 동안 지금 역 바로잡기
     @State private var fixingHere = false
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
         if let guide = session.guide, let step = session.step {
@@ -324,9 +325,10 @@ struct GuideView: View {
     private func statusPill(_ text: String, icon: String, line: RailLine) -> some View {
         Label("\(text) · \(line.nameKo)", systemImage: icon)
             .font(.subheadline.weight(.heavy))
-            .foregroundStyle(line.swiftColor)
-            .padding(.horizontal, 12).padding(.vertical, 7)
-            .background(line.swiftColor.opacity(0.15), in: Capsule())
+            // 새 짜임은 알약 바탕 없이 글자 한 줄
+            .foregroundStyle(newDesign ? Theme.inkSoft : line.swiftColor)
+            .padding(.horizontal, newDesign ? 0 : 12).padding(.vertical, newDesign ? 0 : 7)
+            .background(line.swiftColor.opacity(newDesign ? 0 : 0.15), in: Capsule())
     }
 
     /// 탄 역부터 내릴 역까지 한 줄. 지금 역에 점, 누르면 거기로 맞춘다.

@@ -19,6 +19,7 @@ struct PlannerView: View {
     private let network = RailNetwork.shared
     @AppStorage(Region.homeKey) private var home = Region.tokyo.id
     @State private var showSettings = false
+    @AppStorage(NewDesign.key) private var newDesign = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
 
@@ -73,23 +74,9 @@ struct PlannerView: View {
 
     private var planner: some View {
         NavigationStack(path: routePath) {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 14) {
-                    header
-                    TripResumeBar()
-                    ticket
-                    if from != nil, to != nil {
-                        results
-                    } else if !fold.isUnfolded {
-                        // 펴면 결과 쪽 판에 선다.
-                        tips
-                    }
-                }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 24)
+            Group {
+                if newDesign { board } else { legacyPage }
             }
-            .background(Theme.paper.ignoresSafeArea())
-            .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Route.self) { RouteDetailView(route: $0) }
             .onAppear {
                 // 스크린샷·시험용: `-openFirstRoute` 로 띄우면 첫 경로를 바로 연다.
@@ -129,6 +116,86 @@ struct PlannerView: View {
                                   region: (field == .from ? to ?? from : from ?? to)?.region ?? home) { place in
                     if field == .from { fromJa = place.id } else { toJa = place.id }
                 }
+            }
+        }
+    }
+
+    /// 지금 화면 (새 디자인 스위치가 꺼졌을 때)
+    private var legacyPage: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                header
+                TripResumeBar()
+                ticket
+                if from != nil, to != nil {
+                    results
+                } else if !fold.isUnfolded {
+                    // 펴면 결과 쪽 판에 선다.
+                    tips
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.bottom, 24)
+        }
+        .background(Theme.paper.ignoresSafeArea())
+        .toolbar(.hidden, for: .navigationBar)
+    }
+
+    // MARK: 새 짜임
+
+    /// 새 짜임: 시스템 목록 하나. 출발 · 도착 두 줄, 그 아래 경로가 발차 안내판처럼 줄지어 선다.
+    /// 제목 · 사용법 카드 · 표 모양 꾸밈은 뺐고, 바꾸기 · 설정은 위 막대로 옮겼다.
+    private var board: some View {
+        let routes = self.routes
+        return List {
+            if TripSession.shared.guide != nil, !TripSession.shared.isShowing {
+                Section {
+                    TripResumeBar()
+                        .listRowInsets(EdgeInsets())
+                }
+            }
+            Section {
+                PlannerStationRow(eyebrow: "출발", placeholder: "출발역 고르기", place: from,
+                                  line: routes.first?.segments.first?.line) { picking = .from }
+                PlannerStationRow(eyebrow: "도착", placeholder: "도착역 고르기", place: to,
+                                  line: routes.first?.segments.last?.line) { picking = .to }
+            }
+            if from != nil, to != nil {
+                Section {
+                    if routes.isEmpty {
+                        Text(emptyMessage)
+                            .font(.subheadline)
+                            .foregroundStyle(Theme.inkSoft)
+                    } else {
+                        ForEach(routes) { route in
+                            NavigationLink(value: route) {
+                                RouteBoardRow(route: route, label: RoutePlanner.label(for: route, in: routes))
+                            }
+                            // 노선 색 띠가 줄 왼쪽 끝에 닿게
+                            .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 16))
+                            .listRowBackground(fold.isUnfolded && route == shown(in: routes) ? Theme.indigo.opacity(0.12) : nil)
+                            .accessibilityAddTraits(fold.isUnfolded && route == shown(in: routes) ? .isSelected : [])
+                        }
+                    }
+                }
+            }
+        }
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                Button {
+                    withAnimation(.snappy) { swap(&fromJa, &toJa) }
+                } label: {
+                    Image(systemName: "arrow.up.arrow.down")
+                }
+                .disabled(from == nil && to == nil)
+                .accessibilityLabel("출발역과 도착역 바꾸기")
+            }
+            ToolbarItem(placement: .topBarTrailing) {
+                Button { showSettings = true } label: {
+                    Image(systemName: "gearshape")
+                }
+                .accessibilityLabel("설정")
             }
         }
     }
@@ -368,14 +435,7 @@ struct RouteSummaryCard: View {
         .accessibilityElement(children: .combine)
     }
 
-    private var summary: String {
-        var parts = ["\(route.stopCount)정거장"]
-        parts.append(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
-        if route.throughCount > 0 { parts.append("직통으로 그대로 가요") }
-        if route.faresAddedOnTrain { parts.append("요금은 두 회사 합산") }
-        else if route.operatorChanges > 0 { parts.append("회사가 바뀌어 요금이 따로") }
-        return parts.joined(separator: " · ")
-    }
+    private var summary: String { route.summaryLine }
 }
 
 // MARK: - Shapes & layout

@@ -11,30 +11,11 @@ struct BoardScannerView: View {
     @StateObject private var model = ScannerModel()
     /// 이번에 비춘 동안 "타세요" 를 이미 셌는가. 한 번 비추기에 한 번만 센다(팁 부탁의 숫자).
     @State private var countedBoarding = false
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
-        ZStack {
-            BoardCameraPreview(session: camera.session)
-                .ignoresSafeArea()
-            LinearGradient(colors: [.black.opacity(0.6), .clear, .black.opacity(0.75)],
-                           startPoint: .top, endPoint: .bottom)
-                .ignoresSafeArea()
-                .allowsHitTesting(false)
-
-            if let color = model.verdictColor {
-                Rectangle()
-                    .strokeBorder(color, lineWidth: 16)
-                    .ignoresSafeArea()
-                    .allowsHitTesting(false)
-            }
-
-            VStack(spacing: 0) {
-                header
-                Spacer()
-                verdictCard
-                    .padding(.horizontal, 16)
-                    .padding(.bottom, 32)
-            }
+        Group {
+            if newDesign { boardLayout } else { legacyLayout }
         }
         .animation(.easeOut(duration: 0.2), value: model.verdict)
         // 화면을 보지 않아도 손으로 안다: 타도 되면 톡, 아니면 드르륵
@@ -65,6 +46,122 @@ struct BoardScannerView: View {
             await camera.start()
         }
         .onDisappear { camera.stop() }
+    }
+
+    // MARK: 새 짜임
+
+    /// 새 짜임: 발차 안내판처럼. 아래 판 하나가 답을 말한다.
+    /// 찾는 동안은 남색 판에 찾을 방면 글자가, 판정이 서면 초록 · 빨강 판에 "타세요 / 타지 마세요" 가 가장 크게 선다.
+    private var boardLayout: some View {
+        ZStack {
+            BoardCameraPreview(session: camera.session)
+                .ignoresSafeArea()
+            VStack(spacing: 0) {
+                HStack(spacing: 8) {
+                    LineBadge(line: segment.line, size: 26)
+                    Text("\(segment.boarding.ko) → \(segment.alighting.ko)")
+                        .font(.headline)
+                        .foregroundStyle(.white)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                    Spacer()
+                    Button { dismiss() } label: {
+                        Image(systemName: "xmark")
+                            .font(.body.weight(.bold))
+                            .foregroundStyle(.white)
+                            .frame(width: 44, height: 44)
+                    }
+                    .accessibilityLabel("닫기")
+                }
+                .padding(.leading, 20)
+                .padding(.trailing, 8)
+                .padding(.bottom, 8)
+                .background(.black.opacity(0.55), ignoresSafeAreaEdges: .top)
+                Spacer()
+                answerBoard
+            }
+        }
+    }
+
+    /// 화면 아래 판: 노선 색 띠 → 답 한 마디(가장 크게) → 까닭 한 줄.
+    private var answerBoard: some View {
+        let (icon, title, detail): (String, String, String) = if camera.denied {
+            ("video.slash.fill", String(localized: "카메라 권한이 필요해요"), String(localized: "설정 ▸ 일본길찾기 ▸ 카메라를 켜 주세요"))
+        } else {
+            switch model.verdict {
+            case .board: ("checkmark.circle.fill", verdictTitle, verdictDetail)
+            case .wrongDirection: ("xmark.octagon.fill", verdictTitle, verdictDetail)
+            case .skipsStop: ("forward.fill", verdictTitle, verdictDetail)
+            case .ambiguous: ("questionmark.circle", verdictTitle, String(localized: "열차 앞의 행선지나 전광판을 비춰 주세요"))
+            case nil: ("viewfinder", verdictTitle, String(localized: "\(segment.headingStations[0].ja) 같은 글자가 화면에 들어오게 해 주세요"))
+            }
+        }
+        let decided = model.verdictFill != nil && !camera.denied
+        return VStack(alignment: .leading, spacing: 0) {
+            segment.line.swiftColor.frame(height: 12)
+            VStack(alignment: .leading, spacing: 10) {
+                if decided {
+                    Image(systemName: icon)
+                        .font(.system(size: 44, weight: .black))
+                        .accessibilityHidden(true)
+                    Text(title)
+                        .font(.system(size: 56, weight: .black))
+                        .minimumScaleFactor(0.4)
+                        .lineLimit(2)
+                } else if camera.denied {
+                    Label(title, systemImage: icon)
+                        .font(.title.weight(.heavy))
+                } else {
+                    // 아직 답이 없으면 찾을 글자(방면)가 가장 크다
+                    Label(title, systemImage: icon)
+                        .font(.headline.weight(.heavy))
+                        .opacity(0.85)
+                    Text(segment.headingSign)
+                        .font(.system(size: 46, weight: .heavy))
+                        .minimumScaleFactor(0.35)
+                        .lineLimit(1)
+                }
+                Text(detail)
+                    .font(.title3.weight(.semibold))
+                    .opacity(0.9)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .foregroundStyle(.white)
+            .padding(.horizontal, 20)
+            .padding(.top, 18)
+            .padding(.bottom, 12)
+            .frame(maxWidth: .infinity, minHeight: 220, alignment: .topLeading)
+        }
+        .background(decided ? model.verdictFill ?? Theme.signBoard : Theme.signBoard, ignoresSafeAreaEdges: .bottom)
+        .accessibilityElement(children: .combine)
+    }
+
+    // MARK: 지금 화면
+
+    private var legacyLayout: some View {
+        ZStack {
+            BoardCameraPreview(session: camera.session)
+                .ignoresSafeArea()
+            LinearGradient(colors: [.black.opacity(0.6), .clear, .black.opacity(0.75)],
+                           startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea()
+                .allowsHitTesting(false)
+
+            if let color = model.verdictColor {
+                Rectangle()
+                    .strokeBorder(color, lineWidth: 16)
+                    .ignoresSafeArea()
+                    .allowsHitTesting(false)
+            }
+
+            VStack(spacing: 0) {
+                header
+                Spacer()
+                verdictCard
+                    .padding(.horizontal, 16)
+                    .padding(.bottom, 32)
+            }
+        }
     }
 
     private var header: some View {
@@ -183,6 +280,15 @@ final class ScannerModel: ObservableObject {
         switch verdict {
         case .board: return .green
         case .wrongDirection, .skipsStop: return .red
+        default: return nil
+        }
+    }
+
+    /// 판정 판의 바탕 (흰 글자 아래): 타세요 초록, 타지 마세요 빨강.
+    var verdictFill: Color? {
+        switch verdict {
+        case .board: return Theme.goFill
+        case .wrongDirection, .skipsStop: return Theme.vermilionFill
         default: return nil
         }
     }

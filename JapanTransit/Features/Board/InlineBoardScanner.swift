@@ -10,20 +10,28 @@ struct InlineBoardScanner: View {
     @StateObject private var camera = BoardCamera(recognitionLanguages: ["ja-JP", "en-US"])
     @StateObject private var model = ScannerModel()
     @State private var countedBoarding = false
+    @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
-        ZStack {
+        let corner: CGFloat = newDesign ? 6 : 16
+        return ZStack {
             BoardCameraPreview(session: camera.session)
             Color.black.opacity(0.001)
-            if let color = model.verdictColor {
+            if newDesign, camera.denied {
+                // 카메라를 못 쓰면 남색 판에 그 말만 (흰 바탕에 흰 글자가 되지 않게)
+                Theme.signBoard
+            } else if newDesign, let fill = model.verdictFill {
+                // 새 짜임: 판정이 서면 창 전체가 그 색 판이 된다 (답이 가장 크게)
+                fill.opacity(0.92)
+            } else if let color = model.verdictColor {
                 color.opacity(0.4)
             }
             content
         }
         .frame(height: 230)
-        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-            .strokeBorder(model.verdictColor ?? .white.opacity(0.3), lineWidth: 6))
+        .clipShape(RoundedRectangle(cornerRadius: corner, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: corner, style: .continuous)
+            .strokeBorder((newDesign && !camera.denied ? model.verdictFill : model.verdictColor) ?? .white.opacity(0.3), lineWidth: 6))
         .animation(.easeOut(duration: 0.2), value: model.verdict)
         // 화면을 보지 않아도 손으로 안다: 타도 되면 톡, 아니면 드르륵
         .sensoryFeedback(trigger: model.verdict) { _, new in
@@ -81,7 +89,35 @@ struct InlineBoardScanner: View {
     }
 
     /// 읽은 글자(판정의 까닭)를 창 가득, 그 아래 한 마디.
-    private func verdict(word: String?, reading: String?, icon: String, text: String) -> some View {
+    @ViewBuilder private func verdict(word: String?, reading: String?, icon: String, text: String) -> some View {
+        if newDesign {
+            // 새 짜임: 판정 한 마디가 가장 크고, 읽은 글자(까닭)는 그 아래 한 줄
+            VStack(spacing: 8) {
+                Image(systemName: icon)
+                    .font(.system(size: 34, weight: .black))
+                    .accessibilityHidden(true)
+                Text(text)
+                    .font(.system(size: 44, weight: .black))
+                    .minimumScaleFactor(0.4)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.center)
+                if let word {
+                    Text(reading.flatMap { $0 != word ? "\(word) · \($0)" : nil } ?? word)
+                        .font(.title3.weight(.bold))
+                        .opacity(0.9)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                }
+            }
+            .foregroundStyle(.white)
+            .padding(.horizontal, 16)
+            .accessibilityElement(children: .combine)
+        } else {
+            legacyVerdict(word: word, reading: reading, icon: icon, text: text)
+        }
+    }
+
+    private func legacyVerdict(word: String?, reading: String?, icon: String, text: String) -> some View {
         VStack(spacing: 4) {
             if let word {
                 Text(word)
