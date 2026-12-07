@@ -9,24 +9,28 @@ import SwiftUI
 // 색은 아이콘에서 온다: 藍(남색) 바탕, 朱(빨강) 표시판. 바탕은 따뜻한 종이색(和紙).
 
 enum Theme {
+    // 글자 · 단추 색은 에셋(라이트 · 다크 · 고대비 4모양)에 있다. 바탕 대비 4.5:1, 고대비 7:1 이상.
     /// 藍 — brand, tint.
-    static let indigo = Color(light: 0x34_56_98, dark: 0x8F_AE_EE)
+    static let indigo = Color("Ai")
     /// 藍 as a fill under white text — stays deep in dark mode so white reads.
-    static let indigoFill = Color(light: 0x34_56_98, dark: 0x3A_5F_B0)
+    static let indigoFill = Color("AiFill")
     /// 朱 — the icon's destination plate. Used sparingly: arrival, warnings.
-    static let vermilion = Color(light: 0xD6_33_3F, dark: 0xFF_6B_73)
+    static let vermilion = Color("Shu")
     /// 朱 as a fill under white text.
-    static let vermilionFill = Color(light: 0xD6_33_3F, dark: 0xC4_2D_3A)
+    static let vermilionFill = Color("ShuFill")
     /// 和紙 — page background.
     static let paper = Color(light: 0xF4_F1_EA, dark: 0x0E_13_1E)
     /// Cards on the paper.
     static let card = Color(light: 0xFF_FF_FF, dark: 0x18_20_30)
     static let ink = Color(light: 0x1A_22_33, dark: 0xEC_EE_F3)
-    static let inkSoft = Color(light: 0x5D_66_78, dark: 0xA3_AB_BB)
+    static let inkSoft = Color("Sumi")
     static let hairline = Color(light: 0xE4_DF_D4, dark: 0x27_30_42)
     /// Platform direction signs: white type on deep navy, like the real ones.
     static let signBoard = Color(light: 0x1B_27_44, dark: 0x22_2F_4F)
-    static let caution = Color(light: 0x9A_58_00, dark: 0xF2_B2_4C)
+    /// 黄金 — 주의 · 막차 표시 글자 (시스템 주황 대신).
+    static let caution = Color("Kogane")
+    /// 発車 초록 — "지금 내려요", 맞는 열차 (시스템 초록 대신).
+    static let go = Color("Midori")
 
     static let corner: CGFloat = 18
 }

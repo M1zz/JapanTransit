@@ -248,7 +248,7 @@ struct GuideView: View {
     /// 내릴 역: 가까워질수록 색이 짙어지고 커진다 (4곳 이상 차분 · 2~3 주황 · 1 빨강 · 0 초록).
     private func alightCard(_ leg: TripGuide.Leg, left: Int) -> some View {
         let stop = leg.alighting.station
-        let color: Color = left == 0 ? .green : left == 1 ? Theme.vermilion : left <= 3 ? .orange : Theme.inkSoft
+        let color: Color = left == 0 ? Theme.go : left == 1 ? Theme.vermilion : left <= 3 ? Theme.caution : Theme.inkSoft
         return VStack(alignment: .leading, spacing: 6) {
             HStack {
                 Text("내릴 역").font(.caption.weight(.heavy)).foregroundStyle(color)

@@ -93,7 +93,7 @@ struct RouteDetailView: View {
                     .frame(height: 48)
             }
             .buttonStyle(.borderedProminent)
-            .tint(Theme.indigo)
+            .tint(Theme.indigoFill)
         }
         .card()
     }
