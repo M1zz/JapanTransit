@@ -40,6 +40,10 @@ struct SettingsView: View {
                     NavigationLink { LeeoVaultView(appName: JapanTransitSpec.displayName) } label: {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
                     }
+                    // 말로 길을 묻고 · 내릴 때 알림을 켜는 문장 (LeeoKit)
+                    NavigationLink { LeeoShortcutsView(appName: JapanTransitSpec.displayName) } label: {
+                        Label(LeeoShortcutsText.entry, systemImage: "mic")
+                    }
                     // 새 디자인 미리 써 보기 스위치가 여기 있다
                     NavigationLink { LeeoRoadmapView<JapanTransitSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "sparkles")

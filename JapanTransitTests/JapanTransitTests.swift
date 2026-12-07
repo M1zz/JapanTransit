@@ -507,3 +507,27 @@ final class TripGuideTests: XCTestCase {
         XCTAssertNil(Route(id: "nope:1,2"))
     }
 }
+
+/// Siri "시부야까지 몇 분" · "시부야에서 내릴 때 알려 줘"
+final class SiriTransitTests: XCTestCase {
+    private func station(_ name: String) throws -> StationEntity {
+        StationEntity(try XCTUnwrap(RailNetwork.shared.search(name).first, name))
+    }
+
+    func testTravelTimeUsesThePlannersFastestRoute() throws {
+        let (origin, route) = try TransitSiri.route(from: station("신주쿠"), to: station("시부야"))
+        XCTAssertEqual(origin.ko, "신주쿠")
+        XCTAssertGreaterThan(route.estimatedMinutes, 0)
+    }
+
+    func testSameStationIsRefused() throws {
+        let shinjuku = try station("신주쿠")
+        XCTAssertThrowsError(try TransitSiri.route(from: shinjuku, to: shinjuku))
+    }
+
+    /// 내릴 때 알림은 안내를 시작하고 한 걸음(승강장 → 열차 안) 나아간다 — 그 순서가 바뀌면 알림이 안 걸린다.
+    func testGuideStartsAtBoardingThenRide() throws {
+        let (_, route) = try TransitSiri.route(from: station("신주쿠"), to: station("시부야"))
+        XCTAssertEqual(Array(TripGuide(route: route).steps.prefix(2)), [.board(0), .ride(0)])
+    }
+}

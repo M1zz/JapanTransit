@@ -44,6 +44,50 @@
           }
         }
       }
+    },
+    "How long to ${station} with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} ${station}까지 몇 분 걸려"
+          }
+        }
+      }
+    },
+    "Travel time with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName}로 걸리는 시간 알려줘"
+          }
+        }
+      }
+    },
+    "Alert me at ${station} with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} ${station}에서 내릴 때 알려줘"
+          }
+        }
+      }
+    },
+    "Tell me when to get off with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} 내릴 때 알려줘"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
