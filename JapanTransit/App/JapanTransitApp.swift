@@ -7,8 +7,8 @@ struct JapanTransitApp: App {
     @State private var showOnboarding = Onboarding.shouldShow()
 
     init() {
-        // 백업 금고: 예약된 복원 · 업데이트 직전 백업을 저장소가 열리기 전에 한다
-        LeeoVault.start(JapanTransitSpec.self)
+        // 맨 먼저: 백업 금고(예약된 복원 · 업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
+        LeeoKit.bootstrap(JapanTransitSpec.self)
         // 애플 워치에 지금 열차를 보낼 길을 연다
         WatchLink.shared.activate()
     }
@@ -65,6 +65,8 @@ struct RootView: View {
         .onChange(of: router.showPlannerRequest) { tab = .planner }
         // 모든 사용자가 한 번은 감사를 받는다
         .leeoCelebrations(appName: JapanTransitSpec.displayName)
+        // 열차를 확인하고 탄 뒤 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견)
+        .leeoSatisfactionCheck(JapanTransitSpec.self)
         // 길 안내 중이면 어디서든 그 화면을 다시 띄운다 (앱을 다시 열거나 알림을 눌러도)
         .fullScreenCover(isPresented: $trip.isShowing) { GuideView().foldConfined() }
     }

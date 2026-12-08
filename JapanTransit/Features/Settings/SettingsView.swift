@@ -2,7 +2,7 @@ import SwiftUI
 import LeeoKit
 
 /// 설정: 지금 있는 도시 하나를 고르면 길찾기 · 노선이 함께 따른다.
-/// 팁 · 백업도 여기 모아 첫 화면을 비운다.
+/// 팁 · 의견 보내기 · 백업도 여기 모아 첫 화면을 비운다.
 struct SettingsView: View {
     @AppStorage(Region.homeKey) private var region = Region.tokyo.id
     @Environment(\.dismiss) private var dismiss
@@ -37,17 +37,15 @@ struct SettingsView: View {
                 Section {
                     // 판매 중인 팁이 있어야 선다
                     LeeoTipJarLink<JapanTransitSpec>(tipJar: JapanTransitSpec.tipJar)
-                    NavigationLink { LeeoVaultView(appName: JapanTransitSpec.displayName) } label: {
-                        Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
-                    }
-                    // 말로 길을 묻고 · 내릴 때 알림을 켜는 문장 (LeeoKit)
-                    NavigationLink { LeeoShortcutsView(appName: JapanTransitSpec.displayName) } label: {
-                        Label(LeeoShortcutsText.entry, systemImage: "mic")
-                    }
                     // 새 디자인 미리 써 보기 스위치가 여기 있다
                     NavigationLink { LeeoRoadmapView<JapanTransitSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "sparkles")
                     }
+                }
+
+                // 의견 보내기 · 리뷰 · Siri와 단축어 · 정책 링크 · 백업 · 버전 (LeeoKit)
+                Section {
+                    LeeoSupportSection<JapanTransitSpec>()
                 }
             }
             .scrollContentBackground(.hidden)

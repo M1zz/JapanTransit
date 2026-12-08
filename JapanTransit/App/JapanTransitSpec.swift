@@ -1,8 +1,8 @@
 import Foundation
 import LeeoKit
 
-/// LeeoKit 은 팁 · 백업 · 앞으로 만들 기능(새 디자인 스위치)에 쓴다. 의견 보내기는 README '다음' 2번에서 붙인다.
-/// ⚠️ 여기서 bootstrap · 피드백 · 분석을 켜지 않는다 — 계약을 채우는 값일 뿐 아무것도 돌지 않는다.
+/// LeeoKit 계약. 켜는 것은 앱 시작의 `LeeoKit.bootstrap` 한 줄(→ JapanTransitApp):
+/// 백업 금고 · 실행 횟수(리뷰 요청의 근거) · 크래시 진단 · 사용 통계. 의견 보내기는 설정의 `LeeoSupportSection`.
 enum JapanTransitSpec: LeeoAppSpec {
     static let appName = "일본길찾기"
     static let developerEmail = "leeo@kakao.com"
@@ -15,6 +15,8 @@ enum JapanTransitSpec: LeeoAppSpec {
         supportURL: URL(string: "https://m1zz.github.io/JapanTransit/support.html")!
     )
     static let monetization = LeeoMonetization.free
+    /// 익명 사용 통계 — 하루 한 번 연 날 · 사용현황을 피드백 허브로 (→ LeeoKit.bootstrap)
+    static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: JapanTransitSpec.self)
     /// 앞으로 만들 것 (설정 ▸ 앞으로 만들 기능). 사용자가 기다릴 만한 것만 적는다.
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
@@ -38,6 +40,8 @@ enum JapanTransitTipMoments {
     /// 카메라가 "타세요" 를 처음 보여 준 때 한 번 부른다.
     static func recordBoarding() {
         UserDefaults.standard.set(UserDefaults.standard.integer(forKey: boardedKey) + 1, forKey: boardedKey)
+        // 이 앱이 해낸 일 — 리뷰를 물어도 되는 때의 근거
+        LeeoEngagement.shared.registerSignificantEvent()
     }
 
     /// 넘어선 순간, 인상적인 것부터.
