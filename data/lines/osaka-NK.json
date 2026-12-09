@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "南海電鉄",
   "operatorKo": "난카이 전철",
+  "operatorEn": "Nankai",
   "nameJa": "南海本線・空港線",
   "nameKo": "난카이 본선·공항선",
   "nameEn": "Nankai Main Line / Airport Line",
@@ -332,6 +333,7 @@
         "ラピートa"
       ],
       "nameKo": "특급 라피트 α",
+      "nameEn": "Rapi:t α",
       "stops": [
         "なんば",
         "新今宮",
@@ -351,6 +353,7 @@
         "ラピート"
       ],
       "nameKo": "특급 라피트 β",
+      "nameEn": "Rapi:t β",
       "stops": [
         "なんば",
         "新今宮",
@@ -371,6 +374,7 @@
         "特急サザン"
       ],
       "nameKo": "특급 서던",
+      "nameEn": "Ltd. Exp. Southern",
       "stops": [
         "なんば",
         "新今宮",
@@ -388,6 +392,7 @@
         "空港急"
       ],
       "nameKo": "공항급행",
+      "nameEn": "Airport Express",
       "stops": [
         "なんば",
         "新今宮",
@@ -411,6 +416,7 @@
         "-急行-"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "なんば",
         "新今宮",
@@ -431,6 +437,7 @@
         "区急"
       ],
       "nameKo": "구간급행",
+      "nameEn": "Sub. Express",
       "stops": [
         "なんば",
         "新今宮",
@@ -452,6 +459,7 @@
         "準急行"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "なんば",
         "新今宮",
@@ -486,6 +494,7 @@
         "普通車"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "なんば",
         "新今宮",

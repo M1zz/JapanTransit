@@ -3,6 +3,7 @@
   "region": "tokyo",
   "operator": "京成電鉄",
   "operatorKo": "게이세이 전철",
+  "operatorEn": "Keisei",
   "nameJa": "成田スカイアクセス線",
   "nameKo": "나리타 스카이 액세스선",
   "nameEn": "Narita Sky Access Line",
@@ -221,6 +222,7 @@
         "アクセス特急"
       ],
       "nameKo": "액세스특급",
+      "nameEn": "Access Express",
       "stops": [
         "京成高砂",
         "東松戸",
@@ -239,6 +241,7 @@
         "スカイライナー"
       ],
       "nameKo": "스카이라이너",
+      "nameEn": "Skyliner",
       "stops": [
         "新鎌ヶ谷",
         "空港第2ビル",
@@ -253,6 +256,7 @@
         "特急"
       ],
       "nameKo": "특급 (호쿠소선)",
+      "nameEn": "Limited Express (Hokuso Line)",
       "stops": [
         "京成高砂",
         "東松戸",
@@ -272,6 +276,7 @@
         "普通"
       ],
       "nameKo": "보통 (호쿠소선)",
+      "nameEn": "Local (Hokuso Line)",
       "stops": [
         "京成高砂",
         "新柴又",

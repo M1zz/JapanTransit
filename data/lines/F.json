@@ -2,6 +2,7 @@
   "id": "F",
   "operator": "東京メトロ",
   "operatorKo": "도쿄메트로",
+  "operatorEn": "Tokyo Metro",
   "nameJa": "副都心線",
   "nameKo": "후쿠토신선",
   "nameEn": "Fukutoshin Line",
@@ -197,6 +198,7 @@
         "通急"
       ],
       "nameKo": "통근급행",
+      "nameEn": "Commuter Express",
       "stops": [
         "和光市",
         "地下鉄成増",
@@ -218,6 +220,7 @@
         "Fライナー"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "和光市",
         "小竹向原",
@@ -234,6 +237,7 @@
         "S-TRAIN"
       ],
       "nameKo": "S-TRAIN(좌석지정)",
+      "nameEn": "S-TRAIN (reserved)",
       "stops": [
         "池袋",
         "新宿三丁目",

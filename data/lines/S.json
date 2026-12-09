@@ -2,6 +2,7 @@
   "id": "S",
   "operator": "都営地下鉄",
   "operatorKo": "도에이 지하철",
+  "operatorEn": "Toei Subway",
   "nameJa": "新宿線",
   "nameKo": "신주쿠선",
   "nameEn": "Shinjuku Line",
@@ -235,6 +236,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "新宿",
         "市ヶ谷",

@@ -2,6 +2,7 @@
   "id": "T",
   "operator": "東京メトロ",
   "operatorKo": "도쿄메트로",
+  "operatorEn": "Tokyo Metro",
   "nameJa": "東西線",
   "nameKo": "도자이선",
   "nameEn": "Tozai Line",
@@ -256,6 +257,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "中野",
         "落合",
@@ -283,6 +285,7 @@
         "通快"
       ],
       "nameKo": "통근쾌속",
+      "nameEn": "Commuter Rapid",
       "stops": [
         "中野",
         "落合",

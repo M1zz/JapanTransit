@@ -1,97 +1,95 @@
 #!/usr/bin/env python3
-"""docs/ 의 소개·지원·개인정보 페이지를 만든다 (GitHub Pages, 한국어).
+"""docs/ 의 지원 · 개인정보 페이지를 만든다 (GitHub Pages). 한국어는 docs/, 영어는 docs/en/.
 
     python3 scripts/make_docs.py
+
+소개 페이지(index.html)는 공용 생성기가 만든다: DeployBar/scripts/sitegen/sitegen.py (글은 docs/site/).
 """
 from pathlib import Path
 
 BASE = "https://m1zz.github.io/JapanTransit/"
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PAGES = [("index.html", "홈"), ("support.html", "지원"), ("privacy.html", "개인정보 처리방침")]
+
+# 언어마다: 폴더, 이름, 머리글, 메뉴, 맺음말
+LANGS = {
+    "ko": {
+        "dir": "", "name": "한국어", "app": "일본길찾기", "tagline": "일본 지하철, 이 열차 타도 될까",
+        "icon_alt": "일본길찾기 앱 아이콘", "nav_label": "페이지", "lang_label": "언어",
+        "pages": [("index.html", "홈"), ("support.html", "지원"), ("privacy.html", "개인정보 처리방침")],
+        "contact": '궁금한 점이나 틀린 역 정보는 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> 으로 보내 주세요.',
+    },
+    "en": {
+        "dir": "en/", "name": "English", "app": "Japan Transit", "tagline": "Japan's subway: is this my train?",
+        "icon_alt": "Japan Transit app icon", "nav_label": "Pages", "lang_label": "Language",
+        "pages": [("index.html", "Home"), ("support.html", "Support"), ("privacy.html", "Privacy Policy")],
+        "contact": 'Questions or wrong station info? Email <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.',
+    },
+}
 
 
-def page(name, title, description, body):
+def url(lang, name):
+    return BASE + LANGS[lang]["dir"] + ("" if name == "index.html" else name)
+
+
+def page(lang, name, title, description, body):
+    L = LANGS[lang]
+    up = "../" if L["dir"] else ""
     nav = "\n".join(
         f'    <a href="{n}"' + (' aria-current="page"' if n == name else "") + f">{label}</a>"
-        for n, label in PAGES
+        for n, label in L["pages"]
     )
+    alternates = "\n".join(f'<link rel="alternate" hreflang="{code}" href="{url(code, name)}">' for code in LANGS)
+    switch = " · ".join(
+        f'<a href="{up}{LANGS[code]["dir"]}{name}" hreflang="{code}" lang="{code}"'
+        + (' aria-current="page"' if code == lang else "") + f'>{LANGS[code]["name"]}</a>'
+        for code in LANGS
+    )
+    pages = dict(L["pages"])
     return f"""<!doctype html>
-<html lang="ko">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>{title}</title>
 <meta name="description" content="{description}">
-<link rel="canonical" href="{BASE}{'' if name == 'index.html' else name}">
-<link rel="alternate" hreflang="ko" href="{BASE}{'' if name == 'index.html' else name}">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="{url(lang, name)}">
+{alternates}
+<link rel="stylesheet" href="{up}style.css">
+<link rel="icon" href="{up}icon.png">
+<link rel="apple-touch-icon" href="{up}icon.png">
 </head>
 <body>
 <div class="container">
 
   <header class="site">
-    <img src="icon.png" alt="일본길찾기 앱 아이콘">
+    <img src="{up}icon.png" alt="{L["icon_alt"]}">
     <div>
-      <div class="title">일본길찾기</div>
-      <div class="subtitle">일본 지하철, 이 열차 타도 될까</div>
+      <div class="title">{L["app"]}</div>
+      <div class="subtitle">{L["tagline"]}</div>
     </div>
   </header>
 
-  <nav class="pages" aria-label="페이지">
+  <nav class="pages" aria-label="{L["nav_label"]}">
 {nav}
   </nav>
 
   <main>
 {body}
     <div class="contact">
-      궁금한 점이나 틀린 역 정보는 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> 으로 보내 주세요.
+      {L["contact"]}
     </div>
   </main>
 
   <footer class="site">
-    © 2026 Leeo · <a href="support.html">지원</a> · <a href="privacy.html">개인정보 처리방침</a>
+    © 2026 Leeo · <a href="support.html">{pages["support.html"]}</a> · <a href="privacy.html">{pages["privacy.html"]}</a>
+    <nav aria-label="{L["lang_label"]}">{switch}</nav>
   </footer>
 </div>
 </body>
 </html>
 """
 
-
-INDEX = """    <div class="sign">
-      <div class="eyebrow">各停 · 急行 · 快速</div>
-      <div class="big">일본 지하철에서<br>이 열차 타도 될까요?</div>
-    </div>
-    <p class="lead">일본 역 전광판에는 내가 내릴 역이 없습니다. 열차 종류와 끝나는 역만 보입니다.
-    일본길찾기는 가는 길을 알려 주고, 승강장에서 카메라로 비추면 눈앞의 열차를 타도 되는지 말해 줍니다.</p>
-
-    <h2>할 수 있는 것</h2>
-    <div class="card">
-      <h3>가고 싶은 곳으로 역 찾기</h3>
-      <p>"빅사이트", "센소지"처럼 가고 싶은 곳을 찾으면 내려야 할 역과 걸어가는 시간을 알려 줍니다. 관광지 187곳이 들어 있습니다.</p>
-    </div>
-    <div class="card">
-      <h3>표지판 그대로 길 안내</h3>
-      <p>어느 방면 열차를 타는지 역의 표지판에 적힌 그대로 보여 줍니다. 갈아타는 곳, 개찰구 밖으로 나가는 환승, 회사가 바뀌어 요금이 따로 붙는 곳까지 알려 줍니다.</p>
-    </div>
-    <div class="card">
-      <h3>급행 주의</h3>
-      <p>내 역을 지나치는 급행, 지정석 요금이 드는 열차, 주말에만 서지 않는 역, 중간에 갈라지는 열차를 미리 알려 줍니다.</p>
-    </div>
-    <div class="card">
-      <h3>카메라로 확인</h3>
-      <p>승강장에서 열차 앞 표시나 전광판을 비추면 타도 되는 열차인지 초록과 빨강으로 알려 줍니다. 글자는 기기 안에서만 읽습니다.</p>
-    </div>
-    <div class="card">
-      <h3>지도에서 역 고르기</h3>
-      <p>역 이름을 몰라도 지도에서 역과 관광지를 보고 고를 수 있습니다.</p>
-    </div>
-
-    <h2>지원 지역</h2>
-    <p>도쿄, 요코하마, 오사카, 교토, 고베, 나고야, 후쿠오카, 삿포로, 센다이의 지하철과 주요 JR·사철 59개 노선. 길 안내는 같은 도시 안에서 이어집니다.</p>
-"""
 
 SUPPORT = """    <h1>지원</h1>
     <p class="lead">자주 묻는 질문을 먼저 확인해 보세요.</p>
@@ -171,10 +169,102 @@ PRIVACY = """    <h1>개인정보 처리방침</h1>
     </div>
 """
 
-for name, title, desc, body in [
-    ("index.html", "일본길찾기", "일본 지하철에서 이 열차를 타도 되는지 카메라로 확인하는 길 안내 앱.", INDEX),
-    ("support.html", "지원 · 일본길찾기", "일본길찾기 자주 묻는 질문과 문의 방법.", SUPPORT),
-    ("privacy.html", "개인정보 처리방침 · 일본길찾기", "일본길찾기는 개인정보를 모으지 않습니다.", PRIVACY),
+
+SUPPORT_EN = """    <h1>Support</h1>
+    <p class="lead">Check the common questions first.</p>
+
+    <div class="card">
+      <h3>How do I use the camera check?</h3>
+      <p>Open a route, tap "Check with Camera" on the leg you're boarding, and fill the screen with the departure board or the destination shown on the front of the train.</p>
+      <ul>
+        <li>Green means it's your train. Red means it's going the wrong way or won't stop at your station.</li>
+        <li>Dark, distant or angled text is hard to read. Get closer and point straight at it.</li>
+        <li>Treat the result as a guide. If you're unsure, check the station signs and announcements too.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>I don't know which station is closest to where I'm going</h3>
+      <p>Search the sight's name in English or Japanese on the station picker. You'll see the nearby stations and the walk time. Switch to "Map" at the top to see sights and stations together.</p>
+    </div>
+
+    <div class="card">
+      <h3>Routes to other cities don't show up</h3>
+      <p>For now, routes connect subways and trains within one city. Trips between cities, like Tokyo to Osaka on the Shinkansen, aren't covered yet.</p>
+    </div>
+
+    <div class="card">
+      <h3>The travel time is different from reality</h3>
+      <p>Travel times are estimated from the distance between stations. Follow the station's own information for actual timetables and service status.</p>
+    </div>
+
+    <div class="card">
+      <h3>Why does the app ask for location and camera?</h3>
+      <ul>
+        <li><strong>Location</strong>: only to find stations near you, and to follow along during guidance.</li>
+        <li><strong>Camera</strong>: only to read departure boards and train fronts.</li>
+      </ul>
+      <p>You can still choose stations yourself and get directions without either.</p>
+    </div>
+
+    <div class="card">
+      <h3>Does it work without internet?</h3>
+      <p>Yes. Lines and sights are stored in the app, so directions and the camera check both work offline.</p>
+    </div>
+
+    <div class="card">
+      <h3>A station or line is missing</h3>
+      <p>Email us the station and line, and we'll add it in a future update.</p>
+    </div>
+"""
+
+PRIVACY_EN = """    <h1>Privacy Policy</h1>
+    <p class="lead">Japan Transit has no accounts, no ads and no tracking. Your location and camera stay on your device.</p>
+
+    <div class="card">
+      <h3>Location</h3>
+      <p>Used only to find stations near you and to follow your train during guidance. It's processed on your device and never saved or sent.</p>
+    </div>
+
+    <div class="card">
+      <h3>Camera</h3>
+      <p>Used only to read the text on departure boards and train fronts. Text recognition happens on your device, and no photos or video are saved or sent.</p>
+    </div>
+
+    <div class="card">
+      <h3>Anonymous usage statistics</h3>
+      <p>Once a day, the app sends the developer anonymous counts of how it's used, such as the days it was opened and which features were used, along with a random identifier that isn't tied to you. This helps us decide what to improve. It isn't linked to your identity and isn't used for tracking or advertising.</p>
+    </div>
+
+    <div class="card">
+      <h3>Crash and performance reports</h3>
+      <p>If the app crashes or runs slowly, Apple's diagnostic reports may be sent to the developer to help fix the problem. They don't identify you.</p>
+    </div>
+
+    <div class="card">
+      <h3>Feedback</h3>
+      <p>When you send feedback from the app, we receive your message. If you send it by email, we also receive your name and email address so we can reply. We use them only to respond to you.</p>
+    </div>
+
+    <div class="card">
+      <h3>What stays on your device</h3>
+      <p>The stations you last chose and the city you picked are kept on your device. App settings may be backed up to your own iCloud account. Deleting the app removes what's on your device.</p>
+    </div>
+
+    <div class="card">
+      <h3>Changes</h3>
+      <p>If this policy changes, we'll post the update on this page first.</p>
+      <p>Effective date: December 9, 2026</p>
+    </div>
+"""
+
+for lang, name, title, desc, body in [
+    ("ko", "support.html", "지원 · 일본길찾기", "일본길찾기 자주 묻는 질문과 문의 방법.", SUPPORT),
+    ("ko", "privacy.html", "개인정보 처리방침 · 일본길찾기", "일본길찾기는 개인정보를 모으지 않습니다.", PRIVACY),
+    ("en", "support.html", "Support · Japan Transit", "Japan Transit FAQ and how to contact us.", SUPPORT_EN),
+    ("en", "privacy.html", "Privacy Policy · Japan Transit", "How Japan Transit handles your information.", PRIVACY_EN),
 ]:
-    (DOCS / name).write_text(page(name, title, desc, body), encoding="utf-8")
-    print("wrote", name)
+    path = DOCS / LANGS[lang]["dir"] / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(page(lang, name, title, desc, body), encoding="utf-8")
+    print("wrote", path.relative_to(DOCS))

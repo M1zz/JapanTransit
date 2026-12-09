@@ -3,6 +3,7 @@
   "region": "kyoto",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "嵯峨野線",
   "nameKo": "사가노선",
   "nameEn": "Sagano Line",
@@ -190,6 +191,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "京都",
         "二条",
@@ -213,6 +215,7 @@
         "まいづる"
       ],
       "nameKo": "특급 (기노사키·하시다테·마이즈루)",
+      "nameEn": "Ltd. Exp. Kinosaki / Hashidate / Maizuru",
       "stops": [
         "京都",
         "二条",

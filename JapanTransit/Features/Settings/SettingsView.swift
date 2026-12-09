@@ -16,7 +16,7 @@ struct SettingsView: View {
                             region = r.id
                         } label: {
                             HStack(spacing: 8) {
-                                Text(r.ko).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
+                                Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
                                 Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
                                 Spacer()
                                 if r.id == region {

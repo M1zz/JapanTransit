@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "JR東西線",
   "nameKo": "JR 도자이선",
   "nameEn": "JR Tozai Line",
@@ -124,6 +125,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "京橋",
         "大阪城北詰",
@@ -143,6 +145,7 @@
         "区間快速"
       ],
       "nameKo": "구간쾌속",
+      "nameEn": "Regional Rapid",
       "stops": [
         "京橋",
         "大阪城北詰",
@@ -162,6 +165,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "京橋",
         "大阪城北詰",

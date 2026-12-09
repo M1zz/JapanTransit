@@ -2,6 +2,7 @@
   "id": "Y",
   "operator": "東京メトロ",
   "operatorKo": "도쿄메트로",
+  "operatorEn": "Tokyo Metro",
   "nameJa": "有楽町線",
   "nameKo": "유라쿠초선",
   "nameEn": "Yurakucho Line",
@@ -264,6 +265,7 @@
         "S-TRAIN"
       ],
       "nameKo": "S-TRAIN(좌석지정)",
+      "nameEn": "S-TRAIN (reserved)",
       "stops": [
         "飯田橋",
         "有楽町",

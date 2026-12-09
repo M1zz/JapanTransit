@@ -3,6 +3,7 @@
   "region": "tokyo",
   "operator": "JR東日本",
   "operatorKo": "JR 동일본",
+  "operatorEn": "JR East",
   "nameJa": "埼京線",
   "nameKo": "사이쿄선",
   "nameEn": "Saikyo Line",
@@ -216,6 +217,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "大崎",
         "恵比寿",
@@ -242,6 +244,7 @@
         "通快"
       ],
       "nameKo": "통근쾌속",
+      "nameEn": "Commuter Rapid",
       "stops": [
         "大崎",
         "恵比寿",

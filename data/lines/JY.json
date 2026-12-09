@@ -2,6 +2,7 @@
   "id": "JY",
   "operator": "JR東日本",
   "operatorKo": "JR 동일본",
+  "operatorEn": "JR East",
   "nameJa": "山手線",
   "nameKo": "야마노테선",
   "nameEn": "Yamanote Line",
@@ -348,6 +349,7 @@
       "id": "local",
       "signWords": [],
       "nameKo": "각역정차",
+      "nameEn": "Local",
       "stops": [
         "東京",
         "神田",

@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "近畿日本鉄道",
   "operatorKo": "긴테쓰",
+  "operatorEn": "Kintetsu",
   "nameJa": "近鉄奈良線",
   "nameKo": "긴테쓰 나라선",
   "nameEn": "Kintetsu Nara Line",
@@ -287,6 +288,7 @@
         "あをによし"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "大阪難波",
         "大阪上本町",
@@ -306,6 +308,7 @@
         "快急"
       ],
       "nameKo": "쾌속급행",
+      "nameEn": "Rapid Express",
       "stops": [
         "大阪難波",
         "近鉄日本橋",
@@ -325,6 +328,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "大阪難波",
         "近鉄日本橋",
@@ -346,6 +350,7 @@
         "準急"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "大阪難波",
         "近鉄日本橋",
@@ -373,6 +378,7 @@
         "区準"
       ],
       "nameKo": "구간준급",
+      "nameEn": "Section Semi-Express",
       "stops": [
         "大阪難波",
         "近鉄日本橋",

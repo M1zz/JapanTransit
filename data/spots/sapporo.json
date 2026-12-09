@@ -22,17 +22,20 @@
           "line": "sapporo.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "공원 바로 아래 역. 난보쿠선·도자이선·도호선 모두 오도리역(공식 안내 출구 2·5·6·8·27번)"
+          "note": "공원 바로 아래 역. 난보쿠선·도자이선·도호선 모두 오도리역(공식 안내 출구 2·5·6·8·27번)",
+          "noteEn": "The station sits right under the park. The Namboku, Tozai, and Toho lines all use Odori Station (official exits: 2, 5, 6, 8, 27)."
         },
         {
           "ja": "西11丁目",
           "line": "sapporo.T",
           "walkMinutes": 1,
           "exit": null,
-          "note": "공원 서쪽 끝(공식 안내 출구 1·4번)"
+          "note": "공원 서쪽 끝(공식 안내 출구 1·4번)",
+          "noteEn": "West end of the park (official exits: 1, 4)."
         }
       ],
       "tip": "공원이 동서로 1.5km 길다. 동쪽 끝이 TV 타워, 서쪽 끝은 니시11초메역",
+      "tipEn": "The park stretches 1.5 km east to west. The TV Tower is at the east end; Nishi-11-chome Station is at the west end.",
       "sources": [
         "https://ja.wikipedia.org/wiki/大通公園",
         "https://odori-park.jp/access/"
@@ -59,14 +62,16 @@
           "line": "sapporo.N",
           "walkMinutes": 1,
           "exit": "27",
-          "note": "공식: 27번 출구 바로. 지하상가 오로라타운으로 삿포로역·스스키노에서 지하로 올 수 있다"
+          "note": "공식: 27번 출구 바로. 지하상가 오로라타운으로 삿포로역·스스키노에서 지하로 올 수 있다",
+          "noteEn": "Official: right outside Exit 27. The Aurora Town underground mall lets you walk here underground from Sapporo Station or Susukino."
         },
         {
           "ja": "大通",
           "line": "sapporo.T",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 테레비탑 지하 남쪽이 도자이선 콘코스와 바로 연결"
+          "note": "직결. 테레비탑 지하 남쪽이 도자이선 콘코스와 바로 연결",
+          "noteEn": "Directly connected. The south side of the TV Tower's basement links straight to the Tozai Line concourse."
         }
       ],
       "tip": "",
@@ -94,14 +99,16 @@
           "line": "sapporo.N",
           "walkMinutes": 5,
           "exit": null,
-          "note": "공식: 시청 쪽 출구에서 약 5분. 난보쿠·도자이·도호선 모두 오도리역"
+          "note": "공식: 시청 쪽 출구에서 약 5분. 난보쿠·도자이·도호선 모두 오도리역",
+          "noteEn": "Official: about 5 min from the City Hall side exit. The Namboku, Tozai, and Toho lines all use Odori Station."
         },
         {
           "ja": "さっぽろ",
           "line": "sapporo.N",
           "walkMinutes": 10,
           "exit": null,
-          "note": "공식: JR 삿포로역에서 지하보행공간(치카호)으로 오도리 방면 약 10분, 9번 출구"
+          "note": "공식: JR 삿포로역에서 지하보행공간(치카호)으로 오도리 방면 약 10분, 9번 출구",
+          "noteEn": "Official: about 10 min from JR Sapporo Station toward Odori via the underground walkway (Chi-Ka-Ho); use Exit 9."
         }
       ],
       "tip": "",
@@ -131,17 +138,20 @@
           "line": "sapporo.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "역 바로 위가 스스키노 교차로"
+          "note": "역 바로 위가 스스키노 교차로",
+          "noteEn": "The Susukino intersection is right above the station."
         },
         {
           "ja": "豊水すすきの",
           "line": "sapporo.H",
           "walkMinutes": 4,
           "exit": null,
-          "note": "약. 스스키노역에서 동쪽으로 약 300m. 지하로 이어지지 않은 다른 역"
+          "note": "약. 스스키노역에서 동쪽으로 약 300m. 지하로 이어지지 않은 다른 역",
+          "noteEn": "About 300 m east of Susukino Station. A separate station with no underground connection."
         }
       ],
       "tip": "난보쿠선 스스키노역과 도호선 호스이스스키노역은 다른 역이다",
+      "tipEn": "Susukino Station (Namboku Line) and Hosui-Susukino Station (Toho Line) are different stations.",
       "sources": [
         "https://ja.wikipedia.org/wiki/すすきの",
         "https://ja.wikipedia.org/wiki/すすきの駅",
@@ -167,17 +177,20 @@
           "line": "sapporo.T",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약 5분(삿포로시 관광 사이트)"
+          "note": "약 5분(삿포로시 관광 사이트)",
+          "noteEn": "About 5 min (per the Sapporo city tourism site)."
         },
         {
           "ja": "大通",
           "line": "sapporo.N",
           "walkMinutes": 10,
           "exit": null,
-          "note": "약 10분. 난보쿠·도자이·도호선 모두 오도리역"
+          "note": "약 10분. 난보쿠·도자이·도호선 모두 오도리역",
+          "noteEn": "About 10 min. The Namboku, Tozai, and Toho lines all use Odori Station."
         }
       ],
       "tip": "시장은 아침 7시쯤 열고 오후 5시쯤 닫는다. 식당은 밤 9시쯤까지 하는 곳도 있다",
+      "tipEn": "The market opens around 7 a.m. and closes around 5 p.m. Some restaurants stay open until about 9 p.m.",
       "sources": [
         "https://ja.wikipedia.org/wiki/二条市場",
         "https://www.sapporo.travel/choose/keywords/sapporo-nijo-market-curb-market/?lang=ja"
@@ -203,21 +216,24 @@
           "line": "sapporo.N",
           "walkMinutes": 3,
           "exit": null,
-          "note": "약 3분, 3·4초메까지"
+          "note": "약 3분, 3·4초메까지",
+          "noteEn": "About 3 min, to the 3- and 4-chome blocks."
         },
         {
           "ja": "豊水すすきの",
           "line": "sapporo.H",
           "walkMinutes": 3,
           "exit": null,
-          "note": "약 3분, 1·2초메까지"
+          "note": "약 3분, 1·2초메까지",
+          "noteEn": "About 3 min, to the 1- and 2-chome blocks."
         },
         {
           "ja": "大通",
           "line": "sapporo.N",
           "walkMinutes": 4,
           "exit": null,
-          "note": "약 4분, 3·4초메까지"
+          "note": "약 4분, 3·4초메까지",
+          "noteEn": "About 4 min, to the 3- and 4-chome blocks."
         }
       ],
       "tip": "",
@@ -244,7 +260,8 @@
           "line": "sapporo.T",
           "walkMinutes": 3,
           "exit": "8",
-          "note": "공식: 8번 출구에서 도보 3분"
+          "note": "공식: 8번 출구에서 도보 3분",
+          "noteEn": "Official: 3 min on foot from Exit 8."
         }
       ],
       "tip": "",
@@ -274,10 +291,12 @@
           "line": "sapporo.H",
           "walkMinutes": 10,
           "exit": null,
-          "note": "약 10분. JR函館本線 苗穂駅에서는 걸어서 약 8분"
+          "note": "약 10분. JR函館本線 苗穂駅에서는 걸어서 약 8분",
+          "noteEn": "About 10 min. About an 8-min walk from 苗穂駅 on the JR Hakodate Main Line."
         }
       ],
       "tip": "삿포로역 앞에서 주오버스를 타고 サッポロビール園 정류장에 내리면 가깝다",
+      "tipEn": "Take a Chuo Bus from outside Sapporo Station and get off at the サッポロビール園 stop.",
       "sources": [
         "https://ja.wikipedia.org/wiki/サッポロビール博物館"
       ]
@@ -301,7 +320,8 @@
           "line": "sapporo.T",
           "walkMinutes": 15,
           "exit": null,
-          "note": "마루야마 공원을 지나 걸어감. 버스 神宮前 정류장에서는 1분"
+          "note": "마루야마 공원을 지나 걸어감. 버스 神宮前 정류장에서는 1분",
+          "noteEn": "Walk through Maruyama Park. 1 min from the 神宮前 bus stop."
         }
       ],
       "tip": "",
@@ -328,7 +348,8 @@
           "line": "sapporo.T",
           "walkMinutes": 15,
           "exit": null,
-          "note": "약 15분. 역 버스터미널에서 JR버스 円15(동물원선)로 약 7분, 円山動物園西門 하차"
+          "note": "약 15분. 역 버스터미널에서 JR버스 円15(동물원선)로 약 7분, 円山動物園西門 하차",
+          "noteEn": "About 15 min. Or take JR Bus 円15 (Zoo Line) from the station bus terminal, about 7 min, to 円山動物園西門."
         }
       ],
       "tip": "",
@@ -357,7 +378,8 @@
           "line": "sapporo.T",
           "walkMinutes": 7,
           "exit": null,
-          "note": "약 7분. 도자이선 서쪽 종점"
+          "note": "약 7분. 도자이선 서쪽 종점",
+          "noteEn": "About 7 min. Western terminus of the Tozai Line."
         }
       ],
       "tip": "",
@@ -386,24 +408,28 @@
           "line": "sapporo.N",
           "walkMinutes": 6,
           "exit": null,
-          "note": "난보쿠선 삿포로역에서 6분"
+          "note": "난보쿠선 삿포로역에서 6분",
+          "noteEn": "6 min from Sapporo Station on the Namboku Line."
         },
         {
           "ja": "さっぽろ",
           "line": "sapporo.H",
           "walkMinutes": 9,
           "exit": null,
-          "note": "도호선 삿포로역에서 9분"
+          "note": "도호선 삿포로역에서 9분",
+          "noteEn": "9 min from Sapporo Station on the Toho Line."
         },
         {
           "ja": "大通",
           "line": "sapporo.N",
           "walkMinutes": 9,
           "exit": null,
-          "note": "9분"
+          "note": "9분",
+          "noteEn": "9 min."
         }
       ],
       "tip": "2019년부터 대규모 보수로 닫았다가 2025년 7월 25일 다시 열었다",
+      "tipEn": "Closed for major renovation from 2019 and reopened on July 25, 2025.",
       "sources": [
         "https://ja.wikipedia.org/wiki/北海道庁旧本庁舎",
         "https://summer.walkerplus.com/odekake/detail/ar0101s574667/map.html"
@@ -429,14 +455,16 @@
           "line": "sapporo.N",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. JR 삿포로역·지하철 삿포로역과 바로 연결, 6층에서 전용 엘리베이터로 38층"
+          "note": "직결. JR 삿포로역·지하철 삿포로역과 바로 연결, 6층에서 전용 엘리베이터로 38층",
+          "noteEn": "Directly connected to JR and subway Sapporo stations. Take the dedicated elevator from the 6th floor to the 38th."
         },
         {
           "ja": "さっぽろ",
           "line": "sapporo.H",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결"
+          "note": "직결",
+          "noteEn": "Directly connected."
         }
       ],
       "tip": "",
@@ -465,7 +493,8 @@
           "line": "sapporo.H",
           "walkMinutes": 10,
           "exit": null,
-          "note": "공식: 도호선 종점 福住駅에서 도보 10분. さっぽろ駅에서 약 13분"
+          "note": "공식: 도호선 종점 福住駅에서 도보 10분. さっぽろ駅에서 약 13분",
+          "noteEn": "Official: 10 min on foot from 福住駅, the Toho Line terminus. About 13 min from さっぽろ駅."
         }
       ],
       "tip": "",
@@ -492,14 +521,16 @@
           "line": "sapporo.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "역이 공원 북쪽 끝 아래. 3번 출구가 공원 쪽"
+          "note": "역이 공원 북쪽 끝 아래. 3번 출구가 공원 쪽",
+          "noteEn": "The station is under the park's north end. Exit 3 is on the park side."
         },
         {
           "ja": "幌平橋",
           "line": "sapporo.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "역 출구가 공원 남쪽 입구"
+          "note": "역 출구가 공원 남쪽 입구",
+          "noteEn": "The station exit is at the park's south entrance."
         }
       ],
       "tip": "",

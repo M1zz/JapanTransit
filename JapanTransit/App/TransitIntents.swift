@@ -39,16 +39,16 @@ struct StationEntity: AppEntity {
 
     /// `RailNetwork.key` (지역/일본어 이름). 길찾기 화면이 저장하는 값과 같다.
     let id: String
-    let ko: String
+    let name: String
     let ja: String
 
     var displayRepresentation: DisplayRepresentation {
-        DisplayRepresentation(title: "\(ko)", subtitle: "\(ja)")
+        DisplayRepresentation(title: "\(name)", subtitle: "\(ja)")
     }
 
     init(_ place: Place) {
         id = place.id
-        ko = place.ko
+        name = place.name
         ja = place.ja
     }
 }
@@ -112,7 +112,7 @@ struct NearestStationIntent: AppIntent {
         let meters = Int(nearest.meters.rounded())
         return .result(
             value: StationEntity(nearest.place),
-            dialog: "가장 가까운 역은 \(nearest.place.ko)(\(nearest.place.ja))역이에요. \(meters)m 떨어져 있어요."
+            dialog: "가장 가까운 역은 \(nearest.place.name)(\(nearest.place.ja))역이에요. \(meters)m 떨어져 있어요."
         )
     }
 }
@@ -172,8 +172,8 @@ struct TravelTimeIntent: AppIntent {
         let (origin, route) = try TransitSiri.route(from: from, to: station)
         let minutes = route.estimatedMinutes
         let dialog: IntentDialog = route.transferCount == 0
-            ? "\(origin.ko)역에서 \(station.ko)까지 갈아타지 않고 약 \(minutes)분이에요."
-            : "\(origin.ko)역에서 \(station.ko)까지 \(route.transferCount)번 갈아타고 약 \(minutes)분이에요."
+            ? "\(origin.name)역에서 \(station.name)까지 갈아타지 않고 약 \(minutes)분이에요."
+            : "\(origin.name)역에서 \(station.name)까지 \(route.transferCount)번 갈아타고 약 \(minutes)분이에요."
         return .result(value: minutes, dialog: dialog)
     }
 }
@@ -206,7 +206,7 @@ struct AlightAlertIntent: LiveActivityIntent {
         guard [.authorized, .provisional, .ephemeral].contains(settings.authorizationStatus) else {
             return .result(dialog: "안내를 시작했어요. 알림이 꺼져 있어 잠금 화면에만 보여요. 설정에서 알림을 켜 주세요.")
         }
-        return .result(dialog: "\(station.ko) 전에 알려 드릴게요.")
+        return .result(dialog: "\(station.name) 전에 알려 드릴게요.")
     }
 }
 

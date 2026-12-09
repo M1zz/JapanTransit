@@ -133,12 +133,12 @@ struct RoutePlanner {
     /// Label for a route in a list sorted by `routes(from:to:)`: the first is the
     /// pick; a later one says what it really does better.
     static func label(for route: Route, in routes: [Route]) -> String {
-        guard let first = routes.first, route != first else { return "추천" }
-        if route.transferCount < first.transferCount { return "환승 적게" }
+        guard let first = routes.first, route != first else { return String(localized: "추천") }
+        if route.transferCount < first.transferCount { return String(localized: "환승 적게") }
         if route.operatorChanges < first.operatorChanges {
-            return route.operatorChanges == 0 ? "요금 한 번" : "요금 덜 나뉨"
+            return route.operatorChanges == 0 ? String(localized: "요금 한 번") : String(localized: "요금 덜 나뉨")
         }
-        return "다른 길"
+        return String(localized: "다른 길")
     }
 
     private func shortest(from: String, to: String, transferCost: Double, operatorCost: Double = 0, avoiding: Set<String>) -> Route? {
@@ -281,8 +281,8 @@ extension RouteSegment {
 
     /// "上野・池袋方面" — the text to look for on the sign.
     var headingSign: String { headingStations.map(\.ja).joined(separator: "・") + "方面" }
-    /// "우에노·이케부쿠로 방면"
-    var headingKo: String { headingStations.map(\.ko).joined(separator: "·") + " 방면" }
+    /// "우에노·이케부쿠로 방면" / "Toward Ueno·Ikebukuro"
+    var heading: String { String(localized: "\(headingStations.map(\.name).joined(separator: "·")) 방면") }
 
     /// Loop direction word on the sign (外回り / 内回り), if the line has one.
     var loopSign: String? {
@@ -416,13 +416,13 @@ struct ServiceOption: Hashable, Identifiable {
     let id: String
     /// The word on the train and board: 各停, 急行, 快速.
     let sign: String
-    let nameKo: String
+    let name: String
     let verdict: Verdict
     /// One flag per station of the ride, boarding first: does it stop there?
     let stopsAt: [Bool]
     /// Riding minutes on this type; nil when you shouldn't board it.
     let minutes: Int?
-    let holidaySkipsKo: [String]
+    let holidaySkipNames: [String]
 }
 
 extension RouteSegment {
@@ -438,17 +438,17 @@ extension RouteSegment {
             let verdict: ServiceOption.Verdict = s.isPaid ? .needsPaidSeat
                 : stops.contains(boarding.ja) && stops.contains(alighting.ja) ? .board : .skipsYourStop
             return ServiceOption(
-                id: s.id, sign: s.signWords.first ?? "", nameKo: s.nameKo, verdict: verdict,
+                id: s.id, sign: s.signWords.first ?? "", name: s.name, verdict: verdict,
                 stopsAt: stations.map { stops.contains($0.ja) },
                 minutes: verdict == .board ? Int(rideMinutes(stoppingAt: stops).rounded()) : nil,
-                holidaySkipsKo: (s.holidaySkips ?? []).map { ja in line.stations.first { $0.ja == ja }?.ko ?? ja })
+                holidaySkipNames: (s.holidaySkips ?? []).map { ja in line.stations.first { $0.ja == ja }?.name ?? ja })
         }
         // The all-stations train as the line names it (普通; 快速 on 中央線快速,
         // whose 快速 stops everywhere on weekdays), or 各停 when the data has none.
         let named = (line.services ?? []).first { Set($0.stops) == all && !$0.signWords.isEmpty }
         let local = named.map(option) ?? ServiceOption(
-            id: "local", sign: "各停", nameKo: "각역정차", verdict: .board, stopsAt: stations.map { _ in true },
-            minutes: Int(rideMinutes(stoppingAt: nil).rounded()), holidaySkipsKo: [])
+            id: "local", sign: "各停", name: String(localized: "각역정차"), verdict: .board, stopsAt: stations.map { _ in true },
+            minutes: Int(rideMinutes(stoppingAt: nil).rounded()), holidaySkipNames: [])
         return [local] + skipping.filter { $0.id != named?.id }.map(option)
     }
 }

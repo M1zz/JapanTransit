@@ -16,7 +16,6 @@
 		17B695E5EC01F3A86863D645 /* spots in Resources */ = {isa = PBXBuildFile; fileRef = 4805C2DACBC370EF45B5E615 /* spots */; };
 		190426973C769A26A4886452 /* RouteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 851DA975B85EC05B380C81CD /* RouteDetailView.swift */; };
 		1A08CD220BAA5F6840661D00 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A02F88BF7013DE7380F26A44 /* Assets.xcassets */; };
-		2163326AD8AF1C429C449FEA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F57EED88A182D429317BF257 /* PrivacyInfo.xcprivacy */; };
 		24C0AACD11E27AF8906BD4BC /* LinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A05DA3DB508FD51BAB1C9721 /* LinesView.swift */; };
 		24E2F3CBF5CFE0881861A705 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD04B12F93CB68B179AD658F /* Components.swift */; };
 		24FD7F1D56B3435DF4A55A6D /* RoutePlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D71D3F38002124DE6720827 /* RoutePlanner.swift */; };
@@ -25,12 +24,14 @@
 		3534EA86D8372C7FAD0F5D42 /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED0E35625AE1BF7FEBB65EB /* PlannerView.swift */; };
 		3626C44DC953F76363EAF43E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CEFEFE97FE01A8EDFF372CE /* Assets.xcassets */; };
 		381BEABDB50E36B8819C384A /* WatchRideLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C02C18958B608B6843B4F99 /* WatchRideLink.swift */; };
+		388AE91ED06151A747B86364 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AD7208729D46BE9D1C726D00 /* Localizable.xcstrings */; };
 		3C796A0BD7180FFE177416DD /* TripGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8A800A87D0C8753A8B5066 /* TripGuide.swift */; };
 		42AEEDE031CF4D1F781EBB56 /* RouteGuides.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE91888496DCB140AAB708A5 /* RouteGuides.swift */; };
-		490ACCD2EE8C9816B2F01E57 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1367885E2FEBA99265AA2338 /* PrivacyInfo.xcprivacy */; };
 		5078D88E73A749D9A5383DBE /* Boards in Resources */ = {isa = PBXBuildFile; fileRef = 97787198EE549F0176621F6E /* Boards */; };
+		53B02974718D479F17A911F9 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C7B6B47BE83670AC99060C9D /* PrivacyInfo.xcprivacy */; };
 		5C434EFC3E06EFB483CAA36D /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 53E8002144E771EFC16356B9 /* InfoPlist.strings */; };
 		5D5750E131E5FFB4E6ACAD03 /* PlannerBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9448F4FB493F1BC0D1BBFA80 /* PlannerBoard.swift */; };
+		61188E7C6E3CEF07417C8B6C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 246974B460B19A8E80167CF7 /* InfoPlist.strings */; };
 		678F002917453CE726E6BAC7 /* TripActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C46B6FB8AEADAA2B0CE811A0 /* TripActivity.swift */; };
 		6E5587466DE2510907CC344D /* JapanTransitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECB5E3ED5C62BBB63BAB1900 /* JapanTransitTests.swift */; };
 		6FB2021423A300F9B819D3E9 /* TripActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C46B6FB8AEADAA2B0CE811A0 /* TripActivity.swift */; };
@@ -42,9 +43,11 @@
 		8A5AD5717916EF887D15D92C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51109CF791000911BDE0AEB /* SettingsView.swift */; };
 		8AB7170486823CBF5808025E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 880CB79DCE8264A710FB9FFD /* Theme.swift */; };
 		8FED794F158A9AF9924258EF /* BoardImageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213CC37E6BA5559465FA007F /* BoardImageTests.swift */; };
+		98B0CD88169C53743C075BCD /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 28D1F08058FFAE7224FD021A /* Localizable.xcstrings */; };
 		9E2A0D23E09B2D4FFA6064CD /* transfers.json in Resources */ = {isa = PBXBuildFile; fileRef = 9AD297C0DA128F06454FFD69 /* transfers.json */; };
 		9EEBF98C5C88A1350D6BAA97 /* JapanTransitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACE5B2738F3684EC1CEA09BA /* JapanTransitApp.swift */; };
 		A09B9B64A22535550BBB6C3A /* TripSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 605A0302AD194EF3756CB267 /* TripSession.swift */; };
+		A4378332373C555970A55E24 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 5E9D339B3A3AD5772E529C9B /* InfoPlist.strings */; };
 		A64F446CF6AAE75C597A18FD /* RideSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBD776A2CFDA0556386B9A /* RideSnapshot.swift */; };
 		A7D32BEA75090FF7A8D9DA40 /* TrainBoardKit in Frameworks */ = {isa = PBXBuildFile; productRef = F8424BD879EA3E144DFE00D1 /* TrainBoardKit */; };
 		AA0DA774D9E6D67C05F0B09D /* TrainBoardKit in Frameworks */ = {isa = PBXBuildFile; productRef = 98FFD97337BFE7C18E380635 /* TrainBoardKit */; };
@@ -59,6 +62,7 @@
 		E4AF358A3758CAA012958D85 /* lines in Resources */ = {isa = PBXBuildFile; fileRef = 4A94026393C4A0B10B50F65A /* lines */; };
 		F4D0065AB9AF85CF206468D4 /* StationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC4AD5D7938AF9CE492F19A /* StationPickerView.swift */; };
 		F68FC6DA4FCBCBA2E0B827CB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F25D439D21B222A7CC97E5 /* OnboardingView.swift */; };
+		FA1D4AA0A68844035D1CF602 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A2F6ECBB2D7596730E67B1DB /* PrivacyInfo.xcprivacy */; };
 		FC0551E79A30DFB38C5290C0 /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AF8E4DF64F4D236A9FFAB4 /* GuideView.swift */; };
 /* End PBXBuildFile section */
 
@@ -114,23 +118,27 @@
 /* Begin PBXFileReference section */
 		05E88187983BA43630D1D2F1 /* JapanTransit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JapanTransit.entitlements; sourceTree = "<group>"; };
 		0DD0216DA3F447CAA92AE93D /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
-		1367885E2FEBA99265AA2338 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0F21F708229F3EA292308484 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		1C02C18958B608B6843B4F99 /* WatchRideLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRideLink.swift; sourceTree = "<group>"; };
 		1D71D3F38002124DE6720827 /* RoutePlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlanner.swift; sourceTree = "<group>"; };
 		1ED0E35625AE1BF7FEBB65EB /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
 		213CC37E6BA5559465FA007F /* BoardImageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardImageTests.swift; sourceTree = "<group>"; };
+		28D1F08058FFAE7224FD021A /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		30464850797F37C3590C0CCB /* InlineBoardScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InlineBoardScanner.swift; sourceTree = "<group>"; };
+		312747E09DF08E9CAEEAECA2 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		39308FE571003909DBBA685E /* MapPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPickerView.swift; sourceTree = "<group>"; };
 		44414911648E00217DBEE397 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		4805C2DACBC370EF45B5E615 /* spots */ = {isa = PBXFileReference; lastKnownFileType = folder; name = spots; path = data/spots; sourceTree = SOURCE_ROOT; };
 		487FA3D6A5EE047A7C3DD0C7 /* JapanTransitWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JapanTransitWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		49DC0D02DC72605A48EA063A /* TransitIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitIntents.swift; sourceTree = "<group>"; };
 		4A94026393C4A0B10B50F65A /* lines */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lines; path = data/lines; sourceTree = SOURCE_ROOT; };
+		4ADE443AF572A6BCDA204D8E /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		55F25D439D21B222A7CC97E5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		56726C11F43C75B58AD6B5B1 /* JapanTransitWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JapanTransitWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		60054896A1EE43E042637149 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		605A0302AD194EF3756CB267 /* TripSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripSession.swift; sourceTree = "<group>"; };
 		61DEC47787F3B2EC4A143B94 /* BoardScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardScannerView.swift; sourceTree = "<group>"; };
+		61FF5677EA647362DF59FE9D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		6834FC7750DBADC2BBCE4FFB /* BoardTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardTestView.swift; sourceTree = "<group>"; };
 		69DBD9B18972F6A05EF84DDA /* NewDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewDesign.swift; sourceTree = "<group>"; };
 		6EF75739630CB9F0464CA269 /* JapanTransitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JapanTransitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -145,13 +153,16 @@
 		9FC4AD5D7938AF9CE492F19A /* StationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationPickerView.swift; sourceTree = "<group>"; };
 		A02F88BF7013DE7380F26A44 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A05DA3DB508FD51BAB1C9721 /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
+		A2F6ECBB2D7596730E67B1DB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A8D93C61F441CBBD03ABE9AC /* JapanTransitWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JapanTransitWidgets.swift; sourceTree = "<group>"; };
 		ACE5B2738F3684EC1CEA09BA /* JapanTransitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JapanTransitApp.swift; sourceTree = "<group>"; };
 		AD19A7C529CE64B4C2038316 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AD7208729D46BE9D1C726D00 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		AFD2FD13BED8EDA11DE0C546 /* RailNetwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailNetwork.swift; sourceTree = "<group>"; };
 		BE91888496DCB140AAB708A5 /* RouteGuides.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteGuides.swift; sourceTree = "<group>"; };
 		C317E7BEC7085A365E866027 /* JapanTransitWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JapanTransitWatchApp.swift; sourceTree = "<group>"; };
 		C46B6FB8AEADAA2B0CE811A0 /* TripActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripActivity.swift; sourceTree = "<group>"; };
+		C7B6B47BE83670AC99060C9D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C97D5FD6DDC8007D70960F09 /* Spots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spots.swift; sourceTree = "<group>"; };
 		CD04B12F93CB68B179AD658F /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		DA3740E2F15EA12B1D1F9083 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
@@ -163,7 +174,6 @@
 		EEEBD776A2CFDA0556386B9A /* RideSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSnapshot.swift; sourceTree = "<group>"; };
 		F330307932AADDC0D630B912 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		F51109CF791000911BDE0AEB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		F57EED88A182D429317BF257 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		F5AF8E4DF64F4D236A9FFAB4 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
 		F8CE41959974F98A9AC53FA7 /* SpotCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotCard.swift; sourceTree = "<group>"; };
 		FC75089C14B69DDBF54624C4 /* JapanTransit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JapanTransit.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -227,7 +237,9 @@
 			isa = PBXGroup;
 			children = (
 				44414911648E00217DBEE397 /* Info.plist */,
+				5E9D339B3A3AD5772E529C9B /* InfoPlist.strings */,
 				A8D93C61F441CBBD03ABE9AC /* JapanTransitWidgets.swift */,
+				28D1F08058FFAE7224FD021A /* Localizable.xcstrings */,
 			);
 			path = JapanTransitWidgets;
 			sourceTree = "<group>";
@@ -308,9 +320,11 @@
 			children = (
 				A02F88BF7013DE7380F26A44 /* Assets.xcassets */,
 				F330307932AADDC0D630B912 /* Info.plist */,
+				246974B460B19A8E80167CF7 /* InfoPlist.strings */,
 				C317E7BEC7085A365E866027 /* JapanTransitWatchApp.swift */,
+				AD7208729D46BE9D1C726D00 /* Localizable.xcstrings */,
+				C7B6B47BE83670AC99060C9D /* PrivacyInfo.xcprivacy */,
 				1C02C18958B608B6843B4F99 /* WatchRideLink.swift */,
-				1367885E2FEBA99265AA2338 /* PrivacyInfo.xcprivacy */,
 			);
 			path = JapanTransitWatch;
 			sourceTree = "<group>";
@@ -320,6 +334,7 @@
 			children = (
 				AD19A7C529CE64B4C2038316 /* Info.plist */,
 				05E88187983BA43630D1D2F1 /* JapanTransit.entitlements */,
+				A2F6ECBB2D7596730E67B1DB /* PrivacyInfo.xcprivacy */,
 				941137FD6D342B8B5A76D1D5 /* App */,
 				E74736B9A804B9EDFE4359D3 /* Board */,
 				52FD654FDA33649A4F47ADD8 /* Common */,
@@ -327,7 +342,6 @@
 				7886955D3DCBE891DBE16E2D /* Features */,
 				0F4DB284B4349592FAB79ABC /* Resources */,
 				EBCEBCD450C7E487A63F13B3 /* Shared */,
-				F57EED88A182D429317BF257 /* PrivacyInfo.xcprivacy */,
 			);
 			path = JapanTransit;
 			sourceTree = "<group>";
@@ -471,6 +485,8 @@
 			dependencies = (
 			);
 			name = JapanTransitWatch;
+			packageProductDependencies = (
+			);
 			productName = JapanTransitWatch;
 			productReference = 56726C11F43C75B58AD6B5B1 /* JapanTransitWatch.app */;
 			productType = "com.apple.product-type.application";
@@ -480,12 +496,15 @@
 			buildConfigurationList = 9A6C24FA27D2352FC82B418B /* Build configuration list for PBXNativeTarget "JapanTransitWidgets" */;
 			buildPhases = (
 				2040F0B6A36D83BD8B572094 /* Sources */,
+				F83DC70E28CD3C7145363F66 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = JapanTransitWidgets;
+			packageProductDependencies = (
+			);
 			productName = JapanTransitWidgets;
 			productReference = 487FA3D6A5EE047A7C3DD0C7 /* JapanTransitWidgets.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -533,7 +552,6 @@
 				FCBD33C62FAAE0D5822E91AC /* XCRemoteSwiftPackageReference "TrainBoardKit" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 1E433B1AE0E6DEA83FE945C7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -551,7 +569,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				1A08CD220BAA5F6840661D00 /* Assets.xcassets in Resources */,
-				490ACCD2EE8C9816B2F01E57 /* PrivacyInfo.xcprivacy in Resources */,
+				61188E7C6E3CEF07417C8B6C /* InfoPlist.strings in Resources */,
+				388AE91ED06151A747B86364 /* Localizable.xcstrings in Resources */,
+				53B02974718D479F17A911F9 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -563,10 +583,10 @@
 				3626C44DC953F76363EAF43E /* Assets.xcassets in Resources */,
 				5C434EFC3E06EFB483CAA36D /* InfoPlist.strings in Resources */,
 				82D7A78D3F34B0FA3892853F /* Localizable.xcstrings in Resources */,
+				FA1D4AA0A68844035D1CF602 /* PrivacyInfo.xcprivacy in Resources */,
 				E4AF358A3758CAA012958D85 /* lines in Resources */,
 				17B695E5EC01F3A86863D645 /* spots in Resources */,
 				9E2A0D23E09B2D4FFA6064CD /* transfers.json in Resources */,
-				2163326AD8AF1C429C449FEA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -575,6 +595,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				5078D88E73A749D9A5383DBE /* Boards in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F83DC70E28CD3C7145363F66 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4378332373C555970A55E24 /* InfoPlist.strings in Resources */,
+				98B0CD88169C53743C075BCD /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -667,11 +696,29 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
+		246974B460B19A8E80167CF7 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4ADE443AF572A6BCDA204D8E /* en */,
+				0F21F708229F3EA292308484 /* ko */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
 		53E8002144E771EFC16356B9 /* InfoPlist.strings */ = {
 			isa = PBXVariantGroup;
 			children = (
 				E1274C58CDE5F77132107958 /* en */,
 				8617328BEF96A26E836F8D3A /* ko */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		5E9D339B3A3AD5772E529C9B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				61FF5677EA647362DF59FE9D /* en */,
+				312747E09DF08E9CAEEAECA2 /* ko */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

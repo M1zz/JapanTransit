@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "阪和線・関西空港線",
   "nameKo": "한와선·간사이 공항선",
   "nameEn": "Hanwa Line / Kansai Airport Line",
@@ -331,6 +332,7 @@
         "紀州路快速"
       ],
       "nameKo": "간쿠 쾌속·기슈지 쾌속",
+      "nameEn": "Kansai Airport / Kishuji Rapid",
       "stops": [
         "天王寺",
         "堺市",
@@ -351,6 +353,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "天王寺",
         "堺市",
@@ -369,6 +372,7 @@
         "直通快速"
       ],
       "nameKo": "직통쾌속",
+      "nameEn": "Direct Rapid",
       "stops": [
         "天王寺",
         "堺市",
@@ -390,6 +394,7 @@
         "区快"
       ],
       "nameKo": "구간쾌속",
+      "nameEn": "Regional Rapid",
       "stops": [
         "天王寺",
         "堺市",
@@ -417,6 +422,7 @@
         "シャトル"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "天王寺",
         "美章園",
@@ -455,6 +461,7 @@
         "はるか"
       ],
       "nameKo": "특급 하루카",
+      "nameEn": "Haruka",
       "stops": [
         "天王寺",
         "和泉府中",
@@ -470,6 +477,7 @@
         "くろしお"
       ],
       "nameKo": "특급 구로시오",
+      "nameEn": "Ltd. Exp. Kuroshio",
       "stops": [
         "天王寺",
         "和泉府中",

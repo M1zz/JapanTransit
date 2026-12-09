@@ -1,5 +1,5 @@
 {
-  "name": {"en": "일본길찾기", "ko": "일본길찾기"},
+  "name": {"en": "Japan Transit", "ko": "일본길찾기"},
   "url": "https://m1zz.github.io/JapanTransit/",
   "appStoreId": "6827173470",
   "email": "leeo@kakao.com",
@@ -9,6 +9,7 @@
   "shots": ["route", "place", "express", "map"],
   "shotsFallback": "ko",
   "locales": [
-    {"code": "ko", "path": "", "name": "한국어"}
+    {"code": "ko", "path": "", "name": "한국어"},
+    {"code": "en", "path": "en/", "shots": "en-US", "name": "English"}
   ]
 }

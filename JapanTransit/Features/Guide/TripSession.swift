@@ -130,9 +130,9 @@ final class TripSession: NSObject {
         let line = leg.first.line
         return RideSnapshot(
             id: "\(guide.route.id)#\(i)",
-            line: line.nameKo,
+            line: line.name,
             lineColorHex: line.color,
-            stations: leg.stops.map(\.station.ko),
+            stations: leg.stops.map(\.station.name),
             stationsJa: leg.stops.map(\.station.ja),
             arrivals: leg.stops.indices.map { clock.arrival(at: $0, on: leg) },
             transfers: i < guide.legs.count - 1)
@@ -146,8 +146,8 @@ final class TripSession: NSObject {
         guard case .ride = step, let leg, let clock, let when = clock.warning(on: leg) else { return }
         let stop = leg.alighting.station
         let content = UNMutableNotificationContent()
-        content.title = "곧 \(stop.ko)예요"
-        content.body = "다음 역 \(stop.ja)에서 내려요. 문 쪽으로 가 있으세요."
+        content.title = String(localized: "곧 \(stop.name)예요")
+        content.body = String(localized: "다음 역 \(stop.ja)에서 내려요. 문 쪽으로 가 있으세요.")
         content.sound = .default
         content.interruptionLevel = .timeSensitive
         let seconds = max(when.timeIntervalSinceNow, 1)
@@ -163,7 +163,7 @@ final class TripSession: NSObject {
         if let activity {
             Task { await activity.update(content) }
         } else if ActivityAuthorizationInfo().areActivitiesEnabled {
-            let first = guide.route.segments.first?.boarding.ko ?? "", last = guide.route.segments.last?.alighting.ko ?? ""
+            let first = guide.route.segments.first?.boarding.name ?? "", last = guide.route.segments.last?.alighting.name ?? ""
             activity = try? Activity.request(attributes: TripActivityAttributes(title: "\(first) → \(last)"), content: content)
         }
     }
@@ -179,19 +179,19 @@ final class TripSession: NSObject {
         }
         switch step {
         case .board:
-            return state(.board, "\(line.nameKo) 타는 곳으로", leg.first.headingSign,
-                         detail: "\(leg.alighting.station.ko)까지 \(leg.stops.count - 1)정거장", cars: leg.cars?.stayOn.cars)
+            return state(.board, String(localized: "\(line.name) 타는 곳으로"), leg.first.headingSign,
+                         detail: String(localized: "\(leg.alighting.station.name)까지 \(leg.stops.count - 1)정거장"), cars: leg.cars?.stayOn.cars)
         case .ride:
             let clock = clock ?? RideClock(index: 0, at: .now)
-            return state(.ride, "\(leg.alighting.station.ko)에서 내려요", leg.alighting.station.ja,
-                         detail: "\(line.nameKo) · \(leg.first.headingSign)", cars: leg.cars?.stayOn.cars,
+            return state(.ride, String(localized: "\(leg.alighting.station.name)에서 내려요"), leg.alighting.station.ja,
+                         detail: "\(line.name) · \(leg.first.headingSign)", cars: leg.cars?.stayOn.cars,
                          start: clock.at, arrival: clock.arrival(at: leg.stops.count - 1, on: leg))
         case .change(let i):
             let from = guide.legs[i].alighting.station
-            return state(.change, "\(from.ko)에서 갈아타요", "\(line.nameJa) のりかえ", detail: "\(line.nameKo) · \(leg.first.headingSign)")
+            return state(.change, String(localized: "\(from.name)에서 갈아타요"), "\(line.nameJa) のりかえ", detail: "\(line.name) · \(leg.first.headingSign)")
         case .leave:
             let station = leg.alighting.station
-            return state(.leave, "도착했어요", station.ja, detail: "\(station.ko) · 출구를 확인하세요")
+            return state(.leave, String(localized: "도착했어요"), station.ja, detail: String(localized: "\(station.name) · 출구를 확인하세요"))
         }
     }
 

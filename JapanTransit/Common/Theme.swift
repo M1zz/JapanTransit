@@ -122,7 +122,7 @@ struct LineBadge: View {
             .foregroundStyle(.white)
             .frame(width: size, height: size)
             .background(Circle().fill(line.swiftColor))
-            .accessibilityLabel(line.nameKo)
+            .accessibilityLabel(line.name)
     }
 }
 
@@ -133,7 +133,7 @@ struct LineChip: View {
     var body: some View {
         HStack(spacing: 6) {
             LineBadge(line: line, size: 20)
-            Text(line.nameKo).font(.subheadline.weight(.semibold))
+            Text(line.name).font(.subheadline.weight(.semibold))
             Text(line.nameJa).font(.caption).foregroundStyle(Theme.inkSoft)
         }
         .foregroundStyle(Theme.ink)
@@ -142,12 +142,13 @@ struct LineChip: View {
 
 // MARK: - Station name
 
-/// The sign's Japanese name big, the Korean reading above it, and every line's
+/// The sign's Japanese name big, the reader's name (Korean or English) above it, and every line's
 /// number mark below — 新宿 has seven, so they wrap rather than get cut.
 /// With `highlight` (the line you ride from here), only that line's mark stands,
 /// left of the name like the sign: [JY17] 新宿. The line's name sits beside the field's eyebrow.
 struct StationName: View {
-    let ko: String
+    /// The name in the app's language: 신주쿠 / Shinjuku.
+    let name: String
     let ja: String
     /// 역명판의 로마자 — 표지판에 한글이 없는 역이 많아 영어로 맞춰 본다
     let en: String
@@ -196,18 +197,22 @@ struct StationName: View {
         .accessibilityLabel(accessibilityText)
     }
 
-    /// 한국어 읽기 위, 일본어 · 로마자 아래
+    /// 한국어 읽기 위, 일본어 · 로마자 아래. 영어로 쓰면 위의 이름이 곧 로마자라 아래에 다시 쓰지 않는다.
     private var names: some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text(ko)
+            Text(name)
                 .font(large ? .subheadline.weight(.semibold) : .caption.weight(.semibold))
                 .foregroundStyle(Theme.inkSoft)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
             // 일본어 옆에 로마자: 한 줄을 아낀다. 다 들어가지 않으면 로마자를 자르지 않고 아래 줄로
-            ViewThatFits(in: .horizontal) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) { jaText; enText }
-                VStack(alignment: .leading, spacing: 0) { jaText; enText }
+            if AppLanguage.isKorean {
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .firstTextBaseline, spacing: 8) { jaText; enText }
+                    VStack(alignment: .leading, spacing: 0) { jaText; enText }
+                }
+            } else {
+                jaText
             }
         }
     }
@@ -229,8 +234,9 @@ struct StationName: View {
     }
 
     private var accessibilityText: String {
-        if let line = highlightedLine { return "\(ko) 역, \(ja), \(en), \(line.nameKo)" }
-        return "\(ko) 역, \(ja), \(en)"
+        let station = AppLanguage.isKorean ? String(localized: "\(name) 역, \(ja), \(en)") : String(localized: "\(name) 역, \(ja)")
+        if let line = highlightedLine { return "\(station), \(line.name)" }
+        return station
     }
 }
 
@@ -262,7 +268,7 @@ struct DirectionSign: View {
             if newDesign { platformSign } else { legacySign }
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("표지판에서 \(segment.headingSign) 를 찾으세요. \(segment.headingKo)")
+        .accessibilityLabel("표지판에서 \(segment.headingSign) 를 찾으세요. \(segment.heading)")
     }
 
     /// 새 짜임: 승강장 표지판 그대로. 맨 위에 노선 색 띠, 그 아래 방면 글자가 판 가득 선다.
@@ -287,7 +293,7 @@ struct DirectionSign: View {
                     .foregroundStyle(.white)
                     .minimumScaleFactor(0.35)
                     .lineLimit(1)
-                Text("\(segment.headingKo) · 역 번호가 \(segment.step > 0 ? "커지는" : "작아지는") 쪽")
+                Text(segment.step > 0 ? "\(segment.heading) · 역 번호가 커지는 쪽" : "\(segment.heading) · 역 번호가 작아지는 쪽")
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.8))
                     .lineLimit(2)
@@ -323,7 +329,7 @@ struct DirectionSign: View {
                     .foregroundStyle(.white)
             }
             Rectangle().fill(segment.line.swiftColor).frame(height: 4)
-            Text("\(segment.headingKo) · 역 번호가 \(segment.step > 0 ? "커지는" : "작아지는") 쪽")
+            Text(segment.step > 0 ? "\(segment.heading) · 역 번호가 커지는 쪽" : "\(segment.heading) · 역 번호가 작아지는 쪽")
                 .font(.footnote.weight(.semibold))
                 .foregroundStyle(.white.opacity(0.75))
         }

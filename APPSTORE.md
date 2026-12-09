@@ -64,6 +64,70 @@ https://m1zz.github.io/JapanTransit/privacy.html
 
 https://m1zz.github.io/JapanTransit/
 
+## English (en-US)
+
+### 이름
+
+Japan Transit: Subway Guide
+
+### 부제
+
+Is this my train? Camera check
+
+### 프로모션 텍스트
+
+Search a place like Big Sight and get your stop and platform direction just as the signs show it. On the platform, point your camera at the train to see if it's yours.
+
+### 설명
+
+Departure boards in Japan don't show your stop. They only show the train type and where it ends.
+Japan Transit shows you the way, and on the platform you point your camera at a train to find out if it's the one to board.
+
+Search where you want to go
+Look up places like Big Sight, Senso-ji or Dotonbori in English or Japanese and see which station to get off at and how long the walk is. 187 sights are built in.
+
+Directions that match the signs
+See which direction to take, written in Japanese exactly as it appears on the platform signs, so you can match it at a glance. Station numbers, line colors and transfer points are shown too.
+
+Tricky spots, flagged in advance
+Get a heads-up on expresses that skip your stop, reserved-seat trains with an extra fare, stations skipped on weekends and trains that split along the way. It also tells you where a transfer means leaving the ticket gates, where the operator changes and a separate fare applies, and where your train runs straight through onto another line.
+
+Check with your camera
+On the platform, point your camera at the front of the train or the departure board. Green means it's the right train for your route, red means it isn't. Text recognition happens entirely on your device.
+
+Pick from the map
+No need to know station names. Browse stations and sights on the map and choose from there, or find the stations nearest you in one tap.
+
+On your wrist and with Siri
+Your Apple Watch counts down the stops left and taps your wrist one stop before you get off. Ask Siri how long it takes to get to a station, or to tell you when to get off.
+
+Cities covered
+59 subway and major rail lines in Tokyo, Yokohama, Osaka, Kyoto, Kobe, Nagoya, Fukuoka, Sapporo and Sendai. Routes stay within one city. Travel times are estimates based on the distance between stations.
+
+Works offline
+Lines and sights are stored in the app, so you can find your way even without mobile data.
+
+Your privacy
+No account and no ads. Location and camera are used only on your device and are never saved or sent.
+
+Contact: leeo@kakao.com
+
+### 키워드
+
+tokyo,osaka,kyoto,metro,railway,station,offline,map,narita,haneda,shinjuku,shibuya,route,travel,trip
+
+### 지원 URL
+
+https://m1zz.github.io/JapanTransit/en/support.html
+
+### 개인정보처리방침 URL
+
+https://m1zz.github.io/JapanTransit/en/privacy.html
+
+### 마케팅 URL
+
+https://m1zz.github.io/JapanTransit/en/
+
 ## 연령 등급
 
 <!-- 내용 문항이 전부 '해당 없음' 인 앱이면 아래 줄의 주석을 풀어라.

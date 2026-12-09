@@ -32,12 +32,16 @@ struct RailStation: Codable, Hashable {
         let ko: String
         let en: String
     }
+
+    /// The name in the app's language: 신주쿠 / Shinjuku.
+    var name: String { AppLanguage.isKorean ? ko : en }
 }
 
 struct RailService: Codable, Hashable {
     let id: String
     let signWords: [String]
     let nameKo: String
+    let nameEn: String?
     let stops: [String]
     let note: String?
     /// Reserved-seat trains (TH ライナー, ロマンスカー): a regular ticket isn't enough.
@@ -46,6 +50,9 @@ struct RailService: Codable, Hashable {
     let holidaySkips: [String]?
 
     var isPaid: Bool { paid ?? false }
+
+    /// The train type in the app's language: 급행 / Express.
+    var name: String { AppLanguage.isKorean ? nameKo : nameEn ?? nameKo }
 
     /// Where it stops on `date` (Japan time). National holidays aren't known to
     /// the app, so they count as weekdays — the advice text says so.
@@ -79,6 +86,7 @@ struct RailLine: Codable, Identifiable, Hashable {
     let region: String?
     let `operator`: String
     let operatorKo: String
+    let operatorEn: String?
     let nameJa: String
     let nameKo: String
     let nameEn: String
@@ -141,6 +149,10 @@ struct RailLine: Codable, Identifiable, Hashable {
 
     var swiftColor: Color { Color(hex: color) }
 
+    /// Line and operator in the app's language: 긴자선 / Ginza Line.
+    var name: String { AppLanguage.isKorean ? nameKo : nameEn }
+    var operatorName: String { AppLanguage.isKorean ? operatorKo : operatorEn ?? `operator` }
+
     var regionID: String { region ?? Region.tokyo.id }
 
     /// The place a station of this line belongs to.
@@ -187,6 +199,9 @@ struct Place: Identifiable, Hashable {
     let lng: Double
 
     var codes: [String] { stops.map(\.code) }
+
+    /// The name in the app's language: 신주쿠 / Shinjuku.
+    var name: String { AppLanguage.isKorean ? ko : en }
 }
 
 // MARK: - Network
@@ -343,23 +358,27 @@ final class RailNetwork {
 struct Region: Identifiable, Hashable {
     let id: String
     let ko: String
+    let en: String
     let ja: String
 
-    static let tokyo = Region(id: "tokyo", ko: "도쿄", ja: "東京")
+    /// The city in the app's language: 도쿄 / Tokyo.
+    var name: String { AppLanguage.isKorean ? ko : en }
+
+    static let tokyo = Region(id: "tokyo", ko: "도쿄", en: "Tokyo", ja: "東京")
     /// 지금 있는 도시. 한 번 고르면 노선 목록 · 역 고르기가 함께 따른다 (도쿄에 있다가 오사카로 넘어갈 일은 드물다).
     static let homeKey = "home.region"
     static let all: [Region] = [
         tokyo,
-        Region(id: "yokohama", ko: "요코하마", ja: "横浜"),
-        Region(id: "osaka", ko: "오사카", ja: "大阪"),
-        Region(id: "kyoto", ko: "교토", ja: "京都"),
-        Region(id: "kobe", ko: "고베", ja: "神戸"),
-        Region(id: "nara", ko: "나라", ja: "奈良"),
-        Region(id: "nagoya", ko: "나고야", ja: "名古屋"),
-        Region(id: "hiroshima", ko: "히로시마", ja: "広島"),
-        Region(id: "fukuoka", ko: "후쿠오카", ja: "福岡"),
-        Region(id: "sapporo", ko: "삿포로", ja: "札幌"),
-        Region(id: "sendai", ko: "센다이", ja: "仙台"),
+        Region(id: "yokohama", ko: "요코하마", en: "Yokohama", ja: "横浜"),
+        Region(id: "osaka", ko: "오사카", en: "Osaka", ja: "大阪"),
+        Region(id: "kyoto", ko: "교토", en: "Kyoto", ja: "京都"),
+        Region(id: "kobe", ko: "고베", en: "Kobe", ja: "神戸"),
+        Region(id: "nara", ko: "나라", en: "Nara", ja: "奈良"),
+        Region(id: "nagoya", ko: "나고야", en: "Nagoya", ja: "名古屋"),
+        Region(id: "hiroshima", ko: "히로시마", en: "Hiroshima", ja: "広島"),
+        Region(id: "fukuoka", ko: "후쿠오카", en: "Fukuoka", ja: "福岡"),
+        Region(id: "sapporo", ko: "삿포로", en: "Sapporo", ja: "札幌"),
+        Region(id: "sendai", ko: "센다이", en: "Sendai", ja: "仙台"),
     ]
 
     static func named(_ id: String) -> Region? { all.first { $0.id == id } }

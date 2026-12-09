@@ -1,0 +1,99 @@
+{
+  "title": "Japan Transit: Is this my train? Check it with your camera",
+  "description": "Search the place you want to visit and get your stop and the platform direction exactly as the signs show it. On the platform, point your camera at the train to see if it's the right one. Tokyo, Osaka and 7 more cities.",
+  "hero": {
+    "headline": "Japan's subway:\nis this my train?",
+    "lead": "Departure boards in Japan don't show your stop. They show the train type and where it ends. Japan Transit shows you the way, and on the platform you point your camera at the train to see if it's the one to board.",
+    "cta": "Download Free on the App Store",
+    "note": "Every feature is free. No account, no ads."
+  },
+  "problem": {
+    "title": "The board won't tell you if that express stops at your station",
+    "text": "Local, express and rapid trains take turns at the same platform, and the destinations are names you've never heard. It's easy to hop on and watch your stop fly by, or end up on a train that needs a reserved-seat ticket. Japan Transit tells you which train to take before you go, and one look through the camera confirms it on the platform."
+  },
+  "features": [
+    {
+      "title": "Just search where you want to go",
+      "text": "Search for places like Big Sight, Senso-ji or Dotonbori and see which station to get off at and how long the walk is. 187 sights are built in.\nFind stations by English or Japanese name, or by station number.",
+      "shot": "place"
+    },
+    {
+      "title": "Tricky trains, flagged in advance",
+      "text": "See which direction to take, written in Japanese exactly as it appears on the station signs. Expresses that skip your stop, reserved-seat trains with an extra fare, stations skipped on weekends and trains that split along the way are all called out.\nIt also tells you where a transfer means leaving the ticket gates, where the operator changes and a separate fare applies, and where your train runs through onto another line.",
+      "shot": "express"
+    },
+    {
+      "title": "Don't know the station name? Use the map",
+      "text": "Browse stations and sights together on the map to pick where you start and where you're going. Find the stations near you in one tap.\nLines and sights are stored in the app, so it works even without mobile data.",
+      "shot": "map"
+    }
+  ],
+  "steps": {
+    "title": "Three steps",
+    "items": [
+      {"title": "Search where you want to go", "text": "Use a sight or station name, or pick it on the map."},
+      {"title": "Open the route", "text": "The direction to take, where to transfer and trains to avoid appear just like the signs."},
+      {"title": "Point at the train", "text": "Tap `Check with Camera` and point at the departure board or the front of the train. Green means board, red means don't."}
+    ]
+  },
+  "reference": {
+    "title": "Cities",
+    "rows": [
+      ["Tokyo", "Tokyo Metro, Toei Subway, JR Yamanote, Chuo, Sobu and Saikyo lines, Rinkai Line, Yurikamome, Tokyo Monorail, Keikyu, Keisei"],
+      ["Yokohama", "Blue Line, Green Line, Minatomirai Line"],
+      ["Osaka", "All 9 Osaka Metro lines, JR Osaka Loop Line"],
+      ["Kyoto", "Karasuma Line, Tozai Line"],
+      ["Kobe", "Seishin-Yamate Line, Kaigan Line, Hokushin Line"],
+      ["Nagoya", "Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori and Kamiiida lines"],
+      ["Fukuoka", "Airport Line, Hakozaki Line, Nanakuma Line"],
+      ["Sapporo", "Namboku, Tozai and Toho lines"],
+      ["Sendai", "Namboku Line, Tozai Line"]
+    ],
+    "note": "59 lines in all. Routes stay within one city, and travel times are estimated from the distance between stations."
+  },
+  "pricing": {
+    "title": "Every feature is free",
+    "free": {
+      "name": "Free",
+      "items": [
+        "Directions on 59 lines in 9 cities",
+        "Find stations from 187 sights, or pick them on the map",
+        "Platform directions shown just like the signs, plus where to transfer",
+        "Heads-up on expresses, reserved-seat trains and weekend skips",
+        "Check the train with your camera",
+        "Works offline"
+      ]
+    },
+    "pro": {
+      "name": "Tip (optional)",
+      "items": [
+        "If the app helped on your trip, you can send the developer a small tip",
+        "Tips don't unlock anything. Every feature works without one"
+      ]
+    },
+    "note": "No subscription, no ads, no account."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {"q": "How do I use the camera check?", "a": "Open a route, tap `Check with Camera` on the leg you're boarding, and fill the screen with the departure board or the destination on the front of the train. Green means it's your train. Red means it's going the wrong way or won't stop at your station."},
+      {"q": "The camera has trouble reading the text.", "a": "Dark, distant or angled text is hard to read. Get closer and point straight at it. Treat the result as a guide, and check the station signs too if you're unsure."},
+      {"q": "I don't know which station is closest to where I'm going.", "a": "Search the sight's name on the station picker. You'll see the nearby stations and the walk time. Switch to `Map` at the top to see sights and stations together."},
+      {"q": "Routes to other cities don't show up.", "a": "For now, routes connect subways and trains within one city. Trips between cities, like Tokyo to Osaka on the Shinkansen, aren't covered yet."},
+      {"q": "The travel time is different from reality.", "a": "Travel times are estimated from the distance between stations. Follow the station's own information for actual timetables and service status."},
+      {"q": "Why does the app ask for location and camera?", "a": "Location is used only to find stations near you, and the camera only to read departure boards and train fronts. Both stay on your device and are never saved or sent. You can still choose stations yourself and get directions without either."},
+      {"q": "Does it work without internet?", "a": "Yes. Lines and sights are stored in the app, so directions and the camera check both work offline."},
+      {"q": "A station or line is missing.", "a": "Email us the station and line and we'll add it in a future update. Please tell us about wrong station info too."}
+    ]
+  },
+  "closing": {
+    "headline": "On your next trip to Japan,\nboard with confidence",
+    "cta": "Download Free on the App Store"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "languages": "Language",
+    "privacy": "Privacy Policy",
+    "contact": "Questions or wrong station info? Email {email}."
+  }
+}

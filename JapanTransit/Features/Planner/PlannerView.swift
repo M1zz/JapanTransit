@@ -155,9 +155,9 @@ struct PlannerView: View {
                 }
             }
             Section {
-                PlannerStationRow(eyebrow: "출발", placeholder: "출발역 고르기", place: from,
+                PlannerStationRow(eyebrow: String(localized: "출발"), placeholder: String(localized: "출발역 고르기"), place: from,
                                   line: routes.first?.segments.first?.line) { picking = .from }
-                PlannerStationRow(eyebrow: "도착", placeholder: "도착역 고르기", place: to,
+                PlannerStationRow(eyebrow: String(localized: "도착"), placeholder: String(localized: "도착역 고르기"), place: to,
                                   line: routes.first?.segments.last?.line) { picking = .to }
             }
             if from != nil, to != nil {
@@ -225,9 +225,9 @@ struct PlannerView: View {
         // 경로가 있으면 탈 노선 · 내릴 노선의 마크를 앞에 세운다: 같은 노선이면 같은 색 마크가 위아래로 선다.
         let route = routes.first
         return VStack(spacing: 0) {
-            ticketRow(.from, place: from, eyebrow: "출발", highlight: route?.segments.first?.line.id)
+            ticketRow(.from, place: from, eyebrow: String(localized: "출발"), highlight: route?.segments.first?.line.id)
                 .background { ticketHalf(top: true, line: route?.segments.first?.line) }
-            ticketRow(.to, place: to, eyebrow: "도착", highlight: route?.segments.last?.line.id)
+            ticketRow(.to, place: to, eyebrow: String(localized: "도착"), highlight: route?.segments.last?.line.id)
                 .background { ticketHalf(top: false, line: route?.segments.last?.line) }
                 // 바꾸기 버튼은 두 칸의 경계에 얹는다: 줄 하나를 따로 차지하지 않고, 칸 높이가 달라도 경계를 따라간다
                 .overlay(alignment: .top) { seam(perforated: route == nil) }
@@ -289,17 +289,19 @@ struct PlannerView: View {
                         .foregroundStyle(line?.swiftColor ?? Theme.indigo)
                         .accessibilityHidden(true)
                     if let line {
-                        let ko = Text(line.nameKo).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
-                        // 자리가 모자라면(작은 화면 · 큰 글자) 영어 이름을 자르지 않고 통째로 뺀다
+                        let name = Text(line.name).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
+                        // 곁에 다른 말 이름: 한국어면 영어, 영어면 표지판의 일본어.
+                        // 자리가 모자라면(작은 화면 · 큰 글자) 자르지 않고 통째로 뺀다
+                        let aside = AppLanguage.isKorean ? line.nameEn : line.nameJa
                         ViewThatFits(in: .horizontal) {
-                            ko + Text(" \(line.nameEn)").font(.caption.weight(.medium)).foregroundStyle(Theme.inkSoft)
-                            ko
+                            name + Text(verbatim: " \(aside)").font(.caption.weight(.medium)).foregroundStyle(Theme.inkSoft)
+                            name
                         }
                         .lineLimit(1)
                     }
                 }
                 if let place {
-                    StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks, large: true, highlight: highlight)
+                    StationName(name: place.name, ja: place.ja, en: place.en, marks: place.marks, large: true, highlight: highlight)
                 } else {
                     Text(field == .from ? "출발역 고르기" : "도착역 고르기")
                         .font(.title3.weight(.bold))
@@ -315,7 +317,7 @@ struct PlannerView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(place.map { "\(eyebrow): \($0.ko)" } ?? "\(eyebrow)역 고르기")
+        .accessibilityLabel(place.map { "\(eyebrow): \($0.name)" } ?? (field == .from ? String(localized: "출발역 고르기") : String(localized: "도착역 고르기")))
     }
 
     // MARK: Results
@@ -342,26 +344,26 @@ struct PlannerView: View {
 
     private var emptyMessage: String {
         guard let from, let to else { return "" }
-        if from.id == to.id { return "출발역과 도착역이 같아요" }
+        if from.id == to.id { return String(localized: "출발역과 도착역이 같아요") }
         if from.region != to.region {
-            let a = Region.named(from.region)?.ko ?? from.region, b = Region.named(to.region)?.ko ?? to.region
-            return "\(a)와 \(b)는 다른 도시예요. 도시 사이(신칸센 등)는 아직 안내하지 않아요"
+            let a = Region.named(from.region)?.name ?? from.region, b = Region.named(to.region)?.name ?? to.region
+            return String(localized: "\(a)와 \(b)는 다른 도시예요. 도시 사이(신칸센 등)는 아직 안내하지 않아요")
         }
         if network.transferNames(at: from.id).contains(to.id) {
             return network.isOutsideTransfer(from: from.id, to: to.id)
-                ? "두 역은 가까워요. 개찰구를 나와 걸어서 가세요"
-                : "두 역은 역 안 통로로 이어져 있어요. 걸어서 가세요"
+                ? String(localized: "두 역은 가까워요. 개찰구를 나와 걸어서 가세요")
+                : String(localized: "두 역은 역 안 통로로 이어져 있어요. 걸어서 가세요")
         }
-        return "이 두 역을 잇는 길을 찾지 못했어요"
+        return String(localized: "이 두 역을 잇는 길을 찾지 못했어요")
     }
 
     // MARK: Tips
 
     private var tips: some View {
         VStack(alignment: .leading, spacing: 12) {
-            tip(1, "역을 찾아요", "신주쿠, 新宿, Shinjuku, M08 무엇으로든")
-            tip(2, "표지판 글자를 맞춰 봐요", "일본어를 못 읽어도 글자 모양만 맞추면 돼요")
-            tip(3, "열차를 비춰 봐요", "승강장에서 카메라로 타도 되는 열차인지 확인해요")
+            tip(1, String(localized: "역을 찾아요"), String(localized: "신주쿠, 新宿, Shinjuku, M08 무엇으로든"))
+            tip(2, String(localized: "표지판 글자를 맞춰 봐요"), String(localized: "일본어를 못 읽어도 글자 모양만 맞추면 돼요"))
+            tip(3, String(localized: "열차를 비춰 봐요"), String(localized: "승강장에서 카메라로 타도 되는 열차인지 확인해요"))
         }
         .card()
     }
@@ -416,8 +418,8 @@ struct RouteSummaryCard: View {
                 Text(label)
                     .font(.caption.weight(.heavy))
                     .padding(.horizontal, 10).padding(.vertical, 5)
-                    .foregroundStyle(label == "추천" ? .white : Theme.indigo)
-                    .background(label == "추천" ? Theme.indigoFill : Theme.indigo.opacity(0.12), in: Capsule())
+                    .foregroundStyle(label == String(localized: "추천") ? .white : Theme.indigo)
+                    .background(label == String(localized: "추천") ? Theme.indigoFill : Theme.indigo.opacity(0.12), in: Capsule())
             }
             .foregroundStyle(Theme.ink)
 

@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "JRゆめ咲線",
   "nameKo": "JR 유메사키선",
   "nameEn": "JR Yumesaki Line",
@@ -75,6 +76,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "西九条",
         "安治川口",

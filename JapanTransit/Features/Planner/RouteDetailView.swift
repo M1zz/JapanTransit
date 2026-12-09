@@ -42,14 +42,14 @@ struct RouteDetailView: View {
                         TransferBlock(from: prev, to: seg,
                                       staysOnTrain: route.staysOnTrain(between: prev, and: seg))
                     } else {
-                        StopNode(station: seg.boarding, line: seg.line, title: "타는 곳", kind: .start,
+                        StopNode(station: seg.boarding, line: seg.line, title: String(localized: "타는 곳"), kind: .start,
                                  below: (seg.line.swiftColor, .ride))
                     }
                     let next = i + 1 < route.segments.count ? route.segments[i + 1] : nil
                     RideBlock(segment: seg, through: next.flatMap { route.staysOnTrain(between: seg, and: $0) ? $0 : nil }) { scanning = seg }
                 }
                 if let last = route.segments.last {
-                    StopNode(station: last.alighting, line: last.line, title: "내리는 곳", kind: .end,
+                    StopNode(station: last.alighting, line: last.line, title: String(localized: "내리는 곳"), kind: .end,
                              above: (last.line.swiftColor, .ride))
                     let exits = RailNetwork.shared.exits(at: last.line.placeID(last.alighting), preferring: last.line.id)
                     if !exits.isEmpty {
@@ -66,7 +66,7 @@ struct RouteDetailView: View {
         // 스크린샷용: -detailBottom 을 주면 맨 아래부터 보인다
         .defaultScrollAnchor(ProcessInfo.processInfo.arguments.contains("-detailBottom") ? .bottom : .top)
         .background(Theme.paper.ignoresSafeArea())
-        .navigationTitle("\(route.segments.first?.boarding.ko ?? "") → \(route.segments.last?.alighting.ko ?? "")")
+        .navigationTitle("\(route.segments.first?.boarding.name ?? "") → \(route.segments.last?.alighting.name ?? "")")
         .navigationBarTitleDisplayMode(.inline)
         // 흔들면 첫 열차의 카메라. 길 안내가 떠 있으면 그쪽이 받는다.
         .onShake {
@@ -82,7 +82,7 @@ struct RouteDetailView: View {
     private var summary: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
-                stat("\(route.estimatedMinutes)", "분")
+                stat("\(route.estimatedMinutes)", String(localized: "분"))
                 Text(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(Theme.inkSoft)
@@ -175,7 +175,7 @@ private struct StopNode: View {
                         .font(.title2.weight(.heavy))
                         .foregroundStyle(Theme.ink)
                     StationMark(code: station.code, color: line.swiftColor, size: 28)
-                    Text(station.ko)
+                    Text(station.name)
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(Theme.inkSoft)
                         .lineLimit(1)
@@ -197,7 +197,7 @@ private struct StopNode: View {
             node.frame(width: railWidth)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(title). \(station.ko), \(station.ja), 역 번호 \(station.code)")
+        .accessibilityLabel("\(title). \(station.name), \(station.ja), 역 번호 \(station.code)")
     }
 
     @ViewBuilder private func railPiece(_ piece: (Color, Rail.Style)?) -> some View {
@@ -280,10 +280,10 @@ private struct TransferBlock: View {
             HStack(spacing: 12) {
                 Rail(color: from.line.swiftColor)
                 VStack(alignment: .leading, spacing: 4) {
-                    Label("\(Josa.ro(to.line.nameKo)) 이어 가는 열차면 그대로 타고 가요", systemImage: "arrow.down")
+                    Label("\(Josa.ro(to.line.name)) 이어 가는 열차면 그대로 타고 가요", systemImage: "arrow.down")
                         .font(.footnote.weight(.bold))
                         .foregroundStyle(Theme.ink)
-                    Text("\(from.alighting.ko)에서 끝나는 열차면 내려서 \(to.headingSign) 열차로 갈아타세요")
+                    Text("\(from.alighting.name)에서 끝나는 열차면 내려서 \(to.headingSign) 열차로 갈아타세요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
                     if from.line.operator != to.line.operator {
@@ -296,14 +296,14 @@ private struct TransferBlock: View {
             }
         } else {
             VStack(alignment: .leading, spacing: 0) {
-                StopNode(station: from.alighting, line: from.line, title: "갈아타는 곳", kind: .transfer,
+                StopNode(station: from.alighting, line: from.line, title: String(localized: "갈아타는 곳"), kind: .transfer,
                          above: (from.line.swiftColor, .ride), below: (Theme.inkSoft, .walk))
                 HStack(alignment: .top, spacing: 12) {
                     Rail(color: Theme.inkSoft, style: .walk)
                     walk
                         .padding(.vertical, 8)
                 }
-                StopNode(station: to.boarding, line: to.line, title: "\(to.line.nameKo) 타는 곳", kind: .transfer,
+                StopNode(station: to.boarding, line: to.line, title: String(localized: "\(to.line.name) 타는 곳"), kind: .transfer,
                          above: (Theme.inkSoft, .walk), below: (to.line.swiftColor, .ride))
             }
         }

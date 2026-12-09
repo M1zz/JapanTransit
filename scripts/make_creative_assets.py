@@ -29,11 +29,14 @@ SPEC = {
 
 # 문구: 헤더는 한 가지 약속(소개 페이지 첫 문장과 같은 말), 검색 결과는 스크린샷 1장과 같은 이야기.
 #   header: [눈썹글, 헤드라인] · search: [눈썹글, 헤드라인, 보조 한 줄]. 눈썹글은 검색창에 칠 말.
-LOCALES = ["ko"]
+LOCALES = ["ko", "en-US"]
 COPY = {
     "ko": {
         "header": ("일본 지하철 여행", "이 열차, 타도 될까요?"),
         "search": ("일본 지하철 길찾기", "가고 싶은 곳만<br>찾으세요", "내릴 역과 타는 방면을 표지판 그대로"),
+    },    "en-US": {
+        "header": ("Japan subway travel", "Is this my train?"),
+        "search": ("Japan subway navigation", "Search a place,<br>get your stop", "Your stop and platform, just like the signs"),
     },
 }
 

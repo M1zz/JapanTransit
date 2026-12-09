@@ -13,6 +13,14 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. �
 Siri에게 시부야까지 몇 분 걸리는지 물어보세요
 처음 열면 쓰는 법을 차근차근 안내해요
 
+### 앱스토어 (en-US)
+
+Compare several routes and pick one
+See stops left on your Apple Watch
+A wrist tap one stop before yours
+Ask Siri how long to Shibuya
+A step-by-step intro on first launch
+
 ## 1.0
 
 ### 앱스토어 (한국어 ko)

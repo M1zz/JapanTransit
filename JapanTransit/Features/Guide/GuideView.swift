@@ -58,7 +58,7 @@ struct GuideView: View {
                 }
                 .accessibilityLabel("안내 접기")
                 Spacer()
-                Text("\(guide.route.segments.first?.boarding.ko ?? "") → \(guide.route.segments.last?.alighting.ko ?? "")")
+                Text("\(guide.route.segments.first?.boarding.name ?? "") → \(guide.route.segments.last?.alighting.name ?? "")")
                     .font(.subheadline.weight(.bold))
                     .foregroundStyle(Theme.ink)
                 Spacer()
@@ -111,7 +111,7 @@ struct GuideView: View {
     private func board(_ leg: TripGuide.Leg, number: Int, of total: Int) -> some View {
         let seg = leg.first
         return VStack(alignment: .leading, spacing: 16) {
-            statusPill(total > 1 ? "\(number)번째 열차 · 탑승 전" : "탑승 전", icon: "clock", line: seg.line)
+            statusPill(total > 1 ? String(localized: "\(number)번째 열차 · 탑승 전") : String(localized: "탑승 전"), icon: "clock", line: seg.line)
             DirectionSign(segment: seg)
             cameraPane(seg)
             if let split = leg.cars {
@@ -161,7 +161,7 @@ struct GuideView: View {
             let minutes = max(Int((clock.arrival(at: leg.stops.count - 1, on: leg).timeIntervalSince(context.date) / 60).rounded(.up)), 0)
             let line = leg.stops[here].line
             VStack(alignment: .leading, spacing: 16) {
-                statusPill("탑승 중", icon: "tram.fill", line: leg.first.line)
+                statusPill(String(localized: "탑승 중"), icon: "tram.fill", line: leg.first.line)
                 hereCard(leg, here: here)
                 HStack(alignment: .firstTextBaseline) {
                     Text(left == 0 ? "도착" : "\(left)정거장 남음")
@@ -217,13 +217,13 @@ struct GuideView: View {
                 .padding(.vertical, 6)
                 VStack(alignment: .leading, spacing: 14) {
                     HStack(spacing: 8) {
-                        tag("현재 역", color: color, filled: false)
-                        Text(now.station.ko).font(.headline).foregroundStyle(Theme.inkSoft)
+                        tag(String(localized: "현재 역"), color: color, filled: false)
+                        Text(now.station.name).font(.headline).foregroundStyle(Theme.inkSoft)
                     }
                     if showsNext {
                         VStack(alignment: .leading, spacing: 2) {
-                            tag("다음 역", color: color, filled: true)
-                            Text(next.station.ko)
+                            tag(String(localized: "다음 역"), color: color, filled: true)
+                            Text(next.station.name)
                                 .font(.system(size: 30, weight: .black))
                                 .foregroundStyle(color)
                                 .minimumScaleFactor(0.6)
@@ -259,7 +259,7 @@ struct GuideView: View {
                         .font(.caption.weight(.heavy)).foregroundStyle(color)
                 }
             }
-            Text(stop.ko)
+            Text(stop.name)
                 .font(.system(size: left <= 1 ? 40 : 26, weight: .black))
                 .foregroundStyle(left <= 3 ? color : Theme.ink)
                 .minimumScaleFactor(0.5)
@@ -323,7 +323,7 @@ struct GuideView: View {
 
     /// "⏱ 탑승 전 · 야마노테선": 지금 어느 단계인지 한 줄.
     private func statusPill(_ text: String, icon: String, line: RailLine) -> some View {
-        Label("\(text) · \(line.nameKo)", systemImage: icon)
+        Label("\(text) · \(line.name)", systemImage: icon)
             .font(.subheadline.weight(.heavy))
             // 새 짜임은 알약 바탕 없이 글자 한 줄
             .foregroundStyle(newDesign ? Theme.inkSoft : line.swiftColor)
@@ -367,7 +367,7 @@ struct GuideView: View {
                             HStack(spacing: 6) {
                                 Text(stop.station.ja)
                                     .font(i == here || i == leg.stops.count - 1 ? .headline.weight(.heavy) : .subheadline.weight(.semibold))
-                                Text(stop.station.ko)
+                                Text(stop.station.name)
                                     .font(.caption)
                                     .foregroundStyle(Theme.inkSoft)
                             }
@@ -376,7 +376,7 @@ struct GuideView: View {
                                     .font(.caption.weight(.bold))
                                     .foregroundStyle(stop.line.swiftColor)
                             } else if runsOn.contains(stop.station), let next = leg.stops[safe: i + 1] {
-                                Text("\(Josa.ro(next.line.nameKo)) 그대로 이어 가요. 여기서 끝나는 열차면 갈아타요")
+                                Text("\(Josa.ro(next.line.name)) 그대로 이어 가요. 여기서 끝나는 열차면 갈아타요")
                                     .font(.caption)
                                     .foregroundStyle(Theme.inkSoft)
                             } else if i == leg.stops.count - 1 {
@@ -392,7 +392,7 @@ struct GuideView: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("\(stop.station.ko)\(i == here ? ", 지금 여기" : "")")
+                .accessibilityLabel(i == here ? "\(stop.station.name), 지금 여기" : "\(stop.station.name)")
                 .accessibilityHint("지금 이 역이면 눌러 맞춥니다")
             }
         }
@@ -401,7 +401,7 @@ struct GuideView: View {
 
     private func change(from: TripGuide.Leg, to: TripGuide.Leg) -> some View {
         VStack(alignment: .leading, spacing: 20) {
-            stepTitle("갈아타기", "\(to.first.line.nameKo) 타는 곳으로")
+            stepTitle(String(localized: "갈아타기"), String(localized: "\(to.first.line.name) 타는 곳으로"))
             TransferInstructions(from: from.last, to: to.first)
                 .card()
         }
@@ -411,8 +411,8 @@ struct GuideView: View {
         let stop = leg.alighting.station
         let exits = RailNetwork.shared.exits(at: leg.last.line.placeID(stop), preferring: leg.last.line.id)
         return VStack(alignment: .leading, spacing: 20) {
-            stepTitle("도착", "개찰구로 나가세요")
-            StationName(ko: stop.ko, ja: stop.ja, en: stop.en, large: true)
+            stepTitle(String(localized: "도착"), String(localized: "개찰구로 나가세요"))
+            StationName(name: stop.name, ja: stop.ja, en: stop.en, large: true)
                 .card()
             if !exits.isEmpty {
                 ExitSigns(hints: exits, station: stop)
@@ -436,11 +436,11 @@ struct GuideView: View {
 
     /// 다음 단계는 밀어서: 주머니 속에서 잘못 눌리지 않게 (한국길찾기와 같다).
     private func footer(_ step: TripGuide.Step) -> some View {
-        let (title, icon): (String, String) = switch step {
-        case .board: ("밀어서 탔어요", "tram.fill")
-        case .ride: ("밀어서 내렸어요", "figure.walk.departure")
-        case .change: ("밀어서 승강장 도착", "arrow.right")
-        case .leave: ("밀어서 안내 끝내기", "checkmark")
+        let (title, action, icon): (String, String, String) = switch step {
+        case .board: (String(localized: "밀어서 탔어요"), String(localized: "탔어요"), "tram.fill")
+        case .ride: (String(localized: "밀어서 내렸어요"), String(localized: "내렸어요"), "figure.walk.departure")
+        case .change: (String(localized: "밀어서 승강장 도착"), String(localized: "승강장 도착"), "arrow.right")
+        case .leave: (String(localized: "밀어서 안내 끝내기"), String(localized: "안내 끝내기"), "checkmark")
         }
         let color: Color = switch step {
         case .board, .ride: session.leg?.first.line.swiftColor ?? Theme.indigo
@@ -456,7 +456,7 @@ struct GuideView: View {
                 .tint(Theme.inkSoft)
                 .accessibilityLabel("이전 단계")
             }
-            SlideToConfirm(title: title, icon: icon, color: color) { session.next() }
+            SlideToConfirm(title: title, accessibilityTitle: action, icon: icon, color: color) { session.next() }
                 .id(session.stepIndex)   // 단계가 바뀌면 손잡이를 처음 자리로
         }
         .padding(.horizontal, 16)
@@ -469,6 +469,8 @@ struct GuideView: View {
 /// 밀어서 넘기기. 72% 넘게 밀면 실행, 미는 동안 톡톡 진동. VoiceOver 에서는 그냥 버튼.
 struct SlideToConfirm: View {
     let title: String
+    /// VoiceOver 는 밀지 않고 누르므로 "밀어서" 없는 말
+    let accessibilityTitle: String
     let icon: String
     let color: Color
     let action: () -> Void
@@ -514,7 +516,7 @@ struct SlideToConfirm: View {
         }
         .frame(height: 54)
         .accessibilityElement()
-        .accessibilityLabel(title.replacingOccurrences(of: "밀어서 ", with: ""))
+        .accessibilityLabel(accessibilityTitle)
         .accessibilityAddTraits(.isButton)
         .accessibilityAction { action() }
     }
@@ -535,7 +537,7 @@ struct TripResumeBar: View {
                     LineBadge(line: leg.first.line, size: 30)
                     VStack(alignment: .leading, spacing: 1) {
                         Text("길 안내 중").font(.caption.weight(.bold)).foregroundStyle(Theme.indigo)
-                        Text("\(guide.route.segments.first?.boarding.ko ?? "") → \(guide.route.segments.last?.alighting.ko ?? "")")
+                        Text("\(guide.route.segments.first?.boarding.name ?? "") → \(guide.route.segments.last?.alighting.name ?? "")")
                             .font(.subheadline.weight(.heavy))
                             .foregroundStyle(Theme.ink)
                     }

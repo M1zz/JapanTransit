@@ -21,17 +21,20 @@
           "line": "R",
           "walkMinutes": 7,
           "exit": null,
-          "note": "린카이선. 신주쿠·오사키에서 한 번에"
+          "note": "린카이선. 신주쿠·오사키에서 한 번에",
+          "noteEn": "Rinkai Line. One ride from Shinjuku or Osaki."
         },
         {
           "ja": "東京ビッグサイト",
           "line": "U",
           "walkMinutes": 3,
           "exit": null,
-          "note": "유리카모메. 신바시에서"
+          "note": "유리카모메. 신바시에서",
+          "noteEn": "Yurikamome. From Shimbashi."
         }
       ],
       "tip": "린카이선 역 이름은 '국제전시장(国際展示場)', 유리카모메 역 이름은 '도쿄 빅사이트'입니다.",
+      "tipEn": "The Rinkai Line station is called 'Kokusai-tenjijo (国際展示場)'; the Yurikamome station is 'Tokyo Big Sight'.",
       "sources": [
         "https://ja.wikipedia.org/wiki/東京国際展示場"
       ]
@@ -56,17 +59,20 @@
           "line": "Z",
           "walkMinutes": 7,
           "exit": null,
-          "note": "한조몬선 오시아게(스카이트리마에). 역과 직결, 지하 3층 개찰구에서 4층 정면 입구까지 약 7분. 東武スカイツリーライン とうきょうスカイツリー駅도 바로 앞(데이터 없음)"
+          "note": "한조몬선 오시아게(스카이트리마에). 역과 직결, 지하 3층 개찰구에서 4층 정면 입구까지 약 7분. 東武スカイツリーライン とうきょうスカイツリー駅도 바로 앞(데이터 없음)",
+          "noteEn": "Hanzomon Line, Oshiage (Skytree-mae). Directly connected; about 7 min from the B3 ticket gates to the 4th-floor main entrance. とうきょうスカイツリー駅 on the 東武スカイツリーライン is also right outside (not covered in this app)."
         },
         {
           "ja": "押上",
           "line": "A",
           "walkMinutes": 7,
           "exit": null,
-          "note": "아사쿠사선. 하네다·나리타 공항에서 직통 열차. 4층 정면 입구까지 약 7분"
+          "note": "아사쿠사선. 하네다·나리타 공항에서 직통 열차. 4층 정면 입구까지 약 7분",
+          "noteEn": "Asakusa Line. Direct trains from Haneda and Narita airports. About 7 min to the 4th-floor main entrance."
         }
       ],
       "tip": "전망대 매표소는 4층 정면 입구입니다. 역 개찰구에서 에스컬레이터로 4층까지 올라가세요.",
+      "tipEn": "The observation deck ticket counter is at the 4th-floor main entrance. Take the escalators up from the station gates.",
       "sources": [
         "https://www.tokyo-skytree.jp/access/public-transport/",
         "https://www.tokyo-skytree.jp/access/ticket-counter/",
@@ -95,17 +101,20 @@
           "line": "G",
           "walkMinutes": 5,
           "exit": null,
-          "note": "긴자선. 東武スカイツリーライン·つくばエクスプレス 浅草역도 약 5분"
+          "note": "긴자선. 東武スカイツリーライン·つくばエクスプレス 浅草역도 약 5분",
+          "noteEn": "Ginza Line. 浅草 Station on the 東武スカイツリーライン and つくばエクスプレス is also about 5 min away."
         },
         {
           "ja": "浅草",
           "line": "A",
           "walkMinutes": 5,
           "exit": "A4",
-          "note": "아사쿠사선"
+          "note": "아사쿠사선",
+          "noteEn": "Asakusa Line."
         }
       ],
       "tip": "좌표는 가미나리몬(정문). 본당까지는 나카미세 거리를 따라 약 5분 더 걷습니다.",
+      "tipEn": "Map pin is Kaminarimon (the main gate). The main hall is about 5 more min along Nakamise Street.",
       "sources": [
         "https://www.senso-ji.jp/access/",
         "https://ja.wikipedia.org/wiki/雷門",
@@ -131,21 +140,24 @@
           "line": "E",
           "walkMinutes": 5,
           "exit": "赤羽橋口",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         },
         {
           "ja": "御成門",
           "line": "I",
           "walkMinutes": 6,
           "exit": "A1",
-          "note": "미타선"
+          "note": "미타선",
+          "noteEn": "Mita Line."
         },
         {
           "ja": "神谷町",
           "line": "H",
           "walkMinutes": 7,
           "exit": "1",
-          "note": "히비야선"
+          "note": "히비야선",
+          "noteEn": "Hibiya Line."
         }
       ],
       "tip": "",
@@ -174,14 +186,16 @@
           "line": "JY",
           "walkMinutes": 1,
           "exit": "表参道口",
-          "note": "야마노테선. 남쪽 참배길 입구(하라주쿠 입구)까지 1분"
+          "note": "야마노테선. 남쪽 참배길 입구(하라주쿠 입구)까지 1분",
+          "noteEn": "Yamanote Line. 1 min to the south approach entrance (Harajuku entrance)."
         },
         {
           "ja": "明治神宮前",
           "line": "C",
           "walkMinutes": 1,
           "exit": "2",
-          "note": "지요다선·후쿠토신선 메이지진구마에(하라주쿠)"
+          "note": "지요다선·후쿠토신선 메이지진구마에(하라주쿠)",
+          "noteEn": "Chiyoda and Fukutoshin lines, Meiji-jingumae (Harajuku)."
         },
         {
           "ja": "明治神宮前",
@@ -192,6 +206,7 @@
         }
       ],
       "tip": "입구에서 본전까지는 숲길로 약 10분 걸립니다. 좌표는 본전.",
+      "tipEn": "It's about a 10-min forest walk from the entrance to the main shrine. Map pin is the main shrine.",
       "sources": [
         "https://www.meijijingu.or.jp/access/",
         "https://www.meijijingu.or.jp/access/images/access_map01.jpg",
@@ -220,24 +235,28 @@
           "line": "JY",
           "walkMinutes": 1,
           "exit": "ハチ公口",
-          "note": "약. 야마노테선. 하치코 출구로 나오면 바로"
+          "note": "약. 야마노테선. 하치코 출구로 나오면 바로",
+          "noteEn": "Yamanote Line. Right outside the Hachiko Exit."
         },
         {
           "ja": "渋谷",
           "line": "G",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약. 긴자선. 승강장이 스크램블 스퀘어 3층이라 내려와서 건넘"
+          "note": "약. 긴자선. 승강장이 스크램블 스퀘어 3층이라 내려와서 건넘",
+          "noteEn": "Ginza Line. The platform is on the 3rd floor of Scramble Square, so head down before crossing."
         },
         {
           "ja": "渋谷",
           "line": "Z",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약. 한조몬선·후쿠토신선 지하역"
+          "note": "약. 한조몬선·후쿠토신선 지하역",
+          "noteEn": "Underground station for the Hanzomon and Fukutoshin lines."
         }
       ],
       "tip": "JR은 '하치코 출구(ハチ公口)'로 나오세요. 시부야역은 출구가 많아 다른 쪽으로 나오면 한참 돕니다.",
+      "tipEn": "On JR, use the Hachiko Exit (ハチ公口). Shibuya Station has many exits, and the wrong one means a long detour.",
       "sources": [
         "https://ja.wikipedia.org/wiki/渋谷スクランブル交差点",
         "https://ja.wikipedia.org/wiki/渋谷駅"
@@ -262,24 +281,28 @@
           "line": "JY",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. JR 시부야역 바로 위 건물"
+          "note": "직결. JR 시부야역 바로 위 건물",
+          "noteEn": "Directly connected. The building sits right on top of JR Shibuya Station."
         },
         {
           "ja": "渋谷",
           "line": "G",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 긴자선 승강장이 스크램블 스퀘어 3층에 걸쳐 있음"
+          "note": "직결. 긴자선 승강장이 스크램블 스퀘어 3층에 걸쳐 있음",
+          "noteEn": "Directly connected. The Ginza Line platform runs along the 3rd floor of Scramble Square."
         },
         {
           "ja": "渋谷",
           "line": "F",
           "walkMinutes": 0,
           "exit": "B6",
-          "note": "직결. 후쿠토신선·한조몬선. 渋谷ヒカリエ1 개찰구를 나와 오른쪽, 지하 출구 B6"
+          "note": "직결. 후쿠토신선·한조몬선. 渋谷ヒカリエ1 개찰구를 나와 오른쪽, 지하 출구 B6",
+          "noteEn": "Directly connected. Fukutoshin and Hanzomon lines. Exit the 渋谷ヒカリエ1 gates, turn right, and use underground Exit B6."
         }
       ],
       "tip": "전망대 입구는 스크램블 스퀘어 14층입니다. 해 질 녘은 미리 예매하세요.",
+      "tipEn": "The observation deck entrance is on the 14th floor of Scramble Square. Book ahead for sunset.",
       "sources": [
         "https://www.shibuya-scramble-square.com/access/",
         "https://ja.wikipedia.org/wiki/渋谷スクランブルスクエア",
@@ -305,24 +328,28 @@
           "line": "M",
           "walkMinutes": 5,
           "exit": "1",
-          "note": "마루노우치선. 신주쿠문(新宿門)까지. 2번 출구는 오키도문까지 5분"
+          "note": "마루노우치선. 신주쿠문(新宿門)까지. 2번 출구는 오키도문까지 5분",
+          "noteEn": "Marunouchi Line. Time to the Shinjuku Gate (新宿門). Exit 2 is 5 min from the Okido Gate."
         },
         {
           "ja": "新宿三丁目",
           "line": "S",
           "walkMinutes": 5,
           "exit": "C1",
-          "note": "신주쿠선. 신주쿠문까지. C5 출구도 가능"
+          "note": "신주쿠선. 신주쿠문까지. C5 출구도 가능",
+          "noteEn": "Shinjuku Line. Time to the Shinjuku Gate. Exit C5 also works."
         },
         {
           "ja": "千駄ケ谷",
           "line": "JB",
           "walkMinutes": 5,
           "exit": null,
-          "note": "주오·소부선 각역정차. 센다가야문(千駄ヶ谷門)까지"
+          "note": "주오·소부선 각역정차. 센다가야문(千駄ヶ谷門)까지",
+          "noteEn": "Chuo-Sobu Line local. Time to the Sendagaya Gate (千駄ヶ谷門)."
         }
       ],
       "tip": "문이 세 개(신주쿠문·오키도문·센다가야문)라 역마다 가까운 문이 다릅니다. 좌표는 신주쿠문. 술 반입 금지.",
+      "tipEn": "There are three gates (Shinjuku, Okido, Sendagaya), and each station is closest to a different one. Map pin is the Shinjuku Gate. No alcohol allowed.",
       "sources": [
         "https://policies.env.go.jp/national-garden/shinjukugyoen/guide/access/",
         "https://ja.wikipedia.org/wiki/新宿御苑"
@@ -349,17 +376,20 @@
           "line": "H",
           "walkMinutes": 1,
           "exit": "1",
-          "note": "히비야선. 2번 출구도 1분"
+          "note": "히비야선. 2번 출구도 1분",
+          "noteEn": "Hibiya Line. Exit 2 is also 1 min away."
         },
         {
           "ja": "築地市場",
           "line": "E",
           "walkMinutes": 1,
           "exit": "A1",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         }
       ],
       "tip": "참치 경매가 있는 도매시장은 도요스로 옮겨 갔습니다. 쓰키지에는 식당·노점 거리만 남아 있어요. 가게 대부분이 오후 2시쯤 닫습니다.",
+      "tipEn": "The wholesale market with the tuna auction moved to Toyosu. Only the street of restaurants and stalls remains at Tsukiji. Most shops close around 2 p.m.",
       "sources": [
         "https://www.tsukiji.or.jp/access/",
         "https://nominatim.openstreetmap.org/search?q=築地場外市場&format=json"
@@ -386,10 +416,12 @@
           "line": "U",
           "walkMinutes": 4,
           "exit": null,
-          "note": "유리카모메 시조마에. 개찰구를 나와 보행자 데크로 바로 이어짐"
+          "note": "유리카모메 시조마에. 개찰구를 나와 보행자 데크로 바로 이어짐",
+          "noteEn": "Yurikamome, Shijo-mae. A pedestrian deck leads straight from the ticket gates."
         }
       ],
       "tip": "역 이름이 '도요스'가 아니라 '시조마에(市場前)'입니다. 일요일·공휴일·휴시장일은 쉽니다.",
+      "tipEn": "The station is called 'Shijo-mae (市場前)', not 'Toyosu'. Closed Sundays, holidays, and market holidays.",
       "sources": [
         "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/toyosu_access",
         "https://ja.wikipedia.org/wiki/豊洲市場"
@@ -415,24 +447,28 @@
           "line": "JY",
           "walkMinutes": 2,
           "exit": "公園口",
-          "note": "야마노테선. 공원 출구로 나오면 공원과 바로 이어짐"
+          "note": "야마노테선. 공원 출구로 나오면 공원과 바로 이어짐",
+          "noteEn": "Yamanote Line. The Park Exit opens straight onto the park."
         },
         {
           "ja": "京成上野",
           "line": "KS",
           "walkMinutes": 1,
           "exit": null,
-          "note": "게이세이선. 나리타 공항에서 바로"
+          "note": "게이세이선. 나리타 공항에서 바로",
+          "noteEn": "Keisei Line. Direct from Narita Airport."
         },
         {
           "ja": "上野",
           "line": "G",
           "walkMinutes": 4,
           "exit": null,
-          "note": "긴자선·히비야선"
+          "note": "긴자선·히비야선",
+          "noteEn": "Ginza and Hibiya lines."
         }
       ],
       "tip": "JR은 '공원 출구(公園口)'로 나오세요. 다른 출구로 나오면 계단을 올라 돌아가야 합니다.",
+      "tipEn": "On JR, use the Park Exit (公園口). Other exits mean climbing stairs and doubling back.",
       "sources": [
         "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/access",
         "https://ja.wikipedia.org/wiki/上野恩賜公園",
@@ -458,24 +494,28 @@
           "line": "JY",
           "walkMinutes": 1,
           "exit": "北口",
-          "note": "야마노테선 오카치마치. 북쪽 출구 바로"
+          "note": "야마노테선 오카치마치. 북쪽 출구 바로",
+          "noteEn": "Yamanote Line, Okachimachi. Right outside the North Exit."
         },
         {
           "ja": "上野",
           "line": "JY",
           "walkMinutes": 1,
           "exit": "不忍口",
-          "note": "시노바즈 출구 바로"
+          "note": "시노바즈 출구 바로",
+          "noteEn": "Right outside the Shinobazu Exit."
         },
         {
           "ja": "上野",
           "line": "G",
           "walkMinutes": 2,
           "exit": "7",
-          "note": "긴자선·히비야선"
+          "note": "긴자선·히비야선",
+          "noteEn": "Ginza and Hibiya lines."
         }
       ],
       "tip": "우에노역과 오카치마치역 사이 고가 철로 아래 약 400m 거리입니다.",
+      "tipEn": "A roughly 400 m street under the elevated tracks between Ueno and Okachimachi stations.",
       "sources": [
         "https://www.ameyoko.net/access/",
         "https://ja.wikipedia.org/wiki/アメ横"
@@ -500,7 +540,8 @@
           "line": "JY",
           "walkMinutes": 10,
           "exit": "公園口",
-          "note": "우에노 공원을 가로질러"
+          "note": "우에노 공원을 가로질러",
+          "noteEn": "Walk across Ueno Park."
         },
         {
           "ja": "鶯谷",
@@ -546,24 +587,28 @@
           "line": "JY",
           "walkMinutes": 1,
           "exit": "電気街口",
-          "note": "약. 야마노테선·소부선. 좌표가 JR역 앞"
+          "note": "약. 야마노테선·소부선. 좌표가 JR역 앞",
+          "noteEn": "Yamanote and Sobu lines. Map pin is in front of the JR station."
         },
         {
           "ja": "秋葉原",
           "line": "H",
           "walkMinutes": 3,
           "exit": null,
-          "note": "약. 히비야선(좌표 거리로 계산)"
+          "note": "약. 히비야선(좌표 거리로 계산)",
+          "noteEn": "Hibiya Line (calculated from map distance)."
         },
         {
           "ja": "末広町",
           "line": "G",
           "walkMinutes": 7,
           "exit": null,
-          "note": "약. 긴자선. 역이 전기거리 북쪽 끝이라 내리면 바로 상점가. JR역 앞까지 약 7분"
+          "note": "약. 긴자선. 역이 전기거리 북쪽 끝이라 내리면 바로 상점가. JR역 앞까지 약 7분",
+          "noteEn": "Ginza Line. The station is at the north end of Electric Town, so the shops start right outside. About 7 min to the JR station."
         }
       ],
       "tip": "JR은 '전기거리 출구(電気街口)'로 나와야 상점가 쪽입니다.",
+      "tipEn": "On JR, use the Electric Town Exit (電気街口) for the shopping area.",
       "sources": [
         "https://ja.wikipedia.org/wiki/秋葉原",
         "https://ja.wikipedia.org/wiki/秋葉原駅",
@@ -590,17 +635,20 @@
           "line": "JY",
           "walkMinutes": 1,
           "exit": "竹下口",
-          "note": "야마노테선. 다케시타 출구 바로 앞이 거리 입구"
+          "note": "야마노테선. 다케시타 출구 바로 앞이 거리 입구",
+          "noteEn": "Yamanote Line. The street begins right outside the Takeshita Exit."
         },
         {
           "ja": "明治神宮前",
           "line": "C",
           "walkMinutes": 4,
           "exit": null,
-          "note": "약. 지요다선·후쿠토신선. 메이지도리 쪽 끝으로 나옴(좌표 거리로 계산)"
+          "note": "약. 지요다선·후쿠토신선. 메이지도리 쪽 끝으로 나옴(좌표 거리로 계산)",
+          "noteEn": "Chiyoda and Fukutoshin lines. Comes out at the Meiji-dori end (calculated from map distance)."
         }
       ],
       "tip": "약 350m 길이의 거리입니다. 11시부터 18시까지는 차가 못 들어오는 보행자 거리입니다.",
+      "tipEn": "The street is about 350 m long and is pedestrian-only from 11:00 to 18:00.",
       "sources": [
         "https://www.takeshita-street.com/",
         "https://ja.wikipedia.org/wiki/竹下通り",
@@ -628,24 +676,28 @@
           "line": "G",
           "walkMinutes": 2,
           "exit": "A2",
-          "note": "긴자선·지요다선·한조몬선. 오모테산도 힐즈까지"
+          "note": "긴자선·지요다선·한조몬선. 오모테산도 힐즈까지",
+          "noteEn": "Ginza, Chiyoda, and Hanzomon lines. Time to Omotesando Hills."
         },
         {
           "ja": "明治神宮前",
           "line": "F",
           "walkMinutes": 3,
           "exit": "5",
-          "note": "후쿠토신선·지요다선. 하라주쿠 쪽 끝"
+          "note": "후쿠토신선·지요다선. 하라주쿠 쪽 끝",
+          "noteEn": "Fukutoshin and Chiyoda lines. Harajuku end."
         },
         {
           "ja": "原宿",
           "line": "JY",
           "walkMinutes": 7,
           "exit": "表参道口",
-          "note": "야마노테선"
+          "note": "야마노테선",
+          "noteEn": "Yamanote Line."
         }
       ],
       "tip": "좌표와 도보 시간은 오모테산도 힐즈 기준입니다.",
+      "tipEn": "Map pin and walk times are based on Omotesando Hills.",
       "sources": [
         "https://www.omotesandohills.com/access/train.html",
         "https://ja.wikipedia.org/wiki/表参道ヒルズ"
@@ -672,24 +724,28 @@
           "line": "G",
           "walkMinutes": 1,
           "exit": null,
-          "note": "긴자선·마루노우치선·히비야선. 역이 긴자 4초메 교차로 바로 아래"
+          "note": "긴자선·마루노우치선·히비야선. 역이 긴자 4초메 교차로 바로 아래",
+          "noteEn": "Ginza, Marunouchi, and Hibiya lines. The station is right under the Ginza 4-chome intersection."
         },
         {
           "ja": "銀座一丁目",
           "line": "Y",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약(직선 약 400m). 유라쿠초선"
+          "note": "약(직선 약 400m). 유라쿠초선",
+          "noteEn": "About 400 m straight-line. Yurakucho Line."
         },
         {
           "ja": "有楽町",
           "line": "JY",
           "walkMinutes": 6,
           "exit": "銀座口",
-          "note": "약(직선 약 460m). 야마노테선"
+          "note": "약(직선 약 460m). 야마노테선",
+          "noteEn": "About 460 m straight-line. Yamanote Line."
         }
       ],
       "tip": "좌표는 긴자 4초메 교차로(와코 시계탑).",
+      "tipEn": "Map pin is the Ginza 4-chome intersection (Wako clock tower).",
       "sources": [
         "https://ja.wikipedia.org/wiki/銀座",
         "https://ja.wikipedia.org/wiki/銀座四丁目交差点",
@@ -717,17 +773,20 @@
           "line": "U",
           "walkMinutes": 1,
           "exit": null,
-          "note": "유리카모메 신토요스"
+          "note": "유리카모메 신토요스",
+          "noteEn": "Yurikamome, Shin-toyosu."
         },
         {
           "ja": "豊洲",
           "line": "Y",
           "walkMinutes": 10,
           "exit": null,
-          "note": "유라쿠초선"
+          "note": "유라쿠초선",
+          "noteEn": "Yurakucho Line."
         }
       ],
       "tip": "팀랩 '보더리스'(아자부다이 힐스)와는 다른 곳입니다.",
+      "tipEn": "Not the same as teamLab Borderless (at Azabudai Hills).",
       "sources": [
         "https://ja.wikipedia.org/wiki/チームラボプラネッツ_TOKYO_DMM"
       ]
@@ -751,17 +810,20 @@
           "line": "H",
           "walkMinutes": 0,
           "exit": "5",
-          "note": "히비야선. 5번 출구 직결"
+          "note": "히비야선. 5번 출구 직결",
+          "noteEn": "Hibiya Line. Directly connected via Exit 5."
         },
         {
           "ja": "六本木一丁目",
           "line": "N",
           "walkMinutes": 0,
           "exit": "4",
-          "note": "난보쿠선. 4번 출구 직결"
+          "note": "난보쿠선. 4번 출구 직결",
+          "noteEn": "Namboku Line. Directly connected via Exit 4."
         }
       ],
       "tip": "팀랩 '보더리스'는 오다이바에서 이곳으로 옮겨 왔습니다. 도요스의 '플래닛'과 다른 곳이에요.",
+      "tipEn": "teamLab Borderless moved here from Odaiba. It's a different venue from teamLab Planets in Toyosu.",
       "sources": [
         "https://www.azabudai-hills.com/access/",
         "https://ja.wikipedia.org/wiki/麻布台ヒルズ"
@@ -788,17 +850,20 @@
           "line": "R",
           "walkMinutes": 3,
           "exit": "B",
-          "note": "린카이선. B 출구"
+          "note": "린카이선. B 출구",
+          "noteEn": "Rinkai Line. Exit B."
         },
         {
           "ja": "台場",
           "line": "U",
           "walkMinutes": 5,
           "exit": null,
-          "note": "유리카모메"
+          "note": "유리카모메",
+          "noteEn": "Yurikamome."
         }
       ],
       "tip": "실물 크기 건담은 건물 앞 광장에 있습니다.",
+      "tipEn": "The life-size Gundam stands in the plaza in front of the building.",
       "sources": [
         "https://mitsui-shopping-park.com/divercity-tokyo/access/train.html",
         "https://ja.wikipedia.org/wiki/ダイバーシティ東京"
@@ -826,14 +891,16 @@
           "line": "U",
           "walkMinutes": 3,
           "exit": null,
-          "note": "유리카모메"
+          "note": "유리카모메",
+          "noteEn": "Yurikamome."
         },
         {
           "ja": "東京テレポート",
           "line": "R",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약(직선 약 420m). 린카이선. A 출구 쪽 텔레포트 다리로 이어짐"
+          "note": "약(직선 약 420m). 린카이선. A 출구 쪽 텔레포트 다리로 이어짐",
+          "noteEn": "About 420 m straight-line. Rinkai Line. Exit A leads onto the Teleport Bridge."
         }
       ],
       "tip": "",
@@ -863,24 +930,28 @@
           "line": "H",
           "walkMinutes": 0,
           "exit": "1C",
-          "note": "히비야선. 1C 출구 직결"
+          "note": "히비야선. 1C 출구 직결",
+          "noteEn": "Hibiya Line. Directly connected via Exit 1C."
         },
         {
           "ja": "六本木",
           "line": "E",
           "walkMinutes": 5,
           "exit": "3",
-          "note": "약(직선 약 410m, 모리타워까지). 오에도선. 지하로 바로 이어지지 않아 지상으로 걸어감"
+          "note": "약(직선 약 410m, 모리타워까지). 오에도선. 지하로 바로 이어지지 않아 지상으로 걸어감",
+          "noteEn": "About 410 m straight-line to Mori Tower. Oedo Line. No underground connection, so you walk at street level."
         },
         {
           "ja": "麻布十番",
           "line": "E",
           "walkMinutes": 9,
           "exit": "7",
-          "note": "약(직선 약 760m, 모리타워까지). 오에도선"
+          "note": "약(직선 약 760m, 모리타워까지). 오에도선",
+          "noteEn": "About 760 m straight-line to Mori Tower. Oedo Line."
         }
       ],
       "tip": "전망대(도쿄 시티뷰)와 모리 미술관은 모리타워 52~53층입니다.",
+      "tipEn": "The observation deck (Tokyo City View) and Mori Art Museum are on floors 52–53 of Mori Tower.",
       "sources": [
         "https://ja.wikipedia.org/wiki/六本木ヒルズ",
         "https://ja.wikipedia.org/wiki/六本木駅",
@@ -910,17 +981,20 @@
           "line": "JY",
           "walkMinutes": 0,
           "exit": "丸の内中央口",
-          "note": "야마노테선·주오선. 이 역 건물 자체(직결). 丸の内北口·南口도 같은 건물"
+          "note": "야마노테선·주오선. 이 역 건물 자체(직결). 丸の内北口·南口도 같은 건물",
+          "noteEn": "Yamanote and Chuo lines. This is the station building itself (directly connected). 丸の内北口 and 南口 are in the same building."
         },
         {
           "ja": "東京",
           "line": "M",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약(직선 약 120m). 마루노우치선. 丸の内 쪽 지하 개찰구와 이어짐"
+          "note": "약(직선 약 120m). 마루노우치선. 丸の内 쪽 지하 개찰구와 이어짐",
+          "noteEn": "About 120 m straight-line. Marunouchi Line. Connects to the underground gates on the 丸の内 side."
         }
       ],
       "tip": "붉은 벽돌 역사는 '마루노우치(丸の内)' 쪽 출구입니다. 캐릭터 스트리트·라멘 스트리트는 반대편 '야에스(八重洲)' 쪽 지하.",
+      "tipEn": "The red-brick station building is on the Marunouchi (丸の内) side. Character Street and Ramen Street are underground on the opposite Yaesu (八重洲) side.",
       "sources": [
         "https://ja.wikipedia.org/wiki/東京駅",
         "https://nominatim.openstreetmap.org/search?q=東京駅丸の内駅舎&format=json"
@@ -949,24 +1023,28 @@
           "line": "C",
           "walkMinutes": 2,
           "exit": "6",
-          "note": "지요다선. 고쿄 외원 광장까지. 2번 출구도 2분"
+          "note": "지요다선. 고쿄 외원 광장까지. 2번 출구도 2분",
+          "noteEn": "Chiyoda Line. Time to Kokyo Gaien Plaza. Exit 2 is also 2 min."
         },
         {
           "ja": "大手町",
           "line": "T",
           "walkMinutes": 5,
           "exit": "C13a",
-          "note": "도자이선 등. 히가시교엔 오테몬(大手門)까지"
+          "note": "도자이선 등. 히가시교엔 오테몬(大手門)까지",
+          "noteEn": "Tozai Line and others. Time to the Otemon Gate (大手門) of the East Gardens."
         },
         {
           "ja": "東京",
           "line": "JY",
           "walkMinutes": 10,
           "exit": null,
-          "note": "야마노테선. 외원 광장까지. 오테몬까지는 丸の内北口에서 약 15분"
+          "note": "야마노테선. 외원 광장까지. 오테몬까지는 丸の内北口에서 약 15분",
+          "noteEn": "Yamanote Line. Time to the Outer Garden plaza. The Otemon Gate is about 15 min from 丸の内北口."
         }
       ],
       "tip": "좌표는 고쿄 외원 광장. 정원(히가시교엔)은 월·금요일에 닫습니다.",
+      "tipEn": "Map pin is Kokyo Gaien Plaza. The East Gardens are closed on Mondays and Fridays.",
       "sources": [
         "https://www.kunaicho.go.jp/event/higashigyoen/higashigyoen.html",
         "https://visit-chiyoda.tokyo/app/spot/detail/405",
@@ -994,21 +1072,24 @@
           "line": "M",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약(직선 약 190m). 마루노우치선·난보쿠선"
+          "note": "약(직선 약 190m). 마루노우치선·난보쿠선",
+          "noteEn": "About 190 m straight-line. Marunouchi and Namboku lines."
         },
         {
           "ja": "水道橋",
           "line": "I",
           "walkMinutes": 5,
           "exit": "A2",
-          "note": "약(직선 약 380m). 미타선"
+          "note": "약(직선 약 380m). 미타선",
+          "noteEn": "About 380 m straight-line. Mita Line."
         },
         {
           "ja": "水道橋",
           "line": "JB",
           "walkMinutes": 6,
           "exit": "西口",
-          "note": "약(직선 약 450m). 주오·소부선 각역정차. 東口로도 갈 수 있음"
+          "note": "약(직선 약 450m). 주오·소부선 각역정차. 東口로도 갈 수 있음",
+          "noteEn": "About 450 m straight-line. Chuo-Sobu Line local. The East Exit (東口) also works."
         }
       ],
       "tip": "",
@@ -1041,14 +1122,16 @@
           "line": "Y",
           "walkMinutes": 3,
           "exit": "6",
-          "note": "유라쿠초선. 6·7번 출구에서 지하 통로로 이어짐(7:00~23:00)"
+          "note": "유라쿠초선. 6·7번 출구에서 지하 통로로 이어짐(7:00~23:00)",
+          "noteEn": "Yurakucho Line. Exits 6 and 7 connect via an underground passage (7:00–23:00)."
         },
         {
           "ja": "池袋",
           "line": "JY",
           "walkMinutes": 8,
           "exit": "35",
-          "note": "야마노테선. 지하 35번 출구에서 선샤인60 거리를 따라"
+          "note": "야마노테선. 지하 35번 출구에서 선샤인60 거리를 따라",
+          "noteEn": "Yamanote Line. From underground Exit 35, follow Sunshine 60-dori."
         }
       ],
       "tip": "",
@@ -1077,14 +1160,16 @@
           "line": "JC",
           "walkMinutes": 5,
           "exit": "北口",
-          "note": "주오선 쾌속. 선몰 상점가 끝"
+          "note": "주오선 쾌속. 선몰 상점가 끝",
+          "noteEn": "Chuo Line Rapid. At the end of the Sun Mall arcade."
         },
         {
           "ja": "中野",
           "line": "T",
           "walkMinutes": 5,
           "exit": "北口",
-          "note": "도자이선(JR 나카노역과 같은 역)"
+          "note": "도자이선(JR 나카노역과 같은 역)",
+          "noteEn": "Tozai Line (same station as JR Nakano)."
         }
       ],
       "tip": "",
@@ -1112,17 +1197,20 @@
           "line": "JC",
           "walkMinutes": 5,
           "exit": "公園口",
-          "note": "주오선. 京王井の頭線 井の頭公園駅은 1분(데이터 없음)"
+          "note": "주오선. 京王井の頭線 井の頭公園駅은 1분(데이터 없음)",
+          "noteEn": "Chuo Line. 井の頭公園駅 on the 京王井の頭線 is 1 min away (not covered in this app)."
         },
         {
           "ja": "吉祥寺",
           "line": "JB",
           "walkMinutes": 5,
           "exit": "公園口",
-          "note": "주오·소부선 각역정차"
+          "note": "주오·소부선 각역정차",
+          "noteEn": "Chuo-Sobu Line local."
         }
       ],
       "tip": "기치조지역 남쪽 '공원 출구(公園口)'로 나오세요.",
+      "tipEn": "Use the Park Exit (公園口) on the south side of Kichijoji Station.",
       "sources": [
         "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/seibuk/inokashira/access",
         "https://ja.wikipedia.org/wiki/井の頭恩賜公園"
@@ -1147,17 +1235,20 @@
           "line": "JC",
           "walkMinutes": 15,
           "exit": "南口",
-          "note": "주오선. 다마가와 상수(玉川上水)를 따라 걸어서. 남쪽 출구에서 커뮤니티 버스로 약 5분('만스케바시(万助橋)' 하차)"
+          "note": "주오선. 다마가와 상수(玉川上水)를 따라 걸어서. 남쪽 출구에서 커뮤니티 버스로 약 5분('만스케바시(万助橋)' 하차)",
+          "noteEn": "Chuo Line. Walk along the Tamagawa Aqueduct (玉川上水). Or take the community bus from the South Exit, about 5 min (get off at '万助橋', Mansukebashi)."
         },
         {
           "ja": "吉祥寺",
           "line": "JC",
           "walkMinutes": 15,
           "exit": null,
-          "note": "이노카시라 공원을 지나서. 남쪽 출구에서 노선버스도 있음"
+          "note": "이노카시라 공원을 지나서. 남쪽 출구에서 노선버스도 있음",
+          "noteEn": "Walk through Inokashira Park. Regular buses also run from the South Exit."
         }
       ],
       "tip": "입장권은 날짜·시간 지정 예약제입니다. 현장에서는 살 수 없어요.",
+      "tipEn": "Tickets are reserved in advance for a set date and time. They aren't sold at the door.",
       "sources": [
         "https://www.ghibli-museum.jp/howtogo/",
         "https://ja.wikipedia.org/wiki/三鷹の森ジブリ美術館"
@@ -1183,17 +1274,20 @@
           "line": "JY",
           "walkMinutes": 5,
           "exit": null,
-          "note": "야마노테선. 게이세이선 닛포리도 같은 역"
+          "note": "야마노테선. 게이세이선 닛포리도 같은 역",
+          "noteEn": "Yamanote Line. The Keisei Line's Nippori is the same station."
         },
         {
           "ja": "千駄木",
           "line": "C",
           "walkMinutes": 5,
           "exit": null,
-          "note": "지요다선"
+          "note": "지요다선",
+          "noteEn": "Chiyoda Line."
         }
       ],
       "tip": "닛포리역에서 오면 계단 '유야케 단단(夕やけだんだん)'을 내려가면 상점가입니다.",
+      "tipEn": "Coming from Nippori, the shopping street starts at the bottom of the 'Yuyake Dandan (夕やけだんだん)' steps.",
       "sources": [
         "https://www.yanakaginza.com/アクセス/",
         "https://ja.wikipedia.org/wiki/谷中銀座商店街",
@@ -1219,21 +1313,24 @@
           "line": "C",
           "walkMinutes": 5,
           "exit": null,
-          "note": "지요다선"
+          "note": "지요다선",
+          "noteEn": "Chiyoda Line."
         },
         {
           "ja": "千駄木",
           "line": "C",
           "walkMinutes": 5,
           "exit": null,
-          "note": "지요다선"
+          "note": "지요다선",
+          "noteEn": "Chiyoda Line."
         },
         {
           "ja": "東大前",
           "line": "N",
           "walkMinutes": 5,
           "exit": null,
-          "note": "난보쿠선"
+          "note": "난보쿠선",
+          "noteEn": "Namboku Line."
         }
       ],
       "tip": "",
@@ -1262,24 +1359,28 @@
           "line": "G",
           "walkMinutes": 5,
           "exit": null,
-          "note": "긴자선"
+          "note": "긴자선",
+          "noteEn": "Ginza Line."
         },
         {
           "ja": "入谷",
           "line": "H",
           "walkMinutes": 6,
           "exit": null,
-          "note": "히비야선"
+          "note": "히비야선",
+          "noteEn": "Hibiya Line."
         },
         {
           "ja": "浅草",
           "line": "A",
           "walkMinutes": 13,
           "exit": null,
-          "note": "아사쿠사선. 센소지와 묶어 걷기 좋음. つくばエクスプレス 浅草駅은 5분(데이터 없음)"
+          "note": "아사쿠사선. 센소지와 묶어 걷기 좋음. つくばエクスプレス 浅草駅은 5분(데이터 없음)",
+          "noteEn": "Asakusa Line. Easy to combine with Senso-ji on foot. つくばエクスプレス 浅草駅 is 5 min away (not covered in this app)."
         }
       ],
       "tip": "일요일엔 쉬는 가게가 많습니다.",
+      "tipEn": "Many shops are closed on Sundays.",
       "sources": [
         "https://www.kappabashi.or.jp/access/",
         "https://ja.wikipedia.org/wiki/かっぱ橋道具街"
@@ -1304,14 +1405,16 @@
           "line": "E",
           "walkMinutes": 5,
           "exit": "A3",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         },
         {
           "ja": "両国",
           "line": "JB",
           "walkMinutes": 9,
           "exit": "東口",
-          "note": "주오·소부선 각역정차"
+          "note": "주오·소부선 각역정차",
+          "noteEn": "Chuo-Sobu Line local."
         }
       ],
       "tip": "",
@@ -1341,14 +1444,16 @@
           "line": "JB",
           "walkMinutes": 2,
           "exit": "西口",
-          "note": "주오·소부선 각역정차. 역 북쪽 바로 옆"
+          "note": "주오·소부선 각역정차. 역 북쪽 바로 옆",
+          "noteEn": "Chuo-Sobu Line local. Right next to the station on the north side."
         },
         {
           "ja": "両国",
           "line": "E",
           "walkMinutes": 7,
           "exit": "A3",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         }
       ],
       "tip": "",
@@ -1378,17 +1483,20 @@
           "line": "C",
           "walkMinutes": 17,
           "exit": null,
-          "note": "약. 직선 약 1.3km라 실제 걸음은 더 걸릴 수 있음. 가장 가까운 역은 小田急小田原線・京王井の頭線 下北沢駅(데이터 없음). 요요기우에하라에서 오다큐선으로 2정거장"
+          "note": "약. 직선 약 1.3km라 실제 걸음은 더 걸릴 수 있음. 가장 가까운 역은 小田急小田原線・京王井の頭線 下北沢駅(데이터 없음). 요요기우에하라에서 오다큐선으로 2정거장",
+          "noteEn": "About 1.3 km straight-line, so the actual walk may take longer. The closest station is 下北沢駅 on the 小田急小田原線・京王井の頭線 (not covered in this app). From Yoyogi-uehara it's 2 stops on the Odakyu Line."
         },
         {
           "ja": "渋谷",
           "line": "JY",
           "walkMinutes": 38,
           "exit": null,
-          "note": "약. 걸어가기엔 멂(井の頭線 선로로 3.0km). 京王井の頭線으로 시모키타자와까지 가는 편이 좋음"
+          "note": "약. 걸어가기엔 멂(井の頭線 선로로 3.0km). 京王井の頭線으로 시모키타자와까지 가는 편이 좋음",
+          "noteEn": "Too far to walk (3.0 km along the 井の頭線 tracks). Better to ride the 京王井の頭線 to Shimokitazawa."
         }
       ],
       "tip": "시부야에서 게이오 이노카시라선을 타면 가장 빠릅니다.",
+      "tipEn": "From Shibuya, the Keio Inokashira Line is fastest.",
       "sources": [
         "https://ja.wikipedia.org/wiki/下北沢",
         "https://ja.wikipedia.org/wiki/下北沢駅",
@@ -1414,17 +1522,20 @@
           "line": "H",
           "walkMinutes": 8,
           "exit": null,
-          "note": "약. 직선 약 570m 기준. 히비야선. 언덕을 올라감. 가장 가까운 역은 東急東横線 代官山駅(티사이트까지 5분, 데이터 없음)"
+          "note": "약. 직선 약 570m 기준. 히비야선. 언덕을 올라감. 가장 가까운 역은 東急東横線 代官山駅(티사이트까지 5분, 데이터 없음)",
+          "noteEn": "Based on about 570 m straight-line. Hibiya Line. Uphill walk. The closest station is 代官山駅 on the 東急東横線 (5 min to T-Site; not covered in this app)."
         },
         {
           "ja": "恵比寿",
           "line": "JY",
           "walkMinutes": 10,
           "exit": null,
-          "note": "약. 직선 약 780m 기준. 야마노테선"
+          "note": "약. 직선 약 780m 기준. 야마노테선",
+          "noteEn": "Based on about 780 m straight-line. Yamanote Line."
         }
       ],
       "tip": "좌표는 다이칸야마 티사이트(츠타야 서점).",
+      "tipEn": "Map pin is Daikanyama T-Site (Tsutaya Books).",
       "sources": [
         "https://store.tsite.jp/daikanyama/access/",
         "https://ja.wikipedia.org/wiki/代官山駅",
@@ -1454,10 +1565,12 @@
           "line": "H",
           "walkMinutes": 1,
           "exit": null,
-          "note": "히비야선. 東急東横線 같은 역. 승강장 끝이 메구로강 바로 위"
+          "note": "히비야선. 東急東横線 같은 역. 승강장 끝이 메구로강 바로 위",
+          "noteEn": "Hibiya Line. Same station as the 東急東横線. The end of the platform sits right above the Meguro River."
         }
       ],
       "tip": "벚꽃 철 주말엔 역 앞부터 몹시 붐빕니다.",
+      "tipEn": "On cherry blossom weekends, it's packed from the station onward.",
       "sources": [
         "https://ja.wikipedia.org/wiki/中目黒駅",
         "https://ja.wikipedia.org/wiki/目黒川"
@@ -1483,14 +1596,16 @@
           "line": "E",
           "walkMinutes": 3,
           "exit": "A3",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         },
         {
           "ja": "清澄白河",
           "line": "Z",
           "walkMinutes": 3,
           "exit": "A3",
-          "note": "한조몬선"
+          "note": "한조몬선",
+          "noteEn": "Hanzomon Line."
         }
       ],
       "tip": "",
@@ -1518,14 +1633,16 @@
           "line": "T",
           "walkMinutes": 2,
           "exit": "1",
-          "note": "도자이선"
+          "note": "도자이선",
+          "noteEn": "Tozai Line."
         },
         {
           "ja": "門前仲町",
           "line": "E",
           "walkMinutes": 5,
           "exit": "6",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         }
       ],
       "tip": "",
@@ -1555,17 +1672,20 @@
           "line": "R",
           "walkMinutes": null,
           "exit": null,
-          "note": "걸어갈 수 없음. 여기서 JR京葉線으로 갈아타 舞浜駅(데이터 없음)까지 각역정차 2정거장, 쾌속은 1정거장. 舞浜역에서 디즈니랜드까지 걸어서 4분"
+          "note": "걸어갈 수 없음. 여기서 JR京葉線으로 갈아타 舞浜駅(데이터 없음)까지 각역정차 2정거장, 쾌속은 1정거장. 舞浜역에서 디즈니랜드까지 걸어서 4분",
+          "noteEn": "Not walkable. Transfer here to the JR Keiyo Line (JR京葉線) for 舞浜駅 (not covered in this app): 2 stops on a local, 1 on a rapid. From 舞浜 Station it's a 4-min walk to Disneyland."
         },
         {
           "ja": "新木場",
           "line": "Y",
           "walkMinutes": null,
           "exit": null,
-          "note": "걸어갈 수 없음. 유라쿠초선에서 JR京葉線으로 갈아타 舞浜駅까지"
+          "note": "걸어갈 수 없음. 유라쿠초선에서 JR京葉線으로 갈아타 舞浜駅까지",
+          "noteEn": "Not walkable. Transfer from the Yurakucho Line to the JR Keiyo Line (JR京葉線) for 舞浜駅."
         }
       ],
       "tip": "가장 가까운 역은 JR 게이요선 마이하마역입니다. 도쿄역 게이요선 승강장은 다른 노선과 많이 떨어져 있어 갈아타는 데 10분 넘게 걸려요.",
+      "tipEn": "The closest station is Maihama on the JR Keiyo Line. At Tokyo Station, the Keiyo Line platforms are far from the other lines, so allow 10+ min to transfer.",
       "sources": [
         "https://ja.wikipedia.org/wiki/東京ディズニーリゾート",
         "https://ja.wikipedia.org/wiki/舞浜駅",
@@ -1592,14 +1712,16 @@
           "line": "JY",
           "walkMinutes": 3,
           "exit": "西口",
-          "note": "약. 야마노테선. 서쪽 출구 북쪽 선로 옆"
+          "note": "약. 야마노테선. 서쪽 출구 북쪽 선로 옆",
+          "noteEn": "Yamanote Line. Beside the tracks, north of the West Exit."
         },
         {
           "ja": "新宿西口",
           "line": "E",
           "walkMinutes": 1,
           "exit": null,
-          "note": "약. 오에도선"
+          "note": "약. 오에도선",
+          "noteEn": "Oedo Line."
         }
       ],
       "tip": "",
@@ -1632,17 +1754,20 @@
           "line": "JY",
           "walkMinutes": 5,
           "exit": "東口",
-          "note": "약. 야마노테선. 西武新宿駅(데이터 없음)은 歌舞伎町 바로 앞"
+          "note": "약. 야마노테선. 西武新宿駅(데이터 없음)은 歌舞伎町 바로 앞",
+          "noteEn": "Yamanote Line. 西武新宿駅 (not covered in this app) is right at 歌舞伎町."
         },
         {
           "ja": "東新宿",
           "line": "E",
           "walkMinutes": 8,
           "exit": null,
-          "note": "약. 오에도선·후쿠토신선"
+          "note": "약. 오에도선·후쿠토신선",
+          "noteEn": "Oedo and Fukutoshin lines."
         }
       ],
       "tip": "좌표는 고질라 머리가 있는 신주쿠 도호 빌딩.",
+      "tipEn": "Map pin is the Shinjuku Toho Building, with the Godzilla head.",
       "sources": [
         "https://ja.wikipedia.org/wiki/歌舞伎町",
         "https://nominatim.openstreetmap.org/search?q=新宿東宝ビル&format=json&limit=4",
@@ -1670,17 +1795,20 @@
           "line": "E",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약. 오에도선. 제1본청사 바로 앞"
+          "note": "약. 오에도선. 제1본청사 바로 앞",
+          "noteEn": "Oedo Line. Right in front of Main Building No. 1."
         },
         {
           "ja": "新宿",
           "line": "JY",
           "walkMinutes": 8,
           "exit": "西口",
-          "note": "약. 야마노테선. 직선 약 640m 기준"
+          "note": "약. 야마노테선. 직선 약 640m 기준",
+          "noteEn": "Yamanote Line. Based on about 640 m straight-line."
         }
       ],
       "tip": "무료입니다. 제1본청사 1층에서 전망대 전용 엘리베이터를 탑니다.",
+      "tipEn": "Free. Take the dedicated observatory elevator from the 1st floor of Main Building No. 1.",
       "sources": [
         "https://www.zaimu.metro.tokyo.lg.jp/tochousha/goannai/tenbou",
         "https://ja.wikipedia.org/wiki/東京都庁舎",
@@ -1708,14 +1836,16 @@
           "line": "Y",
           "walkMinutes": 1,
           "exit": "7",
-          "note": "유라쿠초선. 7번 출구에서 서쪽으로 뻗은 약 400m 거리"
+          "note": "유라쿠초선. 7번 출구에서 서쪽으로 뻗은 약 400m 거리",
+          "noteEn": "Yurakucho Line. The street runs about 400 m west from Exit 7."
         },
         {
           "ja": "月島",
           "line": "E",
           "walkMinutes": 1,
           "exit": "7",
-          "note": "오에도선"
+          "note": "오에도선",
+          "noteEn": "Oedo Line."
         }
       ],
       "tip": "",
@@ -1745,14 +1875,16 @@
           "line": "T",
           "walkMinutes": 5,
           "exit": "2",
-          "note": "도자이선·한조몬선·신주쿠선. 붐빌 때는 언덕 아래 4번 출구도 이용 가능"
+          "note": "도자이선·한조몬선·신주쿠선. 붐빌 때는 언덕 아래 4번 출구도 이용 가능",
+          "noteEn": "Tozai, Hanzomon, and Shinjuku lines. When it's crowded, Exit 4 at the bottom of the hill also works."
         },
         {
           "ja": "九段下",
           "line": "S",
           "walkMinutes": 5,
           "exit": "2",
-          "note": "신주쿠선"
+          "note": "신주쿠선",
+          "noteEn": "Shinjuku Line."
         }
       ],
       "tip": "",
@@ -1779,21 +1911,24 @@
           "line": "U",
           "walkMinutes": 8,
           "exit": null,
-          "note": "유리카모메"
+          "note": "유리카모메",
+          "noteEn": "Yurikamome."
         },
         {
           "ja": "有明テニスの森",
           "line": "U",
           "walkMinutes": 8,
           "exit": null,
-          "note": "유리카모메"
+          "note": "유리카모메",
+          "noteEn": "Yurikamome."
         },
         {
           "ja": "国際展示場",
           "line": "R",
           "walkMinutes": 17,
           "exit": null,
-          "note": "린카이선"
+          "note": "린카이선",
+          "noteEn": "Rinkai Line."
         }
       ],
       "tip": "",
@@ -1822,14 +1957,16 @@
           "line": "JY",
           "walkMinutes": 5,
           "exit": "ハチ公口",
-          "note": "야마노테선"
+          "note": "야마노테선",
+          "noteEn": "Yamanote Line."
         },
         {
           "ja": "渋谷",
           "line": "F",
           "walkMinutes": 5,
           "exit": null,
-          "note": "후쿠토신선·한조몬선. 하치코 출구 기준 약 5분"
+          "note": "후쿠토신선·한조몬선. 하치코 출구 기준 약 5분",
+          "noteEn": "Fukutoshin and Hanzomon lines. About 5 min from the Hachiko Exit."
         }
       ],
       "tip": "",
@@ -1857,21 +1994,24 @@
           "line": "H",
           "walkMinutes": 0,
           "exit": "3",
-          "note": "히비야선. 역 바로 위, 지하 고비키초 광장과 직결"
+          "note": "히비야선. 역 바로 위, 지하 고비키초 광장과 직결",
+          "noteEn": "Hibiya Line. Right above the station, directly connected to the underground Kobikicho Plaza."
         },
         {
           "ja": "東銀座",
           "line": "A",
           "walkMinutes": 0,
           "exit": "3",
-          "note": "아사쿠사선. 직결"
+          "note": "아사쿠사선. 직결",
+          "noteEn": "Asakusa Line. Directly connected."
         },
         {
           "ja": "銀座",
           "line": "G",
           "walkMinutes": 5,
           "exit": "A7",
-          "note": "긴자선·마루노우치선·히비야선"
+          "note": "긴자선·마루노우치선·히비야선",
+          "noteEn": "Ginza, Marunouchi, and Hibiya lines."
         }
       ],
       "tip": "",

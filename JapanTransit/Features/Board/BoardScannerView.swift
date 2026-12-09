@@ -59,7 +59,7 @@ struct BoardScannerView: View {
             VStack(spacing: 0) {
                 HStack(spacing: 8) {
                     LineBadge(line: segment.line, size: 26)
-                    Text("\(segment.boarding.ko) → \(segment.alighting.ko)")
+                    Text("\(segment.boarding.name) → \(segment.alighting.name)")
                         .font(.headline)
                         .foregroundStyle(.white)
                         .lineLimit(1)
@@ -173,7 +173,7 @@ struct BoardScannerView: View {
                         .font(.title2.weight(.black))
                         .foregroundStyle(.white)
                 }
-                Text("\(segment.boarding.ko) → \(segment.alighting.ko)")
+                Text("\(segment.boarding.name) → \(segment.alighting.name)")
                     .font(.subheadline)
                     .foregroundStyle(.white.opacity(0.85))
             }
@@ -192,8 +192,8 @@ struct BoardScannerView: View {
 
     @ViewBuilder private var verdictCard: some View {
         if camera.denied {
-            card(icon: "video.slash.fill", title: "카메라 권한이 필요해요",
-                 detail: "설정 ▸ 일본길찾기 ▸ 카메라를 켜 주세요", color: .orange)
+            card(icon: "video.slash.fill", title: String(localized: "카메라 권한이 필요해요"),
+                 detail: String(localized: "설정 ▸ 일본길찾기 ▸ 카메라를 켜 주세요"), color: .orange)
         } else {
             switch model.verdict {
             case .board:
@@ -204,10 +204,10 @@ struct BoardScannerView: View {
                 card(icon: "forward.fill", title: verdictTitle, detail: verdictDetail, color: .red)
             case .ambiguous:
                 card(icon: "questionmark.circle", title: verdictTitle,
-                     detail: "열차 앞의 행선지나 전광판을 비춰 주세요", color: .white)
+                     detail: String(localized: "열차 앞의 행선지나 전광판을 비춰 주세요"), color: .white)
             case nil:
                 card(icon: "viewfinder", title: verdictTitle,
-                     detail: "\(segment.headingStations[0].ja) 같은 글자가 화면에 들어오게 해 주세요", color: .white)
+                     detail: String(localized: "\(segment.headingStations[0].ja) 같은 글자가 화면에 들어오게 해 주세요"), color: .white)
             }
         }
     }
@@ -239,12 +239,12 @@ extension RouteSegment {
     /// 판정 한 마디: 전체 화면 스캐너와 안내 화면의 카메라 창이 같은 말을 쓴다.
     func verdictTitle(_ verdict: TrainBoardJudge.Verdict?) -> String {
         switch verdict {
-        case .board: "타세요"
-        case .wrongDirection(let matched) where endsShort(at: matched): "여기까지 안 가요"
-        case .wrongDirection: "반대 방향이에요"
-        case .skipsStop: "이 열차는 타지 마세요"
-        case .ambiguous: "양쪽 역 이름이 다 보여요"
-        case nil: "행선지를 찾는 중…"
+        case .board: String(localized: "타세요")
+        case .wrongDirection(let matched) where endsShort(at: matched): String(localized: "여기까지 안 가요")
+        case .wrongDirection: String(localized: "반대 방향이에요")
+        case .skipsStop: String(localized: "이 열차는 타지 마세요")
+        case .ambiguous: String(localized: "양쪽 역 이름이 다 보여요")
+        case nil: String(localized: "행선지를 찾는 중…")
         }
     }
 
@@ -252,21 +252,21 @@ extension RouteSegment {
     func verdictDetail(_ verdict: TrainBoardJudge.Verdict?) -> String? {
         switch verdict {
         case .board(let matched):
-            reading(matched).map { "\(matched) (\($0)) 방향이 맞아요" } ?? "\(matched) 방향이 맞아요"
+            reading(matched).map { String(localized: "\(matched) (\($0)) 방향이 맞아요") } ?? String(localized: "\(matched) 방향이 맞아요")
         case .wrongDirection(let matched) where endsShort(at: matched):
-            "\(reading(matched) ?? matched)에서 끝나는 열차예요. \(alighting.ko)까지 가지 않아요"
+            String(localized: "\(reading(matched) ?? matched)에서 끝나는 열차예요. \(alighting.name)까지 가지 않아요")
         case .wrongDirection(let matched):
-            reading(matched).map { "\(matched) (\($0)) 쪽으로 가는 열차예요" } ?? "\(matched) 쪽으로 가는 열차예요"
+            reading(matched).map { String(localized: "\(matched) (\($0)) 쪽으로 가는 열차예요") } ?? String(localized: "\(matched) 쪽으로 가는 열차예요")
         case .skipsStop(let word, let station):
-            "\(word) 열차는 \(reading(station) ?? station)에서 탈 수 없어요. 各停(각역정차)을 타세요"
+            String(localized: "\(word) 열차는 \(reading(station) ?? station)에서 탈 수 없어요. 各停(각역정차)을 타세요")
         case .ambiguous, nil:
             nil
         }
     }
 
-    /// 표지판의 일본어 역 이름 → 한국어 읽기
+    /// 표지판의 일본어 역 이름 → 앱 언어의 이름 (한국어 읽기 / 로마자)
     func reading(_ ja: String) -> String? {
-        RailNetwork.shared.place(line.placeID(named: ja))?.ko
+        RailNetwork.shared.place(line.placeID(named: ja))?.name
     }
 }
 

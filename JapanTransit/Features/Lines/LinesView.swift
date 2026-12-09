@@ -14,8 +14,8 @@ struct LinesView: View {
         var order: [String] = []
         var byOperator: [String: [RailLine]] = [:]
         for line in network.lines where line.regionIDs.contains(region) {
-            if byOperator[line.operatorKo] == nil { order.append(line.operatorKo) }
-            byOperator[line.operatorKo, default: []].append(line)
+            if byOperator[line.operatorName] == nil { order.append(line.operatorName) }
+            byOperator[line.operatorName, default: []].append(line)
         }
         return order.map { ($0, byOperator[$0] ?? []) }
     }
@@ -69,7 +69,7 @@ struct LinesView: View {
                                 HStack(spacing: 14) {
                                     LineBadge(line: line, size: 34)
                                     VStack(alignment: .leading, spacing: 1) {
-                                        Text(line.nameKo).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
+                                        Text(line.name).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
                                         Text("\(line.nameJa) · \(line.stations.count)개 역")
                                             .font(.caption).foregroundStyle(Theme.inkSoft)
                                     }
@@ -95,7 +95,7 @@ struct LinesView: View {
             .scrollContentBackground(.hidden)
             .background(Theme.paper)
             // 도시는 설정에서 고른다 (길찾기 ▸ 톱니바퀴)
-            .navigationTitle("\(Region.named(region)?.ko ?? "") 노선")
+            .navigationTitle("\(Region.named(region)?.name ?? "") 노선")
             .navigationDestination(for: RailLine.self) { LineDetailView(line: $0) }
         }
     }
@@ -111,22 +111,23 @@ struct LineDetailView: View {
                 Section("역을 건너뛰는 열차") {
                     ForEach(line.skippingServices, id: \.id) { s in
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("\(s.signWords.first ?? "") (\(s.nameKo))\(s.isPaid ? " · 지정석 유료" : "")")
+                            let sign = s.signWords.first ?? ""
+                            Text(s.isPaid ? "\(sign) (\(s.name)) · 지정석 유료" : "\(sign) (\(s.name))")
                                 .font(.subheadline.weight(.bold))
-                            Text("서는 역: " + s.stops.map { network.place(line.placeID(named: $0))?.ko ?? $0 }.joined(separator: ", "))
+                            Text("서는 역: \(s.stops.map { network.place(line.placeID(named: $0))?.name ?? $0 }.joined(separator: ", "))")
                                 .font(.caption).foregroundStyle(.secondary)
                         }
                     }
                 }
             }
-            Section(line.circular ? "순환선" : "\(line.stations.first?.ko ?? "") ↔ \(line.stations.last?.ko ?? "")") {
+            Section(line.circular ? "순환선" : "\(line.stations.first?.name ?? "") ↔ \(line.stations.last?.name ?? "")") {
                 VStack(alignment: .leading, spacing: 0) {
                     ForEach(Array(line.stations.enumerated()), id: \.element.code) { i, s in
                         HStack(spacing: 14) {
                             StationMark(code: s.code, color: line.swiftColor, size: 36)
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(s.ja).font(.title3.weight(.bold)).foregroundStyle(Theme.ink)
-                                Text(s.ko).font(.caption).foregroundStyle(Theme.inkSoft)
+                                Text(s.name).font(.caption).foregroundStyle(Theme.inkSoft)
                             }
                             Spacer()
                             HStack(spacing: 3) {
@@ -151,7 +152,7 @@ struct LineDetailView: View {
         }
         .scrollContentBackground(.hidden)
         .background(Theme.paper)
-        .navigationTitle(line.nameKo)
+        .navigationTitle(line.name)
         .navigationBarTitleDisplayMode(.inline)
     }
 

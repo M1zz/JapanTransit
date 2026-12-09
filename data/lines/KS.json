@@ -3,6 +3,7 @@
   "region": "tokyo",
   "operator": "京成電鉄",
   "operatorKo": "게이세이 전철",
+  "operatorEn": "Keisei",
   "nameJa": "京成本線",
   "nameKo": "게이세이 본선",
   "nameEn": "Keisei Main Line",
@@ -452,6 +453,7 @@
         "快速特急"
       ],
       "nameKo": "쾌속특급",
+      "nameEn": "Rapid Limited Express",
       "stops": [
         "京成上野",
         "日暮里",
@@ -475,6 +477,7 @@
         "特急"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "京成上野",
         "日暮里",
@@ -502,6 +505,7 @@
         "通勤特急"
       ],
       "nameKo": "통근특급",
+      "nameEn": "Commuter Limited Express",
       "stops": [
         "京成上野",
         "日暮里",
@@ -532,6 +536,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "京成上野",
         "日暮里",
@@ -569,6 +574,7 @@
         "アクセス特急"
       ],
       "nameKo": "액세스특급",
+      "nameEn": "Access Express",
       "stops": [
         "京成上野",
         "日暮里",
@@ -585,6 +591,7 @@
         "スカイライナー"
       ],
       "nameKo": "스카이라이너",
+      "nameEn": "Skyliner",
       "stops": [
         "京成上野",
         "日暮里",
@@ -602,6 +609,7 @@
         "イブニングライナー"
       ],
       "nameKo": "모닝·이브닝 라이너",
+      "nameEn": "Morning / Evening Liner",
       "stops": [
         "京成上野",
         "日暮里",

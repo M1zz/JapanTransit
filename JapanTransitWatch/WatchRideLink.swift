@@ -19,9 +19,12 @@ final class WatchRideLink: NSObject, ObservableObject {
         #if DEBUG
         // 화면 확인용: -demoRide 3 이면 내릴 역까지 3역 남은 열차
         if let i = UserDefaults.standard.string(forKey: "demoRide").flatMap(Int.init) {
-            let names = [("신주쿠", "新宿"), ("요요기", "代々木"), ("하라주쿠", "原宿"), ("시부야", "渋谷"), ("에비스", "恵比寿")]
+            let korean = Bundle.main.preferredLocalizations.first?.hasPrefix("ko") ?? false
+            let names = korean
+                ? [("신주쿠", "新宿"), ("요요기", "代々木"), ("하라주쿠", "原宿"), ("시부야", "渋谷"), ("에비스", "恵比寿")]
+                : [("Shinjuku", "新宿"), ("Yoyogi", "代々木"), ("Harajuku", "原宿"), ("Shibuya", "渋谷"), ("Ebisu", "恵比寿")]
             let now = Date.now
-            ride = RideSnapshot(id: "demo", line: "야마노테선", lineColorHex: "#9ACD32",
+            ride = RideSnapshot(id: "demo", line: korean ? "야마노테선" : "Yamanote Line", lineColorHex: "#9ACD32",
                                 stations: names.map(\.0), stationsJa: names.map(\.1),
                                 arrivals: names.indices.map { now.addingTimeInterval(Double($0 - (names.count - 1 - i)) * 120) },
                                 transfers: false)
@@ -64,7 +67,7 @@ final class WatchRideLink: NSObject, ObservableObject {
         defaults.set(at.timeIntervalSince1970, forKey: "alertAt")
 
         let content = UNMutableNotificationContent()
-        content.title = "다음 역에서 내려요"
+        content.title = String(localized: "다음 역에서 내려요")
         content.body = "\(ride.alightStation) · \(ride.alightStationJa)"
         content.sound = .default
         let trigger = UNTimeIntervalNotificationTrigger(timeInterval: at.timeIntervalSinceNow, repeats: false)

@@ -2,8 +2,14 @@
   "sourceLanguage" : "en",
   "strings" : {
     "${applicationName} nearest station" : {
-      "extractionState" : "stale",
+      "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} nearest station"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12,9 +18,32 @@
         }
       }
     },
-    "Get directions to ${station} with ${applicationName}" : {
-      "extractionState" : "stale",
+    "Alert me at ${station} with ${applicationName}" : {
+      "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alert me at ${station} with ${applicationName}"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} ${station}에서 내릴 때 알려줘"
+          }
+        }
+      }
+    },
+    "Get directions to ${station} with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get directions to ${station} with ${applicationName}"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23,9 +52,32 @@
         }
       }
     },
-    "Nearest station with ${applicationName}" : {
-      "extractionState" : "stale",
+    "How long to ${station} with ${applicationName}" : {
+      "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How long to ${station} with ${applicationName}"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} ${station}까지 몇 분 걸려"
+          }
+        }
+      }
+    },
+    "Nearest station with ${applicationName}" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearest station with ${applicationName}"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -35,8 +87,14 @@
       }
     },
     "Route to a station with ${applicationName}" : {
-      "extractionState" : "stale",
+      "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Route to a station with ${applicationName}"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45,13 +103,19 @@
         }
       }
     },
-    "How long to ${station} with ${applicationName}" : {
+    "Tell me when to get off with ${applicationName}" : {
       "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tell me when to get off with ${applicationName}"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} ${station}까지 몇 분 걸려"
+            "value" : "${applicationName} 내릴 때 알려줘"
           }
         }
       }
@@ -59,32 +123,16 @@
     "Travel time with ${applicationName}" : {
       "extractionState" : "manual",
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Travel time with ${applicationName}"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "${applicationName}로 걸리는 시간 알려줘"
-          }
-        }
-      }
-    },
-    "Alert me at ${station} with ${applicationName}" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "${applicationName} ${station}에서 내릴 때 알려줘"
-          }
-        }
-      }
-    },
-    "Tell me when to get off with ${applicationName}" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "${applicationName} 내릴 때 알려줘"
           }
         }
       }

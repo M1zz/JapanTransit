@@ -2,6 +2,7 @@
   "id": "SI-y",
   "operator": "西武鉄道",
   "operatorKo": "세이부 철도",
+  "operatorEn": "Seibu Railway",
   "nameJa": "西武有楽町線",
   "nameKo": "세이부 유라쿠초선",
   "nameEn": "Seibu Yurakucho Line",
@@ -85,6 +86,7 @@
         "Fライナー"
       ],
       "nameKo": "쾌속급행",
+      "nameEn": "Rapid Express",
       "stops": [
         "小竹向原",
         "練馬"
@@ -97,6 +99,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "小竹向原",
         "新桜台",
@@ -110,6 +113,7 @@
         "準急"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "小竹向原",
         "新桜台",
@@ -123,6 +127,7 @@
         "S-TRAIN"
       ],
       "nameKo": "S-TRAIN(좌석지정)",
+      "nameEn": "S-TRAIN (reserved)",
       "stops": [
         "練馬"
       ],

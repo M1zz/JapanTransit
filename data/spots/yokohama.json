@@ -21,10 +21,12 @@
           "line": "yokohama.MM",
           "walkMinutes": 5,
           "exit": "3",
-          "note": "약. 역에서 중화가 중심까지 약 400m. 3번 출구 이름이 '中華街口'. JR 根岸線 石川町역도 가깝다"
+          "note": "약. 역에서 중화가 중심까지 약 400m. 3번 출구 이름이 '中華街口'. JR 根岸線 石川町역도 가깝다",
+          "noteEn": "About 400 m from the station to the heart of Chinatown. Exit 3 is named '中華街口'. JR Negishi Line 石川町 Station is also close."
         }
       ],
       "tip": "역 이름이 '모토마치·주카가이'다. JR로 오면 石川町역(부역명 元町・中華街)에서 내린다",
+      "tipEn": "The station is called 'Motomachi-Chukagai'. On JR, get off at 石川町 Station (subtitled 元町・中華街).",
       "sources": [
         "https://ja.wikipedia.org/wiki/横浜中華街",
         "https://ja.wikipedia.org/wiki/元町・中華街駅",
@@ -65,7 +67,8 @@
           "line": "yokohama.B",
           "walkMinutes": 15,
           "exit": null,
-          "note": "기샤미치(汽車道) 산책로를 따라 걷는다. JR 桜木町역도 같은 거리. 関内역도 약 15분"
+          "note": "기샤미치(汽車道) 산책로를 따라 걷는다. JR 桜木町역도 같은 거리. 関内역도 약 15분",
+          "noteEn": "Follow the Kishamichi (汽車道) promenade. JR 桜木町 Station is the same distance. 関内 Station is also about 15 min."
         }
       ],
       "tip": "",
@@ -102,7 +105,8 @@
           "line": "yokohama.B",
           "walkMinutes": 10,
           "exit": null,
-          "note": "JR 桜木町역도 약 10분"
+          "note": "JR 桜木町역도 약 10분",
+          "noteEn": "JR 桜木町 Station is also about 10 min."
         }
       ],
       "tip": "",
@@ -145,7 +149,8 @@
           "line": "yokohama.B",
           "walkMinutes": 12,
           "exit": null,
-          "note": "JR 桜木町역도 약 12분"
+          "note": "JR 桜木町역도 약 12분",
+          "noteEn": "JR 桜木町 Station is also about 12 min."
         }
       ],
       "tip": "",
@@ -175,14 +180,16 @@
           "line": "yokohama.MM",
           "walkMinutes": 3,
           "exit": null,
-          "note": "역은 이웃한 퀸즈스퀘어 지하에 있다"
+          "note": "역은 이웃한 퀸즈스퀘어 지하에 있다",
+          "noteEn": "The station is under the neighboring Queen's Square."
         },
         {
           "ja": "桜木町",
           "line": "yokohama.B",
           "walkMinutes": 5,
           "exit": null,
-          "note": "무빙워크(動く歩道)로 이어짐. JR 桜木町역도 같은 거리"
+          "note": "무빙워크(動く歩道)로 이어짐. JR 桜木町역도 같은 거리",
+          "noteEn": "Connected by moving walkway (動く歩道). JR 桜木町 Station is the same distance."
         }
       ],
       "tip": "",
@@ -210,7 +217,8 @@
           "line": "yokohama.MM",
           "walkMinutes": 3,
           "exit": "1",
-          "note": "1번 출구 이름이 '山下公園口'"
+          "note": "1번 출구 이름이 '山下公園口'",
+          "noteEn": "Exit 1 is named '山下公園口'."
         },
         {
           "ja": "日本大通り",
@@ -246,14 +254,16 @@
           "line": "yokohama.MM",
           "walkMinutes": 7,
           "exit": "3",
-          "note": "3번 또는 4번 출구"
+          "note": "3번 또는 4번 출구",
+          "noteEn": "Exit 3 or 4."
         },
         {
           "ja": "関内",
           "line": "yokohama.B",
           "walkMinutes": 15,
           "exit": "1",
-          "note": "1번 출구. JR 関内역 南口에서도 15분"
+          "note": "1번 출구. JR 関内역 南口에서도 15분",
+          "noteEn": "Exit 1. Also 15 min from the south exit (南口) of JR 関内 Station."
         }
       ],
       "tip": "",
@@ -282,10 +292,12 @@
           "line": "yokohama.B",
           "walkMinutes": 1,
           "exit": "10",
-          "note": "10번 출구에서 1분. JR 新横浜역(신칸센)에서는 약 5분"
+          "note": "10번 출구에서 1분. JR 新横浜역(신칸센)에서는 약 5분",
+          "noteEn": "1 min from Exit 10. About 5 min from JR 新横浜 Station (Shinkansen)."
         }
       ],
       "tip": "신칸센 신요코하마역에서 걸어서 갈 수 있다",
+      "tipEn": "Walkable from Shin-Yokohama Shinkansen Station.",
       "sources": [
         "https://www.raumen.co.jp/access/",
         "https://www.openstreetmap.org/node/1838113117"
@@ -309,10 +321,12 @@
           "line": "yokohama.B",
           "walkMinutes": 12,
           "exit": null,
-          "note": "12~14분. JR 横浜線 小机역이 더 가깝다(약 7분)"
+          "note": "12~14분. JR 横浜線 小机역이 더 가깝다(약 7분)",
+          "noteEn": "12–14 min. JR Yokohama Line 小机 Station is closer (about 7 min)."
         }
       ],
       "tip": "콘서트 날은 新横浜역이 매우 붐빈다. JR 横浜線 小机역도 고려",
+      "tipEn": "On concert days 新横浜 Station gets very crowded. Consider JR Yokohama Line 小机 Station.",
       "sources": [
         "https://www.nissan-stadium.jp/access/",
         "https://ja.wikipedia.org/wiki/横浜国際総合競技場"
@@ -337,7 +351,8 @@
           "line": "yokohama.MM",
           "walkMinutes": 1,
           "exit": "5",
-          "note": "5번 출구(元町口). JR 石川町역 元町口에서도 약 3분"
+          "note": "5번 출구(元町口). JR 石川町역 元町口에서도 약 3분",
+          "noteEn": "Exit 5 (元町口). Also about 3 min from the 元町口 exit of JR 石川町 Station."
         }
       ],
       "tip": "",
@@ -368,10 +383,12 @@
           "line": "yokohama.MM",
           "walkMinutes": 7,
           "exit": "6",
-          "note": "6번 출구(アメリカ山公園口)는 아메리카야마 공원 엘리베이터로 야마테 언덕 위와 이어진다"
+          "note": "6번 출구(アメリカ山公園口)는 아메리카야마 공원 엘리베이터로 야마테 언덕 위와 이어진다",
+          "noteEn": "Exit 6 (アメリカ山公園口) connects via the elevator in America-yama Park to the top of the Yamate hill."
         }
       ],
       "tip": "걸어서 오르면 야토바자카(谷戸坂)라는 가파른 언덕길이다. 6번 출구 쪽 아메리카야마 공원의 엘리베이터를 쓰면 편하다",
+      "tipEn": "On foot it's a steep climb up Yatozaka (谷戸坂). The elevator in America-yama Park by Exit 6 is easier.",
       "sources": [
         "https://ja.wikipedia.org/wiki/港の見える丘公園",
         "https://ja.wikipedia.org/wiki/アメリカ山公園",
@@ -397,14 +414,16 @@
           "line": "yokohama.MM",
           "walkMinutes": 3,
           "exit": "2",
-          "note": "2번 출구(スタジアム口)"
+          "note": "2번 출구(スタジアム口)",
+          "noteEn": "Exit 2 (スタジアム口)."
         },
         {
           "ja": "関内",
           "line": "yokohama.B",
           "walkMinutes": 5,
           "exit": "1",
-          "note": "1번 출구. JR 関内역 南口에서는 약 2분"
+          "note": "1번 출구. JR 関内역 南口에서는 약 2분",
+          "noteEn": "Exit 1. About 2 min from the south exit (南口) of JR 関内 Station."
         }
       ],
       "tip": "",
@@ -433,14 +452,16 @@
           "line": "yokohama.MM",
           "walkMinutes": 3,
           "exit": "3",
-          "note": "3번 출구"
+          "note": "3번 출구",
+          "noteEn": "Exit 3."
         },
         {
           "ja": "横浜",
           "line": "yokohama.B",
           "walkMinutes": 10,
           "exit": null,
-          "note": "JR 横浜역 東口에서 10분"
+          "note": "JR 横浜역 東口에서 10분",
+          "noteEn": "10 min from the east exit (東口) of JR 横浜 Station."
         }
       ],
       "tip": "",
@@ -466,14 +487,16 @@
           "line": "yokohama.MM",
           "walkMinutes": 3,
           "exit": "3",
-          "note": "3번 출구에서 마크이즈 미나토미라이 그랜드 갤러리아를 지나서"
+          "note": "3번 출구에서 마크이즈 미나토미라이 그랜드 갤러리아를 지나서",
+          "noteEn": "From Exit 3, walk through the MARK IS Minatomirai Grand Galleria."
         },
         {
           "ja": "桜木町",
           "line": "yokohama.B",
           "walkMinutes": 10,
           "exit": null,
-          "note": "무빙워크 또는 보행자 데크로. JR 桜木町역도 같은 거리"
+          "note": "무빙워크 또는 보행자 데크로. JR 桜木町역도 같은 거리",
+          "noteEn": "Via the moving walkway or the pedestrian deck. JR 桜木町 Station is the same distance."
         }
       ],
       "tip": "",

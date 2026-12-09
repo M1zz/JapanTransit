@@ -44,7 +44,7 @@ struct MapPickerView: View {
     var body: some View {
         Map(position: $camera, selection: $selection) {
             ForEach(visiblePlaces) { p in
-                Annotation(p.ko, coordinate: CLLocationCoordinate2D(latitude: p.lat, longitude: p.lng),
+                Annotation(p.name, coordinate: CLLocationCoordinate2D(latitude: p.lat, longitude: p.lng),
                            anchor: .center) {
                     StationDot(place: p, selected: selection == .place(p.id))
                 }
@@ -52,7 +52,7 @@ struct MapPickerView: View {
                 .annotationTitles(span < 0.05 ? .visible : .hidden)
             }
             ForEach(spots) { s in
-                Annotation(s.ko, coordinate: CLLocationCoordinate2D(latitude: s.lat, longitude: s.lng)) {
+                Annotation(s.name, coordinate: CLLocationCoordinate2D(latitude: s.lat, longitude: s.lng)) {
                     Image(systemName: s.symbol)
                         .font(.system(size: 11, weight: .bold))
                         .foregroundStyle(.white)
@@ -60,7 +60,7 @@ struct MapPickerView: View {
                         .background(Theme.vermilionFill, in: Circle())
                         .overlay(Circle().stroke(.white, lineWidth: 2))
                         .scaleEffect(selection == .spot(s.id) ? 1.3 : 1)
-                        .accessibilityLabel(s.ko)
+                        .accessibilityLabel(s.name)
                 }
                 .tag(Selection.spot(s.id))
             }
@@ -90,7 +90,7 @@ struct MapPickerView: View {
         case .place(let id):
             if let place = network.place(id) {
                 VStack(alignment: .leading, spacing: 12) {
-                    StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks, large: true)
+                    StationName(name: place.name, ja: place.ja, en: place.en, marks: place.marks, large: true)
                     Button {
                         onPick(place)
                     } label: {
@@ -134,6 +134,6 @@ private struct StationDot: View {
                     Circle().strokeBorder(Theme.ink, lineWidth: 1).padding(-1)
                 }
             }
-            .accessibilityLabel("\(place.ko)역")
+            .accessibilityLabel("\(place.name)역")
     }
 }

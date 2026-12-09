@@ -3,6 +3,7 @@
   "region": "tokyo",
   "operator": "JR東日本",
   "operatorKo": "JR 동일본",
+  "operatorEn": "JR East",
   "nameJa": "中央線快速",
   "nameKo": "주오선 쾌속",
   "nameEn": "Chuo Line (Rapid)",
@@ -274,6 +275,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "東京",
         "神田",
@@ -313,6 +315,7 @@
         "通勤快速"
       ],
       "nameKo": "통근쾌속",
+      "nameEn": "Commuter Rapid",
       "stops": [
         "東京",
         "神田",
@@ -339,6 +342,7 @@
         "中央特快"
       ],
       "nameKo": "주오 특쾌",
+      "nameEn": "Chuo Special Rapid",
       "stops": [
         "東京",
         "神田",
@@ -363,6 +367,7 @@
         "青梅特快"
       ],
       "nameKo": "오메 특쾌",
+      "nameEn": "Ome Special Rapid",
       "stops": [
         "東京",
         "神田",
@@ -382,6 +387,7 @@
         "通勤特快"
       ],
       "nameKo": "통근특쾌",
+      "nameEn": "Commuter Special Rapid",
       "stops": [
         "東京",
         "神田",
@@ -402,6 +408,7 @@
         "おくたま"
       ],
       "nameKo": "홀리데이 쾌속 오쿠타마",
+      "nameEn": "Holiday Rapid Okutama",
       "stops": [
         "東京",
         "神田",
@@ -424,6 +431,7 @@
         "富士回遊"
       ],
       "nameKo": "특급 (아즈사·가이지·후지카이유)",
+      "nameEn": "Ltd. Exp. Azusa / Kaiji / Fuji Excursion",
       "stops": [
         "東京",
         "新宿",

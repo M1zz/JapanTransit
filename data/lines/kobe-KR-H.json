@@ -3,6 +3,7 @@
   "region": "kobe",
   "operator": "阪急電鉄",
   "operatorKo": "한큐 전철",
+  "operatorEn": "Hankyu",
   "nameJa": "阪急神戸高速線",
   "nameKo": "한큐 고베 고속선",
   "nameEn": "Hankyu Kobe Kosoku Line",
@@ -71,6 +72,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -85,6 +87,7 @@
         "特急"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -99,6 +102,7 @@
         "通勤特急"
       ],
       "nameKo": "통근특급",
+      "nameEn": "Commuter Limited Express",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -113,6 +117,7 @@
         "準特急"
       ],
       "nameKo": "준특급",
+      "nameEn": "Semi-Limited Express",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -127,6 +132,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -141,6 +147,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "神戸三宮",
         "花隈",
@@ -155,6 +162,7 @@
         "S特急"
       ],
       "nameKo": "S특급",
+      "nameEn": "S Limited Express",
       "stops": [
         "神戸三宮",
         "花隈",

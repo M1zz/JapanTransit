@@ -2,6 +2,7 @@
   "id": "KO-new",
   "operator": "京王電鉄",
   "operatorKo": "게이오 전철",
+  "operatorEn": "Keio",
   "nameJa": "京王新線",
   "nameKo": "게이오 신선",
   "nameEn": "Keio New Line",
@@ -78,6 +79,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "新宿",
         "初台",
@@ -93,6 +95,7 @@
         "区急"
       ],
       "nameKo": "구간급행",
+      "nameEn": "Semi-Express",
       "stops": [
         "新宿",
         "初台",
@@ -107,6 +110,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "新宿",
         "初台",

@@ -5,12 +5,12 @@ import SwiftUI
 enum StationPickPurpose {
     case departure, arrival
 
-    var title: String { self == .departure ? "출발역" : "도착역" }
+    var title: String { self == .departure ? String(localized: "출발역") : String(localized: "도착역") }
     var prompt: String {
-        self == .departure ? "지금 있는 역이나 장소 (신주쿠, 新宿, 가부키초)" : "역이나 가고 싶은 곳 (신주쿠, 新宿, 빅사이트)"
+        self == .departure ? String(localized: "지금 있는 역이나 장소 (신주쿠, 新宿, 가부키초)") : String(localized: "역이나 가고 싶은 곳 (신주쿠, 新宿, 빅사이트)")
     }
-    var spotSection: String { self == .departure ? "지금 있는 곳" : "가고 싶은 곳" }
-    var spotCaption: String { self == .departure ? "여기서 가까운 역이에요" : "이 역에서 내리세요" }
+    var spotSection: String { self == .departure ? String(localized: "지금 있는 곳") : String(localized: "가고 싶은 곳") }
+    var spotCaption: String { self == .departure ? String(localized: "여기서 가까운 역이에요") : String(localized: "이 역에서 내리세요") }
 }
 
 /// Search a station by Korean, Japanese, English or code, by a place you want
@@ -24,9 +24,10 @@ struct StationPickerView: View {
     @State private var region: String
     @State private var mode: Mode = .list
 
-    private enum Mode: String, CaseIterable {
-        case list = "목록"
-        case map = "지도"
+    private enum Mode: CaseIterable {
+        case list, map
+
+        var label: LocalizedStringKey { self == .list ? "목록" : "지도" }
     }
 
     init(purpose: StationPickPurpose, region: String, onPick: @escaping (Place) -> Void) {
@@ -67,7 +68,7 @@ struct StationPickerView: View {
                 }
                 ToolbarItem(placement: .principal) {
                     Picker("보기", selection: $mode) {
-                        ForEach(Mode.allCases, id: \.self) { Text($0.rawValue) }
+                        ForEach(Mode.allCases, id: \.self) { Text($0.label) }
                     }
                     .pickerStyle(.segmented)
                     .frame(width: 140)
@@ -87,7 +88,7 @@ struct StationPickerView: View {
                     if purpose == .departure { Text("지금 있는 역") }
                 }
                 // 도시를 먼저 고르지 않고 노선을 바로 고른다: 지금 도시 노선이 맨 위, 다른 도시는 접어 둔다
-                Section("\(Region.named(region)?.ko ?? "") 노선") {
+                Section("\(Region.named(region)?.name ?? "") 노선") {
                     ForEach(lines(in: region)) { line in
                         NavigationLink { stations(of: line) } label: { lineRow(line) }
                     }
@@ -100,7 +101,7 @@ struct StationPickerView: View {
                             }
                         } label: {
                             HStack(spacing: 6) {
-                                Text(r.ko).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
+                                Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
                                 Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
                             }
                         }
@@ -138,8 +139,8 @@ struct StationPickerView: View {
         HStack(spacing: 12) {
             LineBadge(line: line, size: 30)
             VStack(alignment: .leading, spacing: 1) {
-                Text(line.nameKo).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
-                Text("\(line.operatorKo) · \(line.nameJa)").font(.caption).foregroundStyle(Theme.inkSoft)
+                Text(line.name).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
+                Text("\(line.operatorName) · \(line.nameJa)").font(.caption).foregroundStyle(Theme.inkSoft)
             }
         }
     }
@@ -156,7 +157,7 @@ struct StationPickerView: View {
         }
         .scrollContentBackground(.hidden)
         .background(Theme.paper)
-        .navigationTitle(line.nameKo)
+        .navigationTitle(line.name)
     }
 
     private func lines(in region: String) -> [RailLine] {
@@ -173,9 +174,9 @@ struct StationPickerView: View {
     private func row(_ place: Place) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             if place.region != region, let r = Region.named(place.region) {
-                Text(r.ko).font(.caption2.weight(.bold)).foregroundStyle(Theme.indigo)
+                Text(r.name).font(.caption2.weight(.bold)).foregroundStyle(Theme.indigo)
             }
-            StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks)
+            StationName(name: place.name, ja: place.ja, en: place.en, marks: place.marks)
             if let look = network.lookalike(of: place) {
                 Label(lookalikeText(look), systemImage: look.linked ? "arrow.left.arrow.right" : "exclamationmark.circle")
                     .font(.caption.weight(.semibold))
@@ -188,8 +189,8 @@ struct StationPickerView: View {
 
     /// "신주쿠역과 다른 역이에요 · 약 350m" — 이름이 비슷해 헷갈리는 큰 역과 구별한다.
     private func lookalikeText(_ look: RailNetwork.Lookalike) -> String {
-        look.linked ? "\(look.place.ko)역과 역 안 통로로 이어진 다른 역이에요"
-            : "\(look.place.ko)역과 다른 역이에요 · 약 \(look.meters)m"
+        look.linked ? String(localized: "\(look.place.name)역과 역 안 통로로 이어진 다른 역이에요")
+            : String(localized: "\(look.place.name)역과 다른 역이에요 · 약 \(look.meters)m")
     }
 
     @ViewBuilder private var nearbyRow: some View {

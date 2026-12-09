@@ -2,6 +2,7 @@
   "id": "A",
   "operator": "都営地下鉄",
   "operatorKo": "도에이 지하철",
+  "operatorEn": "Toei Subway",
   "nameJa": "浅草線",
   "nameKo": "아사쿠사선",
   "nameEn": "Asakusa Line",
@@ -244,6 +245,7 @@
         "エアポート快特"
       ],
       "nameKo": "에어포트 쾌특",
+      "nameEn": "Airport Limited Express",
       "stops": [
         "泉岳寺",
         "三田",

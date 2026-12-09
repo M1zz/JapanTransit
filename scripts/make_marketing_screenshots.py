@@ -22,7 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "docs" / "screenshots" / "raw"
 OUT = ROOT / "docs" / "screenshots" / "marketing"
 W, H = 1242, 2688
-LOCALES = ["ko"]
+LOCALES = ["ko", "en-US"]
 
 # (파일 이름, 원본 화면, 배치) — 순서가 스토어 순서이고 shots[] 순서와 같다
 SLIDES = [
@@ -41,6 +41,13 @@ SHOTS = {
         ("이 급행, 타도 될까?", "내 역에 서는 열차와 요금이 따로 드는 열차를 나눠 보여 줘요"),
         ("공항에서 시내까지", "추천 길과 갈아타지 않는 길을 나란히 보여 줘요"),
         ("지도에서 역과 명소를 한눈에", "도쿄, 오사카, 교토 등 9개 도시"),
+    ],
+    "en-US": [
+        ("Search a place, get your stop", "Type Big Sight to see which station to get off at and how far the walk is"),
+        ("Match the platform sign", "Then point your camera at the train to see if it's yours"),
+        ("Will this express stop for me?", "See which trains stop at your station and which need an extra fare"),
+        ("Airport to city, made easy", "The fastest route and the no-transfer route, side by side"),
+        ("Stations and sights on one map", "Tokyo, Osaka, Kyoto and 6 more cities"),
     ],
 }
 

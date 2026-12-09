@@ -11,8 +11,9 @@ enum JapanTransitSpec: LeeoAppSpec {
         appIdentifier: "com.leeo.japantransit"
     )
     static let legal = LeeoLegalConfig(
-        privacyURL: URL(string: "https://m1zz.github.io/JapanTransit/privacy.html")!,
-        supportURL: URL(string: "https://m1zz.github.io/JapanTransit/support.html")!
+        // 영어 페이지는 docs/en/ (스토어의 en-US 페이지와 같은 주소)
+        privacyURL: URL(string: AppLanguage.isKorean ? "https://m1zz.github.io/JapanTransit/privacy.html" : "https://m1zz.github.io/JapanTransit/en/privacy.html")!,
+        supportURL: URL(string: AppLanguage.isKorean ? "https://m1zz.github.io/JapanTransit/support.html" : "https://m1zz.github.io/JapanTransit/en/support.html")!
     )
     static let monetization = LeeoMonetization.free
     /// 익명 사용 통계 — 하루 한 번 연 날 · 사용현황을 피드백 허브로 (→ LeeoKit.bootstrap)

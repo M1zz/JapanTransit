@@ -14,6 +14,10 @@ struct Spot: Codable, Identifiable, Hashable {
         let walkMinutes: Int?
         let exit: String?
         let note: String?
+        let noteEn: String?
+
+        /// The note in the app's language.
+        var noteText: String? { AppLanguage.isKorean ? note : noteEn }
     }
 
     /// "tokyo.big-sight" — the region is the part before the dot.
@@ -27,6 +31,27 @@ struct Spot: Codable, Identifiable, Hashable {
     let lng: Double
     let stations: [Access]
     let tip: String?
+    let tipEn: String?
+
+    /// Name and tip in the app's language.
+    var name: String { AppLanguage.isKorean ? ko : en }
+    var tipText: String? { AppLanguage.isKorean ? tip : tipEn }
+
+    /// The category as the reader says it ("신사·절" / "Shrines & Temples").
+    var categoryName: String {
+        switch category {
+        case "쇼핑": String(localized: "쇼핑")
+        case "먹거리": String(localized: "먹거리")
+        case "신사·절": String(localized: "신사·절")
+        case "공원·자연": String(localized: "공원·자연")
+        case "전시·공연": String(localized: "전시·공연")
+        case "테마파크": String(localized: "테마파크")
+        case "전망대": String(localized: "전망대")
+        case "박물관·미술관": String(localized: "박물관·미술관")
+        case "명소": String(localized: "명소")
+        default: category
+        }
+    }
 
     var region: String { String(id.prefix { $0 != "." }) }
 

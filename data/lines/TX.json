@@ -2,6 +2,7 @@
   "id": "TX",
   "operator": "首都圏新都市鉄道",
   "operatorKo": "수도권 신도시 철도",
+  "operatorEn": "Tsukuba Express",
   "nameJa": "つくばエクスプレス",
   "nameKo": "쓰쿠바 익스프레스",
   "nameEn": "Tsukuba Express",
@@ -225,6 +226,7 @@
         "快速"
       ],
       "nameKo": "쾌속",
+      "nameEn": "Rapid",
       "stops": [
         "秋葉原",
         "新御徒町",
@@ -246,6 +248,7 @@
         "通快"
       ],
       "nameKo": "통근쾌속",
+      "nameEn": "Commuter Rapid",
       "stops": [
         "秋葉原",
         "新御徒町",
@@ -270,6 +273,7 @@
         "区快"
       ],
       "nameKo": "구간쾌속",
+      "nameEn": "Semi Rapid",
       "stops": [
         "秋葉原",
         "新御徒町",

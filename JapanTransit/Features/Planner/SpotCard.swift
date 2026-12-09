@@ -18,8 +18,8 @@ struct SpotCard: View {
                     .frame(width: 34, height: 34)
                     .background(Theme.vermilionFill, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(spot.ko).font(.headline).foregroundStyle(Theme.ink)
-                    Text("\(spot.ja) · \(spot.category)").font(.caption).foregroundStyle(Theme.inkSoft)
+                    Text(spot.name).font(.headline).foregroundStyle(Theme.ink)
+                    Text("\(spot.ja) · \(spot.categoryName)").font(.caption).foregroundStyle(Theme.inkSoft)
                 }
                 Spacer(minLength: 0)
             }
@@ -34,7 +34,7 @@ struct SpotCard: View {
                 }
             }
 
-            if let tip = spot.tip, !tip.isEmpty {
+            if let tip = spot.tipText, !tip.isEmpty {
                 Label(tip, systemImage: "lightbulb")
                     .font(.caption)
                     .foregroundStyle(Theme.caution)
@@ -56,7 +56,7 @@ struct SpotCard: View {
                 VStack(alignment: .leading, spacing: 1) {
                     HStack(spacing: 6) {
                         Text(access.ja).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
-                        Text(place?.ko ?? "").font(.caption).foregroundStyle(Theme.inkSoft)
+                        Text(place?.name ?? "").font(.caption).foregroundStyle(Theme.inkSoft)
                     }
                     Text(detail(access, line: line))
                         .font(.caption)
@@ -72,22 +72,22 @@ struct SpotCard: View {
         }
         .buttonStyle(.plain)
         .disabled(place == nil)
-        .accessibilityLabel("\(place?.ko ?? access.ja)역 고르기. \(detail(access, line: line))")
+        .accessibilityLabel("\(place?.name ?? access.ja)역 고르기. \(detail(access, line: line))")
     }
 
     private func detail(_ a: Spot.Access, line: RailLine?) -> String {
         var parts: [String] = []
-        if let line { parts.append(line.nameKo) }
-        if let exit = a.exit, !exit.isEmpty { parts.append("\(exit) 출구") }
+        if let line { parts.append(line.name) }
+        if let exit = a.exit, !exit.isEmpty { parts.append(String(localized: "\(exit) 출구")) }
         switch a.walkMinutes {
-        case 0?: parts.append("역과 바로 이어져요")
-        case let m? where m > 20: parts.append("걸어가기엔 멀어요 (약 \(m)분)")
-        case let m?: parts.append("걸어서 \(m)분")
+        case 0?: parts.append(String(localized: "역과 바로 이어져요"))
+        case let m? where m > 20: parts.append(String(localized: "걸어가기엔 멀어요 (약 \(m)분)"))
+        case let m?: parts.append(String(localized: "걸어서 \(m)분"))
         case nil: break
         }
-        if var note = a.note, !note.isEmpty {
+        if var note = a.noteText, !note.isEmpty {
             // Notes often open with the line name we've already shown.
-            if let name = line?.nameKo, note.hasPrefix(name) {
+            if let name = line?.name, note.hasPrefix(name) {
                 note = String(note.dropFirst(name.count)).trimmingCharacters(in: CharacterSet(charactersIn: ". "))
             }
             if !note.isEmpty { parts.append(note) }

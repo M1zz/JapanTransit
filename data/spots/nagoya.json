@@ -21,7 +21,8 @@
           "line": "nagoya.M",
           "walkMinutes": 5,
           "exit": "7",
-          "note": "약. 2023년 '市役所'에서 역 이름이 바뀌었다"
+          "note": "약. 2023년 '市役所'에서 역 이름이 바뀌었다",
+          "noteEn": "Renamed from '市役所' in 2023."
         },
         {
           "ja": "浅間町",
@@ -32,6 +33,7 @@
         }
       ],
       "tip": "옛 역 이름 '시야쿠쇼(市役所)'로 안내된 글이 많은데 지금은 '나고야조(名古屋城)'역이다",
+      "tipEn": "Many guides still use the old name 'Shiyakusho (市役所)', but the station is now 'Nagoyajo (名古屋城)'.",
       "sources": [
         "https://www.nagoya-info.jp/education/facility/detail/1/",
         "https://matcha-jp.com/jp/22578",
@@ -58,17 +60,20 @@
           "line": "nagoya.M",
           "walkMinutes": 7,
           "exit": "2",
-          "note": "약. 서문(西門)까지. 名鉄 名古屋本線 神宮前역(동문 약 3분)이 더 가깝다"
+          "note": "약. 서문(西門)까지. 名鉄 名古屋本線 神宮前역(동문 약 3분)이 더 가깝다",
+          "noteEn": "Time to the West Gate (西門). Meitetsu Nagoya Main Line 神宮前 Station is closer (about 3 min to the East Gate)."
         },
         {
           "ja": "熱田神宮伝馬町",
           "line": "nagoya.M",
           "walkMinutes": 7,
           "exit": "1",
-          "note": "약. 정문(南門)까지"
+          "note": "약. 정문(南門)까지",
+          "noteEn": "Time to the main South Gate (南門)."
         }
       ],
       "tip": "名鉄 神宮前역도 가깝다. 지하철역 이름은 2023년 '神宮西', '伝馬町'에서 바뀌었다",
+      "tipEn": "Meitetsu 神宮前 Station is also close. The subway stations were renamed in 2023 from '神宮西' and '伝馬町'.",
       "sources": [
         "https://www.nagoya-info.jp/education/facility/detail/11/",
         "https://ja.wikipedia.org/wiki/熱田神宮西駅"
@@ -93,7 +98,8 @@
           "line": "nagoya.T",
           "walkMinutes": 1,
           "exit": "2",
-          "note": "2번 출구 바로 앞"
+          "note": "2번 출구 바로 앞",
+          "noteEn": "Right outside Exit 2."
         }
       ],
       "tip": "",
@@ -122,21 +128,24 @@
           "line": "nagoya.M",
           "walkMinutes": 2,
           "exit": "8",
-          "note": "약. 8번 또는 12번 출구"
+          "note": "약. 8번 또는 12번 출구",
+          "noteEn": "Exit 8 or 12."
         },
         {
           "ja": "上前津",
           "line": "nagoya.T",
           "walkMinutes": 2,
           "exit": "8",
-          "note": "약. 8번 또는 12번 출구"
+          "note": "약. 8번 또는 12번 출구",
+          "noteEn": "Exit 8 or 12."
         },
         {
           "ja": "大須観音",
           "line": "nagoya.T",
           "walkMinutes": 3,
           "exit": "2",
-          "note": "약. 상점가 서쪽 끝"
+          "note": "약. 상점가 서쪽 끝",
+          "noteEn": "West end of the shopping district."
         }
       ],
       "tip": "",
@@ -163,14 +172,16 @@
           "line": "nagoya.H",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 동쪽 개찰구로 나옴"
+          "note": "직결. 동쪽 개찰구로 나옴",
+          "noteEn": "Directly connected. Use the east gates."
         },
         {
           "ja": "栄",
           "line": "nagoya.M",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 동쪽 개찰구로 나옴"
+          "note": "직결. 동쪽 개찰구로 나옴",
+          "noteEn": "Directly connected. Use the east gates."
         }
       ],
       "tip": "",
@@ -198,21 +209,24 @@
           "line": "nagoya.M",
           "walkMinutes": 1,
           "exit": "4B",
-          "note": "남쪽 개찰구에서 4B 출구로 나오면 바로"
+          "note": "남쪽 개찰구에서 4B 출구로 나오면 바로",
+          "noteEn": "Right outside Exit 4B from the south gates."
         },
         {
           "ja": "久屋大通",
           "line": "nagoya.S",
           "walkMinutes": 1,
           "exit": "4B",
-          "note": "남쪽 개찰구에서 4B 출구로 나오면 바로"
+          "note": "남쪽 개찰구에서 4B 출구로 나오면 바로",
+          "noteEn": "Right outside Exit 4B from the south gates."
         },
         {
           "ja": "栄",
           "line": "nagoya.H",
           "walkMinutes": 3,
           "exit": "4",
-          "note": "약. 3번 또는 4번 출구"
+          "note": "약. 3번 또는 4번 출구",
+          "noteEn": "Exit 3 or 4."
         }
       ],
       "tip": "",
@@ -267,7 +281,8 @@
           "line": "nagoya.H",
           "walkMinutes": 7,
           "exit": null,
-          "note": "약. 공식 안내에 이 역 도보 시간 없음, 직선 약 0.55km로 계산. 名鉄 名古屋本線 栄生역이 더 가깝다(약 3분)"
+          "note": "약. 공식 안내에 이 역 도보 시간 없음, 직선 약 0.55km로 계산. 名鉄 名古屋本線 栄生역이 더 가깝다(약 3분)",
+          "noteEn": "No official walk time from this station; calculated from about 0.55 km straight-line. Meitetsu Nagoya Main Line 栄生 Station is closer (about 3 min)."
         }
       ],
       "tip": "",
@@ -295,14 +310,16 @@
           "line": "nagoya.H",
           "walkMinutes": 5,
           "exit": "2",
-          "note": "약. 동문(東門)까지"
+          "note": "약. 동문(東門)까지",
+          "noteEn": "Time to the East Gate (東門)."
         },
         {
           "ja": "名古屋",
           "line": "nagoya.H",
           "walkMinutes": 15,
           "exit": null,
-          "note": "약. JR 名古屋역 사쿠라도리 출구(桜通口) 기준"
+          "note": "약. JR 名古屋역 사쿠라도리 출구(桜通口) 기준",
+          "noteEn": "Measured from the Sakura-dori Exit (桜通口) of JR 名古屋 Station."
         }
       ],
       "tip": "",
@@ -330,10 +347,12 @@
           "line": "nagoya.M",
           "walkMinutes": 15,
           "exit": "E5",
-          "note": "약. JR 中央本線 大曽根역 南口가 약 10분으로 더 가깝다"
+          "note": "약. JR 中央本線 大曽根역 南口가 약 10분으로 더 가깝다",
+          "noteEn": "The south exit (南口) of JR Chuo Main Line 大曽根 Station is closer, about 10 min."
         }
       ],
       "tip": "나고야역에서는 기간 2계통 버스 '徳川園新出来' 정류장(도보 3분)이 편하다",
+      "tipEn": "From Nagoya Station, the Kikan-2 bus to the '徳川園新出来' stop (3 min on foot) is easiest.",
       "sources": [
         "https://www.tokugawa-art-museum.jp/visitor-information/",
         "https://www.openstreetmap.org/node/1423985718"
@@ -358,14 +377,16 @@
           "line": "nagoya.H",
           "walkMinutes": 3,
           "exit": "3",
-          "note": "약. 정문까지"
+          "note": "약. 정문까지",
+          "noteEn": "Time to the main gate."
         },
         {
           "ja": "星ヶ丘",
           "line": "nagoya.H",
           "walkMinutes": 7,
           "exit": "6",
-          "note": "약. 식물원 쪽은 星が丘門이 편함"
+          "note": "약. 식물원 쪽은 星が丘門이 편함",
+          "noteEn": "For the botanical gardens, the 星が丘門 gate is more convenient."
         }
       ],
       "tip": "",
@@ -401,7 +422,8 @@
           "line": "nagoya.M",
           "walkMinutes": 15,
           "exit": null,
-          "note": "약. JR 中央本線 大曽根역 기준"
+          "note": "약. JR 中央本線 大曽根역 기준",
+          "noteEn": "Measured from JR Chuo Main Line 大曽根 Station."
         }
       ],
       "tip": "",
@@ -428,17 +450,20 @@
           "line": "nagoya.H",
           "walkMinutes": 5,
           "exit": "4",
-          "note": "약. 4번 또는 5번 출구에서 남쪽으로"
+          "note": "약. 4번 또는 5번 출구에서 남쪽으로",
+          "noteEn": "Head south from Exit 4 or 5."
         },
         {
           "ja": "伏見",
           "line": "nagoya.T",
           "walkMinutes": 5,
           "exit": "4",
-          "note": "약. 4번 또는 5번 출구에서 남쪽으로"
+          "note": "약. 4번 또는 5번 출구에서 남쪽으로",
+          "noteEn": "Head south from Exit 4 or 5."
         }
       ],
       "tip": "플라네타륨 표는 아침에 매진되는 일이 많다",
+      "tipEn": "Planetarium tickets often sell out in the morning.",
       "sources": [
         "https://www.knt.co.jp/meito/sp/nagoya_kagakukan/"
       ]
@@ -462,7 +487,8 @@
           "line": "nagoya.H",
           "walkMinutes": 1,
           "exit": null,
-          "note": "약. JR 名古屋역 사쿠라도리 출구(桜通口)에서는 약 5분"
+          "note": "약. JR 名古屋역 사쿠라도리 출구(桜通口)에서는 약 5분",
+          "noteEn": "About 5 min from the Sakura-dori Exit (桜通口) of JR 名古屋 Station."
         },
         {
           "ja": "名古屋",

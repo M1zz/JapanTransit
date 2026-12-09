@@ -1,2 +1,3 @@
-"NSCameraUsageDescription" = "Reads the departure board and train front so we can tell you whether to board.";
+"CFBundleDisplayName" = "Japan Transit";
+"NSCameraUsageDescription" = "Reads the departure board and the front of the train to tell you whether it's the right one to board.";
 "NSLocationWhenInUseUsageDescription" = "Finds the station nearest to you.";

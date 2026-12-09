@@ -22,10 +22,12 @@
           "line": "kyoto.K",
           "walkMinutes": 22,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). JR奈良線 稲荷駅 바로 앞, 京阪本線 伏見稲荷駅 徒歩約5分(공식)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). JR奈良線 稲荷駅 바로 앞, 京阪本線 伏見稲荷駅 徒歩約5分(공식)",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). JR Nara Line 稲荷駅 is right in front; Keihan Main Line 伏見稲荷駅 is about 5 min on foot (official)."
         }
       ],
       "tip": "교토역에서 JR 나라선으로 두 정거장, 이나리역에서 내리면 바로 정문입니다.",
+      "tipEn": "From Kyoto Station, ride the JR Nara Line two stops to Inari. The main gate is right outside.",
       "sources": [
         "https://inari.jp/access/",
         "https://ja.wikipedia.org/wiki/伏見稲荷大社"
@@ -51,10 +53,12 @@
           "line": "kyoto.T",
           "walkMinutes": 28,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 京阪本線 清水五条駅 徒歩約25分, 市バス 五条坂·清水道 徒歩10分(공식)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 京阪本線 清水五条駅 徒歩約25分, 市バス 五条坂·清水道 徒歩10分(공식)",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). Keihan Main Line 清水五条駅 is about 25 min on foot; city bus stops 五条坂 and 清水道 are about 10 min (official)."
         }
       ],
       "tip": "교토역에서 시버스 206번(또는 100번)으로 고조자카·기요미즈미치에서 내려 언덕을 10분 오릅니다.",
+      "tipEn": "From Kyoto Station, take city bus 206 (or 100) to Gojozaka or Kiyomizu-michi, then walk 10 min uphill.",
       "sources": [
         "https://www.kiyomizudera.or.jp/access.php",
         "https://ja.wikipedia.org/wiki/清水寺"
@@ -81,10 +85,12 @@
           "line": "kyoto.K",
           "walkMinutes": 44,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 역 위 北大路バスターミナル에서 市バス 102·204·205·M1로 金閣寺道 하차, 徒歩約2分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 역 위 北大路バスターミナル에서 市バス 102·204·205·M1로 金閣寺道 하차, 徒歩約2分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). From 北大路バスターミナル above the station, take city bus 102, 204, 205, or M1 to 金閣寺道, then about 2 min on foot."
         }
       ],
       "tip": "지하철역에서 바로 갈 수 없습니다. 기타오지역 버스터미널에서 버스로 갈아타세요. 은각사(긴카쿠지)와 헷갈리지 마세요.",
+      "tipEn": "No subway station is within walking distance. Transfer to a bus at the Kitaoji Station bus terminal. Don't confuse it with Ginkaku-ji (Silver Pavilion).",
       "sources": [
         "https://www.shokoku-ji.jp/kinkakuji/access/",
         "https://ja.wikipedia.org/wiki/鹿苑寺",
@@ -111,10 +117,12 @@
           "line": "kyoto.T",
           "walkMinutes": 36,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 난젠지와 철학의 길을 따라 걷는 경로. 市バス 銀閣寺道 徒歩約10分, 銀閣寺前 徒歩約6分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 난젠지와 철학의 길을 따라 걷는 경로. 市バス 銀閣寺道 徒歩約10分, 銀閣寺前 徒歩約6分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). The route passes Nanzen-ji and the Philosopher's Path. About 10 min on foot from city bus stop 銀閣寺道, or about 6 min from 銀閣寺前."
         }
       ],
       "tip": "교토역에서는 시버스 5번으로 긴카쿠지미치, 급행 100번으로 긴카쿠지마에에서 내립니다. 금각사(킨카쿠지)와 다른 절입니다.",
+      "tipEn": "From Kyoto Station, take city bus 5 to Ginkakuji-michi, or Express bus 100 to Ginkakuji-mae. It's a different temple from Kinkaku-ji (Golden Pavilion).",
       "sources": [
         "https://www.shokoku-ji.jp/ginkakuji/access/",
         "https://ja.wikipedia.org/wiki/慈照寺",
@@ -140,17 +148,20 @@
           "line": "kyoto.T",
           "walkMinutes": 32,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(길 중간 지점 기준). 걷기엔 멀다(20분 넘음). 남쪽 끝 若王子橋는 난젠지를 지나 더 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(길 중간 지점 기준). 걷기엔 멀다(20분 넘음). 남쪽 끝 若王子橋는 난젠지를 지나 더 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance (to the path's midpoint). Too far to walk (20+ min). The south end at 若王子橋 is closer, past Nanzen-ji."
         },
         {
           "ja": "東山",
           "line": "kyoto.T",
           "walkMinutes": 37,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(길 중간 지점 기준). 걷기엔 멀다(20분 넘음)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(길 중간 지점 기준). 걷기엔 멀다(20분 넘음)",
+          "noteEn": "No official walk time; estimated from straight-line distance (to the path's midpoint). Too far to walk (20+ min)."
         }
       ],
       "tip": "남쪽 끝은 냐쿠오지바시(구마노냐쿠오지 신사 옆), 북쪽 끝은 은각사 서쪽 긴카쿠지바시입니다. 약 1.5km라 한쪽에서 내려 반대쪽으로 걸으면 됩니다.",
+      "tipEn": "The south end is Nyakuoji Bridge (by Kumano Nyakuoji Shrine); the north end is Ginkakuji Bridge, west of Ginkaku-ji. It's about 1.5 km, so start at one end and walk to the other.",
       "sources": [
         "https://ja.wikipedia.org/wiki/哲学の道"
       ]
@@ -175,10 +186,12 @@
           "line": "kyoto.T",
           "walkMinutes": 56,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(도게쓰교 기준). 걸어가기엔 멀다(20분 넘음). 같은 곳의 京福嵐山本線(嵐電) 嵐電天神川駅에서 종점 嵐山駅까지. JR嵯峨野線 嵯峨嵐山駅, 阪急嵐山線 嵐山駅도 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(도게쓰교 기준). 걸어가기엔 멀다(20분 넘음). 같은 곳의 京福嵐山本線(嵐電) 嵐電天神川駅에서 종점 嵐山駅까지. JR嵯峨野線 嵯峨嵐山駅, 阪急嵐山線 嵐山駅도 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance (to Togetsukyo Bridge). Too far to walk (20+ min). From 嵐電天神川駅 at the same spot, ride the Keifuku Arashiyama Line (Randen) to the last stop, 嵐山駅. JR Sagano Line 嵯峨嵐山駅 and Hankyu Arashiyama Line 嵐山駅 are also close."
         }
       ],
       "tip": "교토역에서는 JR 사가노선 사가아라시야마역, 시내에서는 지하철 우즈마사텐진가와역에서 란덴으로 갈아타 아라시야마역이 편합니다.",
+      "tipEn": "From Kyoto Station, take the JR Sagano Line to Saga-Arashiyama. From downtown, transfer at Uzumasa Tenjingawa subway station to the Randen for Arashiyama.",
       "sources": [
         "https://ja.wikipedia.org/wiki/渡月橋",
         "https://ja.wikipedia.org/wiki/嵐山"
@@ -204,10 +217,12 @@
           "line": "kyoto.T",
           "walkMinutes": 59,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 京福嵐山本線으로 嵐山駅 徒歩約10分. JR嵯峨野線 嵯峨嵐山駅 徒歩約13分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 京福嵐山本線으로 嵐山駅 徒歩約10分. JR嵯峨野線 嵯峨嵐山駅 徒歩約13分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). From 嵐電天神川駅, take the Keifuku Arashiyama Line to 嵐山駅, then about 10 min on foot. JR Sagano Line 嵯峨嵐山駅 is about 13 min on foot."
         }
       ],
       "tip": "란덴 아라시야마역에서 덴류지 북문 쪽으로 걸어가면 대나무숲이 나옵니다. 아침 일찍 가야 덜 붐빕니다.",
+      "tipEn": "From Randen Arashiyama Station, walk toward Tenryu-ji's north gate to reach the bamboo grove. Go early in the morning to beat the crowds.",
       "sources": [
         "https://ja.wikipedia.org/wiki/嵐山竹林の小径",
         "https://ja.wikipedia.org/wiki/嵐山"
@@ -232,10 +247,12 @@
           "line": "kyoto.T",
           "walkMinutes": 63,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 京福嵐山本線으로 嵐山駅 徒歩約6分. JR嵯峨野線 嵯峨嵐山駅 徒歩約13分, 阪急嵐山線 嵐山駅 徒歩約15分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 京福嵐山本線으로 嵐山駅 徒歩約6分. JR嵯峨野線 嵯峨嵐山駅 徒歩約13分, 阪急嵐山線 嵐山駅 徒歩約15分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). From 嵐電天神川駅, take the Keifuku Arashiyama Line to 嵐山駅, then about 6 min on foot. JR Sagano Line 嵯峨嵐山駅 is about 13 min on foot; Hankyu Arashiyama Line 嵐山駅 about 15 min."
         }
       ],
       "tip": "란덴 아라시야마역에서 걸어서 약 6분입니다. 버스는 아라시야마 텐류지마에 정류장이 바로 앞입니다.",
+      "tipEn": "About a 6-min walk from Randen Arashiyama Station. By bus, the Arashiyama Tenryuji-mae stop is right out front.",
       "sources": [
         "https://ja.wikipedia.org/wiki/天龍寺"
       ]
@@ -261,17 +278,20 @@
           "line": "kyoto.T",
           "walkMinutes": 11,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 가장 가까운 역은 京阪本線 祇園四条駅"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 가장 가까운 역은 京阪本線 祇園四条駅",
+          "noteEn": "No official walk time; estimated from straight-line distance. The closest station is 祇園四条駅 on the Keihan Main Line."
         },
         {
           "ja": "東山",
           "line": "kyoto.T",
           "walkMinutes": 13,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         }
       ],
       "tip": "가장 가까운 역은 게이한 기온시조역입니다. 지하철 시조역(가라스마선)과 이름이 비슷하니 주의하세요.",
+      "tipEn": "The closest station is Keihan Gion-Shijo. Don't confuse it with the similarly named Shijo subway station (Karasuma Line).",
       "sources": [
         "https://ja.wikipedia.org/wiki/祇園",
         "https://ja.wikipedia.org/wiki/花見小路通"
@@ -296,17 +316,20 @@
           "line": "kyoto.T",
           "walkMinutes": 11,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 祇園四条駅 徒歩約5分, 阪急京都線 京都河原町駅 徒歩約8分(공식)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 祇園四条駅 徒歩約5分, 阪急京都線 京都河原町駅 徒歩約8分(공식)",
+          "noteEn": "No official walk time; estimated from straight-line distance. Keihan Main Line 祇園四条駅 is about 5 min on foot; Hankyu Kyoto Line 京都河原町駅 about 8 min (official)."
         },
         {
           "ja": "三条京阪",
           "line": "kyoto.T",
           "walkMinutes": 13,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         }
       ],
       "tip": "시조도리 동쪽 끝의 붉은 문이 야사카 신사입니다. 기요미즈데라까지 걸어서 이어 가기 좋습니다.",
+      "tipEn": "Yasaka Shrine is the red gate at the east end of Shijo-dori. It's an easy walk on to Kiyomizu-dera.",
       "sources": [
         "https://www.yasaka-jinja.or.jp/about/access/",
         "https://ja.wikipedia.org/wiki/八坂神社"
@@ -331,17 +354,20 @@
           "line": "kyoto.K",
           "walkMinutes": 3,
           "exit": null,
-          "note": "공식 약 3분. 阪急京都線 烏丸駅 徒歩約3分, 京都河原町駅 徒歩約4分"
+          "note": "공식 약 3분. 阪急京都線 烏丸駅 徒歩約3分, 京都河原町駅 徒歩約4分",
+          "noteEn": "Officially about 3 min. Hankyu Kyoto Line 烏丸駅 is about 3 min on foot; 京都河原町駅 about 4 min."
         },
         {
           "ja": "京都市役所前",
           "line": "kyoto.T",
           "walkMinutes": 12,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         }
       ],
       "tip": "시장 서쪽 입구(다카쿠라)는 시조역, 동쪽 입구(데라마치)는 가와라마치에서 가깝습니다.",
+      "tipEn": "The market's west entrance (Takakura) is near Shijo Station; the east entrance (Teramachi) is near Kawaramachi.",
       "sources": [
         "https://www.kyoto-nishiki.or.jp/access/",
         "https://ja.wikipedia.org/wiki/錦市場",
@@ -366,17 +392,20 @@
           "line": "kyoto.T",
           "walkMinutes": 1,
           "exit": null,
-          "note": "약 1분"
+          "note": "약 1분",
+          "noteEn": "About 1 min."
         },
         {
           "ja": "二条",
           "line": "kyoto.T",
           "walkMinutes": 10,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. JR嵯峨野線 二条駅도 같은 곳"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. JR嵯峨野線 二条駅도 같은 곳",
+          "noteEn": "No official walk time; estimated from straight-line distance. Same location as JR Sagano Line 二条駅."
         }
       ],
       "tip": "비슷한 이름의 니조역보다 니조조마에역이 정문에 훨씬 가깝습니다.",
+      "tipEn": "Nijojo-mae Station is much closer to the main gate than the similarly named Nijo Station.",
       "sources": [
         "https://nijo-jocastle.city.kyoto.lg.jp/access/",
         "https://ja.wikipedia.org/wiki/二条城",
@@ -403,17 +432,20 @@
           "line": "kyoto.K",
           "walkMinutes": 8,
           "exit": null,
-          "note": "공개 입구 세이쇼몬(清所門)까지 乾御門을 지나 남쪽으로 약 8분"
+          "note": "공개 입구 세이쇼몬(清所門)까지 乾御門을 지나 남쪽으로 약 8분",
+          "noteEn": "About 8 min south past 乾御門 to the public entrance, Seishomon (清所門)."
         },
         {
           "ja": "丸太町",
           "line": "kyoto.K",
           "walkMinutes": 16,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 교엔이 넓어 공개 입구까지는 더 걸린다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 교엔이 넓어 공개 입구까지는 더 걸린다",
+          "noteEn": "No official walk time; estimated from straight-line distance. The Gyoen grounds are large, so reaching the public entrance takes longer."
         }
       ],
       "tip": "일반 공개 입구는 서쪽 세이쇼몬입니다. 교엔(공원)은 넓어서 남쪽 마루타마치역에서 걸으면 오래 걸립니다.",
+      "tipEn": "The public entrance is Seishomon on the west side. The Gyoen (park) is huge, so walking from Marutamachi Station to the south takes a while.",
       "sources": [
         "https://ja.wikipedia.org/wiki/京都御所"
       ]
@@ -438,10 +470,12 @@
           "line": "kyoto.K",
           "walkMinutes": 18,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 七条駅 徒歩約5分이 더 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 七条駅 徒歩約5分이 더 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance. Keihan Main Line 七条駅 is closer, about 5 min on foot."
         }
       ],
       "tip": "교토역에서는 시버스 206·208번으로 하쿠부쓰칸 산주산겐도마에에서 내리면 바로입니다.",
+      "tipEn": "From Kyoto Station, take city bus 206 or 208 to Hakubutsukan Sanjusangendo-mae; it's right there.",
       "sources": [
         "https://ja.wikipedia.org/wiki/三十三間堂"
       ]
@@ -466,17 +500,20 @@
           "line": "kyoto.K",
           "walkMinutes": 18,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 近鉄京都線 東寺駅 徒歩約10分이 더 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 近鉄京都線 東寺駅 徒歩約10分이 더 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance. Kintetsu Kyoto Line 東寺駅 is closer, about 10 min on foot."
         },
         {
           "ja": "京都",
           "line": "kyoto.K",
           "walkMinutes": 15,
           "exit": null,
-          "note": "공식: JR京都駅 八条口에서 약 15분(약 1.1km)"
+          "note": "공식: JR京都駅 八条口에서 약 15분(약 1.1km)",
+          "noteEn": "Official: about 15 min (about 1.1 km) from the 八条口 exit of JR 京都駅."
         }
       ],
       "tip": "교토역 하치조 출구(남쪽)에서 서남쪽으로 걸어가면 오층탑이 보입니다.",
+      "tipEn": "From Kyoto Station's Hachijo Exit (south side), walk southwest until you see the five-story pagoda.",
       "sources": [
         "https://toji.or.jp/access/",
         "https://ja.wikipedia.org/wiki/東寺"
@@ -501,10 +538,12 @@
           "line": "kyoto.T",
           "walkMinutes": 10,
           "exit": "1",
-          "note": "공식 1번 출구에서 도보 약 10분. 京阪鴨東線 三条駅·神宮丸太町駅 徒歩約15分"
+          "note": "공식 1번 출구에서 도보 약 10분. 京阪鴨東線 三条駅·神宮丸太町駅 徒歩約15分",
+          "noteEn": "Officially about 10 min on foot from Exit 1. Keihan Oto Line 三条駅 and 神宮丸太町駅 are about 15 min on foot."
         }
       ],
       "tip": "오카자키 공원의 커다란 붉은 도리이를 지나 북쪽으로 가면 됩니다.",
+      "tipEn": "Pass under the huge red torii gate in Okazaki Park and head north.",
       "sources": [
         "https://www.heianjingu.or.jp/access/",
         "https://ja.wikipedia.org/wiki/平安神宮"
@@ -529,10 +568,12 @@
           "line": "kyoto.T",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약 5분. 인클라인(옛 철길) 옆 터널로 간다"
+          "note": "약 5분. 인클라인(옛 철길) 옆 터널로 간다",
+          "noteEn": "About 5 min, through the tunnel beside the Incline (old railway tracks)."
         }
       ],
       "tip": "게아게역에서 나와 벽돌 터널(네지리만포)을 지나면 가깝습니다. 철학의 길 남쪽 끝과 이어집니다.",
+      "tipEn": "From Keage Station, go through the brick tunnel (Nejiri-mampo) and you're nearly there. It connects to the south end of the Philosopher's Path.",
       "sources": [
         "https://ja.wikipedia.org/wiki/南禅寺"
       ]
@@ -558,10 +599,12 @@
           "line": "kyoto.T",
           "walkMinutes": 23,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 京阪本線 祇園四条駅이나 阪急京都線 京都河原町駅에서 걸어 오는 길이 흔하다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). 京阪本線 祇園四条駅이나 阪急京都線 京都河原町駅에서 걸어 오는 길이 흔하다",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). Most people walk from Keihan Main Line 祇園四条駅 or Hankyu Kyoto Line 京都河原町駅."
         }
       ],
       "tip": "기요미즈데라로 오르는 옛 돌계단 거리입니다. 야사카 신사에서 남쪽으로 걸어오면 자연스럽게 지납니다.",
+      "tipEn": "Old stone-stepped lanes leading up to Kiyomizu-dera. Walk south from Yasaka Shrine and you'll pass right through them.",
       "sources": [
         "https://ja.wikipedia.org/wiki/産寧坂"
       ]
@@ -585,7 +628,8 @@
           "line": "kyoto.T",
           "walkMinutes": 16,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 祇園四条駅 徒歩約18分, 阪急京都線 京都河原町駅 徒歩約21分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京阪本線 祇園四条駅 徒歩約18分, 阪急京都線 京都河原町駅 徒歩約21分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Keihan Main Line 祇園四条駅 is about 18 min on foot; Hankyu Kyoto Line 京都河原町駅 about 21 min."
         }
       ],
       "tip": "",
@@ -612,17 +656,20 @@
           "line": "kyoto.T",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         },
         {
           "ja": "京都市役所前",
           "line": "kyoto.T",
           "walkMinutes": 6,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         }
       ],
       "tip": "가모가와 서쪽 강변의 좁은 골목입니다. 북쪽 끝은 산조도리 한 블록 아래, 남쪽 끝은 시조도리입니다.",
+      "tipEn": "A narrow alley on the west bank of the Kamo River. The north end is one block below Sanjo-dori; the south end is Shijo-dori.",
       "sources": [
         "https://ja.wikipedia.org/wiki/先斗町"
       ]
@@ -645,10 +692,12 @@
           "line": "kyoto.K",
           "walkMinutes": 2,
           "exit": null,
-          "note": "공식: JR京都駅 中央口에서 徒歩2分. 지하철 개찰구 쪽 지하상가 포르타에서 타워 지하 입구(11~23시)로 이어진다"
+          "note": "공식: JR京都駅 中央口에서 徒歩2分. 지하철 개찰구 쪽 지하상가 포르타에서 타워 지하 입구(11~23시)로 이어진다",
+          "noteEn": "Official: 2 min on foot from the 中央口 exit of JR 京都駅. From the subway gates, the Porta underground mall leads to the tower's basement entrance (11:00–23:00)."
         }
       ],
       "tip": "교토역 중앙 출구(가라스마 출구) 맞은편입니다.",
+      "tipEn": "Right across from Kyoto Station's Central (Karasuma) Exit.",
       "sources": [
         "https://www.kyoto-tower.jp/access/",
         "https://ja.wikipedia.org/wiki/京都タワー"
@@ -674,10 +723,12 @@
           "line": "kyoto.K",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 역 건물 지하상가 포르타가 지하철 개찰구와 바로 이어진다"
+          "note": "직결. 역 건물 지하상가 포르타가 지하철 개찰구와 바로 이어진다",
+          "noteEn": "Directly connected. The station building's Porta underground mall links straight to the subway gates."
         }
       ],
       "tip": "대계단은 행사장으로도 쓰이고, 꼭대기에는 지상 45m 높이의 공중 통로(약 185m)가 지나갑니다.",
+      "tipEn": "The Grand Staircase doubles as an event venue, and a skywalk (about 185 m long) runs across the top, 45 m above the ground.",
       "sources": [
         "https://ja.wikipedia.org/wiki/京都駅ビル"
       ]
@@ -701,10 +752,12 @@
           "line": "kyoto.K",
           "walkMinutes": 22,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). JR奈良線·京阪本線 東福寺駅 徒歩約10分, 京阪本線 鳥羽街道駅 徒歩約8分이 더 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걷기엔 멀다(20분 넘음). JR奈良線·京阪本線 東福寺駅 徒歩約10分, 京阪本線 鳥羽街道駅 徒歩約8分이 더 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). 東福寺駅 (JR Nara Line and Keihan Main Line) is closer, about 10 min on foot, as is Keihan Main Line 鳥羽街道駅, about 8 min."
         }
       ],
       "tip": "교토역에서 JR 나라선으로 한 정거장 도후쿠지역에서 내리세요. 후시미이나리와 같은 노선입니다.",
+      "tipEn": "From Kyoto Station, ride the JR Nara Line one stop to Tofukuji. It's the same line as Fushimi Inari.",
       "sources": [
         "https://tofukuji.jp/access/",
         "https://ja.wikipedia.org/wiki/東福寺"
@@ -729,10 +782,12 @@
           "line": "kyoto.T",
           "walkMinutes": 10,
           "exit": "2",
-          "note": "공식 2번 출구에서 도보 약 10분"
+          "note": "공식 2번 출구에서 도보 약 10분",
+          "noteEn": "Officially about 10 min on foot from Exit 2."
         }
       ],
       "tip": "교토역에서는 JR로 야마시나역까지 간 뒤 지하철 도자이선으로 갈아타는 게 빠릅니다.",
+      "tipEn": "From Kyoto Station, it's fastest to take JR to Yamashina and transfer to the Tozai subway line.",
       "sources": [
         "https://www.daigoji.or.jp/access/",
         "https://ja.wikipedia.org/wiki/醍醐寺"
@@ -757,10 +812,12 @@
           "line": "kyoto.K",
           "walkMinutes": 20,
           "exit": null,
-          "note": "JR京都駅 烏丸中央口 徒歩約20分. JR嵯峨野線 梅小路京都西駅 徒歩約2分이 가장 가깝다"
+          "note": "JR京都駅 烏丸中央口 徒歩約20分. JR嵯峨野線 梅小路京都西駅 徒歩約2分이 가장 가깝다",
+          "noteEn": "About 20 min on foot from the 烏丸中央口 exit of JR 京都駅. Closest is JR Sagano Line 梅小路京都西駅, about 2 min on foot."
         }
       ],
       "tip": "교토역에서 JR 사가노선으로 한 정거장 우메코지교토니시역에서 내리면 바로입니다.",
+      "tipEn": "From Kyoto Station, ride the JR Sagano Line one stop to Umekoji-Kyotonishi; the museum is right there.",
       "sources": [
         "https://ja.wikipedia.org/wiki/京都鉄道博物館"
       ]
@@ -785,10 +842,12 @@
           "line": "kyoto.T",
           "walkMinutes": 15,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京福嵐山本線(嵐電) 太秦広隆寺駅 徒歩約5分(정문), JR嵯峨野線 太秦駅 徒歩約5分(撮影所口)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 京福嵐山本線(嵐電) 太秦広隆寺駅 徒歩約5分(정문), JR嵯峨野線 太秦駅 徒歩約5分(撮影所口)",
+          "noteEn": "No official walk time; estimated from straight-line distance. Keifuku Arashiyama Line (Randen) 太秦広隆寺駅 is about 5 min on foot (main gate); JR Sagano Line 太秦駅 about 5 min (撮影所口)."
         }
       ],
       "tip": "란덴 우즈마사코류지역에서 내리면 정문이 가깝습니다.",
+      "tipEn": "Get off the Randen at Uzumasa-Koryuji; it's close to the main gate.",
       "sources": [
         "https://ja.wikipedia.org/wiki/東映太秦映画村"
       ]
@@ -813,10 +872,12 @@
           "line": "kyoto.T",
           "walkMinutes": 43,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 帷子ノ辻 갈아타 京福北野線 龍安寺駅 徒歩約7分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 嵐電天神川駅에서 帷子ノ辻 갈아타 京福北野線 龍安寺駅 徒歩約7分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). From 嵐電天神川駅, change at 帷子ノ辻 to the Keifuku Kitano Line; 龍安寺駅 is about 7 min on foot."
         }
       ],
       "tip": "란덴 기타노선 료안지역에서 걸어서 약 7분입니다.",
+      "tipEn": "About a 7-min walk from Ryoanji Station on the Randen Kitano Line.",
       "sources": [
         "https://ja.wikipedia.org/wiki/龍安寺"
       ]
@@ -841,10 +902,12 @@
           "line": "kyoto.K",
           "walkMinutes": 20,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 가모가와를 건너야 한다. 京阪鴨東線 出町柳駅 徒歩約10~12分이 더 가깝다"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 가모가와를 건너야 한다. 京阪鴨東線 出町柳駅 徒歩約10~12分이 더 가깝다",
+          "noteEn": "No official walk time; estimated from straight-line distance. You have to cross the Kamo River. Keihan Oto Line 出町柳駅 is closer, about 10–12 min on foot."
         }
       ],
       "tip": "게이한 데마치야나기역에서 다다스 숲을 지나 북쪽으로 걸어가는 길이 일반적입니다.",
+      "tipEn": "The usual route is from Keihan Demachiyanagi Station, walking north through Tadasu Forest.",
       "sources": [
         "https://www.shimogamo-jinja.or.jp/access/",
         "https://ja.wikipedia.org/wiki/賀茂御祖神社"
@@ -870,17 +933,20 @@
           "line": "kyoto.K",
           "walkMinutes": 36,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 市バス 51·203으로 北野天満宮前까지 약 15분(공식). 京福北野線 北野白梅町駅 徒歩約5分"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 市バス 51·203으로 北野天満宮前까지 약 15분(공식). 京福北野線 北野白梅町駅 徒歩約5分",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). City bus 51 or 203 to 北野天満宮前 takes about 15 min (official). Keifuku Kitano Line 北野白梅町駅 is about 5 min on foot."
         },
         {
           "ja": "二条",
           "line": "kyoto.T",
           "walkMinutes": 33,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 市バス 55로 北野天満宮前까지 약 15분(공식)"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림. 걸어가기엔 멀다(20분 넘음). 市バス 55로 北野天満宮前까지 약 15분(공식)",
+          "noteEn": "No official walk time; estimated from straight-line distance. Too far to walk (20+ min). City bus 55 to 北野天満宮前 takes about 15 min (official)."
         }
       ],
       "tip": "교토역에서는 시버스 50번으로 기타노텐만구마에에서 내립니다(약 35분). 금각사와 묶어 다니기 좋습니다.",
+      "tipEn": "From Kyoto Station, take city bus 50 to Kitano-Tenmangu-mae (about 35 min). Easy to combine with Kinkaku-ji.",
       "sources": [
         "https://kitanotenmangu.or.jp/access/",
         "https://ja.wikipedia.org/wiki/北野天満宮"
@@ -907,17 +973,20 @@
           "line": "kyoto.T",
           "walkMinutes": 9,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(상점가 중간 기준). 북쪽 끝 산조도리 쪽 역. 남쪽 끝 시조도리 쪽은 阪急京都線 京都河原町駅"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림(상점가 중간 기준). 북쪽 끝 산조도리 쪽 역. 남쪽 끝 시조도리 쪽은 阪急京都線 京都河原町駅",
+          "noteEn": "No official walk time; estimated from straight-line distance (to the arcades' midpoint). This station serves the north end at Sanjo-dori. For the south end at Shijo-dori, use Hankyu Kyoto Line 京都河原町駅."
         },
         {
           "ja": "三条京阪",
           "line": "kyoto.T",
           "walkMinutes": 11,
           "exit": null,
-          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림"
+          "note": "약. 출처에 도보 시간이 없어 좌표 직선거리로 어림",
+          "noteEn": "No official walk time; estimated from straight-line distance."
         }
       ],
       "tip": "남쪽 끝은 시조도리, 니시키 시장 동쪽 입구와 바로 이어집니다.",
+      "tipEn": "The south end is at Shijo-dori and connects directly to Nishiki Market's east entrance.",
       "sources": [
         "https://ja.wikipedia.org/wiki/新京極",
         "https://ja.wikipedia.org/wiki/寺町通",

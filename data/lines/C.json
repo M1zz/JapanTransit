@@ -2,6 +2,7 @@
   "id": "C",
   "operator": "東京メトロ",
   "operatorKo": "도쿄메트로",
+  "operatorEn": "Tokyo Metro",
   "nameJa": "千代田線",
   "nameKo": "지요다선",
   "nameEn": "Chiyoda Line",
@@ -229,6 +230,7 @@
         "メトロホームウェイ"
       ],
       "nameKo": "특급 로맨스카 (전석지정 유료특급)",
+      "nameEn": "Romancecar (reserved)",
       "stops": [
         "北千住",
         "大手町",

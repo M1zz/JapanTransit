@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "京阪電気鉄道",
   "operatorKo": "게이한 전기철도",
+  "operatorEn": "Keihan",
   "nameJa": "京阪中之島線",
   "nameKo": "게이한 나카노시마선",
   "nameEn": "Keihan Nakanoshima Line",
@@ -89,6 +90,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "中之島",
         "渡辺橋",
@@ -104,6 +106,7 @@
         "区間急行"
       ],
       "nameKo": "구간급행",
+      "nameEn": "Sub. Express",
       "stops": [
         "中之島",
         "渡辺橋",
@@ -119,6 +122,7 @@
         "準急"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "中之島",
         "渡辺橋",
@@ -134,6 +138,7 @@
         "通勤準急"
       ],
       "nameKo": "통근준급",
+      "nameEn": "Commuter Semi-Express",
       "stops": [
         "中之島",
         "渡辺橋",
@@ -149,6 +154,7 @@
         "快速急行"
       ],
       "nameKo": "쾌속급행",
+      "nameEn": "Rapid Express",
       "stops": [
         "中之島",
         "渡辺橋",
@@ -164,6 +170,7 @@
         "通勤快急"
       ],
       "nameKo": "통근쾌급",
+      "nameEn": "Commuter Rapid Express",
       "stops": [
         "中之島",
         "渡辺橋",

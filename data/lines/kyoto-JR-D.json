@@ -3,6 +3,7 @@
   "region": "kyoto",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "奈良線",
   "nameKo": "나라선",
   "nameEn": "Nara Line",
@@ -244,6 +245,7 @@
         "みやこ路"
       ],
       "nameKo": "미야코지 쾌속",
+      "nameEn": "Miyakoji Rapid",
       "stops": [
         "京都",
         "東福寺",
@@ -266,6 +268,7 @@
         "区間快"
       ],
       "nameKo": "구간쾌속",
+      "nameEn": "Regional Rapid",
       "stops": [
         "京都",
         "東福寺",

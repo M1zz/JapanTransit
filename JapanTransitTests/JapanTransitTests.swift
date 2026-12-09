@@ -149,12 +149,12 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(routes.count, 1)
         XCTAssertEqual(Set(routes).count, routes.count)
         for r in routes { check(r, from: r.segments.first!.boarding.ja, to: r.segments.last!.alighting.ja) }
-        XCTAssertEqual(RoutePlanner.label(for: routes[0], in: routes), "추천")
+        XCTAssertEqual(RoutePlanner.label(for: routes[0], in: routes), String(localized: "추천"))
         for r in routes.dropFirst() {
             XCTAssertLessThanOrEqual(r.estimatedMinutes, routes[0].estimatedMinutes + RoutePlanner.detourMinutes + 1)
             let label = RoutePlanner.label(for: r, in: routes)
-            if label.hasPrefix("요금") { XCTAssertLessThan(r.operatorChanges, routes[0].operatorChanges) }
-            if label == "환승 적게" { XCTAssertLessThan(r.transferCount, routes[0].transferCount) }
+            if [String(localized: "요금 한 번"), String(localized: "요금 덜 나뉨")].contains(label) { XCTAssertLessThan(r.operatorChanges, routes[0].operatorChanges) }
+            if label == String(localized: "환승 적게") { XCTAssertLessThan(r.transferCount, routes[0].transferCount) }
         }
     }
 
@@ -188,7 +188,7 @@ final class RoutePlannerTests: XCTestCase {
         for (a, b) in [("池袋", "浅草"), ("渋谷", "押上"), ("新宿", "東京"), ("中野", "大門")] {
             let routes = planner.routes(from: a, to: b)
             guard let first = routes.first else { continue }
-            for r in routes where RoutePlanner.label(for: r, in: routes) == "환승 적게" {
+            for r in routes where RoutePlanner.label(for: r, in: routes) == String(localized: "환승 적게") {
                 XCTAssertLessThan(r.transferCount, first.transferCount, "\(a)→\(b)")
             }
         }

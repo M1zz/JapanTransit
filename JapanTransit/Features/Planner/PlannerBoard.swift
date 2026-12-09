@@ -15,12 +15,12 @@ struct PlannerStationRow: View {
     var body: some View {
         Button(action: action) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(line.map { "\(eyebrow) · \($0.nameKo)" } ?? eyebrow)
+                Text(line.map { "\(eyebrow) · \($0.name)" } ?? eyebrow)
                     .font(.subheadline.weight(.bold))
                     .foregroundStyle(Theme.inkSoft)
                     .lineLimit(1)
                 if let place {
-                    StationName(ko: place.ko, ja: place.ja, en: place.en, marks: place.marks, large: true, highlight: line?.id)
+                    StationName(name: place.name, ja: place.ja, en: place.en, marks: place.marks, large: true, highlight: line?.id)
                 } else {
                     // 남색 = 누를 수 있는 것
                     Text(placeholder)
@@ -33,7 +33,7 @@ struct PlannerStationRow: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(place.map { "\(eyebrow): \($0.ko)" } ?? "\(eyebrow)역 고르기")
+        .accessibilityLabel(place.map { "\(eyebrow): \($0.name)" } ?? placeholder)
     }
 }
 
@@ -77,11 +77,11 @@ struct RouteBoardRow: View {
 extension Route {
     /// "8정거장 · 환승 1번 · 직통으로 그대로 가요": 경로 목록의 요약 한 줄.
     var summaryLine: String {
-        var parts = ["\(stopCount)정거장"]
-        parts.append(transferCount == 0 ? "갈아타지 않아요" : "환승 \(transferCount)번")
-        if throughCount > 0 { parts.append("직통으로 그대로 가요") }
-        if faresAddedOnTrain { parts.append("요금은 두 회사 합산") }
-        else if operatorChanges > 0 { parts.append("회사가 바뀌어 요금이 따로") }
+        var parts = [String(localized: "\(stopCount)정거장")]
+        parts.append(transferCount == 0 ? String(localized: "갈아타지 않아요") : String(localized: "환승 \(transferCount)번"))
+        if throughCount > 0 { parts.append(String(localized: "직통으로 그대로 가요")) }
+        if faresAddedOnTrain { parts.append(String(localized: "요금은 두 회사 합산")) }
+        else if operatorChanges > 0 { parts.append(String(localized: "회사가 바뀌어 요금이 따로")) }
         return parts.joined(separator: " · ")
     }
 }

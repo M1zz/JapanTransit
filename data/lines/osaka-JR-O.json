@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "JR西日本",
   "operatorKo": "JR 서일본",
+  "operatorEn": "JR West",
   "nameJa": "大阪環状線",
   "nameKo": "오사카 순환선",
   "nameEn": "Osaka Loop Line",
@@ -254,6 +255,7 @@
         "大和路快速"
       ],
       "nameKo": "야마토지 쾌속",
+      "nameEn": "Yamatoji Rapid",
       "stops": [
         "天王寺",
         "寺田町",
@@ -281,6 +283,7 @@
         "紀州路快速"
       ],
       "nameKo": "간쿠 쾌속·기슈지 쾌속",
+      "nameEn": "Kansai Airport / Kishuji Rapid",
       "stops": [
         "天王寺",
         "寺田町",
@@ -307,6 +310,7 @@
         "はるか"
       ],
       "nameKo": "특급 하루카",
+      "nameEn": "Haruka",
       "stops": [
         "大阪",
         "天王寺"
@@ -320,6 +324,7 @@
         "くろしお"
       ],
       "nameKo": "특급 구로시오",
+      "nameEn": "Ltd. Exp. Kuroshio",
       "stops": [
         "大阪",
         "天王寺"
@@ -333,6 +338,7 @@
         "らくラクやまと"
       ],
       "nameKo": "특급 라쿠라쿠 야마토",
+      "nameEn": "Ltd. Exp. Raku Raku Yamato",
       "stops": [
         "大阪",
         "天王寺"

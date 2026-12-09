@@ -23,7 +23,7 @@ struct DestinationMap: View {
             GuideHeading(title: "행선지")
             Diagram(segment: segment, guide: guide)
                 .frame(height: guide.junction == nil ? 62 : 96)
-                .accessibilityLabel("\(segment.alighting.ko)까지 \(segment.stopCount)정거장")
+                .accessibilityLabel("\(segment.alighting.name)까지 \(segment.stopCount)정거장")
             board(guide)
             avoid(guide)
         }
@@ -39,14 +39,14 @@ struct DestinationMap: View {
             VStack(alignment: .leading, spacing: 6) {
                 Verdict(ok: true, text: "이 글자면 타세요")
                 DestinationChips(names: far, fill: Theme.signBoard)
-                Text("\(through.alighting.ko)까지 갈아타지 않고 가요")
+                Text("\(through.alighting.name)까지 갈아타지 않고 가요")
                     .font(.caption.weight(.bold))
                     .foregroundStyle(Theme.indigo)
                 let partWay = names.filter { !far.contains($0) && $0 != guide.loopSign }
                 if !partWay.isEmpty {
                     DestinationChips(names: partWay, fill: Theme.inkSoft, limit: 6)
                         .padding(.top, 6)
-                    Text("이 글자면 \(segment.alighting.ko)까지만 같은 길이에요. 거기서 내려 \(Josa.ro(through.line.nameKo)) 갈아타요")
+                    Text("이 글자면 \(segment.alighting.name)까지만 같은 길이에요. 거기서 내려 \(Josa.ro(through.line.name)) 갈아타요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
@@ -57,7 +57,7 @@ struct DestinationMap: View {
                 Verdict(ok: true, text: "이 글자면 타세요")
                 DestinationChips(names: names, fill: Theme.signBoard)
                 if !segment.line.circular, segment.alighting != segment.headingStations.first {
-                    Text("\(segment.alighting.ko)보다 먼 역 이름이면 모두 돼요")
+                    Text("\(segment.alighting.name)보다 먼 역 이름이면 모두 돼요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
@@ -73,14 +73,14 @@ struct DestinationMap: View {
                 Verdict(ok: false, text: "이 글자면 타지 마세요")
                 if !guide.branchingOff.isEmpty {
                     DestinationChips(names: guide.branchingOff, fill: Theme.vermilionFill)
-                    Text("\(guide.junction?.ko ?? "")에서 다른 길로 갈라져 \(segment.alighting.ko)에 가지 않아요")
+                    Text("\(guide.junction?.name ?? "")에서 다른 길로 갈라져 \(segment.alighting.name)에 가지 않아요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 if !guide.shortOfStop.isEmpty {
                     DestinationChips(names: guide.shortOfStop.map(\.ja), fill: Theme.inkSoft, limit: 4)
-                    Text("\(segment.alighting.ko)에 닿기 전에 끝나는 열차예요. 탔다면 끝나는 역에서 내려 다음 열차를 타세요")
+                    Text("\(segment.alighting.name)에 닿기 전에 끝나는 열차예요. 탔다면 끝나는 역에서 내려 다음 열차를 타세요")
                         .font(.caption)
                         .foregroundStyle(Theme.inkSoft)
                         .fixedSize(horizontal: false, vertical: true)
@@ -126,15 +126,15 @@ struct DestinationMap: View {
                     Circle().fill(Theme.card).frame(width: 9, height: 9).position(x: xj, y: y)
                     Circle().strokeBorder(wrong ? Theme.vermilion : color, lineWidth: 2.5)
                         .frame(width: 11, height: 11).position(x: xj, y: y)
-                    anchored("\(junction.ko)에서 갈라져요", color: wrong ? Theme.vermilion : Theme.inkSoft,
+                    anchored(String(localized: "\(junction.name)에서 갈라져요"), color: wrong ? Theme.vermilion : Theme.inkSoft,
                              x: wrong ? xj + 42 : min(xj + 42, xe), y: y + 52, alignment: wrong ? .leading : .trailing)
                 }
 
                 // 구간 위의 말
                 if !guide.shortOfStop.isEmpty {
-                    anchored("여기서 끝나면 ✕", color: Theme.vermilion, x: (x0 + xa) / 2, y: 8, alignment: .center)
+                    anchored(String(localized: "여기서 끝나면 ✕"), color: Theme.vermilion, x: (x0 + xa) / 2, y: 8, alignment: .center)
                 }
-                anchored(endsHere ? "끝까지 가면 ○" : "여기까지 가면 ○", color: Theme.indigo,
+                anchored(endsHere ? String(localized: "끝까지 가면 ○") : String(localized: "여기까지 가면 ○"), color: Theme.indigo,
                          x: endsHere ? xe : (xa + xe) / 2, y: 8, alignment: endsHere ? .trailing : .center)
 
                 // 지나는 역: 글자 대신 점으로. 점을 세면 몇 정거장인지 보인다.
@@ -149,7 +149,7 @@ struct DestinationMap: View {
                 Circle().strokeBorder(color, lineWidth: 4).frame(width: 16, height: 16).position(x: x0, y: y)
                 Circle().fill(Theme.vermilionFill).frame(width: 18, height: 18).position(x: xa, y: y)
                 Circle().fill(.white).frame(width: 6, height: 6).position(x: xa, y: y)
-                anchored(segment.alighting.ko, color: Theme.vermilion, weight: .heavy,
+                anchored(segment.alighting.name, color: Theme.vermilion, weight: .heavy,
                          x: endsHere ? xe + 8 : xa, y: y + 20, alignment: endsHere ? .trailing : .center)
             }
         }
@@ -202,7 +202,7 @@ private struct DestinationChips: View {
 
 private struct Verdict: View {
     let ok: Bool
-    let text: String
+    let text: LocalizedStringKey
 
     var body: some View {
         Label(text, systemImage: ok ? "circle" : "xmark")
@@ -212,8 +212,8 @@ private struct Verdict: View {
 }
 
 struct GuideHeading: View {
-    let title: String
-    var detail: String?
+    let title: LocalizedStringKey
+    var detail: LocalizedStringKey?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
@@ -261,12 +261,12 @@ struct ServiceChart: View {
                     .padding(.horizontal, 7).padding(.vertical, 3)
                     .background(board ? Theme.indigoFill : Theme.vermilionFill,
                                 in: RoundedRectangle(cornerRadius: 5, style: .continuous))
-                Text(option.nameKo)
+                Text(option.name)
                     .font(.footnote.weight(.bold))
                     .foregroundStyle(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 4)
-                Text(option.minutes.map { "약 \($0)분" } ?? "타지 마세요")
+                Text(option.minutes.map { String(localized: "약 \($0)분") } ?? String(localized: "타지 마세요"))
                     .font(.footnote.weight(.heavy))
                     .monospacedDigit()
                     .fixedSize()
@@ -286,8 +286,8 @@ struct ServiceChart: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }
-            if !option.holidaySkipsKo.isEmpty {
-                Text("토·일·공휴일에는 \(Josa.eul(option.holidaySkipsKo.joined(separator: "·"))) 지나쳐요")
+            if !option.holidaySkipNames.isEmpty {
+                Text("토·일·공휴일에는 \(Josa.eul(option.holidaySkipNames.joined(separator: "·"))) 지나쳐요")
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(Theme.caution)
             }
@@ -297,7 +297,7 @@ struct ServiceChart: View {
 
     /// 이 열차가 서지 않는 내 역(탄 역 · 내릴 역).
     private func skipped(_ option: ServiceOption) -> [String] {
-        [(option.stopsAt.first, segment.boarding.ko), (option.stopsAt.last, segment.alighting.ko)]
+        [(option.stopsAt.first, segment.boarding.name), (option.stopsAt.last, segment.alighting.name)]
             .filter { $0.0 == false }.map(\.1)
     }
 }
@@ -408,7 +408,7 @@ private struct NamePlate: View {
             Text(station.ja)
                 .font(.subheadline.weight(.heavy))
                 .foregroundStyle(Theme.ink)
-            Text(station.ko)
+            Text(station.name)
                 .font(.caption2)
                 .foregroundStyle(Theme.inkSoft)
         }
@@ -436,7 +436,7 @@ struct ExitSigns: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             GuideHeading(title: "어느 출구로 나갈까요?",
-                         detail: "\(station.ko)역 노란 표지판(出口)에서 이 글자를 찾으세요")
+                         detail: "\(station.name)역 노란 표지판(出口)에서 이 글자를 찾으세요")
             ForEach(hints.prefix(5)) { hint in
                 HStack(spacing: 12) {
                     VStack(spacing: 0) {
@@ -451,13 +451,13 @@ struct ExitSigns: View {
                     .padding(.vertical, 6)
                     .background(Self.exitYellow, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(hint.spot.ko).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
+                        Text(hint.spot.name).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
                         Text(walkText(hint)).font(.caption).foregroundStyle(Theme.inkSoft)
                     }
                     Spacer(minLength: 0)
                 }
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(hint.spot.ko): \(hint.exit) 출구. \(walkText(hint))")
+                .accessibilityLabel("\(hint.spot.name): \(hint.exit) 출구. \(walkText(hint))")
             }
         }
         .card(padding: 16)
@@ -465,8 +465,8 @@ struct ExitSigns: View {
 
     private func walkText(_ hint: ExitHint) -> String {
         switch hint.walkMinutes {
-        case 0?: return "\(hint.spot.ja) · 출구와 바로 이어져요"
-        case let m?: return "\(hint.spot.ja) · 걸어서 \(m)분"
+        case 0?: return String(localized: "\(hint.spot.ja) · 출구와 바로 이어져요")
+        case let m?: return String(localized: "\(hint.spot.ja) · 걸어서 \(m)분")
         case nil: return hint.spot.ja
         }
     }
@@ -531,7 +531,7 @@ struct DisruptionCard: View {
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityValue(open ? "펼침" : "접힘")
+            .accessibilityValue(open ? String(localized: "펼침") : String(localized: "접힘"))
 
             if open {
                 VStack(alignment: .leading, spacing: 10) {
@@ -560,12 +560,12 @@ struct DisruptionCard: View {
             NavigationLink {
                 RouteDetailView(route: detour)
             } label: {
-                detourLabel(line, "\(detour.estimatedMinutes)분 · 환승 \(detour.transferCount)번", chevron: true)
+                detourLabel(line, String(localized: "\(detour.estimatedMinutes)분 · 환승 \(detour.transferCount)번"), chevron: true)
             }
             .buttonStyle(.plain)
-            .accessibilityHint("\(Josa.eul(line.nameKo)) 타지 않는 길을 엽니다")
+            .accessibilityHint("\(Josa.eul(line.name)) 타지 않는 길을 엽니다")
         } else {
-            detourLabel(line, "이 앱이 아는 다른 길이 없어요", chevron: false)
+            detourLabel(line, String(localized: "이 앱이 아는 다른 길이 없어요"), chevron: false)
         }
     }
 
@@ -573,7 +573,7 @@ struct DisruptionCard: View {
         HStack(spacing: 10) {
             LineBadge(line: line, size: 26)
             VStack(alignment: .leading, spacing: 1) {
-                Text("\(Josa.i(line.nameKo)) 멈췄다면")
+                Text("\(Josa.i(line.name)) 멈췄다면")
                     .font(.subheadline.weight(.bold))
                     .foregroundStyle(Theme.ink)
                 Text(detail).font(.caption).foregroundStyle(Theme.inkSoft)
@@ -589,11 +589,11 @@ struct DisruptionCard: View {
         .accessibilityElement(children: .combine)
     }
 
-    private func word(_ ja: String, _ ko: String, _ detail: String) -> some View {
+    private func word(_ ja: String, _ meaning: LocalizedStringKey, _ detail: LocalizedStringKey) -> some View {
         HStack(alignment: .top, spacing: 10) {
             BoardWord(ja, minWidth: 96)
             VStack(alignment: .leading, spacing: 1) {
-                Text(ko).font(.footnote.weight(.bold)).foregroundStyle(Theme.ink)
+                Text(meaning).font(.footnote.weight(.bold)).foregroundStyle(Theme.ink)
                 Text(detail).font(.caption).foregroundStyle(Theme.inkSoft)
             }
         }
@@ -630,7 +630,7 @@ struct TransferInstructions: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             if from.line.id == to.line.id {
-                Text("같은 \(to.line.nameKo)이지만 여기서 열차가 끝나요. 내려서 \(to.headingSign) 열차로 바꿔 타세요")
+                Text("같은 \(to.line.name)이지만 여기서 열차가 끝나요. 내려서 \(to.headingSign) 열차로 바꿔 타세요")
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Theme.ink)
             } else {
@@ -649,7 +649,7 @@ struct TransferInstructions: View {
                 TransferWalkDiagram(walk: walk, fromLine: from.line, toLine: to.line)
             }
             if from.line.operator != to.line.operator {
-                note("yensign.circle", "\(from.line.operatorKo)에서 \(Josa.ro(to.line.operatorKo)) 회사가 바뀌어요. 개찰구를 한 번 더 지나고 요금이 따로 붙어요. 교통카드(Suica·ICOCA 등)는 그대로 찍으면 돼요")
+                note("yensign.circle", String(localized: "\(from.line.operatorName)에서 \(Josa.ro(to.line.operatorName)) 회사가 바뀌어요. 개찰구를 한 번 더 지나고 요금이 따로 붙어요. 교통카드(Suica·ICOCA 등)는 그대로 찍으면 돼요"))
             }
         }
         .accessibilityElement(children: .combine)
@@ -683,7 +683,7 @@ struct CarAdvice: View {
                     .font(.headline.weight(.heavy))
                     .foregroundStyle(Theme.ink)
             }
-            Text("\(split.stayOn.name) 칸이에요. \(split.leave.cars)(\(split.leave.name))는 \(split.atStation)에서 떨어져 \(split.leave.toward ?? "다른 곳")으로 가요")
+            Text("\(split.stayOn.name) 칸이에요. \(split.leave.cars)(\(split.leave.name))는 \(split.atStation)에서 떨어져 \(split.leave.toward ?? String(localized: "다른 곳"))으로 가요")
                 .font(.footnote)
                 .foregroundStyle(Theme.inkSoft)
                 .fixedSize(horizontal: false, vertical: true)

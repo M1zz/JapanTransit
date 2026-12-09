@@ -20,24 +20,28 @@
           "line": "fukuoka.N",
           "walkMinutes": 3,
           "exit": "1",
-          "note": "공식 1번 출구에서 도보 약 3분(북쪽 건물). 하카타역에서 한 정거장"
+          "note": "공식 1번 출구에서 도보 약 3분(북쪽 건물). 하카타역에서 한 정거장",
+          "noteEn": "Officially about 3 min from Exit 1 (the north building). One stop from Hakata."
         },
         {
           "ja": "中洲川端",
           "line": "fukuoka.K",
           "walkMinutes": 10,
           "exit": "5",
-          "note": "공식 5번 출구에서 가와바타 상점가를 따라 약 7분, 구시다 신사 쪽 출구에서 약 3분"
+          "note": "공식 5번 출구에서 가와바타 상점가를 따라 약 7분, 구시다 신사 쪽 출구에서 약 3분",
+          "noteEn": "Officially about 7 min from Exit 5 along the Kawabata Shopping Arcade, or about 3 min from the Kushida Shrine side."
         },
         {
           "ja": "博多",
           "line": "fukuoka.K",
           "walkMinutes": 10,
           "exit": null,
-          "note": "공식 약 10분. 하카타구치에서 하카타에키마에도리를 따라 걷는다"
+          "note": "공식 약 10분. 하카타구치에서 하카타에키마에도리를 따라 걷는다",
+          "noteEn": "Officially about 10 min. Walk from the Hakata Exit along Hakata-ekimae-dori."
         }
       ],
       "tip": "공항선 중간에 하카타역에서 나나쿠마선으로 갈아타 구시다진자마에역에서 내리면 가장 가깝다",
+      "tipEn": "Closest option: change from the Airport Line to the Nanakuma Line at Hakata and get off at Kushida-jinja-mae.",
       "sources": [
         "https://canalcity.co.jp/access/",
         "https://ja.wikipedia.org/wiki/キャナルシティ博多"
@@ -64,10 +68,12 @@
           "line": "fukuoka.K",
           "walkMinutes": 5,
           "exit": null,
-          "note": "포장마차마다 다르다. 공항선 中洲川端駅 徒歩5~10分"
+          "note": "포장마차마다 다르다. 공항선 中洲川端駅 徒歩5~10分",
+          "noteEn": "Varies by stall. About 5–10 min on foot from 中洲川端駅 on the Airport Line."
         }
       ],
       "tip": "포장마차는 저녁 6시쯤 열고 가게마다 쉬는 날이 다르다",
+      "tipEn": "Stalls open around 6 p.m., and each has its own days off.",
       "sources": [
         "https://ja.wikipedia.org/wiki/中洲",
         "https://nominatim.openstreetmap.org/search?q=中洲屋台&format=json",
@@ -97,14 +103,16 @@
           "line": "fukuoka.K",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 공항선 天神駅와 지하로 이어진다"
+          "note": "직결. 공항선 天神駅와 지하로 이어진다",
+          "noteEn": "Directly connected underground to 天神駅 on the Airport Line."
         },
         {
           "ja": "天神南",
           "line": "fukuoka.N",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 나나쿠마선 天神南駅 콘코스 서쪽 끝과 연결"
+          "note": "직결. 나나쿠마선 天神南駅 콘코스 서쪽 끝과 연결",
+          "noteEn": "Directly connected at the west end of the concourse of 天神南駅 on the Nanakuma Line."
         }
       ],
       "tip": "",
@@ -134,21 +142,24 @@
           "line": "fukuoka.K",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약 5분"
+          "note": "약 5분",
+          "noteEn": "About 5 min."
         },
         {
           "ja": "唐人町",
           "line": "fukuoka.K",
           "walkMinutes": 8,
           "exit": null,
-          "note": "약 8분"
+          "note": "약 8분",
+          "noteEn": "About 8 min."
         },
         {
           "ja": "六本松",
           "line": "fukuoka.N",
           "walkMinutes": 10,
           "exit": null,
-          "note": "약 10분. 나나쿠마선"
+          "note": "약 10분. 나나쿠마선",
+          "noteEn": "About 10 min. Nanakuma Line."
         }
       ],
       "tip": "",
@@ -175,14 +186,16 @@
           "line": "fukuoka.K",
           "walkMinutes": 10,
           "exit": "2",
-          "note": "공식 2번 출구에서 도보 약 10분"
+          "note": "공식 2번 출구에서 도보 약 10분",
+          "noteEn": "Officially about 10 min on foot from Exit 2."
         },
         {
           "ja": "大濠公園",
           "line": "fukuoka.K",
           "walkMinutes": 10,
           "exit": "5",
-          "note": "공식 5번 출구에서 산노마루 광장(안내소)까지 도보 약 10분. 오호리 공원과 함께 둘러보기 좋다"
+          "note": "공식 5번 출구에서 산노마루 광장(안내소)까지 도보 약 10분. 오호리 공원과 함께 둘러보기 좋다",
+          "noteEn": "Officially about 10 min from Exit 5 to Sannomaru Square (info center). Easy to pair with Ohori Park."
         }
       ],
       "tip": "",
@@ -211,10 +224,12 @@
           "line": "fukuoka.K",
           "walkMinutes": 20,
           "exit": null,
-          "note": "약 20분. 걷기엔 멀어 버스가 편하다"
+          "note": "약 20분. 걷기엔 멀어 버스가 편하다",
+          "noteEn": "About 20 min. A long walk, so the bus is easier."
         }
       ],
       "tip": "하카타역(306번)이나 텐진(W1·302번)에서 니시테쓰 버스로 福岡タワー南口에 내리는 게 빠르다",
+      "tipEn": "Faster: take a Nishitetsu bus from Hakata Station (No. 306) or Tenjin (W1 or 302) to 福岡タワー南口.",
       "sources": [
         "https://www.fukuokatower.co.jp/access/",
         "https://ja.wikipedia.org/wiki/福岡タワー"
@@ -241,7 +256,8 @@
           "line": "fukuoka.K",
           "walkMinutes": 15,
           "exit": "3",
-          "note": "3번 출구에서 도보 약 15분"
+          "note": "3번 출구에서 도보 약 15분",
+          "noteEn": "About 15 min on foot from Exit 3."
         }
       ],
       "tip": "",
@@ -268,21 +284,24 @@
           "line": "fukuoka.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "약 140m"
+          "note": "약 140m",
+          "noteEn": "About 140 m."
         },
         {
           "ja": "祇園",
           "line": "fukuoka.K",
           "walkMinutes": 5,
           "exit": null,
-          "note": "약 400m"
+          "note": "약 400m",
+          "noteEn": "About 400 m."
         },
         {
           "ja": "中洲川端",
           "line": "fukuoka.K",
           "walkMinutes": 8,
           "exit": null,
-          "note": "약 660m. 가와바타 상점가를 지나 걷는다"
+          "note": "약 660m. 가와바타 상점가를 지나 걷는다",
+          "noteEn": "About 660 m, walking through the Kawabata Shopping Arcade."
         }
       ],
       "tip": "",
@@ -309,7 +328,8 @@
           "line": "fukuoka.K",
           "walkMinutes": 0,
           "exit": "5",
-          "note": "직결. 5번 출구가 상점가 북쪽 입구이고, 남쪽 끝(구시다 신사 쪽)까지 상점가를 따라 약 7분"
+          "note": "직결. 5번 출구가 상점가 북쪽 입구이고, 남쪽 끝(구시다 신사 쪽)까지 상점가를 따라 약 7분",
+          "noteEn": "Directly connected. Exit 5 is the arcade's north entrance; the south end (by Kushida Shrine) is about 7 min along the arcade."
         }
       ],
       "tip": "",
@@ -340,14 +360,16 @@
           "line": "fukuoka.K",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 지하 1층에서 공항선 콘코스와 연결"
+          "note": "직결. 지하 1층에서 공항선 콘코스와 연결",
+          "noteEn": "Directly connected to the Airport Line concourse on B1."
         },
         {
           "ja": "博多",
           "line": "fukuoka.N",
           "walkMinutes": 0,
           "exit": null,
-          "note": "직결. 하카타역 지하가를 통해 나나쿠마선 출구와 연결"
+          "note": "직결. 하카타역 지하가를 통해 나나쿠마선 출구와 연결",
+          "noteEn": "Directly connected to the Nanakuma Line exits through the Hakata Station underground mall."
         }
       ],
       "tip": "",
@@ -375,10 +397,12 @@
           "line": "fukuoka.N",
           "walkMinutes": 6,
           "exit": null,
-          "note": "약 480m"
+          "note": "약 480m",
+          "noteEn": "About 480 m."
         }
       ],
       "tip": "가게 대부분이 일요일과 공휴일에 쉬고 토요일은 연다",
+      "tipEn": "Most shops close on Sundays and holidays but open on Saturdays.",
       "sources": [
         "https://ja.wikipedia.org/wiki/柳橋連合市場"
       ]
@@ -402,7 +426,8 @@
           "line": "fukuoka.K",
           "walkMinutes": 1,
           "exit": null,
-          "note": "역 바로 옆"
+          "note": "역 바로 옆",
+          "noteEn": "Right next to the station."
         }
       ],
       "tip": "",
@@ -429,7 +454,8 @@
           "line": "fukuoka.H",
           "walkMinutes": 3,
           "exit": "1",
-          "note": "1번 출구에서 도보 3분. JR鹿児島本線 箱崎駅 西口에서도 徒歩8分"
+          "note": "1번 출구에서 도보 3분. JR鹿児島本線 箱崎駅 西口에서도 徒歩8分",
+          "noteEn": "3 min on foot from Exit 1. Also 8 min on foot from the west exit of 箱崎駅 on the JR Kagoshima Main Line."
         }
       ],
       "tip": "",

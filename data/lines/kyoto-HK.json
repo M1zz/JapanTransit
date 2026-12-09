@@ -3,6 +3,7 @@
   "region": "kyoto",
   "operator": "阪急電鉄",
   "operatorKo": "한큐 전철",
+  "operatorEn": "Hankyu",
   "nameJa": "阪急京都本線",
   "nameKo": "한큐 교토 본선",
   "nameEn": "Hankyu Kyoto Line",
@@ -327,6 +328,7 @@
         "快速特急"
       ],
       "nameKo": "쾌속특급",
+      "nameEn": "Rapid Limited Express",
       "stops": [
         "大阪梅田",
         "十三",
@@ -343,6 +345,7 @@
         "特急"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "大阪梅田",
         "十三",
@@ -362,6 +365,7 @@
         "通勤特急"
       ],
       "nameKo": "통근특급",
+      "nameEn": "Commuter Limited Express",
       "stops": [
         "大阪梅田",
         "十三",
@@ -382,6 +386,7 @@
         "準特急"
       ],
       "nameKo": "준특급",
+      "nameEn": "Semi-Limited Express",
       "stops": [
         "大阪梅田",
         "十三",
@@ -403,6 +408,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "大阪梅田",
         "十三",
@@ -428,6 +434,7 @@
         "準急"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "大阪梅田",
         "十三",

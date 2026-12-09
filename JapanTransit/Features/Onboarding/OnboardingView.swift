@@ -162,7 +162,7 @@ private struct TryBoardStep: View {
             if let segment {
                 HStack(spacing: 8) {
                     LineBadge(line: segment.line, size: 24)
-                    Text("\(segment.boarding.ko) → \(segment.alighting.ko)")
+                    Text("\(segment.boarding.name) → \(segment.alighting.name)")
                         .font(.headline)
                         .foregroundStyle(Theme.ink)
                 }
@@ -341,7 +341,7 @@ private struct StartStep: View {
                 ForEach(RailNetwork.shared.regions) { r in
                     let on = r.id == home
                     Button { home = r.id } label: {
-                        Text(r.ko)
+                        Text(r.name)
                             .font(.body.weight(.semibold))
                             .foregroundStyle(on ? .white : Theme.ink)
                             .lineLimit(1)

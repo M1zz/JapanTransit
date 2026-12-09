@@ -20,10 +20,12 @@
           "line": "sendai.T",
           "walkMinutes": 20,
           "exit": null,
-          "note": "안내 기준 徒歩20分. 히로세강을 건너 언덕을 오른다"
+          "note": "안내 기준 徒歩20分. 히로세강을 건너 언덕을 오른다",
+          "noteEn": "About 20 min on foot per official guide. Cross the Hirose River and climb the hill."
         }
       ],
       "tip": "센다이역에서 관광 순환버스 루플 센다이(るーぷる仙台)로 瑞鳳殿前에 내리면 편하다",
+      "tipEn": "Easiest: take the Loople Sendai (るーぷる仙台) sightseeing bus from Sendai Station to 瑞鳳殿前.",
       "sources": [
         "https://ja.wikipedia.org/wiki/瑞鳳殿",
         "https://koyo.walkerplus.com/detail/ar0204e478830/map.html"
@@ -50,10 +52,12 @@
           "line": "sendai.T",
           "walkMinutes": 20,
           "exit": null,
-          "note": "센다이시 안내 기준 혼마루까지 徒歩約20分, 오르막. 青葉山駅에서는 시영버스로 약 6분 仙台城跡南 하차(1시간 1편)"
+          "note": "센다이시 안내 기준 혼마루까지 徒歩約20分, 오르막. 青葉山駅에서는 시영버스로 약 6분 仙台城跡南 하차(1시간 1편)",
+          "noteEn": "About 20 min uphill on foot to the Honmaru, per Sendai City's guide. From 青葉山駅, a city bus takes about 6 min to 仙台城跡南 (one bus per hour)."
         }
       ],
       "tip": "걷기엔 오르막이 길어 센다이역에서 루플 센다이(るーぷる仙台)로 仙台城跡에 내리는 게 편하다",
+      "tipEn": "It's a long uphill walk, so the Loople Sendai (るーぷる仙台) bus from Sendai Station to 仙台城跡 is easier.",
       "sources": [
         "https://ja.wikipedia.org/wiki/仙台城",
         "https://www.city.sendai.jp/shisekichosa/sendaijoaccess.html"
@@ -79,7 +83,8 @@
           "line": "sendai.N",
           "walkMinutes": 1,
           "exit": null,
-          "note": "역이 定禅寺通와 東二番丁通 교차점 바로 아래"
+          "note": "역이 定禅寺通와 東二番丁通 교차점 바로 아래",
+          "noteEn": "The station is right under the intersection of 定禅寺通 and 東二番丁通."
         }
       ],
       "tip": "",
@@ -109,21 +114,24 @@
           "line": "sendai.T",
           "walkMinutes": 1,
           "exit": "北1",
-          "note": "역이 サンモール一番町와 青葉通 교차점 바로 아래. 北1 출구가 サンモール·ぶらんど〜む 쪽"
+          "note": "역이 サンモール一番町와 青葉通 교차점 바로 아래. 北1 출구가 サンモール·ぶらんど〜む 쪽",
+          "noteEn": "The station is right under the intersection of サンモール一番町 and 青葉通. Exit 北1 leads toward サンモール and ぶらんど〜む."
         },
         {
           "ja": "広瀬通",
           "line": "sendai.N",
           "walkMinutes": 3,
           "exit": null,
-          "note": "약. 역에서 서쪽으로 약 220m"
+          "note": "약. 역에서 서쪽으로 약 220m",
+          "noteEn": "About 220 m west of the station."
         },
         {
           "ja": "勾当台公園",
           "line": "sendai.N",
           "walkMinutes": 2,
           "exit": null,
-          "note": "약. 南1 출구가 북쪽 끝(一番町四丁目, 141빌딩)과 연결"
+          "note": "약. 南1 출구가 북쪽 끝(一番町四丁目, 141빌딩)과 연결",
+          "noteEn": "Exit 南1 connects to the north end (一番町四丁目, the 141 Building)."
         }
       ],
       "tip": "",
@@ -153,14 +161,16 @@
           "line": "sendai.N",
           "walkMinutes": 5,
           "exit": null,
-          "note": "JR仙台駅 西口から徒歩約5分 기준. 미나미마치도리 한 블록 남쪽 골목"
+          "note": "JR仙台駅 西口から徒歩約5分 기준. 미나미마치도리 한 블록 남쪽 골목",
+          "noteEn": "Based on 'about 5 min on foot from the west exit (西口) of JR 仙台駅'. In a side street one block south of Minamimachi-dori."
         },
         {
           "ja": "仙台",
           "line": "sendai.T",
           "walkMinutes": 5,
           "exit": null,
-          "note": "JR仙台駅 西口から徒歩約5分 기준"
+          "note": "JR仙台駅 西口から徒歩約5分 기준",
+          "noteEn": "Based on 'about 5 min on foot from the west exit (西口) of JR 仙台駅'."
         }
       ],
       "tip": "",
@@ -190,7 +200,8 @@
           "line": "sendai.N",
           "walkMinutes": 3,
           "exit": null,
-          "note": "약. JR 센다이역 3층 신칸센 중앙 개찰구 옆"
+          "note": "약. JR 센다이역 3층 신칸센 중앙 개찰구 옆",
+          "noteEn": "On the 3rd floor of JR Sendai Station, next to the Shinkansen central gates."
         },
         {
           "ja": "仙台",
@@ -201,6 +212,7 @@
         }
       ],
       "tip": "JR 센다이역 건물 3층, 신칸센 중앙 개찰구 옆에 있다",
+      "tipEn": "It's on the 3rd floor of the JR Sendai Station building, next to the Shinkansen central gates.",
       "sources": [
         "https://ja.wikipedia.org/wiki/仙台駅"
       ]
@@ -224,7 +236,8 @@
           "line": "sendai.N",
           "walkMinutes": 2,
           "exit": null,
-          "note": "JR仙台駅 西口 보행자 데크에서 徒歩2分 기준. 무료 전망 테라스는 31층"
+          "note": "JR仙台駅 西口 보행자 데크에서 徒歩2分 기준. 무료 전망 테라스는 31층",
+          "noteEn": "Based on 2 min on foot from the pedestrian deck at the west exit (西口) of JR 仙台駅. The free observation terrace is on the 31st floor."
         }
       ],
       "tip": "",
@@ -252,14 +265,16 @@
           "line": "sendai.N",
           "walkMinutes": 7,
           "exit": "公園2",
-          "note": "공식 公園2 출구에서 徒歩約7分(약 450m). 조젠지 거리를 따라 서쪽으로"
+          "note": "공식 公園2 출구에서 徒歩約7分(약 450m). 조젠지 거리를 따라 서쪽으로",
+          "noteEn": "Officially about 7 min (about 450 m) on foot from Exit 公園2. Head west along Jozenji-dori."
         },
         {
           "ja": "大町西公園",
           "line": "sendai.T",
           "walkMinutes": 13,
           "exit": "東1",
-          "note": "공식 東1 출구에서 徒歩約13分"
+          "note": "공식 東1 출구에서 徒歩約13分",
+          "noteEn": "Officially about 13 min on foot from Exit 東1."
         }
       ],
       "tip": "",
@@ -286,7 +301,8 @@
           "line": "sendai.T",
           "walkMinutes": 8,
           "exit": "南1",
-          "note": "공식 南1 출구에서 徒歩8分"
+          "note": "공식 南1 출구에서 徒歩8分",
+          "noteEn": "Officially 8 min on foot from Exit 南1."
         }
       ],
       "tip": "",
@@ -314,17 +330,20 @@
           "line": "sendai.T",
           "walkMinutes": 25,
           "exit": null,
-          "note": "약. 걷기엔 멀다(직선 약 1.4km, 히로세강 건너). JR仙山線 東北福祉大前駅에서 北参道까지 徒歩約12分이 더 가깝다"
+          "note": "약. 걷기엔 멀다(직선 약 1.4km, 히로세강 건너). JR仙山線 東北福祉大前駅에서 北参道까지 徒歩約12分이 더 가깝다",
+          "noteEn": "Too far to walk (about 1.4 km straight-line, across the Hirose River). 東北福祉大前駅 on the JR Senzan Line is closer, about 12 min on foot to the 北参道 entrance."
         },
         {
           "ja": "北四番丁",
           "line": "sendai.N",
           "walkMinutes": 28,
           "exit": null,
-          "note": "약. 걷기엔 멀다(직선 약 2.1km). 근처 二日町北四番丁 정류장에서 시영버스 840~888계통으로 大崎八幡宮前"
+          "note": "약. 걷기엔 멀다(직선 약 2.1km). 근처 二日町北四番丁 정류장에서 시영버스 840~888계통으로 大崎八幡宮前",
+          "noteEn": "Too far to walk (about 2.1 km straight-line). From the nearby 二日町北四番丁 stop, take city bus routes 840–888 to 大崎八幡宮前."
         }
       ],
       "tip": "센다이역 서쪽 출구 버스 정류장에서 시영버스나 루플 센다이로 大崎八幡宮前에 내리는 게 가장 쉽다",
+      "tipEn": "Easiest: from the bus stops at Sendai Station's west exit, take a city bus or the Loople Sendai to 大崎八幡宮前.",
       "sources": [
         "https://ja.wikipedia.org/wiki/大崎八幡宮",
         "https://ja.wikipedia.org/wiki/川内駅_(宮城県)",
@@ -350,7 +369,8 @@
           "line": "sendai.T",
           "walkMinutes": 1,
           "exit": "中央1",
-          "note": "공식: 中央1 출구 엘리베이터에서 내리면 바로"
+          "note": "공식: 中央1 출구 엘리베이터에서 내리면 바로",
+          "noteEn": "Official: right outside the elevator at Exit 中央1."
         }
       ],
       "tip": "",

@@ -58,23 +58,35 @@ extension CLLocationCoordinate2D: @retroactive Equatable {
     }
 }
 
+// MARK: - Language
+
+/// The app speaks Korean or English: Korean on a Korean device, English everywhere else.
+/// Data that comes in both (station, line and place names) picks its side here.
+enum AppLanguage {
+    static let isKorean = Bundle.main.preferredLocalizations.first?.hasPrefix("ko") ?? false
+}
+
 // MARK: - Korean particles
 
 /// 받침에 맞는 조사: "린카이선" + 으로, "유리카모메" + 로, "도에이 지하철" + 로(ㄹ 받침).
+/// Outside Korean the word comes back as it is.
 enum Josa {
     /// 으로 / 로
     static func ro(_ word: String) -> String {
-        word + (batchim(word).map { $0 != 8 } == true ? "으로" : "로")
+        guard AppLanguage.isKorean else { return word }
+        return word + (batchim(word).map { $0 != 8 } == true ? "으로" : "로")
     }
 
     /// 이 / 가
     static func i(_ word: String) -> String {
-        word + (batchim(word) != nil ? "이" : "가")
+        guard AppLanguage.isKorean else { return word }
+        return word + (batchim(word) != nil ? "이" : "가")
     }
 
     /// 을 / 를
     static func eul(_ word: String) -> String {
-        word + (batchim(word) != nil ? "을" : "를")
+        guard AppLanguage.isKorean else { return word }
+        return word + (batchim(word) != nil ? "을" : "를")
     }
 
     /// The final consonant index of the last Hangul syllable (nil = none / not Hangul). ㄹ = 8.

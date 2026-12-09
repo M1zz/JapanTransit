@@ -3,6 +3,7 @@
   "region": "osaka",
   "operator": "阪神電気鉄道",
   "operatorKo": "한신 전기철도",
+  "operatorEn": "Hanshin",
   "nameJa": "阪神なんば線",
   "nameKo": "한신 난바선",
   "nameEn": "Hanshin Namba Line",
@@ -156,6 +157,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "尼崎",
         "大物",
@@ -178,6 +180,7 @@
         "区準"
       ],
       "nameKo": "구간준급",
+      "nameEn": "Section Semi-Express",
       "stops": [
         "尼崎",
         "大物",
@@ -199,6 +202,7 @@
         "準急"
       ],
       "nameKo": "준급",
+      "nameEn": "Semi-Express",
       "stops": [
         "尼崎",
         "大物",
@@ -221,6 +225,7 @@
         "快急"
       ],
       "nameKo": "쾌속급행",
+      "nameEn": "Rapid Express",
       "stops": [
         "尼崎",
         "西九条",

@@ -63,7 +63,7 @@ struct InlineBoardScanner: View {
 
     @ViewBuilder private var content: some View {
         if camera.denied {
-            verdict(word: nil, reading: nil, icon: "video.slash.fill", text: "카메라 권한이 필요해요")
+            verdict(word: nil, reading: nil, icon: "video.slash.fill", text: String(localized: "카메라 권한이 필요해요"))
         } else {
             switch model.verdict {
             case .board(let m), .wrongDirection(let m):

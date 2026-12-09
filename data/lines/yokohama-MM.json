@@ -3,6 +3,7 @@
   "region": "yokohama",
   "operator": "横浜高速鉄道",
   "operatorKo": "요코하마 고속철도",
+  "operatorEn": "Yokohama Minatomirai Railway",
   "nameJa": "みなとみらい線",
   "nameKo": "미나토미라이선",
   "nameEn": "Minatomirai Line",
@@ -106,6 +107,7 @@
         "急行"
       ],
       "nameKo": "급행",
+      "nameEn": "Express",
       "stops": [
         "横浜",
         "みなとみらい",
@@ -121,6 +123,7 @@
         "通勤特急"
       ],
       "nameKo": "통근특급",
+      "nameEn": "Commuter Limited Express",
       "stops": [
         "横浜",
         "みなとみらい",
@@ -137,6 +140,7 @@
         "Fライナー"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "横浜",
         "みなとみらい",
@@ -150,6 +154,7 @@
         "S-TRAIN"
       ],
       "nameKo": "S-TRAIN(좌석지정)",
+      "nameEn": "S-TRAIN (reserved)",
       "stops": [
         "横浜",
         "みなとみらい",

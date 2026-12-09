@@ -3,6 +3,7 @@
   "region": "kobe",
   "operator": "阪神電気鉄道",
   "operatorKo": "한신 전기철도",
+  "operatorEn": "Hanshin",
   "nameJa": "阪神神戸高速線",
   "nameKo": "한신 고베 고속선",
   "nameEn": "Hanshin Kobe Kosoku Line",
@@ -107,6 +108,7 @@
         "普通"
       ],
       "nameKo": "보통",
+      "nameEn": "Local",
       "stops": [
         "元町",
         "西元町",
@@ -124,6 +126,7 @@
         "特急"
       ],
       "nameKo": "특급",
+      "nameEn": "Limited Express",
       "stops": [
         "元町",
         "西元町",
@@ -142,6 +145,7 @@
         "直特"
       ],
       "nameKo": "직통특급",
+      "nameEn": "Direct Limited Express",
       "stops": [
         "元町",
         "高速神戸",
@@ -156,6 +160,7 @@
         "S特急"
       ],
       "nameKo": "S특급",
+      "nameEn": "S Limited Express",
       "stops": [
         "元町",
         "高速神戸",
