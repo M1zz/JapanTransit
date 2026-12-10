@@ -3,6 +3,20 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. 코드 블록 안의 글만 올라간다.
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+이제 영어로도 쓸 수 있어요
+앱 안에서 바로 의견을 보낼 수 있어요
+업데이트하면 새로 좋아진 점을 바로 보여 드려요
+
+### App Store (en-US, en-US)
+
+Now available in English
+Send us feedback right from the app
+See what's new right after each update
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
