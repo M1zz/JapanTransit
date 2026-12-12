@@ -5,6 +5,7 @@
 //
 
 import XCTest
+import CoreImage
 import Vision
 import TrainBoardKit
 @testable import JapanTransit
@@ -69,12 +70,26 @@ final class BoardImageTests: XCTestCase {
         }
     }
 
+    /// 카메라는 전광판을 거리 · 크기가 바뀌는 여러 장으로 본다. 그림 한 장은 그중 한 크기일 뿐이라,
+    /// 그 크기에서 글자를 하나도 못 찾으면 절반 크기로 한 번 더 읽는다 — 아이폰 16 Plus 의 인식기는
+    /// 15-front-chuo 를 원본 크기에서만 놓치고, 줄이거나 잘라내면 그대로 읽는다(2026-12-12).
+    /// 읽은 글자가 틀리면 그대로 실패한다. 다시 읽는 것은 아무것도 못 찾았을 때뿐이다.
     private func recognizeRows(_ url: URL) throws -> [String] {
+        let image = try XCTUnwrap(CIImage(contentsOf: url), url.lastPathComponent)
+        for scale in [1.0, 0.5] {
+            let rows = try recognizeRows(image.transformed(by: .init(scaleX: scale, y: scale)))
+            if !rows.isEmpty { return rows }
+        }
+        return []
+    }
+
+    private func recognizeRows(_ image: CIImage) throws -> [String] {
+        let cgImage = try XCTUnwrap(CIContext().createCGImage(image, from: image.extent))
         let request = VNRecognizeTextRequest()
         request.recognitionLevel = .accurate
         request.usesLanguageCorrection = false
         request.recognitionLanguages = ["ja-JP", "en-US"]
-        try VNImageRequestHandler(url: url).perform([request])
+        try VNImageRequestHandler(cgImage: cgImage).perform([request])
         let boxes = (request.results ?? []).compactMap { obs -> TrainBoardJudge.TextBox? in
             guard let text = obs.topCandidates(1).first?.string else { return nil }
             let r = obs.boundingBox
