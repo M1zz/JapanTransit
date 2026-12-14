@@ -230,7 +230,9 @@ struct RoutePlanner {
             let line = lines[run[0].line]
             let count = line.stations.count
             let a = run[0].index, b = run[1].index
-            let step = (b - a + count) % count == 1 ? 1 : -1
+            // Only a loop wraps round; on a two-station line (上飯田線) the
+            // wrap would read 平安通 → 上飯田 as going up.
+            let step = line.circular ? ((b - a + count) % count == 1 ? 1 : -1) : (b > a ? 1 : -1)
             segs.append(RouteSegment(line: line, indices: run.map(\.index), step: step))
         }
         for n in path {
