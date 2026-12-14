@@ -28,8 +28,8 @@ final class TripSession: NSObject {
         let clock: RideClock?
         let started: Date
     }
-    private static let savedKey = "trip.saved"
-    private static let alertID = "trip.alight"
+    private static let savedKey = TripActivitySettings.savedKey
+    private static let alertID = UNUserNotificationCenterBridge.alightID
 
     override init() {
         super.init()
@@ -38,6 +38,10 @@ final class TripSession: NSObject {
         location.distanceFilter = 50
         UNUserNotificationCenter.current().delegate = self
         restore()
+        // 잠금화면 · 다이내믹 아일랜드에서 '끝내기'를 누르면 앱 안 안내도 끝난다.
+        NotificationCenter.default.addObserver(forName: TripActivitySettings.endedNotification, object: nil, queue: .main) { _ in
+            MainActor.assumeIsolated { TripSession.shared.end() }
+        }
     }
 
     var step: TripGuide.Step? { guide.map { $0.steps[min(stepIndex, $0.steps.count - 1)] } }
@@ -91,9 +95,8 @@ final class TripSession: NSObject {
     func end() {
         UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [Self.alertID])
         location.stopUpdatingLocation()
-        let ending = activity
         activity = nil
-        Task { await ending?.end(nil, dismissalPolicy: .immediate) }
+        Self.endAllActivities()
         guide = nil
         clock = nil
         isShowing = false
@@ -157,7 +160,25 @@ final class TripSession: NSObject {
 
     // MARK: Lock screen
 
+    /// 이 앱의 잠금화면 카드를 모두 내린다: 지난번에 남은 것까지.
+    private static func endAllActivities() {
+        let all = Activity<TripActivityAttributes>.activities
+        guard !all.isEmpty else { return }
+        Task { for a in all { await a.end(nil, dismissalPolicy: .immediate) } }
+    }
+
+    /// 설정에서 잠금화면 · 다이내믹 아일랜드 스위치를 바꿨다.
+    func liveActivitySettingChanged() {
+        if TripActivitySettings.isEnabled {
+            updateActivity()
+        } else {
+            activity = nil
+            Self.endAllActivities()
+        }
+    }
+
     private func updateActivity() {
+        guard TripActivitySettings.isEnabled else { return }
         guard let guide, let state = activityState() else { return }
         let content = ActivityContent(state: state, staleDate: state.arrival?.addingTimeInterval(15 * 60))
         if let activity {
@@ -210,6 +231,8 @@ final class TripSession: NSObject {
               Date.now.timeIntervalSince(saved.started) < 6 * 3600,
               let route = Route(id: saved.routeID) else {
             UserDefaults.standard.removeObject(forKey: Self.savedKey)
+            // 이어 볼 안내가 없는데 카드만 남아 있으면 내린다 (끌 길이 없어진다).
+            Self.endAllActivities()
             return
         }
         guide = TripGuide(route: route)
@@ -220,7 +243,11 @@ final class TripSession: NSObject {
         }
         started = saved.started
         isShowing = true
-        activity = Activity<TripActivityAttributes>.activities.first
+        if TripActivitySettings.isEnabled {
+            activity = Activity<TripActivityAttributes>.activities.first
+        } else {
+            Self.endAllActivities()
+        }
         WatchLink.shared.publish(watchRide())
     }
 }

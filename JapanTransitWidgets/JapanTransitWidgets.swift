@@ -40,8 +40,12 @@ struct TripLiveActivity: Widget {
                     }
                 }
                 DynamicIslandExpandedRegion(.bottom) {
-                    if let detail = state.detail {
-                        Text(detail).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    HStack {
+                        if let detail = state.detail {
+                            Text(detail).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                        }
+                        Spacer(minLength: 0)
+                        TripActivityEndButton()
                     }
                 }
             } compactLeading: {

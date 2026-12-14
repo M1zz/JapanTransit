@@ -4582,6 +4582,54 @@
           }
         }
       }
+    },
+    "잠금화면 · 다이내믹 아일랜드" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock Screen · Dynamic Island"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "잠금화면 · 다이내믹 아일랜드"
+          }
+        }
+      }
+    },
+    "길 안내" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guidance"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "길 안내"
+          }
+        }
+      }
+    },
+    "끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금화면 카드의 끝내기를 눌러도 돼요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When off, guidance shows only in the app. While guiding, you can also tap End on the Lock Screen card"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금화면 카드의 끝내기를 눌러도 돼요"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

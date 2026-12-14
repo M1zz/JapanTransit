@@ -1,5 +1,7 @@
 import ActivityKit
+import AppIntents
 import SwiftUI
+import UserNotifications
 
 // 잠금화면 · 다이내믹 아일랜드의 길 안내. 앱과 위젯 확장이 함께 쓴다 (앱의 다른 코드에 기대지 않는다).
 //
@@ -26,6 +28,56 @@ struct TripActivityAttributes: ActivityAttributes {
         /// 타고 가는 중: 탄 시각과 내릴 역 도착 예정.
         var start: Date?
         var arrival: Date?
+    }
+}
+
+// MARK: - 끄기
+
+enum TripActivitySettings {
+    /// 설정의 '잠금화면 · 다이내믹 아일랜드' 스위치. 끄면 안내는 앱 안에서만.
+    static let enabledKey = "trip.liveActivity"
+    static var isEnabled: Bool { UserDefaults.standard.object(forKey: enabledKey) as? Bool ?? true }
+    /// 잠금화면 · 다이내믹 아일랜드에서 '끝내기'를 눌렀다: 앱이 떠 있으면 안내도 끝낸다.
+    static let endedNotification = Notification.Name("trip.endedFromActivity")
+    /// 앱이 이어 보여 줄 안내 (TripSession 이 쓴다). 꺼진 앱이 다시 켜져도 안내가 살아나지 않게 지운다.
+    static let savedKey = "trip.saved"
+}
+
+/// 잠금화면 · 다이내믹 아일랜드의 '끝내기'. 앱 안에서 돈다 (LiveActivityIntent).
+struct EndTripIntent: LiveActivityIntent {
+    static var title: LocalizedStringResource = "안내 끝내기"
+    static var isDiscoverable = false
+
+    init() {}
+
+    func perform() async throws -> some IntentResult {
+        UserDefaults.standard.removeObject(forKey: TripActivitySettings.savedKey)
+        UNUserNotificationCenterBridge.removeAlight()
+        for activity in Activity<TripActivityAttributes>.activities {
+            await activity.end(nil, dismissalPolicy: .immediate)
+        }
+        await MainActor.run { NotificationCenter.default.post(name: TripActivitySettings.endedNotification, object: nil) }
+        return .result()
+    }
+}
+
+/// '곧 내려요' 알림을 지운다 (TripSession 과 같은 id).
+enum UNUserNotificationCenterBridge {
+    static let alightID = "trip.alight"
+    static func removeAlight() {
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [alightID])
+    }
+}
+
+/// '끝내기' 단추: 잠금화면과 펼친 다이내믹 아일랜드에.
+struct TripActivityEndButton: View {
+    var body: some View {
+        Button(intent: EndTripIntent()) {
+            Label("끝내기", systemImage: "xmark")
+                .font(.body.weight(.semibold))
+        }
+        .buttonStyle(.bordered)
+        .tint(.white)
     }
 }
 
@@ -76,6 +128,8 @@ struct TripActivityView: View {
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
+                Spacer(minLength: 0)
+                TripActivityEndButton()
             }
         }
         .padding(16)
