@@ -11,6 +11,9 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
+                // 응원: 무료 앱이라 요금제 줄은 없다. 판매 중인 팁이 있어야 칸이 선다
+                TipSection()
+
                 Section {
                     ForEach(RailNetwork.shared.regions) { r in
                         Button {
@@ -46,8 +49,6 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    // 판매 중인 팁이 있어야 선다
-                    LeeoTipJarLink<JapanTransitSpec>(tipJar: JapanTransitSpec.tipJar)
                     // 새 디자인 미리 써 보기 스위치가 여기 있다
                     NavigationLink { LeeoRoadmapView<JapanTransitSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "sparkles")
@@ -65,6 +66,22 @@ struct SettingsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) { Button("완료") { dismiss() } }
+            }
+        }
+    }
+}
+
+/// 설정 맨 위 ▸ 요금제와 응원. 팁 상품은 앱이 뜬 뒤에 오므로 `LeeoTipJar` 를 따로 지켜보고,
+/// 팔 팁이 없으면 머리만 남은 빈 칸을 세우지 않는다.
+private struct TipSection: View {
+    @ObservedObject private var tipJar = JapanTransitSpec.tipJar
+
+    var body: some View {
+        if tipJar.isAvailable {
+            Section {
+                LeeoTipJarLink<JapanTransitSpec>(tipJar: tipJar)
+            } header: {
+                Text(LeeoTipText.planSection)
             }
         }
     }

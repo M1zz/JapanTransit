@@ -22,6 +22,7 @@
 		2642EAB9C926481B781FB614 /* TransitIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49DC0D02DC72605A48EA063A /* TransitIntents.swift */; };
 		2A0529B96EA1AA75832A3BAE /* RideSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEBD776A2CFDA0556386B9A /* RideSnapshot.swift */; };
 		3534EA86D8372C7FAD0F5D42 /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED0E35625AE1BF7FEBB65EB /* PlannerView.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		3626C44DC953F76363EAF43E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CEFEFE97FE01A8EDFF372CE /* Assets.xcassets */; };
 		381BEABDB50E36B8819C384A /* WatchRideLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C02C18958B608B6843B4F99 /* WatchRideLink.swift */; };
 		388AE91ED06151A747B86364 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AD7208729D46BE9D1C726D00 /* Localizable.xcstrings */; };
@@ -151,6 +152,7 @@
 		97787198EE549F0176621F6E /* Boards */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Boards; path = JapanTransitTests/Boards; sourceTree = SOURCE_ROOT; };
 		9AD297C0DA128F06454FFD69 /* transfers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = transfers.json; sourceTree = "<group>"; };
 		9CEFEFE97FE01A8EDFF372CE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		9FC4AD5D7938AF9CE492F19A /* StationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationPickerView.swift; sourceTree = "<group>"; };
 		A02F88BF7013DE7380F26A44 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A05DA3DB508FD51BAB1C9721 /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
@@ -218,6 +220,7 @@
 			children = (
 				0DD0216DA3F447CAA92AE93D /* AppShortcuts.xcstrings */,
 				9CEFEFE97FE01A8EDFF372CE /* Assets.xcassets */,
+				A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */,
 				53E8002144E771EFC16356B9 /* InfoPlist.strings */,
 				60054896A1EE43E042637149 /* Localizable.xcstrings */,
 			);
@@ -584,6 +587,7 @@
 			files = (
 				DE5148790FD8139E32B33B3B /* AppShortcuts.xcstrings in Resources */,
 				3626C44DC953F76363EAF43E /* Assets.xcassets in Resources */,
+				A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */,
 				5C434EFC3E06EFB483CAA36D /* InfoPlist.strings in Resources */,
 				82D7A78D3F34B0FA3892853F /* Localizable.xcstrings in Resources */,
 				FA1D4AA0A68844035D1CF602 /* PrivacyInfo.xcprivacy in Resources */,
@@ -1053,7 +1057,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.87.1;
+				minimumVersion = 3.88.0;
 			};
 		};
 		FCBD33C62FAAE0D5822E91AC /* XCRemoteSwiftPackageReference "TrainBoardKit" */ = {
