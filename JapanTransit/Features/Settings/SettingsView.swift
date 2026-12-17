@@ -58,6 +58,7 @@ struct SettingsView: View {
                 // 의견 보내기 · 리뷰 · Siri와 단축어 · 정책 링크 · 백업 · 버전 (LeeoKit)
                 Section {
                     LeeoSupportSection<JapanTransitSpec>()
+                    LeeoShareAppLink<JapanTransitSpec>()
                 }
             }
             .scrollContentBackground(.hidden)
