@@ -1,31 +1,30 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>일본길찾기: 이 열차 타도 될까, 카메라로 확인하는 일본 지하철 안내</title>
-  <meta name="description" content="가고 싶은 곳만 찾으면 내릴 역과 타는 방면을 표지판 그대로 알려 주고, 승강장에서 열차를 비추면 타도 되는지 알려 주는 앱. 도쿄, 오사카 등 9개 도시.">
+  <title>Japan Transit: Is this my train? Check it with your camera</title>
+  <meta name="description" content="Search the place you want to visit and get your stop and the platform direction exactly as the signs show it. On the platform, point your camera at the train to see if it&#x27;s the right one. Tokyo, Osaka and 7 more cities.">
   <meta name="theme-color" content="#345698" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E131E" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6827173470">
-  <link rel="canonical" href="https://m1zz.github.io/JapanTransit/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/JapanTransit/">
+  <link rel="canonical" href="https://m1zz.github.io/JapanTransit/en/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/JapanTransit/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/JapanTransit/en/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/JapanTransit/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/JapanTransit/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="일본길찾기: 이 열차 타도 될까, 카메라로 확인하는 일본 지하철 안내">
-  <meta property="og:description" content="가고 싶은 곳만 찾으면 내릴 역과 타는 방면을 표지판 그대로 알려 주고, 승강장에서 열차를 비추면 타도 되는지 알려 주는 앱. 도쿄, 오사카 등 9개 도시.">
-  <meta property="og:url" content="https://m1zz.github.io/JapanTransit/">
-  <meta property="og:image" content="https://m1zz.github.io/JapanTransit/img/ko/og.jpg">
+  <meta property="og:title" content="Japan Transit: Is this my train? Check it with your camera">
+  <meta property="og:description" content="Search the place you want to visit and get your stop and the platform direction exactly as the signs show it. On the platform, point your camera at the train to see if it&#x27;s the right one. Tokyo, Osaka and 7 more cities.">
+  <meta property="og:url" content="https://m1zz.github.io/JapanTransit/en/">
+  <meta property="og:image" content="https://m1zz.github.io/JapanTransit/img/en/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="sitegen.css">
-  <link rel="stylesheet" href="demo.css">
   <style>:root{--accent:#345698}@media (prefers-color-scheme:dark){:root{--accent:#8FAEEE}}</style>
   <script>document.documentElement.classList.add("js")</script>
   <script>(function () {
-    var P = {"ko": "", "en": "en/"}, here = "ko", want;
+    var P = {"ko": "ko/", "en": "en/"}, here = "en", want;
     try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
     function match(tag) {
       var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
@@ -45,115 +44,110 @@
   })();</script>
 </head>
 <body>
-  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="bar">
-    <a class="brand" href=""><img src="icon.png" alt="" width="32" height="32">일본길찾기</a>
-    <a class="lang-link" href="#languages">언어</a>
+    <a class="brand" href="en/"><img src="icon.png" alt="" width="32" height="32">Japan Transit</a>
+    <a class="lang-link" href="#languages">Language</a>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="copy">
-        <h1>일본 지하철에서<br>이 열차 타도 될까요?</h1>
-        <p class="lead">일본 역 전광판에는 내가 내릴 역이 없습니다. 열차 종류와 끝나는 역만 보입니다. 일본길찾기는 가는 길을 알려 주고, 승강장에서 카메라로 비추면 눈앞의 열차를 타도 되는지 말해 줍니다.</p>
-        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a><a class="try" href="#try">전광판을 비춰 보세요 ↓</a></div>
-        <p class="muted small">모든 기능이 무료입니다. 회원가입과 광고가 없습니다.</p>
+        <h1>Japan's subway:<br>is this my train?</h1>
+        <p class="lead">Departure boards in Japan don't show your stop. They show the train type and where it ends. Japan Transit shows you the way, and on the platform you point your camera at the train to see if it's the one to board.</p>
+        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">Download Free on the App Store</a></div>
+        <p class="muted small">Every feature is free. No account, no ads.</p>
       </div>
-      <div class="phone"><img src="img/ko/route.jpg" alt="일본 지하철에서 이 열차 타도 될까요?" width="600" height="1303" decoding="async"></div>
+      <div class="phone"><img src="img/en/route.jpg" alt="Japan&#x27;s subway: is this my train?" width="600" height="1303" decoding="async"></div>
     </section>
 
 
-    <section class="reveal" id="try">
-      <h2>전광판을 비춰 보세요</h2>
-      <p class="muted">京成上野 승강장에 서 있다고 해 볼게요. 내릴 역을 고른 뒤 전광판의 열차를 눌러 보세요. 앱이 카메라로 읽었을 때 내리는 판정과 같은 규칙입니다.</p>
-      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;전광판을 비춰 보세요&quot;, &quot;lead&quot;: &quot;京成上野 승강장에 서 있다고 해 볼게요. 내릴 역을 고른 뒤 전광판의 열차를 눌러 보세요. 앱이 카메라로 읽었을 때 내리는 판정과 같은 규칙입니다.&quot;, &quot;pick&quot;: &quot;어디서 내리세요?&quot;, &quot;board&quot;: &quot;京成上野　発車案内&quot;, &quot;idle&quot;: &quot;전광판의 열차를 눌러 보세요&quot;, &quot;ok&quot;: &quot;타세요&quot;, &quot;okDetail&quot;: &quot;{dest}({destKo}) 방향이 맞아요. {name} 열차는 {to}에 서요.&quot;, &quot;skip&quot;: &quot;이 열차는 타지 마세요&quot;, &quot;skipDetail&quot;: &quot;{name} 열차는 {to}에 서지 않아요. 모든 역에 서는 普通(보통)을 타세요.&quot;, &quot;paidDetail&quot;: &quot;지정석 유료 열차라 일반 표로는 못 타요. 모든 역에 서는 普通(보통)을 타세요.&quot;, &quot;note&quot;: &quot;전광판은 체험용 예시라 실제 시간표와 다릅니다. 정차역은 앱에 들어 있는 게이세이 본선 정보 그대로입니다.&quot;}"></div>
-    </section>
 
     <section class="problem reveal">
-      <h2>急行가 내 역에 서는지, 전광판만 봐서는 모릅니다</h2>
-      <p>같은 승강장에 各停, 急行, 快速가 번갈아 들어오고, 행선지는 처음 듣는 역 이름입니다. 일단 탔다가 내 역을 휙 지나치거나, 지정석 요금이 드는 열차에 올라타기도 합니다. 일본길찾기는 탈 열차를 미리 알려 주고, 승강장에서는 카메라 한 번으로 확인해 줍니다.</p>
+      <h2>The board won't tell you if that express stops at your station</h2>
+      <p>Local, express and rapid trains take turns at the same platform, and the destinations are names you've never heard. It's easy to hop on and watch your stop fly by, or end up on a train that needs a reserved-seat ticket. Japan Transit tells you which train to take before you go, and one look through the camera confirms it on the platform.</p>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>가고 싶은 곳만 찾으면 됩니다</h2>
-        <p>빅사이트, 센소지, 도톤보리처럼 가고 싶은 곳을 한국어로 찾으면 내려야 할 역과 걸어가는 시간을 알려 줍니다. 관광지 187곳이 들어 있습니다.<br>역 이름은 한국어, 일본어, 영어, 역 번호 어느 것으로 찾아도 됩니다.</p>
+        <h2>Just search where you want to go</h2>
+        <p>Search for places like Big Sight, Senso-ji or Dotonbori and see which station to get off at and how long the walk is. 187 sights are built in.<br>Find stations by English or Japanese name, or by station number.</p>
       </div>
-      <div class="phone"><img src="img/ko/place.jpg" alt="가고 싶은 곳만 찾으면 됩니다" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/place.jpg" alt="Just search where you want to go" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>헷갈리는 열차는 미리 알려 줍니다</h2>
-        <p>어느 방면 열차를 타는지 역 표지판에 적힌 일본어 그대로 보여 줍니다. 내 역을 지나치는 급행, 지정석 요금이 드는 열차, 주말에만 서지 않는 역, 중간에 갈라지는 열차도 미리 짚어 줍니다.<br>개찰구 밖으로 나가 갈아타는 곳, 회사가 바뀌어 요금이 따로 붙는 곳, 그대로 이어 달리는 열차도 알려 줍니다.</p>
+        <h2>Tricky trains, flagged in advance</h2>
+        <p>See which direction to take, written in Japanese exactly as it appears on the station signs. Expresses that skip your stop, reserved-seat trains with an extra fare, stations skipped on weekends and trains that split along the way are all called out.<br>It also tells you where a transfer means leaving the ticket gates, where the operator changes and a separate fare applies, and where your train runs through onto another line.</p>
       </div>
-      <div class="phone"><img src="img/ko/express.jpg" alt="헷갈리는 열차는 미리 알려 줍니다" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/express.jpg" alt="Tricky trains, flagged in advance" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="feature reveal">
       <div class="copy">
-        <h2>역 이름을 몰라도 지도에서</h2>
-        <p>지도에서 역과 관광지를 함께 보고 골라 출발역과 도착역을 정합니다. 내 근처 역도 바로 찾습니다.<br>노선과 관광지 정보가 앱 안에 들어 있어 여행지에서 데이터가 없어도 길을 찾습니다.</p>
+        <h2>Don't know the station name? Use the map</h2>
+        <p>Browse stations and sights together on the map to pick where you start and where you're going. Find the stations near you in one tap.<br>Lines and sights are stored in the app, so it works even without mobile data.</p>
       </div>
-      <div class="phone"><img src="img/ko/map.jpg" alt="역 이름을 몰라도 지도에서" width="600" height="1303" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="img/en/map.jpg" alt="Don&#x27;t know the station name? Use the map" width="600" height="1303" loading="lazy" decoding="async"></div>
     </section>
 
     <section class="reveal">
-      <h2>세 단계면 됩니다</h2>
-      <ol class="steps"><li class="card"><span class="n">1</span><h3>가고 싶은 곳을 찾습니다</h3><p>관광지 이름이나 역 이름으로, 또는 지도에서 고릅니다.</p></li>
-<li class="card"><span class="n">2</span><h3>경로를 엽니다</h3><p>타는 방면, 갈아타는 곳, 피해야 할 열차가 표지판 모양으로 나옵니다.</p></li>
-<li class="card"><span class="n">3</span><h3>승강장에서 비춰 봅니다</h3><p><code>승강장에서 열차 비춰 보기</code>를 누르고 전광판이나 열차 앞을 비추면 초록과 빨강으로 알려 줍니다.</p></li></ol>
+      <h2>Three steps</h2>
+      <ol class="steps"><li class="card"><span class="n">1</span><h3>Search where you want to go</h3><p>Use a sight or station name, or pick it on the map.</p></li>
+<li class="card"><span class="n">2</span><h3>Open the route</h3><p>The direction to take, where to transfer and trains to avoid appear just like the signs.</p></li>
+<li class="card"><span class="n">3</span><h3>Point at the train</h3><p>Tap <code>Check with Camera</code> and point at the departure board or the front of the train. Green means board, red means don't.</p></li></ol>
     </section>
 
     <section class="reveal" id="commands">
-      <h2>지원 지역</h2>
+      <h2>Cities</h2>
       <div class="card table">
-        <dl><div><dt>도쿄</dt><dd>도쿄메트로, 도에이 지하철, JR 야마노테선·주오선·소부선·사이쿄선, 린카이선, 유리카모메, 도쿄 모노레일, 게이큐, 게이세이</dd></div><div><dt>요코하마</dt><dd>블루라인, 그린라인, 미나토미라이선</dd></div><div><dt>오사카</dt><dd>오사카 메트로 9개 노선, JR 오사카 순환선</dd></div><div><dt>교토</dt><dd>가라스마선, 도자이선</dd></div><div><dt>고베</dt><dd>세이신·야마테선, 가이간선, 호쿠신선</dd></div><div><dt>나고야</dt><dd>히가시야마선, 메이조선, 메이코선, 쓰루마이선, 사쿠라도리선, 가미이다선</dd></div><div><dt>후쿠오카</dt><dd>공항선, 하코자키선, 나나쿠마선</dd></div><div><dt>삿포로</dt><dd>난보쿠선, 도자이선, 도호선</dd></div><div><dt>센다이</dt><dd>난보쿠선, 도자이선</dd></div></dl>
+        <dl><div><dt>Tokyo</dt><dd>Tokyo Metro, Toei Subway, JR Yamanote, Chuo, Sobu and Saikyo lines, Rinkai Line, Yurikamome, Tokyo Monorail, Keikyu, Keisei</dd></div><div><dt>Yokohama</dt><dd>Blue Line, Green Line, Minatomirai Line</dd></div><div><dt>Osaka</dt><dd>All 9 Osaka Metro lines, JR Osaka Loop Line</dd></div><div><dt>Kyoto</dt><dd>Karasuma Line, Tozai Line</dd></div><div><dt>Kobe</dt><dd>Seishin-Yamate Line, Kaigan Line, Hokushin Line</dd></div><div><dt>Nagoya</dt><dd>Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori and Kamiiida lines</dd></div><div><dt>Fukuoka</dt><dd>Airport Line, Hakozaki Line, Nanakuma Line</dd></div><div><dt>Sapporo</dt><dd>Namboku, Tozai and Toho lines</dd></div><div><dt>Sendai</dt><dd>Namboku Line, Tozai Line</dd></div></dl>
       </div>
-      <p class="muted">모두 59개 노선입니다. 길 안내는 같은 도시 안에서 이어지고, 걸리는 시간은 역 사이 거리로 어림한 값입니다.</p>
+      <p class="muted">59 lines in all. Routes stay within one city, and travel times are estimated from the distance between stations.</p>
     </section>
 
 
     <section class="reveal" id="pricing">
-      <h2>모든 기능이 무료입니다</h2>
+      <h2>Every feature is free</h2>
       <div class="plans">
         <div class="card plan free">
-          <h3>무료</h3>
-          <ul><li>9개 도시 59개 노선 길 안내</li><li>관광지 187곳으로 역 찾기, 지도에서 고르기</li><li>표지판 그대로 보여 주는 방면과 갈아타는 곳</li><li>급행, 지정석 열차, 주말 통과역 미리 알림</li><li>카메라로 열차 확인</li><li>인터넷 없이 쓰기</li></ul>
+          <h3>Free</h3>
+          <ul><li>Directions on 59 lines in 9 cities</li><li>Find stations from 187 sights, or pick them on the map</li><li>Platform directions shown just like the signs, plus where to transfer</li><li>Heads-up on expresses, reserved-seat trains and weekend skips</li><li>Check the train with your camera</li><li>Works offline</li></ul>
           
         </div>
         <div class="card plan pro">
-          <h3>팁 (선택)</h3>
-          <ul><li>앱이 여행에 도움이 됐다면 개발자에게 작은 팁을 보낼 수 있습니다</li><li>팁은 기능을 열지 않습니다. 보내지 않아도 모든 기능을 그대로 씁니다</li></ul>
+          <h3>Tip (optional)</h3>
+          <ul><li>If the app helped on your trip, you can send the developer a small tip</li><li>Tips don't unlock anything. Every feature works without one</li></ul>
           
         </div>
       </div>
-      <p class="muted">구독, 광고, 회원가입이 없습니다.</p>
+      <p class="muted">No subscription, no ads, no account.</p>
     </section>
 
     <section class="reveal" id="faq">
-      <h2>자주 묻는 질문</h2>
-      <div class="faq"><details><summary>카메라 확인은 어떻게 쓰나요?</summary><p>경로를 연 뒤 타는 구간의 <code>승강장에서 열차 비춰 보기</code>를 누르고, 승강장의 전광판이나 열차 앞의 행선지 표시를 화면에 크게 비춰 주세요. 초록이면 타도 되는 열차, 빨강이면 반대 방향이거나 내 역에 서지 않는 열차입니다.</p></details>
-<details><summary>카메라가 글자를 잘 못 읽어요.</summary><p>어둡거나 멀거나 비스듬하면 읽기 어렵습니다. 가까이서 정면으로 비춰 보세요. 결과는 참고용이니, 헷갈리면 역의 표지판과 안내도 함께 확인해 주세요.</p></details>
-<details><summary>가고 싶은 곳이 어느 역인지 모르겠어요.</summary><p>역 고르기 화면에서 관광지 이름을 한국어나 일본어로 찾아보세요. 가까운 역과 걸어가는 시간이 함께 나옵니다. 위쪽의 <code>지도</code>로 바꾸면 관광지와 역을 지도에서 함께 볼 수 있습니다.</p></details>
-<details><summary>다른 도시로 가는 길은 안 나와요.</summary><p>지금은 같은 도시 안의 지하철과 전철만 잇습니다. 도쿄에서 오사카처럼 신칸센으로 가는 길은 아직 안내하지 않습니다.</p></details>
-<details><summary>시간이 실제와 달라요.</summary><p>걸리는 시간은 역 사이 거리로 어림한 값입니다. 실제 시간표와 운행 상황은 역의 안내를 따라 주세요.</p></details>
-<details><summary>왜 위치와 카메라 권한이 필요한가요?</summary><p>위치는 내 근처 역을 찾을 때만, 카메라는 전광판과 열차 앞 표시를 읽을 때만 씁니다. 둘 다 기기 안에서만 쓰고 저장하거나 보내지 않습니다. 허용하지 않아도 역을 직접 골라 길 안내를 쓸 수 있습니다.</p></details>
-<details><summary>인터넷이 없어도 되나요?</summary><p>네. 노선과 관광지 정보가 앱 안에 들어 있어 길 찾기와 카메라 확인 모두 인터넷 없이 됩니다.</p></details>
-<details><summary>역이나 노선이 없어요.</summary><p>역 이름과 노선을 메일로 알려 주시면 다음 업데이트에 반영하겠습니다. 틀린 역 정보도 알려 주세요.</p></details></div>
-      <p class="contact">궁금한 점이나 틀린 역 정보는 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>로 보내 주세요.</p>
+      <h2>FAQ</h2>
+      <div class="faq"><details><summary>How do I use the camera check?</summary><p>Open a route, tap <code>Check with Camera</code> on the leg you're boarding, and fill the screen with the departure board or the destination on the front of the train. Green means it's your train. Red means it's going the wrong way or won't stop at your station.</p></details>
+<details><summary>The camera has trouble reading the text.</summary><p>Dark, distant or angled text is hard to read. Get closer and point straight at it. Treat the result as a guide, and check the station signs too if you're unsure.</p></details>
+<details><summary>I don't know which station is closest to where I'm going.</summary><p>Search the sight's name on the station picker. You'll see the nearby stations and the walk time. Switch to <code>Map</code> at the top to see sights and stations together.</p></details>
+<details><summary>Routes to other cities don't show up.</summary><p>For now, routes connect subways and trains within one city. Trips between cities, like Tokyo to Osaka on the Shinkansen, aren't covered yet.</p></details>
+<details><summary>The travel time is different from reality.</summary><p>Travel times are estimated from the distance between stations. Follow the station's own information for actual timetables and service status.</p></details>
+<details><summary>Why does the app ask for location and camera?</summary><p>Location is used only to find stations near you, and the camera only to read departure boards and train fronts. Both stay on your device and are never saved or sent. You can still choose stations yourself and get directions without either.</p></details>
+<details><summary>Does it work without internet?</summary><p>Yes. Lines and sights are stored in the app, so directions and the camera check both work offline.</p></details>
+<details><summary>A station or line is missing.</summary><p>Email us the station and line and we'll add it in a future update. Please tell us about wrong station info too.</p></details></div>
+      <p class="contact">Questions or wrong station info? Email <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.</p>
     </section>
 
     <section class="closing reveal">
-      <h2>다음 일본 여행은<br>열차 앞에서 망설이지 마세요</h2>
-      <a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">App Store에서 무료로 받기</a>
+      <h2>On your next trip to Japan,<br>board with confidence</h2>
+      <a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">Download Free on the App Store</a>
     </section>
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="언어"><a href="" hreflang="ko" lang="ko" aria-current="page">한국어</a>
-<a href="en/" hreflang="en" lang="en">English</a></nav>
-    <p><a href="privacy.html">개인정보 처리방침</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Leeo</p>
+    <nav id="languages" class="langs" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a></nav>
+    <p><a href="en/privacy.html">Privacy Policy</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Leeo</p>
   </footer>
 
   <script>
@@ -165,6 +159,5 @@
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
   </script>
-  <script src="demo.js"></script>
 </body>
 </html>
