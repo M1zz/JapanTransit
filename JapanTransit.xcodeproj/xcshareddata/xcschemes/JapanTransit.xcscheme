@@ -50,6 +50,17 @@
                ReferencedContainer = "container:JapanTransit.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "F3B37CB6859304276B1371F4"
+               BuildableName = "JapanTransitUITests.xctest"
+               BlueprintName = "JapanTransitUITests"
+               ReferencedContainer = "container:JapanTransit.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <CommandLineArguments>
       </CommandLineArguments>

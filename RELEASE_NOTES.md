@@ -3,6 +3,24 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. 코드 블록 안의 글만 올라간다.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+새 아이콘으로 바뀌었어요
+잠금화면 길 안내를 설정에서 끌 수 있어요
+짧은 노선 일부에서 앱이 꺼지던 문제를 고쳤어요
+폰을 흔들면 카메라가 커진다고 알려 드려요
+음성 제어로 버튼을 더 쉽게 부를 수 있어요
+
+### App Store (English)
+
+A fresh new app icon
+Lock Screen guide can be turned off
+Fixed a crash on some short lines
+Shake your phone for a bigger camera
+Easier button names for Voice Control
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
