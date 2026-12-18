@@ -1,4 +1,5 @@
 import Foundation
+import OSLog
 import SwiftUI
 
 // MARK: - Line data (data/lines/*.json)
@@ -273,9 +274,12 @@ final class RailNetwork {
     }
 
     private convenience init() {
+        // 앱을 열고 처음 길을 찾을 때 한 번: 노선 59개와 환승 정보를 읽어 망을 짓는다
+        let state = Log.signposter.beginInterval("Load network")
         let transfers = Self.loadBundledTransfers()
         self.init(lines: Self.loadBundledLines(), walkGroups: transfers.groups,
                   separateSameName: transfers.separateSameName)
+        Log.signposter.endInterval("Load network", state)
     }
 
     /// data/transfers.json: {"groups": [{"region": "tokyo", "stations": [...], "outside": bool, "source": "..."}],
@@ -288,9 +292,17 @@ final class RailNetwork {
             let groups: [Group]
             let separateSameName: [Separate]?
         }
-        guard let url = bundle.url(forResource: "transfers", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let file = try? JSONDecoder().decode(File.self, from: data) else { return ([], []) }
+        let file: File
+        do {
+            guard let url = bundle.url(forResource: "transfers", withExtension: "json") else {
+                Log.data.error("transfers.json is missing from the bundle")
+                return ([], [])
+            }
+            file = try JSONDecoder().decode(File.self, from: Data(contentsOf: url))
+        } catch {
+            Log.data.error("transfers.json could not be read: \(error, privacy: .public)")
+            return ([], [])
+        }
         return (file.groups.map { WalkGroup(region: $0.region ?? Region.tokyo.id, stations: $0.stations, outside: $0.outside ?? false) },
                 (file.separateSameName ?? []).map { key($0.station, region: $0.region ?? Region.tokyo.id) })
     }
@@ -309,8 +321,13 @@ final class RailNetwork {
         let urls = bundle.urls(forResourcesWithExtension: "json", subdirectory: "lines") ?? []
         let decoder = JSONDecoder()
         let lines = urls.compactMap { url -> RailLine? in
-            guard let data = try? Data(contentsOf: url) else { return nil }
-            return try? decoder.decode(RailLine.self, from: data)
+            do {
+                return try decoder.decode(RailLine.self, from: Data(contentsOf: url))
+            } catch {
+                // 노선 하나가 길찾기에서 조용히 사라지는 일: 어느 파일인지 남긴다
+                Log.data.error("Line \(url.lastPathComponent, privacy: .public) could not be read: \(error, privacy: .public)")
+                return nil
+            }
         }
         let operatorOrder = ["東京メトロ", "都営地下鉄", "JR東日本", "Osaka Metro", "JR西日本"]
         return lines.sorted { a, b in

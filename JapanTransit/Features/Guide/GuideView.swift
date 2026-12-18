@@ -1,4 +1,5 @@
 import SwiftUI
+import TipKit
 
 /// 길 안내: 지금 할 일 하나만 크게. 타는 곳 → 타고 가기 → 갈아타기 → 나가기를
 /// 한 단계씩 넘긴다. 타고 가는 동안은 남은 정거장과 내릴 역을 보여 주고,
@@ -33,7 +34,9 @@ struct GuideView: View {
             .onShake {
                 guard scanning == nil else { return }
                 switch step {
-                case .board, .change: scanning = session.leg?.first
+                case .board, .change:
+                    scanning = session.leg?.first
+                    ShakeForCameraTip().invalidate(reason: .actionPerformed)
                 case .ride, .leave: break
                 }
             }
@@ -114,6 +117,7 @@ struct GuideView: View {
             statusPill(total > 1 ? String(localized: "\(number)번째 열차 · 탑승 전") : String(localized: "탑승 전"), icon: "clock", line: seg.line)
             DirectionSign(segment: seg)
             cameraPane(seg)
+            TipView(ShakeForCameraTip())
             if let split = leg.cars {
                 CarAdvice(split: split)
             }
@@ -133,6 +137,7 @@ struct GuideView: View {
                     .background(seg.line.swiftColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
             }
             .buttonStyle(.plain)
+            .accessibilityInputLabels([Text("카메라"), Text("카메라로 열차 확인")])
         } else {
             InlineBoardScanner(segment: seg)
                 .overlay(alignment: .topTrailing) {
@@ -228,6 +233,7 @@ struct GuideView: View {
                                 .foregroundStyle(color)
                                 .minimumScaleFactor(0.6)
                                 .lineLimit(1)
+                                .allowsTightening(true)
                             Text("\(next.station.ja) · \(next.station.en)").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
                         }
                         .id(next.station.ja)
@@ -264,6 +270,7 @@ struct GuideView: View {
                 .foregroundStyle(left <= 3 ? color : Theme.ink)
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
+                .allowsTightening(true)
             Text("\(stop.ja) · \(stop.en)").font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
         }
         .padding(16)
@@ -519,6 +526,8 @@ struct SlideToConfirm: View {
         .accessibilityLabel(accessibilityTitle)
         .accessibilityAddTraits(.isButton)
         .accessibilityAction { action() }
+        // 음성 제어는 밀 수 없다: 화면의 말("탔어요") 이나 "다음" 으로 넘긴다
+        .accessibilityInputLabels([Text(accessibilityTitle), Text("다음")])
     }
 }
 

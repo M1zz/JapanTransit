@@ -97,6 +97,7 @@ struct RouteDetailView: View {
             }
             .buttonStyle(.borderedProminent)
             .tint(Theme.indigoFill)
+            .accessibilityInputLabels([Text("안내 시작"), Text("이 길로 안내 시작")])
         }
         .card()
     }
@@ -180,6 +181,7 @@ private struct StopNode: View {
                         .foregroundStyle(Theme.inkSoft)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
+                        .allowsTightening(true)
                 }
             }
             .padding(.vertical, 8)
@@ -252,6 +254,7 @@ private struct RideBlock: View {
                     .background(Theme.indigoFill, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
                 }
                 .buttonStyle(.plain)
+                .accessibilityInputLabels([Text("카메라"), Text("카메라로 열차 확인")])
 
                 if let split = TripGuide.Leg(segments: [segment] + (through.map { [$0] } ?? [])).cars {
                     CarAdvice(split: split)

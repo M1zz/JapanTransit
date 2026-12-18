@@ -95,10 +95,12 @@ struct TripActivityView: View {
                         .font(.headline.weight(.heavy))
                         .lineLimit(1)
                         .minimumScaleFactor(0.8)
+                        .allowsTightening(true)
                     Text(state.sign)
                         .font(.title2.weight(.heavy))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
+                        .allowsTightening(true)
                 }
                 Spacer(minLength: 0)
                 if let arrival = state.arrival {

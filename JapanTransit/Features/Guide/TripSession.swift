@@ -1,6 +1,7 @@
 import ActivityKit
 import CoreLocation
 import Foundation
+import OSLog
 import Observation
 import UserNotifications
 
@@ -185,7 +186,11 @@ final class TripSession: NSObject {
             Task { await activity.update(content) }
         } else if ActivityAuthorizationInfo().areActivitiesEnabled {
             let first = guide.route.segments.first?.boarding.name ?? "", last = guide.route.segments.last?.alighting.name ?? ""
-            activity = try? Activity.request(attributes: TripActivityAttributes(title: "\(first) → \(last)"), content: content)
+            do {
+                activity = try Activity.request(attributes: TripActivityAttributes(title: "\(first) → \(last)"), content: content)
+            } catch {
+                Log.trip.error("Lock screen card could not start: \(error, privacy: .public)")
+            }
         }
     }
 
@@ -226,6 +231,13 @@ final class TripSession: NSObject {
 
     /// Picks up a trip from the last few hours and shows it again.
     private func restore() {
+        if AppLaunch.isSafeMode {
+            // 이 안내를 되살리다 연달아 죽었다: 이번에는 버리고 빈 길찾기로 연다
+            Log.trip.error("Safe mode: dropping the saved trip instead of restoring it")
+            UserDefaults.standard.removeObject(forKey: Self.savedKey)
+            Self.endAllActivities()
+            return
+        }
         guard let data = UserDefaults.standard.data(forKey: Self.savedKey),
               let saved = try? JSONDecoder().decode(Saved.self, from: data),
               Date.now.timeIntervalSince(saved.started) < 6 * 3600,

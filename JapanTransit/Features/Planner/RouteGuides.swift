@@ -229,6 +229,8 @@ struct GuideHeading: View {
 /// 내 역을 지나치는 열차는 그 자리에 ✕ 가 선다.
 struct ServiceChart: View {
     let segment: RouteSegment
+    /// 색 없이 구별: 남색(타도 됨) · 주황(타지 마세요) 이름표에 ○ · ✕ 를 함께 단다
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
 
     var body: some View {
         let options = segment.serviceOptions
@@ -253,14 +255,20 @@ struct ServiceChart: View {
         let board = option.verdict == .board
         return VStack(alignment: .leading, spacing: 5) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(option.sign)
-                    .font(.footnote.weight(.heavy))
-                    .foregroundStyle(.white)
-                    .lineLimit(1)
-                    .fixedSize()
-                    .padding(.horizontal, 7).padding(.vertical, 3)
-                    .background(board ? Theme.indigoFill : Theme.vermilionFill,
-                                in: RoundedRectangle(cornerRadius: 5, style: .continuous))
+                HStack(spacing: 3) {
+                    if differentiateWithoutColor {
+                        Image(systemName: board ? "circle" : "xmark")
+                            .font(.caption2.weight(.black))
+                            .accessibilityHidden(true)
+                    }
+                    Text(option.sign).lineLimit(1)
+                }
+                .font(.footnote.weight(.heavy))
+                .foregroundStyle(.white)
+                .fixedSize()
+                .padding(.horizontal, 7).padding(.vertical, 3)
+                .background(board ? Theme.indigoFill : Theme.vermilionFill,
+                            in: RoundedRectangle(cornerRadius: 5, style: .continuous))
                 Text(option.name)
                     .font(.footnote.weight(.bold))
                     .foregroundStyle(Theme.ink)
@@ -445,6 +453,7 @@ struct ExitSigns: View {
                             .font(.system(.headline, design: .rounded, weight: .heavy))
                             .lineLimit(1)
                             .minimumScaleFactor(0.5)
+                            .allowsTightening(true)
                     }
                     .foregroundStyle(.black)
                     .frame(width: 72)

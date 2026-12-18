@@ -205,6 +205,7 @@ struct StationName: View {
                 .foregroundStyle(Theme.inkSoft)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
+                .allowsTightening(true)
             // 일본어 옆에 로마자: 한 줄을 아낀다. 다 들어가지 않으면 로마자를 자르지 않고 아래 줄로
             if AppLanguage.isKorean {
                 ViewThatFits(in: .horizontal) {
@@ -223,6 +224,7 @@ struct StationName: View {
             .foregroundStyle(Theme.ink)
             .lineLimit(1)
             .minimumScaleFactor(0.6)
+            .allowsTightening(true)
     }
 
     private var enText: some View {
@@ -231,6 +233,7 @@ struct StationName: View {
             .foregroundStyle(Theme.inkSoft)
             .lineLimit(1)
             .minimumScaleFactor(0.7)
+            .allowsTightening(true)
     }
 
     private var accessibilityText: String {
@@ -293,6 +296,7 @@ struct DirectionSign: View {
                     .foregroundStyle(.white)
                     .minimumScaleFactor(0.35)
                     .lineLimit(1)
+                    .allowsTightening(true)
                 Text(segment.step > 0 ? "\(segment.heading) · 역 번호가 커지는 쪽" : "\(segment.heading) · 역 번호가 작아지는 쪽")
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(.white.opacity(0.8))
@@ -322,6 +326,7 @@ struct DirectionSign: View {
                         .foregroundStyle(.white)
                         .minimumScaleFactor(0.45)
                         .lineLimit(1)
+                        .allowsTightening(true)
                 }
                 Spacer(minLength: 0)
                 Image(systemName: "arrow.right")

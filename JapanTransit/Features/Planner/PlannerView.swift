@@ -190,6 +190,8 @@ struct PlannerView: View {
                 }
                 .disabled(from == nil && to == nil)
                 .accessibilityLabel("출발역과 도착역 바꾸기")
+                // 음성 제어: 긴 이름 대신 "바꾸기" 만 말해도 된다
+                .accessibilityInputLabels([Text("바꾸기"), Text("출발역과 도착역 바꾸기")])
             }
             ToolbarItem(placement: .topBarTrailing) {
                 Button { showSettings = true } label: {
@@ -271,6 +273,7 @@ struct PlannerView: View {
             .padding(.trailing, 22)
             .disabled(from == nil && to == nil)
             .accessibilityLabel("출발역과 도착역 바꾸기")
+            .accessibilityInputLabels([Text("바꾸기"), Text("출발역과 도착역 바꾸기")])
         }
         .frame(maxWidth: .infinity, alignment: .trailing)
         .frame(height: 0)
@@ -318,6 +321,8 @@ struct PlannerView: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel(place.map { "\(eyebrow): \($0.name)" } ?? (field == .from ? String(localized: "출발역 고르기") : String(localized: "도착역 고르기")))
+        // 음성 제어: 고른 역 이름이 바뀌어도 "출발역" · "도착역" 으로 부른다
+        .accessibilityInputLabels(field == .from ? [Text("출발역"), Text("출발")] : [Text("도착역"), Text("도착")])
     }
 
     // MARK: Results

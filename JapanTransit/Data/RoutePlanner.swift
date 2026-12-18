@@ -1,4 +1,5 @@
 import Foundation
+import OSLog
 import TrainBoardKit
 
 // MARK: - Route
@@ -104,6 +105,9 @@ struct RoutePlanner {
     /// `avoiding` leaves lines out (line ids): the way round a line that has stopped running.
     func routes(from: String, to: String, avoiding: Set<String> = []) -> [Route] {
         guard let a = network.place(from), let b = network.place(to), a.id != b.id else { return [] }
+        // 길을 네 번까지 찾는다(가장 빠른 길 · 덜 갈아타는 길 · 회사를 덜 바꾸는 길 · 다른 길)
+        let state = Log.signposter.beginInterval("Find routes")
+        defer { Log.signposter.endInterval("Find routes", state) }
         let from = a.id, to = b.id
         var result: [Route] = []
         func add(_ r: Route?) {

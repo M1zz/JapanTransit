@@ -1,4 +1,5 @@
 import Foundation
+import OSLog
 
 // MARK: - Spots (data/spots/{region}.json)
 //
@@ -100,9 +101,12 @@ private enum SpotStore {
         struct File: Decodable { let spots: [Spot] }
         let urls = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "spots") ?? []
         return urls.flatMap { url -> [Spot] in
-            guard let data = try? Data(contentsOf: url),
-                  let file = try? JSONDecoder().decode(File.self, from: data) else { return [] }
-            return file.spots
+            do {
+                return try JSONDecoder().decode(File.self, from: Data(contentsOf: url)).spots
+            } catch {
+                Log.data.error("Sights \(url.lastPathComponent, privacy: .public) could not be read: \(error, privacy: .public)")
+                return []
+            }
         }
     }()
 }

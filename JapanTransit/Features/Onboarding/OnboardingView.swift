@@ -18,15 +18,20 @@ enum Onboarding {
         "-openSettings", "-pickerMap", "-pickerQuery", "-detailBottom", "-lateNight", "-openDisruption",
     ]
 
+    /// 스크린샷 · 시험 실행인가 (첫 실행 안내도, 사용 팁도 띄우지 않는다)
+    static var isAutomatedRun: Bool {
+        let info = ProcessInfo.processInfo
+        return info.environment["XCTestConfigurationFilePath"] != nil
+            || !automationFlags.isDisjoint(with: info.arguments)
+    }
+
     /// 앱을 열 때 한 번. 안내를 띄울지 정하고, 이미 쓰던 사람이면 본 것으로 적어 둔다.
     @MainActor static func shouldShow(_ defaults: UserDefaults = .standard) -> Bool {
-        let info = ProcessInfo.processInfo
         #if DEBUG
         // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
-        if info.arguments.contains("-ForceOnboarding") { return true }
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") { return true }
         #endif
-        if info.environment["XCTestConfigurationFilePath"] != nil
-            || !automationFlags.isDisjoint(with: info.arguments) { return false }
+        if isAutomatedRun { return false }
         guard !defaults.bool(forKey: seenKey) else { return false }
         let savedKeys = ["planner.from", "planner.to", Region.homeKey, JapanTransitTipMoments.boardedKey, "trip.saved"]
         let usedBefore = savedKeys.contains { defaults.object(forKey: $0) != nil }
@@ -346,6 +351,7 @@ private struct StartStep: View {
                             .foregroundStyle(on ? .white : Theme.ink)
                             .lineLimit(1)
                             .minimumScaleFactor(0.7)
+                            .allowsTightening(true)
                             .frame(maxWidth: .infinity, minHeight: 48)
                             .background(on ? Theme.indigoFill : Theme.card,
                                         in: RoundedRectangle(cornerRadius: 12, style: .continuous))

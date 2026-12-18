@@ -11,6 +11,7 @@ struct InlineBoardScanner: View {
     @StateObject private var model = ScannerModel()
     @State private var countedBoarding = false
     @AppStorage(NewDesign.key) private var newDesign = false
+    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
 
     var body: some View {
         let corner: CGFloat = newDesign ? 6 : 16
@@ -81,7 +82,7 @@ struct InlineBoardScanner: View {
                         .font(.subheadline.weight(.bold))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 12).padding(.vertical, 8)
-                        .background(.black.opacity(0.45), in: Capsule())
+                        .background(.black.opacity(reduceTransparency ? 0.85 : 0.45), in: Capsule())
                         .padding(12)
                 }
             }
@@ -107,6 +108,7 @@ struct InlineBoardScanner: View {
                         .opacity(0.9)
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
+                        .allowsTightening(true)
                 }
             }
             .foregroundStyle(.white)
@@ -124,6 +126,7 @@ struct InlineBoardScanner: View {
                     .font(.system(size: 64, weight: .black))
                     .minimumScaleFactor(0.3)
                     .lineLimit(1)
+                    .allowsTightening(true)
                 if let reading, reading != word {
                     Text(reading).font(.title3.weight(.bold)).opacity(0.9)
                 }

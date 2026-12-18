@@ -1,0 +1,49 @@
+//
+//  AccessibilityAuditTests.swift
+//  접근성 자동 점검: 앱을 켜고(첫 실행 안내는 건너뛴다) 주 화면마다 시스템 점검을 돈다.
+//  걸린 것은 앱을 고친다. 거르는 것은 시스템이 그린 요소뿐이다(아래 isSystemDrawn).
+//
+
+import XCTest
+
+final class AccessibilityAuditTests: XCTestCase {
+    private var app: XCUIApplication!
+
+    override func setUp() {
+        continueAfterFailure = false
+        app = XCUIApplication()
+        app.launchArguments = ["-skipOnboarding"]
+    }
+
+    /// 길찾기 첫 화면: 출발 · 도착 고르기, 바꾸기, 설정
+    func testPlannerScreen() throws {
+        app.launch()
+        XCTAssertTrue(app.tabBars.buttons.element(boundBy: 0).waitForExistence(timeout: 10))
+        try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
+    }
+
+    /// 노선 탭: 도시별 노선 목록
+    func testLinesScreen() throws {
+        app.launchArguments += ["-linesTab"]
+        app.launch()
+        XCTAssertTrue(app.tabBars.buttons.element(boundBy: 1).waitForExistence(timeout: 10))
+        try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
+    }
+
+    /// 역 고르기: 검색창과 노선 → 역 목록
+    func testStationPicker() throws {
+        app.launchArguments += ["-openPicker"]
+        app.launch()
+        XCTAssertTrue(app.searchFields.firstMatch.waitForExistence(timeout: 10))
+        try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
+    }
+
+    /// 시스템이 그린 것(탭 막대 · 검색창 · 세그먼트 같은 UIKit 표준 요소)은 앱이 고칠 수 없다.
+    private static func isSystemDrawn(_ issue: XCUIAccessibilityAuditIssue) -> Bool {
+        guard let element = issue.element else { return false }
+        switch element.elementType {
+        case .tabBar, .searchField, .segmentedControl, .navigationBar: return true
+        default: return false
+        }
+    }
+}

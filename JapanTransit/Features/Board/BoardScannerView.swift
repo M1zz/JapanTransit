@@ -12,6 +12,8 @@ struct BoardScannerView: View {
     /// 이번에 비춘 동안 "타세요" 를 이미 셌는가. 한 번 비추기에 한 번만 센다(팁 부탁의 숫자).
     @State private var countedBoarding = false
     @AppStorage(NewDesign.key) private var newDesign = false
+    /// 투명도 줄이기: 카메라 화면이 비치는 반투명 바탕을 짙은 바탕으로 (흰 글자가 흔들리는 배경에 묻히지 않게)
+    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
 
     var body: some View {
         Group {
@@ -64,6 +66,7 @@ struct BoardScannerView: View {
                         .foregroundStyle(.white)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
+                        .allowsTightening(true)
                     Spacer()
                     Button { dismiss() } label: {
                         Image(systemName: "xmark")
@@ -76,7 +79,7 @@ struct BoardScannerView: View {
                 .padding(.leading, 20)
                 .padding(.trailing, 8)
                 .padding(.bottom, 8)
-                .background(.black.opacity(0.55), ignoresSafeAreaEdges: .top)
+                .background(.black.opacity(reduceTransparency ? 0.9 : 0.55), ignoresSafeAreaEdges: .top)
                 Spacer()
                 answerBoard
             }
@@ -120,6 +123,7 @@ struct BoardScannerView: View {
                         .font(.system(size: 46, weight: .heavy))
                         .minimumScaleFactor(0.35)
                         .lineLimit(1)
+                        .allowsTightening(true)
                 }
                 Text(detail)
                     .font(.title3.weight(.semibold))
@@ -228,7 +232,7 @@ struct BoardScannerView: View {
             Spacer(minLength: 0)
         }
         .padding(18)
-        .background(.ultraThinMaterial)
+        .background(reduceTransparency ? AnyShapeStyle(Color.black.opacity(0.85)) : AnyShapeStyle(.ultraThinMaterial))
         .background(color.opacity(0.2))
         .clipShape(RoundedRectangle(cornerRadius: 20))
         .accessibilityElement(children: .combine)

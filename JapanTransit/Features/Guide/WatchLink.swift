@@ -1,4 +1,5 @@
 import Foundation
+import OSLog
 import WatchConnectivity
 
 /// 애플 워치로 '지금 타고 있는 열차' 한 장을 보낸다.
@@ -25,7 +26,11 @@ final class WatchLink: NSObject {
         let wc = WCSession.default
         guard wc.activationState == .activated, wc.isPaired, wc.isWatchAppInstalled else { return }
         lastSent = .some(ride)
-        try? wc.updateApplicationContext([RideLink.snapshotKey: RideLink.encode(ride)])
+        do {
+            try wc.updateApplicationContext([RideLink.snapshotKey: RideLink.encode(ride)])
+        } catch {
+            Log.watch.error("Ride could not be sent to the watch: \(error, privacy: .public)")
+        }
     }
 
     private func resend() {

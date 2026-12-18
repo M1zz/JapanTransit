@@ -7,8 +7,12 @@ struct JapanTransitApp: App {
     @State private var showOnboarding = Onboarding.shouldShow()
 
     init() {
+        // 켤 때마다 죽는지 센다. 두 번 연속이면 이번에는 이어 보던 안내를 건너뛴다(→ AppLaunch)
+        AppLaunch.crashGuard.beginLaunch()
         // 맨 먼저: 백업 금고(예약된 복원 · 업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
         LeeoKit.bootstrap(JapanTransitSpec.self)
+        // 숨은 기능(흔들어 카메라 열기)을 한 번 알려 줄 팁
+        AppTips.configure()
         // 애플 워치에 지금 열차를 보낼 길을 연다
         WatchLink.shared.activate()
     }
@@ -27,6 +31,8 @@ struct JapanTransitApp: App {
                     RootView()
                 }
             }
+                // 3초 살아 있으면 무사히 뜬 것
+                .onAppear { AppLaunch.crashGuard.markLaunchSucceededAfterSurvivalDelay() }
                 // 글자를 늘 크게: 기본이 xxLarge, 사용자가 더 키우면 그대로 따른다
                 .dynamicTypeSize(.xxLarge...)
                 // 아이폰 듀오: 접힘을 재서 아래로 흘리고, 시트 · 알림창이 접힌 선을 비키게 한다.
@@ -35,6 +41,14 @@ struct JapanTransitApp: App {
                 .task { await JapanTransitSpec.tipJar.startStandalone() }
         }
     }
+}
+
+/// 켤 때 하는 무거운 일은 이어 보던 길 안내를 되살리는 것 하나다(→ TripSession.restore).
+/// 저장된 안내 때문에 켤 때마다 죽으면(연속 두 번) 다음 실행은 세이프 모드: 그 안내를 버리고 빈 길찾기로 연다.
+/// 세이프 모드로 무사히 뜨면 그다음부터는 평소대로.
+enum AppLaunch {
+    static let crashGuard = LeeoCrashLoopGuard(name: "app", defaults: .standard)
+    static var isSafeMode: Bool { crashGuard.isInSafeMode }
 }
 
 struct RootView: View {

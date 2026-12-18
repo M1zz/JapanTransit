@@ -131,6 +131,14 @@ struct StationPickerView: View {
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
                     prompt: purpose.prompt)
+        // 결과를 훑으려고 밀면 자판이 내려가 목록이 다 보인다
+        .scrollDismissesKeyboard(.immediately)
+        // 역도 가고 싶은 곳도 못 찾으면 빈 목록 대신 그렇다고 말한다
+        .overlay {
+            if !query.isEmpty, spots.isEmpty, places.isEmpty {
+                ContentUnavailableView.search(text: query)
+            }
+        }
         .scrollContentBackground(.hidden)
         .background(Theme.paper)
     }
