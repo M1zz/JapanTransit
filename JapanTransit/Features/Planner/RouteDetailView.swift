@@ -59,6 +59,10 @@ struct RouteDetailView: View {
                 }
                 DisruptionCard(route: route)
                     .padding(.top, 16)
+                if !LastTrain.isNear() {
+                    LastTrainReminderRow(destination: route.segments.last?.alighting.name ?? "")
+                        .padding(.top, 16)
+                }
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 12)

@@ -22,6 +22,12 @@ enum JapanTransitSpec: LeeoAppSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
         .newDesign(),
+        .init(id: "lasttrain.reminder", status: .building,
+              title: NSLocalizedString("막차 전에 알림", comment: "Roadmap item"),
+              detail: NSLocalizedString("밤 10시 30분에 돌아갈 열차를 확인하라고 알려 드려요.", comment: "Roadmap item detail")),
+        .init(id: "search.stations", status: .building,
+              title: NSLocalizedString("아이폰 검색에서 역을 바로 찾아요", comment: "Roadmap item"),
+              detail: NSLocalizedString("역 이름을 검색해 누르면 그 역까지 가는 길이 열려요.", comment: "Roadmap item detail")),
     ]}
     /// 무료 앱이라 LeeoStore 가 없다 — 팁만 혼자 받는다(앱을 열 때 `startStandalone()`, → JapanTransitApp).
     /// 소모성 상품 셋, 작은 것부터. ⚠️ 기능을 여는 상품이 아니다.

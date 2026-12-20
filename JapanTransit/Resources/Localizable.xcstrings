@@ -4710,6 +4710,118 @@
           }
         }
       }
+    },
+    "막차 전에 알림" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remind me before the last train"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "막차 전에 알림"
+          }
+        }
+      }
+    },
+    "밤 10시 30분에 한 번 알려 드려요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One alert at 10:30 PM Japan time"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일본 시각 밤 10시 30분에 한 번 알려 드려요"
+          }
+        }
+      }
+    },
+    "알림이 꺼져 있어요. 설정에서 켜 주세요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications are off. Turn them on in Settings"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림이 꺼져 있어요. 설정에서 켜 주세요"
+          }
+        }
+      }
+    },
+    "%@(으)로 돌아가는 열차를 전광판에서 확인하세요. 最終이 붙은 열차가 마지막이에요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the board for your train to %@. The one marked 最終 is the last."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@(으)로 돌아가는 열차를 전광판에서 확인하세요. 最終이 붙은 열차가 마지막이에요."
+          }
+        }
+      }
+    },
+    "아이폰 검색에서 역을 바로 찾아요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find stations from iPhone Search"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이폰 검색에서 역을 바로 찾아요"
+          }
+        }
+      }
+    },
+    "역 이름을 검색해 누르면 그 역까지 가는 길이 열려요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search a station name and tap it to open the way there."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "역 이름을 검색해 누르면 그 역까지 가는 길이 열려요."
+          }
+        }
+      }
+    },
+    "밤 10시 30분에 돌아갈 열차를 확인하라고 알려 드려요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At 10:30 PM we remind you to check your train back."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "밤 10시 30분에 돌아갈 열차를 확인하라고 알려 드려요."
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

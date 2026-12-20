@@ -48,6 +48,8 @@ struct JapanTransitApp: App {
                 .foldAware()
                 // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다 (무료 앱이라 LeeoStore 대신 혼자)
                 .task { await JapanTransitSpec.tipJar.startStandalone() }
+                // 아이폰 검색에 역 이름을 싣는다 (→ StationSpotlight)
+                .task(priority: .utility) { await StationSpotlight.refresh() }
         }
     }
 }
