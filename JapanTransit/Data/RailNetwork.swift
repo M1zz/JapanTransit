@@ -149,6 +149,8 @@ struct RailLine: Codable, Identifiable, Hashable {
     }
 
     var swiftColor: Color { Color(hex: color) }
+    /// 노선 색 위에 쓰는 글자 색: 흰 글자가 4.5:1 에 못 미치는 밝은 노선색(긴자 주황 · 히비야 은색)에는 검은 글자.
+    var onColor: Color { Color.whiteContrast(hex: color) >= 4.5 ? .white : .black }
 
     /// Line and operator in the app's language: 긴자선 / Ginza Line.
     var name: String { AppLanguage.isKorean ? nameKo : nameEn }
@@ -509,5 +511,17 @@ extension Color {
         self.init(red: Double((v >> 16) & 0xFF) / 255,
                   green: Double((v >> 8) & 0xFF) / 255,
                   blue: Double(v & 0xFF) / 255)
+    }
+
+    /// 흰 글자와 이 색 바탕의 대비 (WCAG 상대 휘도).
+    static func whiteContrast(hex: String) -> Double {
+        let h = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
+        var v: UInt64 = 0
+        Scanner(string: h).scanHexInt64(&v)
+        let lin = [v >> 16, v >> 8, v].map { c -> Double in
+            let x = Double(c & 0xFF) / 255
+            return x <= 0.03928 ? x / 12.92 : pow((x + 0.055) / 1.055, 2.4)
+        }
+        return 1.05 / (0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2] + 0.05)
     }
 }

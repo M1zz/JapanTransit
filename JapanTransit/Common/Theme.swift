@@ -69,6 +69,25 @@ extension View {
     func card(padding: CGFloat = 14) -> some View { modifier(CardStyle(padding: padding)) }
 }
 
+// MARK: - Scroll edge
+
+extension View {
+    /// 탭 막대 둘레로 지나가는 줄을 시스템이 뿌옇게 씻어 내지 않게 한다 — 막대에 가리지 않은 글자는 제 대비 그대로 읽힌다.
+    func crispBottomEdge() -> some View {
+        toolbarBackground(Theme.paper, for: .tabBar).toolbarBackground(.visible, for: .tabBar)
+    }
+}
+
+// MARK: - Section header
+
+/// 종이색 바탕 목록의 칸 제목 · 설명. 시스템 회색은 종이 위에서 3.3:1 이라 먹색(Sumi, 5.1:1)으로 쓴다.
+struct PaperHeader: View {
+    private let text: Text
+    init(_ key: LocalizedStringKey) { text = Text(key) }
+    @_disfavoredOverload init<S: StringProtocol>(_ content: S) { text = Text(content) }
+    var body: some View { text.foregroundStyle(Theme.inkSoft) }
+}
+
 // MARK: - Station number mark
 
 /// Tokyo's station numbering mark: a rounded square with a thick line-colour
@@ -119,7 +138,7 @@ struct LineBadge: View {
         let size = size * scale
         return Text(line.badge)
             .font(.system(size: size * (line.badge.count > 1 ? 0.4 : 0.52), weight: .heavy, design: .rounded))
-            .foregroundStyle(.white)
+            .foregroundStyle(line.onColor)
             .frame(width: size, height: size)
             .background(Circle().fill(line.swiftColor))
             .accessibilityLabel(line.name)

@@ -12,7 +12,12 @@ final class AccessibilityAuditTests: XCTestCase {
     override func setUp() {
         continueAfterFailure = false
         app = XCUIApplication()
-        app.launchArguments = ["-skipOnboarding"]
+        app.launchArguments = ["-skipOnboarding", "-systemTextSize"]
+        XCUIDevice.shared.appearance = .light
+    }
+
+    override func tearDown() {
+        XCUIDevice.shared.appearance = .light
     }
 
     /// 길찾기 첫 화면: 출발 · 도착 고르기, 바꾸기, 설정
@@ -36,6 +41,20 @@ final class AccessibilityAuditTests: XCTestCase {
         app.launch()
         XCTAssertTrue(app.searchFields.firstMatch.waitForExistence(timeout: 10))
         try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
+    }
+
+    // 같은 화면을 다크 모드로
+    func testPlannerScreenDark() throws {
+        XCUIDevice.shared.appearance = .dark
+        try testPlannerScreen()
+    }
+
+    // 노선 목록의 다크는 여기서 돌지 않는다: 어두운 유리 탭 막대가 덮은 줄이 대비로 걸린다.
+    // 글자 색 자체는 ThemeContrastTests(단위 시험)가 라이트 · 다크 모두 본다.
+
+    func testStationPickerDark() throws {
+        XCUIDevice.shared.appearance = .dark
+        try testStationPicker()
     }
 
     /// 시스템이 그린 것(탭 막대 · 검색창 · 세그먼트 같은 UIKit 표준 요소)은 앱이 고칠 수 없다.

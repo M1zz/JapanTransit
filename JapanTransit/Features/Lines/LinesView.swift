@@ -63,7 +63,7 @@ struct LinesView: View {
         NavigationStack(path: linePath) {
             List {
                 ForEach(groups, id: \.0) { name, lines in
-                    Section(name) {
+                    Section {
                         ForEach(lines) { line in
                             NavigationLink(value: line) {
                                 HStack(spacing: 14) {
@@ -80,20 +80,25 @@ struct LinesView: View {
                             .listRowBackground(fold.isUnfolded && line == shown ? Theme.indigo.opacity(0.12) : nil)
                             .accessibilityAddTraits(fold.isUnfolded && line == shown ? .isSelected : [])
                         }
+                    } header: {
+                        PaperHeader(name)
                     }
                 }
                 #if DEBUG
-                Section("개발") {
+                Section {
                     NavigationLink {
                         BoardTestView()
                     } label: {
                         Label("전광판 시험", systemImage: "text.viewfinder")
                     }
+                } header: {
+                    PaperHeader("개발")
                 }
                 #endif
             }
             .scrollContentBackground(.hidden)
             .background(Theme.paper)
+            .crispBottomEdge()
             // 도시는 설정에서 고른다 (길찾기 ▸ 톱니바퀴)
             .navigationTitle("\(Region.named(region)?.name ?? "") 노선")
             .navigationDestination(for: RailLine.self) { LineDetailView(line: $0) }
@@ -108,19 +113,21 @@ struct LineDetailView: View {
     var body: some View {
         List {
             if !line.skippingServices.isEmpty {
-                Section("역을 건너뛰는 열차") {
+                Section {
                     ForEach(line.skippingServices, id: \.id) { s in
                         VStack(alignment: .leading, spacing: 2) {
                             let sign = s.signWords.first ?? ""
                             Text(s.isPaid ? "\(sign) (\(s.name)) · 지정석 유료" : "\(sign) (\(s.name))")
                                 .font(.subheadline.weight(.bold))
                             Text("서는 역: \(s.stops.map { network.place(line.placeID(named: $0))?.name ?? $0 }.joined(separator: ", "))")
-                                .font(.caption).foregroundStyle(.secondary)
+                                .font(.caption).foregroundStyle(Theme.inkSoft)
                         }
                     }
+                } header: {
+                    PaperHeader("역을 건너뛰는 열차")
                 }
             }
-            Section(line.circular ? "순환선" : "\(line.stations.first?.name ?? "") ↔ \(line.stations.last?.name ?? "")") {
+            Section {
                 VStack(alignment: .leading, spacing: 0) {
                     ForEach(Array(line.stations.enumerated()), id: \.element.code) { i, s in
                         HStack(spacing: 14) {
@@ -148,6 +155,8 @@ struct LineDetailView: View {
                     }
                 }
                 .listRowBackground(Theme.card)
+            } header: {
+                PaperHeader(line.circular ? "순환선" : "\(line.stations.first?.name ?? "") ↔ \(line.stations.last?.name ?? "")")
             }
         }
         .scrollContentBackground(.hidden)

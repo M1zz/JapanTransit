@@ -85,15 +85,17 @@ struct StationPickerView: View {
         return List {
             if query.isEmpty {
                 Section { nearbyRow } header: {
-                    if purpose == .departure { Text("지금 있는 역") }
+                    if purpose == .departure { PaperHeader("지금 있는 역") }
                 }
                 // 도시를 먼저 고르지 않고 노선을 바로 고른다: 지금 도시 노선이 맨 위, 다른 도시는 접어 둔다
-                Section("\(Region.named(region)?.name ?? "") 노선") {
+                Section {
                     ForEach(lines(in: region)) { line in
                         NavigationLink { stations(of: line) } label: { lineRow(line) }
                     }
+                } header: {
+                    PaperHeader("\(Region.named(region)?.name ?? "") 노선")
                 }
-                Section("다른 도시") {
+                Section {
                     ForEach(network.regions.filter { $0.id != region }) { r in
                         DisclosureGroup {
                             ForEach(lines(in: r.id)) { line in
@@ -106,14 +108,18 @@ struct StationPickerView: View {
                             }
                         }
                     }
+                } header: {
+                    PaperHeader("다른 도시")
                 }
             }
             if !spots.isEmpty {
-                Section(purpose.spotSection) {
+                Section {
                     ForEach(spots.prefix(5)) { spot in
                         SpotCard(spot: spot, purpose: purpose) { pick($0) }
                             .padding(.vertical, 6)
                     }
+                } header: {
+                    PaperHeader(purpose.spotSection)
                 }
             }
             Section {
@@ -126,7 +132,7 @@ struct StationPickerView: View {
                     .buttonStyle(.plain)
                 }
             } header: {
-                if !places.isEmpty { Text("역") }
+                if !places.isEmpty { PaperHeader("역") }
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
@@ -207,7 +213,7 @@ struct StationPickerView: View {
             let near = network.nearest(latitude: c.latitude, longitude: c.longitude).prefix(3)
             if near.isEmpty {
                 Label("1.5km 안에 아는 역이 없어요", systemImage: "location.slash")
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.inkSoft)
             }
             ForEach(Array(near), id: \.place.id) { item in
                 Button {
@@ -226,15 +232,19 @@ struct StationPickerView: View {
             }
         case .locating:
             Label("현재 위치를 찾는 중…", systemImage: "location")
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.inkSoft)
         case .denied:
             Label("설정에서 위치 권한을 켜면 가까운 역을 찾아요", systemImage: "location.slash")
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.inkSoft)
         case .idle, .failed:
             Button {
                 location.locate()
             } label: {
-                Label(location.state == .failed ? "다시 찾기: 내 근처 역" : "내 근처 역 찾기", systemImage: "location")
+                // 아래 노선 줄과 같은 짜임. 목록 속 Label 은 글자를 크게 하면 잘린다.
+                HStack(spacing: 12) {
+                    Image(systemName: "location").frame(width: 30).accessibilityHidden(true)
+                    Text(location.state == .failed ? "다시 찾기: 내 근처 역" : "내 근처 역 찾기")
+                }
             }
         }
     }

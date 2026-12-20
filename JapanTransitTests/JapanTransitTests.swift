@@ -3,6 +3,7 @@
 //  핵심 로직 시험: 노선 데이터가 온전한지, 길을 제대로 찾는지, 카메라 판정이 맞는지.
 //
 
+import SwiftUI
 import XCTest
 import TrainBoardKit
 @testable import JapanTransit
@@ -14,6 +15,15 @@ final class RailDataTests: XCTestCase {
         let files = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "lines") ?? []
         XCTAssertFalse(files.isEmpty)
         XCTAssertEqual(network.lines.count, files.count, "디코딩에 실패한 노선 파일이 있다")
+    }
+
+    /// 노선 마크의 글자는 어느 노선색 위에서도 4.5:1 이상이다.
+    func testLineBadgeTextIsReadableOnEveryLineColor() {
+        for line in network.lines {
+            let white = Color.whiteContrast(hex: line.color)
+            let contrast = line.onColor == .white ? white : 21 / white
+            XCTAssertGreaterThanOrEqual(contrast, 4.5, "\(line.id) \(line.color)")
+        }
     }
 
     func testStationsAreSaneOnEveryLine() {
@@ -529,5 +539,31 @@ final class SiriTransitTests: XCTestCase {
     func testGuideStartsAtBoardingThenRide() throws {
         let (_, route) = try TransitSiri.route(from: station("신주쿠"), to: station("시부야"))
         XCTAssertEqual(Array(TripGuide(route: route).steps.prefix(2)), [.board(0), .ride(0)])
+    }
+}
+
+/// 글자 색은 놓이는 바탕마다 라이트 · 다크 모두 4.5:1 이상이다.
+final class ThemeContrastTests: XCTestCase {
+    func testTextColorsAreReadableInLightAndDark() {
+        let texts = ["ink": Theme.ink, "inkSoft": Theme.inkSoft, "indigo": Theme.indigo]
+        let grounds = ["paper": Theme.paper, "card": Theme.card, "목록 줄": Color(.secondarySystemGroupedBackground)]
+        for style in [UIUserInterfaceStyle.light, .dark] {
+            let traits = UITraitCollection(userInterfaceStyle: style)
+            for (textName, text) in texts {
+                for (groundName, ground) in grounds {
+                    let a = luminance(text, traits), b = luminance(ground, traits)
+                    let contrast = (max(a, b) + 0.05) / (min(a, b) + 0.05)
+                    XCTAssertGreaterThanOrEqual(contrast, 4.5, "\(textName) / \(groundName) \(style == .dark ? "다크" : "라이트")")
+                }
+            }
+        }
+    }
+
+    /// WCAG 상대 휘도
+    private func luminance(_ color: Color, _ traits: UITraitCollection) -> Double {
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        UIColor(color).resolvedColor(with: traits).getRed(&r, green: &g, blue: &b, alpha: &a)
+        let lin = [r, g, b].map { $0 <= 0.03928 ? $0 / 12.92 : pow(($0 + 0.055) / 1.055, 2.4) }
+        return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
     }
 }

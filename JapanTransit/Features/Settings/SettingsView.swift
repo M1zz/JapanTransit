@@ -33,9 +33,9 @@ struct SettingsView: View {
                         .accessibilityAddTraits(r.id == region ? .isSelected : [])
                     }
                 } header: {
-                    Text("지금 있는 도시")
+                    PaperHeader("지금 있는 도시")
                 } footer: {
-                    Text("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
+                    PaperHeader("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
                 }
 
                 Section {
@@ -43,9 +43,9 @@ struct SettingsView: View {
                         .font(.body)
                         .onChange(of: liveActivity) { TripSession.shared.liveActivitySettingChanged() }
                 } header: {
-                    Text("길 안내")
+                    PaperHeader("길 안내")
                 } footer: {
-                    Text("끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금화면 카드의 끝내기를 눌러도 돼요")
+                    PaperHeader("끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금화면 카드의 끝내기를 눌러도 돼요")
                 }
 
                 Section {
@@ -82,7 +82,7 @@ private struct TipSection: View {
             Section {
                 LeeoTipJarLink<JapanTransitSpec>(tipJar: tipJar)
             } header: {
-                Text(LeeoTipText.planSection)
+                PaperHeader(LeeoTipText.planSection)
             }
         }
     }

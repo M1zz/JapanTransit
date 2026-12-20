@@ -234,6 +234,8 @@ struct PlannerView: View {
                 // 바꾸기 버튼은 두 칸의 경계에 얹는다: 줄 하나를 따로 차지하지 않고, 칸 높이가 달라도 경계를 따라간다
                 .overlay(alignment: .top) { seam(perforated: route == nil) }
         }
+        // 그림자는 표 모양에서만: 묶지 않으면 글자마다 회색 번짐이 생겨 대비가 떨어진다
+        .compositingGroup()
         .shadow(color: Theme.ink.opacity(0.06), radius: 14, y: 6)
     }
 
@@ -308,7 +310,7 @@ struct PlannerView: View {
                 } else {
                     Text(field == .from ? "출발역 고르기" : "도착역 고르기")
                         .font(.title3.weight(.bold))
-                        .foregroundStyle(Theme.inkSoft.opacity(0.6))
+                        .foregroundStyle(Theme.inkSoft)
                         .frame(minHeight: 44, alignment: .leading)
                 }
             }
@@ -376,9 +378,9 @@ struct PlannerView: View {
     private func tip(_ n: Int, _ title: String, _ detail: String) -> some View {
         HStack(alignment: .top, spacing: 14) {
             Text("\(n)")
-                .font(.system(size: 15, weight: .heavy, design: .rounded))
+                .font(.system(.subheadline, design: .rounded, weight: .heavy))
                 .foregroundStyle(Theme.indigo)
-                .frame(width: 30, height: 30)
+                .frame(minWidth: 30, minHeight: 30)
                 .overlay(RoundedRectangle(cornerRadius: 8, style: .continuous).strokeBorder(Theme.indigo, lineWidth: 3))
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.subheadline.weight(.bold)).foregroundStyle(Theme.ink)
