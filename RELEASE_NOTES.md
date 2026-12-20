@@ -7,19 +7,19 @@ DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. �
 
 ### 앱스토어 (한국어)
 
-새 아이콘으로 바뀌었어요
+막차 시간이 다가오면 알림으로 알려 드려요
+아이폰 검색에서 역을 바로 찾을 수 있어요
 잠금화면 길 안내를 설정에서 끌 수 있어요
 짧은 노선 일부에서 앱이 꺼지던 문제를 고쳤어요
-폰을 흔들면 카메라가 커진다고 알려 드려요
-음성 제어로 버튼을 더 쉽게 부를 수 있어요
+새 아이콘으로 바뀌었어요
 
-### App Store (English)
+### App Store (en-US)
 
-A fresh new app icon
-Lock Screen guide can be turned off
+Get an alert before the last train
+Find stations right from iPhone Search
+Turn off Lock Screen directions in Settings
 Fixed a crash on some short lines
-Shake your phone for a bigger camera
-Easier button names for Voice Control
+A fresh new app icon
 
 ## 2026.50.2
 
