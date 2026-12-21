@@ -159,15 +159,25 @@ struct StationPickerView: View {
         }
     }
 
-    /// 한 노선의 역을 노선 순서대로: 표지판에서 보는 차례 그대로.
+    /// 한 노선의 역을 사전에서 찾듯 이름순으로(ㄱ–ㅎ · A–Z). 고르는 사람은 노선 순서는 몰라도 역 이름은 안다.
+    /// 노선 순서 그대로는 노선 탭의 노선도에 있다.
     private func stations(of line: RailLine) -> some View {
         var seen = Set<String>()
-        let places = line.stations
+        let sections = line.stations
             .compactMap { network.place(line.placeID($0)) }
             .filter { seen.insert($0.id).inserted }
-        return List(places) { place in
-            Button { pick(place) } label: { row(place) }
-                .buttonStyle(.plain)
+            .dictionarySections()
+        return List {
+            ForEach(sections, id: \.initial) { section in
+                Section {
+                    ForEach(section.places) { place in
+                        Button { pick(place) } label: { row(place) }
+                            .buttonStyle(.plain)
+                    }
+                } header: {
+                    PaperHeader(section.initial)
+                }
+            }
         }
         .scrollContentBackground(.hidden)
         .background(Theme.paper)
@@ -191,6 +201,7 @@ struct StationPickerView: View {
                 Text(r.name).font(.caption2.weight(.bold)).foregroundStyle(Theme.indigo)
             }
             StationName(name: place.name, ja: place.ja, en: place.en, marks: place.marks)
+            TouristMarks(placeID: place.id)
             if let look = network.lookalike(of: place) {
                 Label(lookalikeText(look), systemImage: look.linked ? "arrow.left.arrow.right" : "exclamationmark.circle")
                     .font(.caption.weight(.semibold))

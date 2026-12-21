@@ -126,6 +126,33 @@ struct StationMark: View {
     }
 }
 
+// MARK: - Tourist marks
+
+/// "⛩ 센소지  🛍 나카미세" — 이 역에서 내려 가는 관광지. 관광 모드가 꺼져 있거나 갈 곳이 없으면 아무것도 그리지 않는다.
+struct TouristMarks: View {
+    let placeID: String
+    @AppStorage(TouristMode.key) private var touristMode = true
+
+    var body: some View {
+        if touristMode, let label {
+            label
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(Theme.indigo)
+                .lineLimit(2)
+        }
+    }
+
+    private var label: Text? {
+        let spots = RailNetwork.shared.spots(at: placeID).prefix(3)
+        guard !spots.isEmpty else { return nil }
+        var text = Text(verbatim: "")
+        for (i, spot) in spots.enumerated() {
+            text = text + Text(verbatim: i == 0 ? "" : "   ") + Text(Image(systemName: spot.symbol)) + Text(verbatim: "\u{00A0}" + spot.name)
+        }
+        return text
+    }
+}
+
 // MARK: - Line badge
 
 /// Line mark without a number — the line letter on its colour (G, M, JY…).

@@ -96,7 +96,33 @@ extension RailNetwork {
     }
 }
 
+// MARK: - Tourist mode
+
+/// 관광 모드: 관광지로 가는 역 옆에 그곳을 심볼과 이름으로 보인다 (설정에서 끈다).
+enum TouristMode {
+    static let key = "tourist.mode"
+}
+
+extension RailNetwork {
+    /// 이 역에서 내려 가는 관광지. `data/spots` 에 출처와 함께 적힌 역만 센다.
+    func spots(at placeID: String) -> [Spot] { SpotStore.byPlace[placeID] ?? [] }
+}
+
 private enum SpotStore {
+    /// 역(place id) → 그 역에서 가는 관광지. 걸어서 가까운 곳이 먼저.
+    static let byPlace: [String: [Spot]] = {
+        let network = RailNetwork.shared
+        var walk: [String: [(spot: Spot, minutes: Int)]] = [:]
+        for spot in all {
+            for access in spot.stations {
+                guard let id = network.place(for: access, in: spot)?.id,
+                      walk[id]?.contains(where: { $0.spot.id == spot.id }) != true else { continue }
+                walk[id, default: []].append((spot, access.walkMinutes ?? .max))
+            }
+        }
+        return walk.mapValues { list in list.sorted { $0.minutes < $1.minutes }.map(\.spot) }
+    }()
+
     static let all: [Spot] = {
         struct File: Decodable { let spots: [Spot] }
         let urls = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "spots") ?? []

@@ -1,0 +1,118 @@
+{
+ "region": "okinawa",
+ "spots": [
+  {
+   "id": "okinawa.shuri-castle",
+   "ko": "슈리성",
+   "ja": "首里城",
+   "en": "Shuri Castle",
+   "aliases": [
+    "슈리성 공원",
+    "슈리조",
+    "수리성",
+    "슈레이몬",
+    "首里城公園",
+    "Shurijo"
+   ],
+   "category": "명소",
+   "lat": 26.217,
+   "lng": 127.7195,
+   "stations": [
+    {
+     "ja": "首里",
+     "line": "okinawa.Y",
+     "walkMinutes": 15,
+     "exit": null,
+     "note": "슈레이몬(守礼門)까지 걸어서 약 15분. 오르막이 있어요",
+     "noteEn": "About 15 min on foot to Shureimon Gate, partly uphill."
+    }
+   ],
+   "tip": "걷기 힘들면 슈리역 앞에서 노선버스를 타고 首里城公園入口 에서 내린다",
+   "tipEn": "To skip the walk, take a local bus from Shuri Station to 首里城公園入口.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/首里城",
+    "https://ja.wikipedia.org/wiki/沖縄都市モノレール線"
+   ]
+  },
+  {
+   "id": "okinawa.kokusai-dori",
+   "ko": "국제거리",
+   "ja": "国際通り",
+   "en": "Kokusai Street",
+   "aliases": [
+    "국제 거리",
+    "고쿠사이도리",
+    "국제통",
+    "고쿠사이 거리",
+    "Kokusai-dori",
+    "Kokusai Dori"
+   ],
+   "category": "쇼핑",
+   "lat": 26.2155,
+   "lng": 127.6855,
+   "stations": [
+    {
+     "ja": "県庁前",
+     "line": "okinawa.Y",
+     "walkMinutes": 3,
+     "exit": null,
+     "note": "거리의 서쪽 끝(현청 쪽)",
+     "noteEn": "West end of the street, by the prefectural office."
+    },
+    {
+     "ja": "牧志",
+     "line": "okinawa.Y",
+     "walkMinutes": 1,
+     "exit": null,
+     "note": "거리의 동쪽 끝. 모노레일이 거리 위를 지나간다",
+     "noteEn": "East end of the street; the monorail crosses right above it."
+    }
+   ],
+   "tip": "거리 길이가 약 1.6km. 한쪽 역에서 내려 걸어간 뒤 반대쪽 역에서 타면 편하다",
+   "tipEn": "The street is about 1.6 km long. Get off at one end, walk it, and board at the other.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/国際通り",
+    "https://ja.wikipedia.org/wiki/沖縄都市モノレール線"
+   ]
+  },
+  {
+   "id": "okinawa.makishi-market",
+   "ko": "마키시 공설시장",
+   "ja": "牧志公設市場",
+   "en": "Makishi Public Market",
+   "aliases": [
+    "마키시 시장",
+    "제1 마키시 공설시장",
+    "공설시장",
+    "第一牧志公設市場"
+   ],
+   "category": "먹거리",
+   "lat": 26.2146,
+   "lng": 127.6879,
+   "stations": [
+    {
+     "ja": "牧志",
+     "line": "okinawa.Y",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "국제거리를 따라 걷다 시장 골목(市場本通り)으로 들어간다",
+     "noteEn": "Walk along Kokusai Street, then turn into the market arcade (市場本通り)."
+    },
+    {
+     "ja": "美栄橋",
+     "line": "okinawa.Y",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": null,
+     "noteEn": null
+    }
+   ],
+   "tip": null,
+   "tipEn": null,
+   "sources": [
+    "https://ja.wikipedia.org/wiki/第一牧志公設市場",
+    "https://ja.wikipedia.org/wiki/沖縄都市モノレール線"
+   ]
+  }
+ ]
+}

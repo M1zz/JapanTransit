@@ -4822,6 +4822,38 @@
           }
         }
       }
+    },
+    "관광 모드" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sightseeing mode"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "관광 모드"
+          }
+        }
+      }
+    },
+    "관광지로 가려면 내려야 하는 역 옆에 그곳 이름을 보여 줘요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows sights next to the station you get off at to reach them"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "관광지로 가려면 내려야 하는 역 옆에 그곳 이름을 보여 줘요"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

@@ -6,6 +6,7 @@ import LeeoKit
 struct SettingsView: View {
     @AppStorage(Region.homeKey) private var region = Region.tokyo.id
     @AppStorage(TripActivitySettings.enabledKey) private var liveActivity = true
+    @AppStorage(TouristMode.key) private var touristMode = true
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -36,6 +37,13 @@ struct SettingsView: View {
                     PaperHeader("지금 있는 도시")
                 } footer: {
                     PaperHeader("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
+                }
+
+                Section {
+                    Toggle("관광 모드", isOn: $touristMode)
+                        .font(.body)
+                } footer: {
+                    PaperHeader("관광지로 가려면 내려야 하는 역 옆에 그곳 이름을 보여 줘요")
                 }
 
                 Section {

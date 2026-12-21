@@ -396,6 +396,7 @@ struct Region: Identifiable, Hashable {
         Region(id: "nagoya", ko: "나고야", en: "Nagoya", ja: "名古屋"),
         Region(id: "hiroshima", ko: "히로시마", en: "Hiroshima", ja: "広島"),
         Region(id: "fukuoka", ko: "후쿠오카", en: "Fukuoka", ja: "福岡"),
+        Region(id: "okinawa", ko: "오키나와", en: "Okinawa", ja: "沖縄"),
         Region(id: "sapporo", ko: "삿포로", en: "Sapporo", ja: "札幌"),
         Region(id: "sendai", ko: "센다이", en: "Sendai", ja: "仙台"),
     ]
@@ -446,6 +447,39 @@ extension RailNetwork {
         guard !letters.isEmpty, !digits.isEmpty, digits.allSatisfy(\.isNumber),
               let n = Int(digits) else { return t }
         return "\(letters)\(n)"
+    }
+}
+
+// MARK: - Dictionary order
+
+extension Array where Element == Place {
+    /// 사전에서 찾듯 이름순으로, 첫 글자마다 묶는다: 한국어 화면은 ㄱ–ㅎ, 그 밖은 A–Z.
+    /// 노선 순서를 모르는 사람도 아는 이름의 첫 글자로 역을 찾는다.
+    func dictionarySections(korean: Bool = AppLanguage.isKorean) -> [(initial: String, places: [Place])] {
+        let locale = Locale(identifier: korean ? "ko" : "en")
+        let name = { (p: Place) in korean ? p.ko : p.en }
+        let sorted = sorted { name($0).compare(name($1), options: [.caseInsensitive, .diacriticInsensitive], locale: locale) == .orderedAscending }
+        var sections: [(initial: String, places: [Place])] = []
+        for place in sorted {
+            let initial = Self.initial(of: name(place), korean: korean)
+            if sections.last?.initial == initial {
+                sections[sections.count - 1].places.append(place)
+            } else {
+                sections.append((initial, [place]))
+            }
+        }
+        return sections
+    }
+
+    /// "신주쿠" → ㅅ, "Shinjuku" → S. 된소리는 예사소리 칸에 넣는다(ㄲ → ㄱ): 사전 차례와 같다.
+    private static func initial(of name: String, korean: Bool) -> String {
+        guard let first = name.unicodeScalars.first else { return "#" }
+        if korean, (0xAC00...0xD7A3).contains(first.value) {
+            let leads = [Character]("ㄱㄱㄴㄷㄷㄹㅁㅂㅂㅅㅅㅇㅈㅈㅊㅋㅌㅍㅎ")
+            return String(leads[Int(first.value - 0xAC00) / 588])
+        }
+        let letter = String(name.prefix(1)).folding(options: .diacriticInsensitive, locale: nil).uppercased()
+        return letter.first?.isLetter == true ? letter : "#"
     }
 }
 

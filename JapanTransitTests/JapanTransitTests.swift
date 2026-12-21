@@ -109,6 +109,29 @@ final class SpotTests: XCTestCase {
     }
 }
 
+final class DictionaryOrderTests: XCTestCase {
+    private let network = RailNetwork.shared
+
+    /// 역 고르기는 노선 순서가 아니라 이름순: 한국어는 ㄱ–ㅎ, 영어는 A–Z.
+    func testStationsOfALineComeInDictionaryOrder() throws {
+        let line = try XCTUnwrap(network.line("G"))
+        let places = line.stations.compactMap { network.place(line.placeID($0)) }
+
+        let ko = places.dictionarySections(korean: true)
+        XCTAssertEqual(ko.flatMap(\.places).count, places.count, "빠진 역이 있다")
+        let order = Array("ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ").map(String.init)
+        let initials = ko.map(\.initial)
+        XCTAssertEqual(initials, order.filter(initials.contains), "ㄱ–ㅎ 차례가 아니다")
+        // 긴자(ㄱ) · 시부야(ㅅ) · 아사쿠사(ㅇ)
+        XCTAssertEqual(ko.first { $0.places.contains { $0.ja == "渋谷" } }?.initial, "ㅅ")
+        XCTAssertEqual(ko.first { $0.places.contains { $0.ja == "浅草" } }?.initial, "ㅇ")
+
+        let en = places.dictionarySections(korean: false)
+        XCTAssertEqual(en.map(\.initial), en.map(\.initial).sorted(), "A–Z 차례가 아니다")
+        XCTAssertEqual(en.first?.places.first?.en, places.map(\.en).min())
+    }
+}
+
 final class SearchTests: XCTestCase {
     private let network = RailNetwork.shared
 
@@ -251,7 +274,8 @@ final class RoutePlannerTests: XCTestCase {
                                  ("東京", "舞浜", "JE"), ("osaka/大阪難波", "nara/近鉄奈良", "osaka.KN"),
                                  ("kyoto/京都", "nara/奈良", "kyoto.JR-D"), ("kyoto/京都", "kyoto/嵯峨嵐山", "kyoto.JR-E"),
                                  ("osaka/淀屋橋", "kyoto/祇園四条", "kyoto.KH"), ("osaka/大阪梅田", "kyoto/京都河原町", "kyoto.HK"),
-                                 ("秋葉原", "つくば", "TX"), ("hiroshima/本通", "hiroshima/広域公園前", "hiroshima.A")] {
+                                 ("秋葉原", "つくば", "TX"), ("hiroshima/本通", "hiroshima/広域公園前", "hiroshima.A"),
+                                 ("okinawa/那覇空港", "okinawa/首里", "okinawa.Y")] {
             let r = try XCTUnwrap(planner.routes(from: from, to: to).first, "\(from)→\(to)")
             XCTAssertEqual(r.segments.map(\.line.id), [line], "\(from)→\(to)")
         }

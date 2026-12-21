@@ -135,6 +135,7 @@ struct LineDetailView: View {
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(s.ja).font(.title3.weight(.bold)).foregroundStyle(Theme.ink)
                                 Text(s.name).font(.caption).foregroundStyle(Theme.inkSoft)
+                                TouristMarks(placeID: line.placeID(s))
                             }
                             Spacer()
                             HStack(spacing: 3) {

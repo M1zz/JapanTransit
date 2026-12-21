@@ -1,0 +1,214 @@
+{
+ "id": "okinawa.Y",
+ "region": "okinawa",
+ "operator": "沖縄都市モノレール",
+ "operatorKo": "오키나와 도시 모노레일",
+ "operatorEn": "Okinawa Urban Monorail",
+ "nameJa": "ゆいレール",
+ "nameKo": "유이레일",
+ "nameEn": "Yui Rail",
+ "color": "#E70F3F",
+ "circular": false,
+ "stations": [
+  {
+   "code": "Y01",
+   "ja": "那覇空港",
+   "kana": "なはくうこう",
+   "ko": "나하 공항",
+   "koSource": "rule",
+   "en": "Naha Airport",
+   "lat": 26.206472,
+   "lng": 127.65225
+  },
+  {
+   "code": "Y02",
+   "ja": "赤嶺",
+   "kana": "あかみね",
+   "ko": "아카미네",
+   "koSource": "wiki",
+   "en": "Akamine",
+   "lat": 26.193222,
+   "lng": 127.660472
+  },
+  {
+   "code": "Y03",
+   "ja": "小禄",
+   "kana": "おろく",
+   "ko": "오로쿠",
+   "koSource": "wiki",
+   "en": "Oroku",
+   "lat": 26.196561,
+   "lng": 127.666978
+  },
+  {
+   "code": "Y04",
+   "ja": "奥武山公園",
+   "kana": "おうのやまこうえん",
+   "ko": "오노야마 공원",
+   "koSource": "rule",
+   "en": "Onoyama Park",
+   "lat": 26.200758,
+   "lng": 127.675292
+  },
+  {
+   "code": "Y05",
+   "ja": "壺川",
+   "kana": "つぼがわ",
+   "ko": "쓰보가와",
+   "koSource": "wiki",
+   "en": "Tsubogawa",
+   "lat": 26.205844,
+   "lng": 127.67835
+  },
+  {
+   "code": "Y06",
+   "ja": "旭橋",
+   "kana": "あさひばし",
+   "ko": "아사히바시",
+   "koSource": "wiki",
+   "en": "Asahibashi",
+   "lat": 26.211947,
+   "lng": 127.675475
+  },
+  {
+   "code": "Y07",
+   "ja": "県庁前",
+   "kana": "けんちょうまえ",
+   "ko": "겐초마에",
+   "koSource": "rule",
+   "en": "Prefectural Office",
+   "lat": 26.214408,
+   "lng": 127.679311
+  },
+  {
+   "code": "Y08",
+   "ja": "美栄橋",
+   "kana": "みえばし",
+   "ko": "미에바시",
+   "koSource": "wiki",
+   "en": "Miebashi",
+   "lat": 26.219239,
+   "lng": 127.6844
+  },
+  {
+   "code": "Y09",
+   "ja": "牧志",
+   "kana": "まきし",
+   "ko": "마키시",
+   "koSource": "wiki",
+   "en": "Makishi",
+   "lat": 26.2173,
+   "lng": 127.692503
+  },
+  {
+   "code": "Y10",
+   "ja": "安里",
+   "kana": "あさと",
+   "ko": "아사토",
+   "koSource": "wiki",
+   "en": "Asato",
+   "lat": 26.216808,
+   "lng": 127.695769
+  },
+  {
+   "code": "Y11",
+   "ja": "おもろまち",
+   "kana": "おもろまち",
+   "ko": "오모로마치",
+   "koSource": "wiki",
+   "en": "Omoromachi",
+   "lat": 26.222811,
+   "lng": 127.698417
+  },
+  {
+   "code": "Y12",
+   "ja": "古島",
+   "kana": "ふるじま",
+   "ko": "후루지마",
+   "koSource": "wiki",
+   "en": "Furujima",
+   "lat": 26.230869,
+   "lng": 127.703047
+  },
+  {
+   "code": "Y13",
+   "ja": "市立病院前",
+   "kana": "しりつびょういんまえ",
+   "ko": "시리쓰뵤인마에",
+   "koSource": "rule",
+   "en": "Naha City Hospital",
+   "lat": 26.227483,
+   "lng": 127.710097
+  },
+  {
+   "code": "Y14",
+   "ja": "儀保",
+   "kana": "ぎぼ",
+   "ko": "기보",
+   "koSource": "wiki",
+   "en": "Gibo",
+   "lat": 26.224614,
+   "lng": 127.719075
+  },
+  {
+   "code": "Y15",
+   "ja": "首里",
+   "kana": "しゅり",
+   "ko": "슈리",
+   "koSource": "wiki",
+   "en": "Shuri",
+   "lat": 26.219181,
+   "lng": 127.725564
+  },
+  {
+   "code": "Y16",
+   "ja": "石嶺",
+   "kana": "いしみね",
+   "ko": "이시미네",
+   "koSource": "wiki",
+   "en": "Ishimine",
+   "lat": 26.227025,
+   "lng": 127.729008
+  },
+  {
+   "code": "Y17",
+   "ja": "経塚",
+   "kana": "きょうづか",
+   "ko": "교즈카",
+   "koSource": "wiki",
+   "en": "Kyozuka",
+   "lat": 26.2366,
+   "lng": 127.7283
+  },
+  {
+   "code": "Y18",
+   "ja": "浦添前田",
+   "kana": "うらそえまえだ",
+   "ko": "우라소에마에다",
+   "koSource": "wiki",
+   "en": "Urasoe-Maeda",
+   "lat": 26.2439,
+   "lng": 127.7322
+  },
+  {
+   "code": "Y19",
+   "ja": "てだこ浦西",
+   "kana": "てだこうらにし",
+   "ko": "데다코우라니시",
+   "koSource": "wiki",
+   "en": "Tedako-Uranishi",
+   "lat": 26.2418,
+   "lng": 127.7421
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/沖縄都市モノレール線",
+  "ja.wikipedia.org 各駅記事（座標・韓国語版/英語版リンク、MediaWiki API）"
+ ],
+ "notes": "正式名は沖縄都市モノレール線（愛称ゆいレール）。那覇空港〜てだこ浦西 19駅、沖縄県で唯一の鉄軌道。全列車各駅停車、他線との直通なし。駅番号は実際には数字だけ（1〜19）で、codeはアプリの路線マーク用に便宜上 Y を付けた（数字部分は実際の駅番号と同じ）。座標は日本語版Wikipedia各駅記事の代表座標。koは韓国語版記事名から「역」を除いたもの。県庁前・市立病院前は他都市と同じく音読み表記（겐초마에・시리쓰뵤인마에）、那覇空港・奥武山公園は分かち書きにした。enは英語版Wikipedia記事名（駅名標の実物とは未照合）。路線色は日本語版Wikipediaインフォボックスの値（#e70f3f）。"
+}
