@@ -3,6 +3,24 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. 코드 블록 안의 글만 올라간다.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+오키나와를 비롯해 일본 전역 노선이 크게 늘었어요
+공항과 관광지로 가는 길을 더 많이 찾아요
+관광지로 가는 역에 그곳 이름이 보여요
+역을 가나다순으로 고를 수 있어요
+도시를 지방별로 묶어 찾기 쉬워졌어요
+
+### App Store (en-US)
+
+Many more lines across Japan, now with Okinawa
+More routes to airports and famous sights
+Stations show the sights they lead to
+Pick stations in A to Z order
+Cities are now grouped by region
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)

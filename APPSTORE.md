@@ -38,7 +38,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 역 이름을 몰라도 지도에서 역과 관광지를 보고 고를 수 있습니다. 내 근처 역도 바로 찾습니다.
 
 지원 지역
-도쿄, 요코하마, 오사카, 교토, 고베, 나고야, 후쿠오카, 삿포로, 센다이의 지하철과 주요 전철 59개 노선을 담았습니다. 길 안내는 같은 도시 안에서 이어집니다. 걸리는 시간은 역 사이 거리로 어림한 값입니다.
+도쿄, 오사카, 교토, 나고야, 후쿠오카, 삿포로, 히로시마, 오키나와 등 20개 도시의 지하철과 JR, 사철, 노면전차 185개 노선을 담았습니다. 길 안내는 같은 도시 안에서 이어집니다. 걸리는 시간은 역 사이 거리로 어림한 값입니다.
 
 인터넷 없이도
 노선과 관광지 정보가 앱 안에 들어 있어 여행지에서 데이터가 없어도 길을 찾을 수 있습니다.
@@ -102,7 +102,7 @@ On your wrist and with Siri
 Your Apple Watch counts down the stops left and taps your wrist one stop before you get off. Ask Siri how long it takes to get to a station, or to tell you when to get off.
 
 Cities covered
-59 subway and major rail lines in Tokyo, Yokohama, Osaka, Kyoto, Kobe, Nagoya, Fukuoka, Sapporo and Sendai. Routes stay within one city. Travel times are estimates based on the distance between stations.
+185 subway, JR, private railway and tram lines in 20 cities including Tokyo, Osaka, Kyoto, Nagoya, Fukuoka, Sapporo, Hiroshima and Okinawa. Routes stay within one city. Travel times are estimates based on the distance between stations.
 
 Works offline
 Lines and sights are stored in the app, so you can find your way even without mobile data.
