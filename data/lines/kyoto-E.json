@@ -1,0 +1,122 @@
+{
+  "id": "kyoto.E",
+  "region": "kyoto",
+  "operator": "叡山電鉄",
+  "operatorKo": "에이잔 전철",
+  "operatorEn": "Eizan Electric Railway",
+  "nameJa": "叡山電鉄 叡山本線",
+  "nameKo": "에이잔 전철 에이잔 본선",
+  "nameEn": "Eizan Main Line",
+  "color": "#007F00",
+  "circular": false,
+  "stations": [
+    {
+      "code": "E01",
+      "ja": "出町柳",
+      "kana": "でまちやなぎ",
+      "ko": "데마치야나기",
+      "koSource": "wiki",
+      "en": "Demachiyanagi",
+      "lat": 35.030514,
+      "lng": 135.773297
+    },
+    {
+      "code": "E02",
+      "ja": "元田中",
+      "kana": "もとたなか",
+      "ko": "모토타나카",
+      "koSource": "wiki",
+      "en": "Mototanaka",
+      "lat": 35.034956,
+      "lng": 135.781392
+    },
+    {
+      "code": "E03",
+      "ja": "茶山・京都芸術大学",
+      "kana": "ちゃやま・きょうとげいじゅつだいがく",
+      "ko": "자야마·교토게이쥬츠다이가쿠",
+      "koSource": "wiki",
+      "en": "Chayama·Kyoto-Geijutsudaigaku",
+      "lat": 35.038208,
+      "lng": 135.784442
+    },
+    {
+      "code": "E04",
+      "ja": "一乗寺",
+      "kana": "いちじょうじ",
+      "ko": "이치조지",
+      "koSource": "wiki",
+      "en": "Ichijoji",
+      "lat": 35.044253,
+      "lng": 135.787481
+    },
+    {
+      "code": "E05",
+      "ja": "修学院",
+      "kana": "しゅうがくいん",
+      "ko": "슈가쿠인",
+      "koSource": "wiki",
+      "en": "Shugakuin",
+      "lat": 35.050225,
+      "lng": 135.790458
+    },
+    {
+      "code": "E06",
+      "ja": "宝ケ池",
+      "kana": "たからがいけ",
+      "ko": "다카라가이케",
+      "koSource": "wiki",
+      "en": "Takaragaike",
+      "lat": 35.058158,
+      "lng": 135.792342
+    },
+    {
+      "code": "E07",
+      "ja": "三宅八幡",
+      "kana": "みやけはちまん",
+      "ko": "미야케하치만",
+      "koSource": "wiki",
+      "en": "Miyakehachiman",
+      "lat": 35.062411,
+      "lng": 135.79605
+    },
+    {
+      "code": "E08",
+      "ja": "八瀬比叡山口",
+      "kana": "やせひえいざんぐち",
+      "ko": "야세히에이잔구치",
+      "koSource": "wiki",
+      "en": "Yase-Hieizanguchi",
+      "lat": 35.065219,
+      "lng": 135.808514
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "junctionTermini": {
+    "atStation": "宝ケ池",
+    "towardEnd": [
+      "鞍馬",
+      "市原",
+      "二軒茶屋"
+    ]
+  },
+  "continuations": [
+    {
+      "step": 1,
+      "atStation": "宝ケ池",
+      "intoLine": "kyoto.E-k",
+      "intoStep": 1,
+      "note": "鞍馬行きは宝ケ池から鞍馬線に直通（八瀬比叡山口行きは三宅八幡・八瀬比叡山口へ）"
+    }
+  ],
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/叡山電鉄叡山本線",
+    "https://ja.wikipedia.org/wiki/叡山電鉄鞍馬線",
+    "https://ja.wikipedia.org/w/api.php (各駅記事のインフォボックス: よみがな・ローマ字・座標、韓国語版リンク)"
+  ],
+  "notes": "駅順・駅番号・種別別停車駅は日本語版Wikipediaの路線記事「駅一覧」の表から機械的に取った（2026年12月取得）。よみがな・ローマ字（長音記号を除去）・座標は各駅記事のインフォボックス（複数事業者の駅は当該事業者の欄）、韓国語名は韓国語版記事名から「역」「정류장」と曖昧さ回避括弧を除いたもの（koSource=rule は記事がないか他社と共用の記事のため外来語表記法で音写）。既存路線と同じ駅は既存ファイルの ja/kana/ko/en をそのまま使った。出町柳 E01〜八瀬比叡山口 E08 の8駅、全駅京都市左京区。全列車各駅停車（ワンマン）なので services は空。日中は出町柳〜八瀬比叡山口と、鞍馬線直通の出町柳〜鞍馬がそれぞれ15分間隔（2021年9月18日改正ダイヤの記述）。出町柳では行先を確かめて乗る：「鞍馬」行きは宝ケ池で本線を離れ三宅八幡・八瀬比叡山口へは行かない（junctionTermini.towardEnd。市原・二軒茶屋は夜間などの途中止まり）。「八瀬比叡山口」行きは鞍馬・貴船口へは行かない。出町柳は京阪本線（鴨東線）の終点と同じ駅として合流（直通はなく乗り換え）。八瀬比叡山口は叡山ケーブル（ケーブル八瀬駅）への乗換駅（ケーブルはアプリ未収録）。修学院発着の列車もある（車庫）。茶山・京都芸術大学は中黒を含む駅名で、en・ko は各言語版Wikipediaの表記のまま。路線色 #007F00 はWikipedia路線情報の路線色。"
+}

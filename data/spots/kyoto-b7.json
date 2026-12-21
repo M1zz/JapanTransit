@@ -1,0 +1,113 @@
+{
+  "region": "kyoto",
+  "spots": [
+    {
+      "id": "kyoto.byodoin",
+      "ko": "뵤도인",
+      "ja": "平等院",
+      "en": "Byodo-in",
+      "aliases": [
+        "평등원",
+        "봉황당",
+        "호오도",
+        "우지 뵤도인",
+        "10엔 동전 절"
+      ],
+      "category": "신사·절",
+      "lat": 34.8893,
+      "lng": 135.8077,
+      "stations": [
+        {
+          "ja": "宇治",
+          "line": "kyoto.KH-U",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "안내 기준 京阪 宇治駅에서 徒歩10分. 게이한 본선에서는 中書島에서 우지선으로 갈아탄다",
+          "noteEn": "About 10 min on foot from Keihan 宇治 Station per the visitor guide. From the Keihan Main Line, change to the Uji Line at 中書島."
+        },
+        {
+          "ja": "宇治",
+          "line": "kyoto.JR-D",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "안내 기준 JR 宇治駅에서 徒歩10分. 게이한 우지역과는 약 700m 떨어진 다른 역",
+          "noteEn": "About 10 min on foot from JR 宇治 Station per the visitor guide. It is a different station from Keihan Uji, about 700 m away."
+        }
+      ],
+      "tip": "교토역에서는 JR 나라선, 기온·산조 쪽에서는 게이한(中書島 환승)이 편하다. 두 우지역 모두 걸어서 10분쯤.",
+      "tipEn": "From Kyoto Station take the JR Nara Line; from Gion/Sanjo take Keihan and change at 中書島. Either Uji station is about 10 min on foot.",
+      "sources": [
+        "https://www.walkerplus.com/spot/ar0726s05257/map.html",
+        "https://ja.wikipedia.org/wiki/平等院",
+        "https://ja.wikipedia.org/wiki/宇治駅_(京阪)"
+      ]
+    },
+    {
+      "id": "kyoto.kuramadera",
+      "ko": "구라마데라",
+      "ja": "鞍馬寺",
+      "en": "Kurama-dera",
+      "aliases": [
+        "구라마사",
+        "쿠라마데라",
+        "구라마산",
+        "쿠라마",
+        "덴구"
+      ],
+      "category": "신사·절",
+      "lat": 35.1181,
+      "lng": 135.7707,
+      "stations": [
+        {
+          "ja": "鞍馬",
+          "line": "kyoto.E-k",
+          "walkMinutes": 3,
+          "exit": null,
+          "note": "공식: 鞍馬駅→徒歩3分→山門(仁王門). 본전 금당은 산 위라 여기서 더 올라간다(케이블 多宝塔駅에서 徒歩10分)",
+          "noteEn": "Official: 3 min on foot from 鞍馬 Station to the Niomon gate. The main hall is further up the mountain (10 min on foot from the upper cable station 多宝塔)."
+        }
+      ],
+      "tip": "데마치야나기(出町柳)에서 '鞍馬'행을 탄다. '八瀬比叡山口'행은 가지 않는다. 인왕문에서 본전까지는 절이 운영하는 케이블(편도 200엔 기부, 약 20분 간격)을 타거나 걸어 오른다.",
+      "tipEn": "At 出町柳 board a train bound for 鞍馬, not 八瀬比叡山口. From the Niomon gate, ride the temple's cable car (200 yen donation one way, about every 20 min) or walk up to the main hall.",
+      "sources": [
+        "https://www.kuramadera.or.jp/access.html",
+        "https://ja.wikipedia.org/wiki/鞍馬寺",
+        "https://ja.wikipedia.org/wiki/鞍馬駅"
+      ]
+    },
+    {
+      "id": "kyoto.kifune-shrine",
+      "ko": "기후네 신사",
+      "ja": "貴船神社",
+      "en": "Kifune Shrine",
+      "aliases": [
+        "기부네 신사",
+        "키후네 신사",
+        "기후네",
+        "키부네",
+        "물점 오미쿠지",
+        "가와도코"
+      ],
+      "category": "신사·절",
+      "lat": 35.1217,
+      "lng": 135.7628,
+      "stations": [
+        {
+          "ja": "貴船口",
+          "line": "kyoto.E-k",
+          "walkMinutes": 30,
+          "exit": null,
+          "note": "역에서 徒歩30分 정도의 좁은 차도(보도 없는 구간 있음). 역 앞에서 京都バス 33系統을 타면 약 7분",
+          "noteEn": "About 30 min on foot along a narrow road (parts have no sidewalk). Kyoto Bus route 33 from in front of the station takes about 7 min."
+        }
+      ],
+      "tip": "貴船口역 앞에서 교토버스 33번을 타는 것이 편하다. 데마치야나기에서는 '鞍馬'행 전철을 탄다.",
+      "tipEn": "Easiest: take Kyoto Bus 33 from in front of 貴船口 Station. From 出町柳, board a train bound for 鞍馬.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/貴船口駅",
+        "https://ja.kyoto.travel/feature/traffic/access.php?id=15",
+        "https://ja.wikipedia.org/wiki/貴船神社"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "hiroshima.M9",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電9号線",
+ "nameKo": "히로덴 9호선",
+ "nameEn": "Hiroden Route 9",
+ "color": "#75787B",
+ "circular": false,
+ "stations": [
+  {
+   "code": "M05",
+   "ja": "八丁堀",
+   "kana": "はっちょうぼり",
+   "ko": "핫초보리",
+   "koSource": "wiki",
+   "en": "Hatchobori",
+   "lat": 34.394122,
+   "lng": 132.463642
+  },
+  {
+   "code": "W01",
+   "ja": "女学院前",
+   "kana": "じょがくいんまえ",
+   "ko": "조가쿠인마에",
+   "koSource": "rule",
+   "en": "Jogakuin-mae",
+   "lat": 34.398111,
+   "lng": 132.464783
+  },
+  {
+   "code": "W02",
+   "ja": "縮景園前",
+   "kana": "しゅっけいえんまえ",
+   "ko": "슛케이엔마에",
+   "koSource": "rule",
+   "en": "Shukkeien-mae",
+   "lat": 34.399658,
+   "lng": 132.465258
+  },
+  {
+   "code": "W03",
+   "ja": "家庭裁判所前",
+   "kana": "かていさいばんしょまえ",
+   "ko": "가테이사이반쇼마에",
+   "koSource": "rule",
+   "en": "Katei Saibansho-mae",
+   "lat": 34.402069,
+   "lng": 132.465969
+  },
+  {
+   "code": "W04",
+   "ja": "白島",
+   "kana": "はくしま",
+   "ko": "하쿠시마",
+   "koSource": "rule",
+   "en": "Hakushima",
+   "lat": 34.404222,
+   "lng": 132.465522,
+   "place": {
+    "ja": "広電白島",
+    "ko": "히로덴 하쿠시마",
+    "en": "Hiroden Hakushima"
+   }
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "江波"
+  ],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+  "https://ja.wikipedia.org/wiki/白島停留場"
+ ],
+ "notes": "八丁堀–白島（白島線）、約18分間隔・約8分。江波–土橋–紙屋町–八丁堀–白島の直通は平日2往復・土休日1往復だけなので、八丁堀の先は throughTermini.start（江波）にとどめた。広電の白島停留場はアストラムラインの白島駅と約1km離れた別の場所（Wikipedia『白島停留場』）なので place=広電白島 として合流させていない。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

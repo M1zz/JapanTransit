@@ -148,6 +148,13 @@
       "intoLine": "osaka.KN",
       "intoStep": 1,
       "note": "大阪難波方面の全列車がそのまま近鉄奈良線に直通する"
+    },
+    {
+      "step": -1,
+      "atStation": "尼崎",
+      "intoLine": "kobe.HS",
+      "intoStep": 1,
+      "note": "快速急行は尼崎からそのまま阪神本線に入り神戸三宮まで行く（準急・区間準急・普通は尼崎止まり）"
     }
   ],
   "services": [

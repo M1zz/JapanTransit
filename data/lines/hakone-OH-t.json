@@ -1,0 +1,94 @@
+{
+ "id": "hakone.OH-t",
+ "region": "hakone",
+ "operator": "小田急箱根",
+ "operatorKo": "오다큐 하코네",
+ "operatorEn": "Odakyu Hakone",
+ "color": "#F04A00",
+ "circular": false,
+ "nameJa": "箱根登山電車（箱根湯本〜強羅）",
+ "nameKo": "하코네 등산전차 (하코네유모토~고라)",
+ "nameEn": "Hakone Tozan Line (Hakone-Yumoto–Gora)",
+ "stations": [
+  {
+   "code": "OH51",
+   "ja": "箱根湯本",
+   "kana": "はこねゆもと",
+   "ko": "하코네유모토",
+   "koSource": "wiki",
+   "en": "Hakone-Yumoto",
+   "lat": 35.233333,
+   "lng": 139.103528
+  },
+  {
+   "code": "OH52",
+   "ja": "塔ノ沢",
+   "kana": "とうのさわ",
+   "ko": "도노사와",
+   "koSource": "wiki",
+   "en": "Tonosawa",
+   "lat": 35.234444,
+   "lng": 139.094028
+  },
+  {
+   "code": "OH53",
+   "ja": "大平台",
+   "kana": "おおひらだい",
+   "ko": "오히라다이",
+   "koSource": "wiki",
+   "en": "Ohiradai",
+   "lat": 35.238611,
+   "lng": 139.073889
+  },
+  {
+   "code": "OH54",
+   "ja": "宮ノ下",
+   "kana": "みやのした",
+   "ko": "미야노시타",
+   "koSource": "wiki",
+   "en": "Miyanoshita",
+   "lat": 35.242111,
+   "lng": 139.062944
+  },
+  {
+   "code": "OH55",
+   "ja": "小涌谷",
+   "kana": "こわきだに",
+   "ko": "고와키다니",
+   "koSource": "wiki",
+   "en": "Kowakidani",
+   "lat": 35.240444,
+   "lng": 139.052694
+  },
+  {
+   "code": "OH56",
+   "ja": "彫刻の森",
+   "kana": "ちょうこくのもり",
+   "ko": "조코쿠노모리",
+   "koSource": "wiki",
+   "en": "Chokokunomori",
+   "lat": 35.246472,
+   "lng": 139.050833
+  },
+  {
+   "code": "OH57",
+   "ja": "強羅",
+   "kana": "ごうら",
+   "ko": "고라",
+   "koSource": "wiki",
+   "en": "Gora",
+   "lat": 35.250694,
+   "lng": 139.048194
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/箱根登山鉄道鉄道線",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+ ],
+ "notes": "小田急箱根鉄道線（箱根登山電車）の山の区間、箱根湯本 OH51〜強羅 OH57。全列車が各駅停車で、この区間だけを往復する（日中1時間に4本）。小田原方面へは必ず箱根湯本で乗り換え（hakone.OH の notes 参照）。途中3か所（出山信号場・大平台駅・上大平台信号場）でスイッチバックして進行方向が変わる。強羅から先は箱根登山ケーブルカー（強羅〜早雲山）、さらに箱根ロープウェイ（早雲山〜大涌谷〜桃源台）で芦ノ湖方面へ行けるが、どちらもアプリ未収録。信号場は駅ではないので除外。駅順・駅番号はWikipedia駅一覧の表から。路線色 #F04A00 はWikipedia路線情報の路線色。駅名の ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの、en は日本語版Wikipedia各駅記事のローマ字欄から長音記号を除いたもの（駅名標の実物は未確認）、座標は各駅記事の代表点。既存路線にある駅は既存ファイルの表記に合わせた。「○○最寄駅」などの副駅名は jaSub に入れていない。"
+}

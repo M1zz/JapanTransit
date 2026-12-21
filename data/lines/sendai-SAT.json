@@ -1,0 +1,108 @@
+{
+ "id": "sendai.SAT",
+ "region": "sendai",
+ "operator": "JR東日本・仙台空港鉄道",
+ "operatorKo": "JR 동일본·센다이 공항 철도",
+ "operatorEn": "JR East / Sendai Airport Transit",
+ "nameJa": "仙台空港アクセス線",
+ "nameKo": "센다이 공항 액세스선",
+ "nameEn": "Sendai Airport Access Line",
+ "color": "#2A5CAA",
+ "circular": false,
+ "stations": [
+  {
+   "code": "SAT01",
+   "ja": "仙台",
+   "kana": "せんだい",
+   "ko": "센다이",
+   "koSource": "wiki",
+   "en": "Sendai",
+   "lat": 38.260278,
+   "lng": 140.882222
+  },
+  {
+   "code": "SAT02",
+   "ja": "長町",
+   "kana": "ながまち",
+   "ko": "나가마치",
+   "koSource": "wiki",
+   "en": "Nagamachi",
+   "lat": 38.228444,
+   "lng": 140.884639
+  },
+  {
+   "code": "SAT03",
+   "ja": "太子堂",
+   "kana": "たいしどう",
+   "ko": "다이시도",
+   "koSource": "wiki",
+   "en": "Taishido",
+   "lat": 38.217853,
+   "lng": 140.883325
+  },
+  {
+   "code": "SAT04",
+   "ja": "南仙台",
+   "kana": "みなみせんだい",
+   "ko": "미나미센다이",
+   "koSource": "wiki",
+   "en": "Minami-Sendai",
+   "lat": 38.1974,
+   "lng": 140.883444
+  },
+  {
+   "code": "SAT05",
+   "ja": "名取",
+   "kana": "なとり",
+   "ko": "나토리",
+   "koSource": "wiki",
+   "en": "Natori",
+   "lat": 38.173153,
+   "lng": 140.882878
+  },
+  {
+   "code": "SAT06",
+   "ja": "杜せきのした",
+   "kana": "もりせきのした",
+   "ko": "모리세키노시타",
+   "koSource": "wiki",
+   "en": "Morisekinoshita",
+   "lat": 38.165331,
+   "lng": 140.896189
+  },
+  {
+   "code": "SAT07",
+   "ja": "美田園",
+   "kana": "みたぞの",
+   "ko": "미타조노",
+   "koSource": "wiki",
+   "en": "Mitazono",
+   "lat": 38.159708,
+   "lng": 140.917217
+  },
+  {
+   "code": "SAT08",
+   "ja": "仙台空港",
+   "kana": "せんだいくうこう",
+   "ko": "센다이 공항",
+   "koSource": "wiki",
+   "en": "Sendai Airport",
+   "lat": 38.137286,
+   "lng": 140.929592
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/仙台空港アクセス線",
+  "https://ja.wikipedia.org/wiki/仙台空港鉄道仙台空港線",
+  "https://ja.wikipedia.org/wiki/長町駅",
+  "https://www.senat.co.jp/",
+  "https://ja.wikipedia.org/w/index.php?action=raw (各駅記事)",
+  "https://ko.wikipedia.org/ (駅記事の有無)"
+ ],
+ "notes": "仙台〜名取はJR東北本線、名取〜仙台空港は仙台空港鉄道仙台空港線で、全列車が仙台〜仙台空港を直通するため愛称の「仙台空港アクセス線」1本として収録（日本語版Wikipedia『仙台空港アクセス線』駅一覧）。快速は2026年3月14日のダイヤ改正で廃止され、全列車が各駅に停車するので services は空。おおむね毎時2〜3本、5時台〜23時台。運賃はJRと仙台空港鉄道の合算で、青春18きっぷなどは仙台〜名取だけ有効。仙台〜名取には東北本線（白石・福島方面）と常磐線の列車も走るが、それらは名取から先、空港へは行かない（別系統のため未収録）。【駅番号】駅番号がないため SAT01〜SAT08 を付けた（創作）。【乗換】仙台・長町は地下鉄の仙台（N10・T07）・長町（N15）と同じ駅として合流する（長町はJRと地下鉄の接続駅とWikipedia『長町駅』にある）。【色】#2A5CAA はWikipedia『仙台空港鉄道仙台空港線』の路線色（JR区間の東北本線は緑）。仙台空港の en は記事ローマ字欄の Sendai Airport。座標・かな・ローマ字は日本語版Wikipedia各駅記事のインフォボックス（複数事業者の駅は記事の先頭＝当該事業者の座標）。en はローマ字欄から長音記号を除いたもの。ko は韓国語版Wikipediaに同名記事があり本文に日本語駅名が載っているものを wiki、見つからなかったものは外来語表記法による rule。"
+}

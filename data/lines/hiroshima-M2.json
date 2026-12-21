@@ -1,0 +1,416 @@
+{
+ "id": "hiroshima.M2",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電2号線",
+ "nameKo": "히로덴 2호선 (미야지마선)",
+ "nameEn": "Hiroden Route 2 (Miyajima Line)",
+ "color": "#DC3513",
+ "circular": false,
+ "stations": [
+  {
+   "code": "M01",
+   "ja": "広島",
+   "kana": "ひろしま",
+   "ko": "히로시마",
+   "koSource": "wiki",
+   "en": "Hiroshima",
+   "lat": 34.39675,
+   "lng": 132.475083
+  },
+  {
+   "code": "M02",
+   "ja": "稲荷町",
+   "kana": "いなりまち",
+   "ko": "이나리마치",
+   "koSource": "wiki",
+   "en": "Inari-machi",
+   "lat": 34.392664,
+   "lng": 132.471217
+  },
+  {
+   "code": "M03",
+   "ja": "銀山町",
+   "kana": "かなやまちょう",
+   "ko": "가나야마초",
+   "koSource": "wiki",
+   "en": "Kanayama-cho",
+   "lat": 34.393247,
+   "lng": 132.466906
+  },
+  {
+   "code": "M04",
+   "ja": "胡町",
+   "kana": "えびすちょう",
+   "ko": "에비스초",
+   "koSource": "wiki",
+   "en": "Ebisu-cho",
+   "lat": 34.393569,
+   "lng": 132.464544
+  },
+  {
+   "code": "M05",
+   "ja": "八丁堀",
+   "kana": "はっちょうぼり",
+   "ko": "핫초보리",
+   "koSource": "wiki",
+   "en": "Hatchobori",
+   "lat": 34.394122,
+   "lng": 132.463642
+  },
+  {
+   "code": "M06",
+   "ja": "立町",
+   "kana": "たてまち",
+   "ko": "다테마치",
+   "koSource": "wiki",
+   "en": "Tate-machi",
+   "lat": 34.394331,
+   "lng": 132.461514
+  },
+  {
+   "code": "M07",
+   "ja": "紙屋町東",
+   "kana": "かみやちょうひがし",
+   "ko": "가미야초히가시",
+   "koSource": "rule",
+   "en": "Kamiya-cho-higashi",
+   "lat": 34.395034,
+   "lng": 132.45861
+  },
+  {
+   "code": "M08",
+   "ja": "紙屋町西",
+   "kana": "かみやちょうにし",
+   "ko": "가미야초니시",
+   "koSource": "rule",
+   "en": "Kamiya-cho-nishi",
+   "lat": 34.395475,
+   "lng": 132.456826
+  },
+  {
+   "code": "M09",
+   "ja": "原爆ドーム前",
+   "kana": "げんばくどーむまえ",
+   "ko": "겐바쿠돔마에",
+   "koSource": "wiki",
+   "en": "Genbaku Dome-mae",
+   "lat": 34.396153,
+   "lng": 132.453997
+  },
+  {
+   "code": "M10",
+   "ja": "本川町",
+   "kana": "ほんかわちょう",
+   "ko": "혼카와초",
+   "koSource": "rule",
+   "en": "Honkawa-cho",
+   "lat": 34.396839,
+   "lng": 132.450483
+  },
+  {
+   "code": "M11",
+   "ja": "十日市町",
+   "kana": "とうかいちまち",
+   "ko": "도카이치마치",
+   "koSource": "rule",
+   "en": "Tokaichi-machi",
+   "lat": 34.39735,
+   "lng": 132.44765
+  },
+  {
+   "code": "M12",
+   "ja": "土橋",
+   "kana": "どばし",
+   "ko": "도바시",
+   "koSource": "rule",
+   "en": "Dobashi",
+   "lat": 34.394475,
+   "lng": 132.446314
+  },
+  {
+   "code": "M13",
+   "ja": "小網町",
+   "kana": "こあみちょう",
+   "ko": "고아미초",
+   "koSource": "rule",
+   "en": "Koami-cho",
+   "lat": 34.394456,
+   "lng": 132.44435
+  },
+  {
+   "code": "M14",
+   "ja": "天満町",
+   "kana": "てんまちょう",
+   "ko": "덴마초",
+   "koSource": "rule",
+   "en": "Temma-cho",
+   "lat": 34.3951,
+   "lng": 132.440878
+  },
+  {
+   "code": "M15",
+   "ja": "観音町",
+   "kana": "かんおんまち",
+   "ko": "간온마치",
+   "koSource": "rule",
+   "en": "Kan-on-machi",
+   "lat": 34.395503,
+   "lng": 132.438578
+  },
+  {
+   "code": "M16",
+   "ja": "西観音町",
+   "kana": "にしかんおんまち",
+   "ko": "니시칸온마치",
+   "koSource": "rule",
+   "en": "Nishi-kan-on-machi",
+   "lat": 34.394061,
+   "lng": 132.436672
+  },
+  {
+   "code": "M17",
+   "ja": "福島町",
+   "kana": "ふくしまちょう",
+   "ko": "후쿠시마초",
+   "koSource": "rule",
+   "en": "Fukushima-cho",
+   "lat": 34.394875,
+   "lng": 132.433975
+  },
+  {
+   "code": "M18",
+   "ja": "広電西広島",
+   "jaSub": "己斐",
+   "kana": "ひろでんにしひろしま",
+   "ko": "히로덴니시히로시마",
+   "koSource": "wiki",
+   "en": "Hiroden-nishi-hiroshima",
+   "lat": 34.396856,
+   "lng": 132.42795
+  },
+  {
+   "code": "M19",
+   "ja": "東高須",
+   "kana": "ひがしたかす",
+   "ko": "히가시타카스",
+   "koSource": "wiki",
+   "en": "Higashi-takasu",
+   "lat": 34.391997,
+   "lng": 132.420317
+  },
+  {
+   "code": "M20",
+   "ja": "高須",
+   "kana": "たかす",
+   "ko": "다카스",
+   "koSource": "wiki",
+   "en": "Takasu",
+   "lat": 34.389836,
+   "lng": 132.417022
+  },
+  {
+   "code": "M21",
+   "ja": "古江",
+   "kana": "ふるえ",
+   "ko": "후루에",
+   "koSource": "wiki",
+   "en": "Furue",
+   "lat": 34.386222,
+   "lng": 132.411258
+  },
+  {
+   "code": "M22",
+   "ja": "草津",
+   "kana": "くさつ",
+   "ko": "구사쓰",
+   "koSource": "wiki",
+   "en": "Kusatsu",
+   "lat": 34.381389,
+   "lng": 132.403692
+  },
+  {
+   "code": "M23",
+   "ja": "草津南",
+   "kana": "くさつみなみ",
+   "ko": "구사쓰미나미",
+   "koSource": "wiki",
+   "en": "Kusatsu-minami",
+   "lat": 34.378239,
+   "lng": 132.398858
+  },
+  {
+   "code": "M24",
+   "ja": "商工センター入口",
+   "kana": "しょうこうせんたーいりぐち",
+   "ko": "쇼코센터이리구치",
+   "koSource": "wiki",
+   "en": "Shoko Center-iriguchi",
+   "lat": 34.375794,
+   "lng": 132.3927
+  },
+  {
+   "code": "M25",
+   "ja": "井口",
+   "kana": "いのくち",
+   "ko": "이노쿠치",
+   "koSource": "wiki",
+   "en": "Inokuchi",
+   "lat": 34.371847,
+   "lng": 132.386069
+  },
+  {
+   "code": "M26",
+   "ja": "修大協創中高前",
+   "kana": "しゅうだいきょうそうちゅうこうまえ",
+   "ko": "슈다이쿄소추코마에",
+   "koSource": "wiki",
+   "en": "Shudai-kyoso-chuko-mae",
+   "lat": 34.368139,
+   "lng": 132.374247
+  },
+  {
+   "code": "M27",
+   "ja": "広電五日市",
+   "kana": "ひろでんいつかいち",
+   "ko": "히로덴이쓰카이치",
+   "koSource": "wiki",
+   "en": "Hiroden-itsukaichi",
+   "lat": 34.366394,
+   "lng": 132.367856
+  },
+  {
+   "code": "M28",
+   "ja": "佐伯区役所前",
+   "kana": "さえきくやくしょまえ",
+   "ko": "사에키쿠야쿠쇼마에",
+   "koSource": "wiki",
+   "en": "Saeki-kuyakusho-mae",
+   "lat": 34.365447,
+   "lng": 132.361664
+  },
+  {
+   "code": "M29",
+   "ja": "楽々園",
+   "kana": "らくらくえん",
+   "ko": "라쿠라쿠엔",
+   "koSource": "wiki",
+   "en": "Rakurakuen",
+   "lat": 34.364122,
+   "lng": 132.351408
+  },
+  {
+   "code": "M30",
+   "ja": "山陽女学園前",
+   "kana": "さんようじょがくえんまえ",
+   "ko": "산요조가쿠엔마에",
+   "koSource": "rule",
+   "en": "Sanyo-jogakuen-mae",
+   "lat": 34.361686,
+   "lng": 132.341128
+  },
+  {
+   "code": "M31",
+   "ja": "広電廿日市",
+   "kana": "ひろでんはつかいち",
+   "ko": "히로덴하쓰카이치",
+   "koSource": "wiki",
+   "en": "Hiroden-hatsukaichi",
+   "lat": 34.356614,
+   "lng": 132.336228
+  },
+  {
+   "code": "M32",
+   "ja": "廿日市市役所前",
+   "jaSub": "平良",
+   "kana": "はつかいちしやくしょまえ",
+   "ko": "하쓰카이치시야쿠쇼마에",
+   "koSource": "wiki",
+   "en": "Hatsukaichi-shiyakusho-mae",
+   "lat": 34.352922,
+   "lng": 132.329803
+  },
+  {
+   "code": "M33",
+   "ja": "宮内",
+   "kana": "みやうち",
+   "ko": "미야우치",
+   "koSource": "wiki",
+   "en": "Miyauchi",
+   "lat": 34.347458,
+   "lng": 132.325239
+  },
+  {
+   "code": "M34",
+   "ja": "JA広島病院前",
+   "kana": "じぇいえーひろしまびょういんまえ",
+   "ko": "JA히로시마뵤인마에",
+   "koSource": "wiki",
+   "en": "JA Hiroshimabyoin-mae",
+   "lat": 34.343944,
+   "lng": 132.322383
+  },
+  {
+   "code": "M35",
+   "ja": "地御前",
+   "kana": "じごぜん",
+   "ko": "지고젠",
+   "koSource": "wiki",
+   "en": "Jigozen",
+   "lat": 34.340731,
+   "lng": 132.319925
+  },
+  {
+   "code": "M36",
+   "ja": "阿品東",
+   "kana": "あじなひがし",
+   "ko": "아지나히가시",
+   "koSource": "wiki",
+   "en": "Ajina-higashi",
+   "lat": 34.326833,
+   "lng": 132.318486
+  },
+  {
+   "code": "M37",
+   "ja": "広電阿品",
+   "kana": "ひろでんあじな",
+   "ko": "히로덴아지나",
+   "koSource": "wiki",
+   "en": "Hiroden-ajina",
+   "lat": 34.321628,
+   "lng": 132.314314
+  },
+  {
+   "code": "M38",
+   "ja": "広電宮島口",
+   "kana": "ひろでんみやじまぐち",
+   "ko": "히로덴미야지마구치",
+   "koSource": "wiki",
+   "en": "Hiroden-miyajima-guchi",
+   "lat": 34.311725,
+   "lng": 132.304928
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+  "https://ja.wikipedia.org/wiki/広島電鉄2号線"
+ ],
+ "notes": "広島駅–紙屋町東–紙屋町西–原爆ドーム前–広電西広島–広電宮島口、日中約10分間隔・全線約66分。広電西広島から先は宮島線（専用軌道）で、そのまま乗り換えなしで直通する。原爆ドーム（原爆ドーム前）と宮島（広電宮島口→フェリー）を1本で結ぶ。平日朝の宮島口方面に快速便2本（2026年3月28日〜、市内線の一部停留場を通過、宮島線内は各駅停車）があるが本数が少ないため services には入れていない。広電西広島・広電五日市・広電廿日市・広電阿品・広電宮島口はJR山陽本線の西広島・五日市・廿日市・阿品・宮島口とは別の駅（近接）。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

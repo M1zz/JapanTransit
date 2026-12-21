@@ -1,0 +1,137 @@
+{
+  "id": "osaka.HN-u",
+  "region": "osaka",
+  "operator": "阪堺電気軌道",
+  "operatorKo": "한카이 전기궤도",
+  "operatorEn": "Hankai Tramway",
+  "nameJa": "阪堺電車 上町線",
+  "nameKo": "한카이 전차 우에마치선",
+  "nameEn": "Hankai Tramway Uemachi Line",
+  "color": "#FFA500",
+  "circular": false,
+  "stations": [
+    {
+      "code": "HN01",
+      "ja": "天王寺駅前",
+      "kana": "てんのうじえきまえ",
+      "ko": "덴노지에키마에",
+      "koSource": "rule",
+      "en": "Tennoji-ekimae",
+      "lat": 34.646317,
+      "lng": 135.512933
+    },
+    {
+      "code": "HN02",
+      "ja": "阿倍野",
+      "kana": "あべの",
+      "ko": "아베노",
+      "koSource": "wiki",
+      "en": "Abeno",
+      "lat": 34.641944,
+      "lng": 135.511861
+    },
+    {
+      "code": "HN03",
+      "ja": "松虫",
+      "kana": "まつむし",
+      "ko": "마쓰무시",
+      "koSource": "wiki",
+      "en": "Matsumushi",
+      "lat": 34.635639,
+      "lng": 135.509817
+    },
+    {
+      "code": "HN04",
+      "ja": "東天下茶屋",
+      "kana": "ひがしてんがちゃや",
+      "ko": "히가시텐가차야",
+      "koSource": "wiki",
+      "en": "Higashi-Tengachaya",
+      "lat": 34.632639,
+      "lng": 135.508467
+    },
+    {
+      "code": "HN05",
+      "ja": "北畠",
+      "kana": "きたばたけ",
+      "ko": "기타바타케",
+      "koSource": "wiki",
+      "en": "Kitabatake",
+      "lat": 34.627206,
+      "lng": 135.505325
+    },
+    {
+      "code": "HN06",
+      "ja": "姫松",
+      "kana": "ひめまつ",
+      "ko": "히메마쓰",
+      "koSource": "wiki",
+      "en": "Himematsu",
+      "lat": 34.624008,
+      "lng": 135.503028
+    },
+    {
+      "code": "HN07",
+      "ja": "帝塚山三丁目",
+      "kana": "てづかやまさんちょうめ",
+      "ko": "데즈카야마 3초메",
+      "koSource": "wiki",
+      "en": "Tezukayama-3chome",
+      "lat": 34.62065,
+      "lng": 135.500817
+    },
+    {
+      "code": "HN08",
+      "ja": "帝塚山四丁目",
+      "kana": "てづかやまよんちょうめ",
+      "ko": "데즈카야마 4초메",
+      "koSource": "wiki",
+      "en": "Tezukayama-4chome",
+      "lat": 34.617786,
+      "lng": 135.499017
+    },
+    {
+      "code": "HN09",
+      "ja": "神ノ木",
+      "kana": "かみのき",
+      "ko": "가미노키",
+      "koSource": "wiki",
+      "en": "Kaminoki",
+      "lat": 34.615831,
+      "lng": 135.497128
+    },
+    {
+      "code": "HN10",
+      "ja": "住吉",
+      "kana": "すみよし",
+      "ko": "스미요시",
+      "koSource": "wiki",
+      "en": "Sumiyoshi",
+      "lat": 34.614417,
+      "lng": 135.491861
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": [
+      "我孫子道",
+      "浜寺駅前"
+    ]
+  },
+  "continuations": [
+    {
+      "step": 1,
+      "atStation": "住吉",
+      "intoLine": "osaka.HN",
+      "intoStep": 1,
+      "note": "全電車が住吉から阪堺線に入り、我孫子道または浜寺駅前まで行く（住吉鳥居前＝住吉大社の前を通る）"
+    }
+  ],
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/阪堺電気軌道上町線",
+    "https://ja.wikipedia.org/wiki/阪堺電気軌道阪堺線",
+    "https://ja.wikipedia.org/w/api.php (各駅記事のインフォボックス: よみがな・ローマ字・座標、韓国語版リンク)"
+  ],
+  "notes": "停留場順・停留場番号は日本語版Wikipediaの路線記事「停留場一覧」（2026年12月取得）。よみがな・ローマ字・座標は各停留場記事のインフォボックス（ローマ字は大文字表記を語頭大文字に直し、-ekimae は小文字にした。駅名標の実物は未確認）、韓国語名は韓国語版記事名から「정류장」「역」と括弧を除いたもの（koSource=rule は他社と共用の記事のため音写）。全停留場に停車する路面電車なので services は空。天王寺駅前 HN01〜住吉 HN10 の10停留場。すべての電車が住吉から阪堺線に乗り入れ、天王寺駅前〜住吉〜我孫子道と天王寺駅前〜住吉〜浜寺駅前を日中それぞれ12分間隔で交互に運転（天王寺駅前〜住吉は合わせて6分間隔。2016年1月31日改正ダイヤの記述）。行先「我孫子道」「浜寺駅前」を throughTermini.end に入れた。住吉大社へは住吉の次の住吉鳥居前（阪堺線）で降りる。【乗換】阿倍野は Osaka Metro 谷町線 阿倍野と同名なので合流（路線記事の接続路線欄に記載）。名前の違う乗換は 天王寺駅前 ↔ 天王寺（JR・Osaka Metro）・大阪阿部野橋（近鉄南大阪線）、神ノ木 ↔ 南海高野線 住吉東（路線記事の接続路線欄）。transfers 側の対応が必要。【その他】帝塚山三丁目・四丁目のよみがなは数字を「さん」「よん」と書いた。路線色はWikipedia路線情報が色名「orange」で示しているものを CSS の orange (#FFA500) にした。公式のHEXは未確認。"
+}

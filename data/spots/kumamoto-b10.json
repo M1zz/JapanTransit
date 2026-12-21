@@ -1,0 +1,78 @@
+{
+ "region": "kumamoto",
+ "spots": [
+  {
+   "id": "kumamoto.kumamoto-castle",
+   "ko": "구마모토성",
+   "ja": "熊本城",
+   "en": "Kumamoto Castle",
+   "aliases": [
+    "구마모토조",
+    "사쿠라노바바 조사이엔",
+    "桜の馬場 城彩苑"
+   ],
+   "category": "명소",
+   "lat": 32.806028,
+   "lng": 130.705897,
+   "stations": [
+    {
+     "ja": "熊本城・市役所前",
+     "line": "kumamoto.A",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "구마모토역 앞에서 A계통(겐군마치행). 걷는 시간은 확인하지 못했다",
+     "noteEn": "Line A (for Kengunmachi) from Kumamoto Station. Walking time not verified."
+    },
+    {
+     "ja": "熊本城・市役所前",
+     "line": "kumamoto.B",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가미쿠마모토에서 B계통. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Line B from Kami-Kumamoto. Walking time not verified."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/熊本城・市役所前停留場",
+    "https://ja.wikipedia.org/wiki/熊本市電A系統",
+    "https://castle.kumamoto-guide.jp/access/"
+   ]
+  },
+  {
+   "id": "kumamoto.suizenji",
+   "ko": "스이젠지 조주엔",
+   "ja": "水前寺成趣園",
+   "en": "Suizenji Jojuen Garden",
+   "aliases": [
+    "스이젠지 공원",
+    "수전사 성취원",
+    "水前寺公園"
+   ],
+   "category": "공원·자연",
+   "lat": 32.791092,
+   "lng": 130.734594,
+   "stations": [
+    {
+     "ja": "水前寺公園",
+     "line": "kumamoto.A",
+     "walkMinutes": 4,
+     "exit": null,
+     "note": "공식 안내 기준 徒歩約4分",
+     "noteEn": "About 4 min on foot per the official site."
+    },
+    {
+     "ja": "水前寺公園",
+     "line": "kumamoto.B",
+     "walkMinutes": 4,
+     "exit": null,
+     "note": "공식 안내 기준 徒歩約4分",
+     "noteEn": "About 4 min on foot per the official site."
+    }
+   ],
+   "sources": [
+    "http://www.suizenji.or.jp/access.html",
+    "https://ja.wikipedia.org/wiki/熊本市電A系統"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "kumamoto.B",
+ "region": "kumamoto",
+ "operator": "熊本市交通局",
+ "operatorKo": "구마모토시 교통국",
+ "operatorEn": "Kumamoto City Transportation Bureau",
+ "nameJa": "熊本市電B系統",
+ "nameKo": "구마모토 시영전차 B계통",
+ "nameEn": "Kumamoto City Tram Line B",
+ "color": "#0000FF",
+ "circular": false,
+ "stations": [
+  {
+   "code": "B1",
+   "ja": "上熊本",
+   "kana": "かみくまもと",
+   "ko": "가미쿠마모토",
+   "koSource": "wiki",
+   "en": "Kamikumamoto",
+   "lat": 32.817347,
+   "lng": 130.699347
+  },
+  {
+   "code": "B2",
+   "ja": "県立体育館前",
+   "kana": "けんりつたいいくかんまえ",
+   "ko": "겐리쓰타이이쿠칸마에",
+   "koSource": "rule",
+   "en": "Kenritsutaiikukan-mae",
+   "lat": 32.814931,
+   "lng": 130.698889
+  },
+  {
+   "code": "B3",
+   "ja": "本妙寺入口",
+   "kana": "ほんみょうじいりぐち",
+   "ko": "혼묘지이리구치",
+   "koSource": "rule",
+   "en": "Honmyoji Temple Entrance",
+   "lat": 32.813672,
+   "lng": 130.698486
+  },
+  {
+   "code": "B4",
+   "ja": "杉塘",
+   "kana": "すぎども",
+   "ko": "스기도모",
+   "koSource": "rule",
+   "en": "Sugidomo",
+   "lat": 32.810389,
+   "lng": 130.691444
+  },
+  {
+   "code": "B5",
+   "ja": "段山町",
+   "kana": "だにやままち",
+   "ko": "다니야마마치",
+   "koSource": "rule",
+   "en": "Daniyamamachi",
+   "lat": 32.80645,
+   "lng": 130.695403
+  },
+  {
+   "code": "B6",
+   "ja": "蔚山町",
+   "kana": "うるさんまち",
+   "ko": "우루산마치",
+   "koSource": "rule",
+   "en": "Urusanmachi",
+   "lat": 32.803444,
+   "lng": 130.696889
+  },
+  {
+   "code": "B7",
+   "ja": "新町",
+   "kana": "しんまち",
+   "ko": "신마치",
+   "koSource": "rule",
+   "en": "Shinmachi",
+   "lat": 32.799833,
+   "lng": 130.697014
+  },
+  {
+   "code": "B8",
+   "ja": "洗馬橋",
+   "kana": "せんばばし",
+   "ko": "센바바시",
+   "koSource": "rule",
+   "en": "Senbabashi",
+   "lat": 32.799222,
+   "lng": 130.699236
+  },
+  {
+   "code": "B9",
+   "ja": "西辛島町",
+   "kana": "にしからしまちょう",
+   "ko": "니시카라시마초",
+   "koSource": "rule",
+   "en": "Nishikarashimacho",
+   "lat": 32.798639,
+   "lng": 130.701444
+  },
+  {
+   "code": "A08",
+   "ja": "辛島町",
+   "kana": "からしまちょう",
+   "ko": "가라시마초",
+   "koSource": "rule",
+   "en": "Karashimacho",
+   "lat": 32.799014,
+   "lng": 130.704958
+  },
+  {
+   "code": "A09",
+   "ja": "花畑町",
+   "kana": "はなばたちょう",
+   "ko": "하나바타초",
+   "koSource": "rule",
+   "en": "Hanabatacho",
+   "lat": 32.80125,
+   "lng": 130.705556
+  },
+  {
+   "code": "A10",
+   "ja": "熊本城・市役所前",
+   "kana": "くまもとじょう・しやくしょまえ",
+   "ko": "구마모토조·시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Kumamoto Castle / City Hall",
+   "lat": 32.803194,
+   "lng": 130.707194
+  },
+  {
+   "code": "A11",
+   "ja": "通町筋",
+   "kana": "とおりちょうすじ",
+   "ko": "도리초스지",
+   "koSource": "rule",
+   "en": "Torichosuji",
+   "lat": 32.803306,
+   "lng": 130.709736
+  },
+  {
+   "code": "A12",
+   "ja": "水道町",
+   "kana": "すいどうちょう",
+   "ko": "스이도초",
+   "koSource": "rule",
+   "en": "Suidocho",
+   "lat": 32.802403,
+   "lng": 130.712417
+  },
+  {
+   "code": "A13",
+   "ja": "九品寺交差点",
+   "kana": "くほんじこうさてん",
+   "ko": "구혼지코사텐",
+   "koSource": "rule",
+   "en": "Kuhonjikosaten",
+   "lat": 32.799514,
+   "lng": 130.717875
+  },
+  {
+   "code": "A14",
+   "ja": "交通局前",
+   "kana": "こうつうきょくまえ",
+   "ko": "고쓰쿄쿠마에",
+   "koSource": "rule",
+   "en": "Kotsukyoku-mae",
+   "lat": 32.798172,
+   "lng": 130.719417
+  },
+  {
+   "code": "A15",
+   "ja": "味噌天神前",
+   "kana": "みそてんじんまえ",
+   "ko": "미소텐진마에",
+   "koSource": "rule",
+   "en": "Misotenjin-mae",
+   "lat": 32.795819,
+   "lng": 130.723472
+  },
+  {
+   "code": "A16",
+   "ja": "新水前寺駅前",
+   "kana": "しんすいぜんじえきまえ",
+   "ko": "신스이젠지에키마에",
+   "koSource": "rule",
+   "en": "Shinsuizenji-ekimae",
+   "lat": 32.793431,
+   "lng": 130.727161
+  },
+  {
+   "code": "A17",
+   "ja": "国府",
+   "kana": "こくぶ",
+   "ko": "고쿠부",
+   "koSource": "rule",
+   "en": "Kokubu",
+   "lat": 32.791889,
+   "lng": 130.729292
+  },
+  {
+   "code": "A18",
+   "ja": "水前寺公園",
+   "kana": "すいぜんじこうえん",
+   "ko": "스이젠지코엔",
+   "koSource": "rule",
+   "en": "Suizenji Park",
+   "lat": 32.789667,
+   "lng": 130.732708
+  },
+  {
+   "code": "A19",
+   "ja": "市立体育館前",
+   "kana": "しりつたいいくかんまえ",
+   "ko": "시리쓰타이이쿠칸마에",
+   "koSource": "rule",
+   "en": "Shiritsutaiikukan-mae",
+   "lat": 32.788306,
+   "lng": 130.734875
+  },
+  {
+   "code": "A20",
+   "ja": "商業高校前",
+   "kana": "しょうぎょうこうこうまえ",
+   "ko": "쇼교코코마에",
+   "koSource": "rule",
+   "en": "Shogyokoko-mae",
+   "lat": 32.785403,
+   "lng": 130.739036
+  },
+  {
+   "code": "A21",
+   "ja": "八丁馬場",
+   "kana": "はっちょうばば",
+   "ko": "핫초바바",
+   "koSource": "rule",
+   "en": "Hacchobaba",
+   "lat": 32.783736,
+   "lng": 130.742125
+  },
+  {
+   "code": "A22",
+   "ja": "神水交差点",
+   "kana": "くわみずこうさてん",
+   "ko": "구와미즈코사텐",
+   "koSource": "rule",
+   "en": "Kuwamizu Kosaten",
+   "lat": 32.783431,
+   "lng": 130.746514
+  },
+  {
+   "code": "A23",
+   "ja": "健軍校前",
+   "kana": "けんぐんこうまえ",
+   "ko": "겐군코마에",
+   "koSource": "rule",
+   "en": "Kengunko-mae",
+   "lat": 32.781944,
+   "lng": 130.751
+  },
+  {
+   "code": "A24",
+   "ja": "動植物園入口",
+   "kana": "どうしょくぶつえんいりぐち",
+   "ko": "도쇼쿠부쓰엔이리구치",
+   "koSource": "rule",
+   "en": "Zoological and Botanical Gardens Entrance",
+   "lat": 32.780556,
+   "lng": 130.754736
+  },
+  {
+   "code": "A25",
+   "ja": "健軍交番前",
+   "kana": "けんぐんこうばんまえ",
+   "ko": "겐군코반마에",
+   "koSource": "rule",
+   "en": "Kengunkoban-mae",
+   "lat": 32.779569,
+   "lng": 130.757375
+  },
+  {
+   "code": "A26",
+   "ja": "健軍町",
+   "kana": "けんぐんまち",
+   "ko": "겐군마치",
+   "koSource": "rule",
+   "en": "Kengunmachi",
+   "lat": 32.778389,
+   "lng": 130.761028
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/熊本市交通局",
+  "https://ja.wikipedia.org/wiki/熊本市電B系統"
+ ],
+ "notes": "上熊本–辛島町–熊本城・市役所前–通町筋–水前寺公園–健軍町。辛島町から健軍町まではA系統と同じ線路。電停番号はB1〜B9が実際の番号、辛島町以東はA系統と共通の番号（8〜26）にAを付けたもの。熊本駅へは行かない（辛島町でA系統に乗り換え）。蔚山町の韓国語名は韓国語版記事名（울산마치）ではなく読み（うるさんまち）からの変換にした。路線色は系統色（青）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

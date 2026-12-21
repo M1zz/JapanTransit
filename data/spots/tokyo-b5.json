@@ -1,0 +1,93 @@
+{
+ "region": "tokyo",
+ "spots": [
+  {
+   "id": "tokyo.nikko-toshogu",
+   "ko": "닛코 도쇼구",
+   "ja": "日光東照宮",
+   "en": "Nikko Toshogu Shrine",
+   "aliases": [
+    "닛코",
+    "도쇼구",
+    "닛코 동조궁",
+    "日光",
+    "Nikko"
+   ],
+   "category": "신사·절",
+   "lat": 36.75806,
+   "lng": 139.59894,
+   "stations": [
+    {
+     "ja": "東武日光",
+     "line": "TN-n",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "걷기엔 멀어 버스를 탄다. 역 앞에서 세계유산 순회버스(世界遺産めぐりバス) 약 10분, 表参道 정류장에서 도보 약 5분(또는 神橋 정류장에서 도보 약 15분). 버스 노선은 바뀔 수 있음",
+     "noteEn": "Too far to walk comfortably: take the World Heritage loop bus (世界遺産めぐりバス) from the station, about 10 min, then about 5 min on foot from the 表参道 stop (or about 15 min from the 神橋 stop). Bus routes may change."
+    }
+   ],
+   "tip": "아사쿠사에서 특급 けごん·リバティけごん·スペーシアX(전석 지정, 특급권 필요)가 도부닛코까지 직통입니다. 특급 없이 가면 미나미쿠리하시(南栗橋)에서 반드시 갈아탑니다. 鬼怒川温泉행 특급(きぬ)을 탔다면 시모이마이치(下今市)에서 갈아타세요.",
+   "tipEn": "From Asakusa, the limited expresses Kegon / Revaty Kegon / Spacia X (all reserved, limited-express ticket required) run straight to Tobu-Nikko. Without a limited express you must change at Minami-Kurihashi (南栗橋). On a Kinugawa-onsen-bound train (きぬ), change at Shimo-Imaichi (下今市).",
+   "sources": [
+    "https://www.nikko-kankou.org/spot/2",
+    "https://www.toshogu.jp/pages/26/",
+    "https://ja.wikipedia.org/wiki/日光東照宮",
+    "https://ja.wikipedia.org/wiki/東武日光線"
+   ]
+  },
+  {
+   "id": "tokyo.kawagoe-kurazukuri",
+   "ko": "가와고에 구라즈쿠리 거리·도키노카네",
+   "ja": "川越 蔵造りの町並み・時の鐘",
+   "en": "Kawagoe Old Town (Kurazukuri Street & Toki no Kane)",
+   "aliases": [
+    "가와고에",
+    "고에도",
+    "코에도",
+    "시간의 종",
+    "도키노카네",
+    "時の鐘",
+    "蔵造りの町並み",
+    "小江戸",
+    "Kawagoe",
+    "Koedo"
+   ],
+   "category": "명소",
+   "lat": 35.923489,
+   "lng": 139.483314,
+   "stations": [
+    {
+     "ja": "本川越",
+     "line": "SS",
+     "walkMinutes": 15,
+     "exit": null,
+     "note": "세이부 신주쿠선 종점. 도키노카네(時の鐘)까지 도보 약 15분",
+     "noteEn": "Terminus of the Seibu Shinjuku Line. About 15 min on foot to Toki no Kane (時の鐘)."
+    },
+    {
+     "ja": "川越市",
+     "line": "TJ",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "도부 도조선. 도보 시간은 출처로 확인하지 못함",
+     "noteEn": "Tobu Tojo Line. Walking time not confirmed from a source."
+    },
+    {
+     "ja": "川越",
+     "line": "TJ",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "도부 도조선·JR. 이케부쿠로에서 川越特急으로 최단 26분. 구라즈쿠리 거리까지 도보 시간은 출처로 확인하지 못함",
+     "noteEn": "Tobu Tojo Line / JR. As fast as 26 min from Ikebukuro on the 川越特急. Walking time to the old town not confirmed from a source."
+    }
+   ],
+   "tip": "이케부쿠로에서는 도부 도조선 川越特急·急行(추가 요금 없음), 세이부신주쿠에서는 特急 小江戸(유료) 또는 急行 本川越행이 편합니다.",
+   "tipEn": "From Ikebukuro take the Tobu Tojo Line 川越特急 or 急行 (no extra fare); from Seibu-Shinjuku take the Limited Express 小江戸 (paid) or an 急行 bound for 本川越.",
+   "sources": [
+    "https://www.gltjp.com/ja/directory/item/11437/",
+    "https://koedo.or.jp/access/",
+    "https://ja.wikipedia.org/wiki/時の鐘_(川越市)"
+   ]
+  }
+ ]
+}

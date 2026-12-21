@@ -1,0 +1,81 @@
+{
+ "region": "kagoshima",
+ "spots": [
+  {
+   "id": "kagoshima.tenmonkan",
+   "ko": "덴몬칸",
+   "ja": "天文館",
+   "en": "Tenmonkan",
+   "aliases": [
+    "천문관",
+    "덴몬칸 거리",
+    "시로쿠마"
+   ],
+   "category": "쇼핑",
+   "lat": 31.590722,
+   "lng": 130.555139,
+   "stations": [
+    {
+     "ja": "天文館通",
+     "line": "kagoshima.T2",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가고시마추오역 앞에서 2계통(가고시마역 앞행). 내리면 번화가",
+     "noteEn": "Route 2 (for Kagoshima Station) from Kagoshima-Chuo Station. The stop is in the arcade district."
+    },
+    {
+     "ja": "天文館通",
+     "line": "kagoshima.T1",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "다니야마·고리모토 쪽에서 1계통",
+     "noteEn": "Route 1 from the Taniyama / Korimoto side."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/天文館通停留場",
+    "https://ja.wikipedia.org/wiki/鹿児島市電"
+   ]
+  },
+  {
+   "id": "kagoshima.sakurajima-ferry",
+   "ko": "사쿠라지마 페리 터미널·가고시마 수족관",
+   "ja": "桜島フェリーターミナル・かごしま水族館",
+   "en": "Sakurajima Ferry Terminal / Kagoshima Aquarium",
+   "aliases": [
+    "사쿠라지마 페리",
+    "사쿠라지마",
+    "이오월드 가고시마 수족관",
+    "いおワールドかごしま水族館",
+    "桜島フェリー"
+   ],
+   "category": "명소",
+   "lat": 31.595972,
+   "lng": 130.564444,
+   "stations": [
+    {
+     "ja": "水族館口",
+     "line": "kagoshima.T2",
+     "walkMinutes": 8,
+     "exit": null,
+     "note": "수족관 공식 안내 기준 徒歩8分(수족관까지). 페리 터미널은 수족관 옆",
+     "noteEn": "8 min on foot to the aquarium per its official site; the ferry terminal is next to it."
+    },
+    {
+     "ja": "水族館口",
+     "line": "kagoshima.T1",
+     "walkMinutes": 8,
+     "exit": null,
+     "note": "수족관 공식 안내 기준 徒歩8分(수족관까지). 페리 터미널은 수족관 옆",
+     "noteEn": "8 min on foot to the aquarium per its official site; the ferry terminal is next to it."
+    }
+   ],
+   "tip": "사쿠라지마로 건너는 페리는 철도가 아니라 앱 경로에는 나오지 않는다. 위치 좌표는 수족관 기준",
+   "tipEn": "The ferry to Sakurajima is not a rail line and does not appear in routes. The map position is the aquarium.",
+   "sources": [
+    "https://ioworld.jp/access/",
+    "https://ja.wikipedia.org/wiki/鹿児島市電1系統"
+   ]
+  }
+ ]
+}

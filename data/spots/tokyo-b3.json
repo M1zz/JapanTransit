@@ -1,0 +1,69 @@
+{
+  "region": "tokyo",
+  "spots": [
+    {
+      "id": "tokyo.mt-takao",
+      "ko": "다카오산",
+      "ja": "高尾山",
+      "en": "Mt. Takao",
+      "aliases": [
+        "타카오산",
+        "다카오산 케이블카",
+        "야쿠오인",
+        "다카오산 야쿠오인",
+        "高尾山薬王院"
+      ],
+      "category": "공원·자연",
+      "lat": 35.625278,
+      "lng": 139.243611,
+      "stations": [
+        {
+          "ja": "高尾山口",
+          "line": "KO-t",
+          "walkMinutes": 3,
+          "exit": null,
+          "note": "야쿠오인 안내 기준 케이블카 清滝駅(리프트는 山麓駅)까지 徒歩3分. 케이블카 약 6분, 내려서 야쿠오인까지 걸어서 약 20분",
+          "noteEn": "3 min on foot to the cable car's 清滝駅 (chairlift: 山麓駅), per Yakuo-in's guide. The cable car takes about 6 min, then it's about a 20 min walk to Yakuo-in."
+        }
+      ],
+      "tip": "신주쿠에서 게이오선 特急 高尾山口行き를 타면 갈아타지 않고 갑니다. 京王ライナー·Mt.TAKAO号는 좌석지정권이 따로 필요해요. 지도 핀은 정상입니다.",
+      "tipEn": "From Shinjuku, a Keio 特急 bound for 高尾山口 gets you there with no change. 京王ライナー and Mt.TAKAO trains need a separate reserved-seat ticket. The map pin is the summit.",
+      "sources": [
+        "https://www.takaosan.or.jp/access/",
+        "https://www.takaotozan.co.jp/timeprice/",
+        "https://ja.wikipedia.org/wiki/高尾山",
+        "https://ja.wikipedia.org/wiki/京王高尾線"
+      ]
+    },
+    {
+      "id": "tokyo.jiyugaoka",
+      "ko": "지유가오카",
+      "ja": "自由が丘",
+      "en": "Jiyugaoka",
+      "aliases": [
+        "지유가오카 카페",
+        "지유가오카 디저트",
+        "지유가오카 잡화"
+      ],
+      "category": "쇼핑",
+      "lat": 35.6075,
+      "lng": 139.668889,
+      "stations": [
+        {
+          "ja": "自由が丘",
+          "line": "TY",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "도요코선. 역 주변이 곧 상점가. 特急·通勤特急·急行이 모두 서고 시부야에서 特急으로 두 정거장",
+          "noteEn": "Toyoko Line. The shopping streets start right around the station. All 特急, 通勤特急 and 急行 trains stop here; it's two stops from Shibuya by 特急."
+        }
+      ],
+      "tip": "지도 핀은 지유가오카역입니다.",
+      "tipEn": "The map pin is Jiyugaoka Station.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/自由が丘駅",
+        "https://ja.wikipedia.org/wiki/東急東横線"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "hiroshima.M5",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電5号線",
+ "nameKo": "히로덴 5호선",
+ "nameEn": "Hiroden Route 5",
+ "color": "#64A70B",
+ "circular": false,
+ "stations": [
+  {
+   "code": "M01",
+   "ja": "広島",
+   "kana": "ひろしま",
+   "ko": "히로시마",
+   "koSource": "wiki",
+   "en": "Hiroshima",
+   "lat": 34.39675,
+   "lng": 132.475083
+  },
+  {
+   "code": "M02",
+   "ja": "稲荷町",
+   "kana": "いなりまち",
+   "ko": "이나리마치",
+   "koSource": "wiki",
+   "en": "Inari-machi",
+   "lat": 34.392664,
+   "lng": 132.471217
+  },
+  {
+   "code": "H01",
+   "ja": "松川町",
+   "kana": "まつかわちょう",
+   "ko": "마쓰카와초",
+   "koSource": "rule",
+   "en": "Matsukawa-cho",
+   "lat": 34.390222,
+   "lng": 132.471283
+  },
+  {
+   "code": "H02",
+   "ja": "比治山下",
+   "kana": "ひじやました",
+   "ko": "히지야마시타",
+   "koSource": "rule",
+   "en": "Hijiyama-shita",
+   "lat": 34.386942,
+   "lng": 132.471108
+  },
+  {
+   "code": "H03",
+   "ja": "比治山橋",
+   "kana": "ひじやまばし",
+   "ko": "히지야마바시",
+   "koSource": "rule",
+   "en": "Hijiyama-bashi",
+   "lat": 34.383206,
+   "lng": 132.468667
+  },
+  {
+   "code": "H04",
+   "ja": "南区役所前",
+   "kana": "みなみくやくしょまえ",
+   "ko": "미나미쿠야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Minami-kuyakusho-mae",
+   "lat": 34.381144,
+   "lng": 132.467333
+  },
+  {
+   "code": "H05",
+   "ja": "皆実町二丁目",
+   "kana": "みなみまちにちょうめ",
+   "ko": "미나미마치니초메",
+   "koSource": "rule",
+   "en": "Minami-machi 2-chome",
+   "lat": 34.377836,
+   "lng": 132.466103
+  },
+  {
+   "code": "U09",
+   "ja": "皆実町六丁目",
+   "kana": "みなみまちろくちょうめ",
+   "ko": "미나미마치로쿠초메",
+   "koSource": "rule",
+   "en": "Minami-machi 6-chome",
+   "lat": 34.3742,
+   "lng": 132.464056
+  },
+  {
+   "code": "U10",
+   "ja": "広大附属学校前",
+   "kana": "ひろだいふぞくがっこうまえ",
+   "ko": "히로다이후조쿠갓코마에",
+   "koSource": "rule",
+   "en": "Hirodai-fuzoku-gakko-mae",
+   "lat": 34.371864,
+   "lng": 132.464514
+  },
+  {
+   "code": "U11",
+   "ja": "県病院前",
+   "kana": "けんびょういんまえ",
+   "ko": "겐뵤인마에",
+   "koSource": "rule",
+   "en": "Kenbyoin-mae",
+   "lat": 34.368736,
+   "lng": 132.464739
+  },
+  {
+   "code": "U12",
+   "ja": "宇品二丁目",
+   "kana": "うじなにちょうめ",
+   "ko": "우지나니초메",
+   "koSource": "rule",
+   "en": "Ujina nichome",
+   "lat": 34.366075,
+   "lng": 132.464494
+  },
+  {
+   "code": "U13",
+   "ja": "宇品三丁目",
+   "kana": "うじなさんちょうめ",
+   "ko": "우지나산초메",
+   "koSource": "rule",
+   "en": "Ujina sanchome",
+   "lat": 34.364292,
+   "lng": 132.464367
+  },
+  {
+   "code": "U14",
+   "ja": "宇品四丁目",
+   "kana": "うじなよんちょうめ",
+   "ko": "우지나욘초메",
+   "koSource": "rule",
+   "en": "Ujina yonchome",
+   "lat": 34.360056,
+   "lng": 132.463944
+  },
+  {
+   "code": "U15",
+   "ja": "宇品五丁目",
+   "kana": "うじなごちょうめ",
+   "ko": "우지나고초메",
+   "koSource": "rule",
+   "en": "Ujina gochome",
+   "lat": 34.358322,
+   "lng": 132.463814
+  },
+  {
+   "code": "U16",
+   "ja": "海岸通",
+   "kana": "かいがんどおり",
+   "ko": "가이간도리",
+   "koSource": "rule",
+   "en": "Kaigan-dori",
+   "lat": 34.355494,
+   "lng": 132.462986
+  },
+  {
+   "code": "U17",
+   "ja": "元宇品口",
+   "kana": "もとうじなぐち",
+   "ko": "모토우지나구치",
+   "koSource": "rule",
+   "en": "Motoujina-guchi",
+   "lat": 34.353997,
+   "lng": 132.459547
+  },
+  {
+   "code": "U18",
+   "ja": "広島港",
+   "jaSub": "宇品",
+   "kana": "ひろしまこう",
+   "ko": "히로시마코",
+   "koSource": "rule",
+   "en": "Hiroshima Port",
+   "lat": 34.352694,
+   "lng": 132.455261
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html"
+ ],
+ "notes": "広島駅–稲荷町–松川町–比治山下–皆実町六丁目–広島港（宇品）。案内は『比治山下経由』。日中約12分間隔・約29分で、広島駅から広島港へは1号線より速い。松川町は駅前大橋ルートに合わせて新設された停留場（H01）。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

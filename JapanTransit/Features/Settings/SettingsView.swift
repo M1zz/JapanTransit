@@ -15,28 +15,34 @@ struct SettingsView: View {
                 // 응원: 무료 앱이라 요금제 줄은 없다. 판매 중인 팁이 있어야 칸이 선다
                 TipSection()
 
-                Section {
-                    ForEach(RailNetwork.shared.regions) { r in
-                        Button {
-                            region = r.id
-                        } label: {
-                            HStack(spacing: 8) {
-                                Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
-                                Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
-                                Spacer()
-                                if r.id == region {
-                                    Image(systemName: "checkmark").font(.body.weight(.bold)).foregroundStyle(Theme.indigo)
+                // 도시를 지방별로 묶는다: 홋카이도(삿포로 · 하코다테), 간토(도쿄 · 요코하마 …)
+                ForEach(RailNetwork.shared.regionsByArea, id: \.area) { group in
+                    Section {
+                        ForEach(group.regions) { r in
+                            Button {
+                                region = r.id
+                            } label: {
+                                HStack(spacing: 8) {
+                                    Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
+                                    Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
+                                    Spacer()
+                                    if r.id == region {
+                                        Image(systemName: "checkmark").font(.body.weight(.bold)).foregroundStyle(Theme.indigo)
+                                    }
                                 }
+                                .contentShape(Rectangle())
                             }
-                            .contentShape(Rectangle())
+                            .buttonStyle(.plain)
+                            .accessibilityAddTraits(r.id == region ? .isSelected : [])
                         }
-                        .buttonStyle(.plain)
-                        .accessibilityAddTraits(r.id == region ? .isSelected : [])
+                    } header: {
+                        PaperHeader(group.area == RailNetwork.shared.regionsByArea.first?.area
+                                    ? String(localized: "지금 있는 도시") + " · " + group.area.name : group.area.name)
+                    } footer: {
+                        if group.area == RailNetwork.shared.regionsByArea.last?.area {
+                            PaperHeader("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
+                        }
                     }
-                } header: {
-                    PaperHeader("지금 있는 도시")
-                } footer: {
-                    PaperHeader("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
                 }
 
                 Section {

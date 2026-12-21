@@ -1,0 +1,226 @@
+{
+ "id": "kagoshima.T2",
+ "region": "kagoshima",
+ "operator": "鹿児島市交通局",
+ "operatorKo": "가고시마시 교통국",
+ "operatorEn": "Kagoshima City Transportation Bureau",
+ "nameJa": "鹿児島市電2系統",
+ "nameKo": "가고시마 시영전차 2계통",
+ "nameEn": "Kagoshima City Tram Route 2",
+ "color": "#FF421A",
+ "circular": false,
+ "stations": [
+  {
+   "code": "N01",
+   "ja": "鹿児島駅前",
+   "kana": "かごしまえきまえ",
+   "ko": "가고시마에키마에",
+   "koSource": "rule",
+   "en": "Kagoshimaeki-mae",
+   "lat": 31.6013,
+   "lng": 130.562581
+  },
+  {
+   "code": "N02",
+   "ja": "桜島桟橋通",
+   "kana": "さくらじまさんばしどおり",
+   "ko": "사쿠라지마산바시도리",
+   "koSource": "rule",
+   "en": "Sakurajima sanbashidori",
+   "lat": 31.600069,
+   "lng": 130.560994
+  },
+  {
+   "code": "N03",
+   "ja": "水族館口",
+   "kana": "すいぞくかんぐち",
+   "ko": "스이조쿠칸구치",
+   "koSource": "rule",
+   "en": "Suizokukanguchi",
+   "lat": 31.599092,
+   "lng": 130.559833
+  },
+  {
+   "code": "N04",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-mae",
+   "lat": 31.596792,
+   "lng": 130.557906
+  },
+  {
+   "code": "N05",
+   "ja": "朝日通",
+   "kana": "あさひどおり",
+   "ko": "아사히도리",
+   "koSource": "rule",
+   "en": "Asahidori",
+   "lat": 31.594697,
+   "lng": 130.557283
+  },
+  {
+   "code": "N06",
+   "ja": "いづろ通",
+   "kana": "いづろどおり",
+   "ko": "이즈로도리",
+   "koSource": "rule",
+   "en": "Izurodori",
+   "lat": 31.592286,
+   "lng": 130.557683
+  },
+  {
+   "code": "N07",
+   "ja": "天文館通",
+   "kana": "てんもんかんどおり",
+   "ko": "덴몬칸도리",
+   "koSource": "rule",
+   "en": "Tenmonkandori",
+   "lat": 31.590711,
+   "lng": 130.5553
+  },
+  {
+   "code": "N08",
+   "ja": "高見馬場",
+   "kana": "たかみばば",
+   "ko": "다카미바바",
+   "koSource": "rule",
+   "en": "Takamibaba",
+   "lat": 31.588465,
+   "lng": 130.550502
+  },
+  {
+   "code": "N09",
+   "ja": "加治屋町",
+   "kana": "かじやちょう",
+   "ko": "가지야초",
+   "koSource": "rule",
+   "en": "Kajiya-cho",
+   "lat": 31.587432,
+   "lng": 130.548444
+  },
+  {
+   "code": "N10",
+   "ja": "高見橋",
+   "kana": "たかみばし",
+   "ko": "다카미바시",
+   "koSource": "rule",
+   "en": "Takamibashi",
+   "lat": 31.585778,
+   "lng": 130.544947
+  },
+  {
+   "code": "N11",
+   "ja": "鹿児島中央駅前",
+   "kana": "かごしまちゅうおうえきまえ",
+   "ko": "가고시마추오에키마에",
+   "koSource": "rule",
+   "en": "Kagoshima chuoeki-mae",
+   "lat": 31.583639,
+   "lng": 130.543583
+  },
+  {
+   "code": "N12",
+   "ja": "都通",
+   "kana": "みやこどおり",
+   "ko": "미야코도리",
+   "koSource": "rule",
+   "en": "Miyakodori",
+   "lat": 31.580806,
+   "lng": 130.543072
+  },
+  {
+   "code": "N13",
+   "ja": "中洲通",
+   "kana": "なかすどおり",
+   "ko": "나카스도리",
+   "koSource": "rule",
+   "en": "Nakasudori",
+   "lat": 31.578389,
+   "lng": 130.542528
+  },
+  {
+   "code": "N14",
+   "ja": "市立病院前",
+   "kana": "しりつびょういんまえ",
+   "ko": "시리쓰뵤인마에",
+   "koSource": "rule",
+   "en": "Shiritsu byoin-mae",
+   "lat": 31.575667,
+   "lng": 130.541742
+  },
+  {
+   "code": "N15",
+   "ja": "神田",
+   "jaSub": "交通局前",
+   "kana": "しんでん",
+   "ko": "신덴",
+   "koSource": "rule",
+   "en": "Shinden",
+   "lat": 31.573283,
+   "lng": 130.540725
+  },
+  {
+   "code": "N16",
+   "ja": "唐湊",
+   "kana": "とそ",
+   "ko": "도소",
+   "koSource": "rule",
+   "en": "Toso",
+   "lat": 31.570528,
+   "lng": 130.541053
+  },
+  {
+   "code": "N17",
+   "ja": "工学部前",
+   "kana": "こうがくぶまえ",
+   "ko": "고가쿠부마에",
+   "koSource": "rule",
+   "en": "Kogakubu-mae",
+   "lat": 31.568358,
+   "lng": 130.541894
+  },
+  {
+   "code": "N18",
+   "ja": "純心学園前",
+   "kana": "じゅんしんがくえんまえ",
+   "ko": "준신가쿠엔마에",
+   "koSource": "rule",
+   "en": "Junshingakuen-mae",
+   "lat": 31.566669,
+   "lng": 130.542781
+  },
+  {
+   "code": "N19",
+   "ja": "中郡",
+   "kana": "なかごおり",
+   "ko": "나카고리",
+   "koSource": "rule",
+   "en": "Nakagori",
+   "lat": 31.565022,
+   "lng": 130.545053
+  },
+  {
+   "code": "N20",
+   "ja": "郡元",
+   "kana": "こおりもと",
+   "ko": "고리모토",
+   "koSource": "rule",
+   "en": "Korimoto",
+   "lat": 31.563014,
+   "lng": 130.549419
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/鹿児島市電",
+  "https://ja.wikipedia.org/wiki/鹿児島市電2系統",
+  "https://www.openstreetmap.org/node/270007902"
+ ],
+ "notes": "鹿児島駅前–天文館通–高見馬場–鹿児島中央駅前–郡元。約7.5分間隔。電停番号は実際の番号（N01〜N20）。鹿児島駅前–高見馬場は1系統と同じ線路。神田（交通局前）の括弧は jaSub。平日朝夕などに郡元（南側）経由で谷山へ直通する臨時便があるが収録していない。高見馬場の座標はOpenStreetMap（node 270007902）。路線色はWikipedia駅番号テンプレートの色。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

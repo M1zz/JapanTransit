@@ -1,0 +1,173 @@
+{
+ "region": "kobe",
+ "spots": [
+  {
+   "id": "kobe.himeji-castle",
+   "ko": "히메지성",
+   "ja": "姫路城",
+   "en": "Himeji Castle",
+   "aliases": [
+    "히메지 성",
+    "백로성",
+    "시라사기성",
+    "白鷺城",
+    "히메지조"
+   ],
+   "category": "명소",
+   "lat": 34.839378,
+   "lng": 134.694097,
+   "stations": [
+    {
+     "ja": "姫路",
+     "line": "osaka.JR-A",
+     "walkMinutes": 20,
+     "exit": "姫路城口(北口)",
+     "note": "공식 안내 徒歩20分. 姫路城口(북쪽 출구)로 나간다. 新快速 이 서는 역",
+     "noteEn": "20 min on foot per the official guide. Leave by the 姫路城口 (north) exit. Special Rapid (新快速) trains stop here."
+    }
+   ],
+   "tip": "걷기 힘들면 姫路駅北口 에서 신키 버스를 타고 '大手門前' 에서 내려 5분",
+   "tipEn": "To skip the walk, take a Shinki bus from the station's north exit to '大手門前', a 5-min walk from the castle.",
+   "sources": [
+    "https://www.himejicastle.jp/",
+    "https://ja.wikipedia.org/wiki/姫路城"
+   ]
+  },
+  {
+   "id": "kobe.maiko-akashi-bridge",
+   "ko": "마이코 공원·아카시 해협 대교",
+   "ja": "舞子公園・明石海峡大橋",
+   "en": "Maiko Park & Akashi Kaikyo Bridge",
+   "aliases": [
+    "아카시 해협대교",
+    "아카시대교",
+    "마이코 해상 프롬나드",
+    "舞子海上プロムナード",
+    "다리 과학관",
+    "橋の科学館",
+    "孫文記念館"
+   ],
+   "category": "공원·자연",
+   "lat": 34.63125,
+   "lng": 135.035722,
+   "stations": [
+    {
+     "ja": "舞子",
+     "line": "osaka.JR-A",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 南へ約5分 (다리 과학관도 역에서 약 5분). 新快速 은 서지 않으니 快速 이나 普通 을 탄다",
+     "noteEn": "About 5 min south per the official guide (the Bridge Exhibition Center is also about 5 min). Special Rapid trains (新快速) do not stop here: take a Rapid (快速) or Local (普通)."
+    }
+   ],
+   "tip": "新快速 을 탔다면 神戸 나 明石 에서 快速·普通 으로 갈아탄다",
+   "tipEn": "If you are on a Special Rapid, change to a Rapid or Local at 神戸 or 明石.",
+   "sources": [
+    "https://hyogo-maikopark.jp/access/",
+    "https://www.jb-honshi.co.jp/bridgeworld/access.html",
+    "https://ja.wikipedia.org/wiki/舞子公園",
+    "https://ja.wikipedia.org/wiki/JR神戸線"
+   ]
+  },
+  {
+   "id": "kobe.takarazuka-grand-theater",
+   "ko": "다카라즈카 대극장",
+   "ja": "宝塚大劇場",
+   "en": "Takarazuka Grand Theater",
+   "aliases": [
+    "다카라즈카 가극단",
+    "다카라즈카 가극",
+    "宝塚歌劇",
+    "타카라즈카",
+    "다카라즈카 바우홀"
+   ],
+   "category": "전시·공연",
+   "lat": 34.807222,
+   "lng": 135.346389,
+   "stations": [
+    {
+     "ja": "宝塚",
+     "line": "osaka.HK-T",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "공식 안내 徒歩約10分. 大阪梅田 에서 急行 으로 빠르면 약 34분",
+     "noteEn": "About 10 min on foot per the official guide. As fast as about 34 min from 大阪梅田 by Express (急行)."
+    }
+   ],
+   "tip": "JR 宝塚역(JR 다카라즈카선)에서도 같은 약 10분",
+   "tipEn": "Also about 10 min from JR 宝塚 Station (JR Takarazuka Line).",
+   "sources": [
+    "https://kageki.hankyu.co.jp/theater/takarazuka/map.html",
+    "https://ja.wikipedia.org/wiki/宝塚大劇場",
+    "https://ja.wikipedia.org/wiki/阪急宝塚本線"
+   ]
+  },
+  {
+   "id": "kobe.tezuka-osamu-museum",
+   "ko": "데즈카 오사무 기념관",
+   "ja": "宝塚市立手塚治虫記念館",
+   "en": "Osamu Tezuka Manga Museum",
+   "aliases": [
+    "테즈카 오사무 기념관",
+    "데즈카 오사무",
+    "手塚治虫記念館",
+    "아톰 박물관",
+    "철완 아톰"
+   ],
+   "category": "박물관·미술관",
+   "lat": 34.807222,
+   "lng": 135.348333,
+   "stations": [
+    {
+     "ja": "宝塚",
+     "line": "osaka.HK-T",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "공식 안내 花のみちを徒歩約10分",
+     "noteEn": "About 10 min on foot along the 花のみち promenade per the official guide."
+    }
+   ],
+   "tip": "한큐 이마즈선 宝塚南口역에서는 다리(宝塚大橋)를 건너 약 7분",
+   "tipEn": "From 宝塚南口 on the Hankyu Imazu Line it is about 7 min across the 宝塚大橋 bridge.",
+   "sources": [
+    "https://www.city.takarazuka.hyogo.jp/tezuka/4000018/4000038.html",
+    "https://ja.wikipedia.org/wiki/宝塚市立手塚治虫記念館"
+   ]
+  },
+  {
+   "id": "kobe.koshien-stadium",
+   "ko": "한신 고시엔 구장",
+   "ja": "阪神甲子園球場",
+   "en": "Hanshin Koshien Stadium",
+   "aliases": [
+    "고시엔",
+    "甲子園",
+    "갑자원",
+    "한신 타이거스",
+    "고교야구",
+    "고시엔 역사관",
+    "甲子園歴史館"
+   ],
+   "category": "명소",
+   "lat": 34.721194,
+   "lng": 135.361611,
+   "stations": [
+    {
+     "ja": "甲子園",
+     "line": "kobe.HS",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가장 많이 이용하는 역. 구장은 역에서 남쪽으로 약 300m(좌표 기준, 공식 도보 분수는 확인하지 못함). 直通特急·特急·快速急行·急行 이 모두 선다",
+     "noteEn": "The usual station for the stadium, about 300 m to the south by coordinates (no official walking time found). Direct Ltd. Exp., Ltd. Exp., Rapid Exp. and Express trains all stop here."
+    }
+   ],
+   "tip": "JR 甲子園口역은 이름만 비슷하고 약 2km 떨어져 걸어서 40분쯤 걸린다. 한신 전철 甲子園역으로 간다. 평일 아침 오사카우메다행 直通特急 일부는 甲子園 을 지나친다",
+   "tipEn": "JR 甲子園口 is about 2 km away (roughly 40 min on foot) despite the name: use Hanshin 甲子園. Some weekday-morning Direct Ltd. Exp. trains toward Osaka-Umeda skip 甲子園.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/阪神甲子園球場",
+    "https://koshien.hanshin.co.jp/access/",
+    "https://ja.wikipedia.org/wiki/阪神本線"
+   ]
+  }
+ ]
+}

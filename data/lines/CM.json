@@ -1,0 +1,167 @@
+{
+  "id": "CM",
+  "operator": "千葉都市モノレール",
+  "operatorKo": "지바 도시 모노레일",
+  "operatorEn": "Chiba Urban Monorail",
+  "nameJa": "千葉都市モノレール2号線",
+  "nameKo": "지바 도시 모노레일 2호선",
+  "nameEn": "Chiba Urban Monorail Line 2",
+  "color": "#2843BA",
+  "circular": false,
+  "throughTermini": {
+    "start": [
+      "千葉みなと"
+    ],
+    "end": []
+  },
+  "continuations": [
+    {
+      "step": -1,
+      "atStation": "千葉",
+      "intoLine": "CM-1",
+      "intoStep": -1,
+      "note": "千葉 방면 열차는 심야 1편을 빼고 모두 千葉에서 그대로 1호선 市役所前·千葉みなと까지 간다(県庁前 쪽으로는 가지 않는다)."
+    }
+  ],
+  "services": [],
+  "stations": [
+    {
+      "code": "CM03",
+      "ja": "千葉",
+      "kana": "ちば",
+      "ko": "지바",
+      "koSource": "wiki",
+      "en": "Chiba",
+      "lat": 35.612222,
+      "lng": 140.114306
+    },
+    {
+      "code": "CM04",
+      "ja": "千葉公園",
+      "kana": "ちばこうえん",
+      "ko": "지바코엔",
+      "koSource": "wiki",
+      "en": "Chiba-koen",
+      "lat": 35.61975,
+      "lng": 140.117861
+    },
+    {
+      "code": "CM05",
+      "ja": "作草部",
+      "kana": "さくさべ",
+      "ko": "사쿠사베",
+      "koSource": "wiki",
+      "en": "Sakusabe",
+      "lat": 35.62575,
+      "lng": 140.115222
+    },
+    {
+      "code": "CM06",
+      "ja": "天台",
+      "kana": "てんだい",
+      "ko": "덴다이",
+      "koSource": "wiki",
+      "en": "Tendai",
+      "lat": 35.631389,
+      "lng": 140.112778
+    },
+    {
+      "code": "CM07",
+      "ja": "穴川",
+      "kana": "あながわ",
+      "ko": "아나가와",
+      "koSource": "wiki",
+      "en": "Anagawa",
+      "lat": 35.639583,
+      "lng": 140.111917
+    },
+    {
+      "code": "CM08",
+      "ja": "スポーツセンター",
+      "kana": "すぽーつせんたー",
+      "ko": "스포츠 센터",
+      "koSource": "wiki",
+      "en": "Sports Center",
+      "lat": 35.643278,
+      "lng": 140.116167
+    },
+    {
+      "code": "CM09",
+      "ja": "動物公園",
+      "kana": "どうぶつこうえん",
+      "ko": "도부쓰코엔",
+      "koSource": "wiki",
+      "en": "Dobutsukoen",
+      "lat": 35.642556,
+      "lng": 140.125556
+    },
+    {
+      "code": "CM10",
+      "ja": "みつわ台",
+      "kana": "みつわだい",
+      "ko": "미쓰와다이",
+      "koSource": "wiki",
+      "en": "Mitsuwadai",
+      "lat": 35.638667,
+      "lng": 140.134917
+    },
+    {
+      "code": "CM11",
+      "ja": "都賀",
+      "kana": "つが",
+      "ko": "쓰가",
+      "koSource": "wiki",
+      "en": "Tsuga",
+      "lat": 35.635472,
+      "lng": 140.148722
+    },
+    {
+      "code": "CM12",
+      "ja": "桜木",
+      "kana": "さくらぎ",
+      "ko": "사쿠라기",
+      "koSource": "wiki",
+      "en": "Sakuragi",
+      "lat": 35.63125,
+      "lng": 140.161028,
+      "jaSub": "加曽利貝塚"
+    },
+    {
+      "code": "CM13",
+      "ja": "小倉台",
+      "kana": "おぐらだい",
+      "ko": "오구라다이",
+      "koSource": "wiki",
+      "en": "Oguradai",
+      "lat": 35.627694,
+      "lng": 140.17175
+    },
+    {
+      "code": "CM14",
+      "ja": "千城台北",
+      "kana": "ちしろだいきた",
+      "ko": "지시로다이키타",
+      "koSource": "wiki",
+      "en": "Chishirodai-Kita",
+      "lat": 35.627417,
+      "lng": 140.182
+    },
+    {
+      "code": "CM15",
+      "ja": "千城台",
+      "kana": "ちしろだい",
+      "ko": "지시로다이",
+      "koSource": "wiki",
+      "en": "Chishirodai",
+      "lat": 35.622361,
+      "lng": 140.188472
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/千葉都市モノレール2号線",
+    "https://ja.wikipedia.org/wiki/千葉都市モノレール1号線",
+    "https://ja.wikipedia.org/w/index.php?action=raw (각 역 문서: 좌표·よみがな)",
+    "https://www.wikidata.org/w/api.php (wbgetentities: 한국어·영어 위키백과 문서 제목)"
+  ],
+  "notes": "역 순서·번호(CM03 千葉〜CM15 千城台)는 일본어 위키백과 『千葉都市モノレール2号線』 駅一覧. 현수식 모노레일, 전 열차 각 역 정차 → services 비움. 노선색 #2843BA 는 같은 문서 정보 상자의 路線色. 역 이름 읽기(kana)와 좌표는 각 역의 일본어 위키백과 문서(駅情報 よみがな·座標)에서, 한국어 표기는 그 문서에 연결된 한국어 위키백과 문서 제목에서(koSource=wiki), 영어 표기는 영어 위키백과 문서 제목에서 장음 부호를 뺀 것이다. 여러 회사가 함께 쓰는 역은 이 노선 회사의 승강장 좌표를 골랐다. 일본어 문서의 좌표가 소수 표기인 역은 그 값을 그대로 썼다. 桜木의 부역명(加曽利貝塚)은 駅一覧 표의 괄호 표기. 【운행】 심야의 千葉행 1편을 빼고 千葉 방면 모든 열차가 1호선 千葉みなと까지 직통한다(千葉みなと〜千葉〜千城台, 낮 1시간 5편·12분 간격, 2022년 현재) → throughTermini.start 와 continuations. 아침·밤에 차량기지가 있는 動物公園 발착 열차가 있다(선내 행선지). 1호선 県庁前 방면(栄町·葭川公園·県庁前)은 千葉에서 갈아탄다. 【환승】 千葉(JR 総武線·外房線·内房線·成田線, 京成千葉는 다른 역: 연락 방법은 출처에서 확인 못 함), 都賀(JR 総武本線), 動物公園(지바시 동물공원)."
+}

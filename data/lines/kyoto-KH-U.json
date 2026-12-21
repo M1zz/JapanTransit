@@ -1,0 +1,127 @@
+{
+  "id": "kyoto.KH-U",
+  "region": "kyoto",
+  "operator": "京阪電気鉄道",
+  "operatorKo": "게이한 전기철도",
+  "operatorEn": "Keihan",
+  "nameJa": "京阪宇治線",
+  "nameKo": "게이한 우지선",
+  "nameEn": "Keihan Uji Line",
+  "color": "#1D2088",
+  "circular": false,
+  "stations": [
+    {
+      "code": "KH28",
+      "ja": "中書島",
+      "kana": "ちゅうしょじま",
+      "ko": "주쇼지마",
+      "koSource": "wiki",
+      "en": "Chushojima",
+      "lat": 34.926881,
+      "lng": 135.760019
+    },
+    {
+      "code": "KH71",
+      "ja": "観月橋",
+      "kana": "かんげつきょう",
+      "ko": "간게쓰쿄",
+      "koSource": "wiki",
+      "en": "Kangetsukyo",
+      "lat": 34.928092,
+      "lng": 135.768414
+    },
+    {
+      "code": "KH72",
+      "ja": "桃山南口",
+      "kana": "ももやまみなみぐち",
+      "ko": "모모야마미나미구치",
+      "koSource": "wiki",
+      "en": "Momoyama-minamiguchi",
+      "lat": 34.931003,
+      "lng": 135.783675
+    },
+    {
+      "code": "KH73",
+      "ja": "六地蔵",
+      "kana": "ろくじぞう",
+      "ko": "로쿠지조",
+      "koSource": "rule",
+      "en": "Rokujizo",
+      "lat": 34.9325,
+      "lng": 135.794722,
+      "place": {
+        "ja": "京阪六地蔵",
+        "ko": "게이한 로쿠지조",
+        "en": "Keihan Rokujizo"
+      }
+    },
+    {
+      "code": "KH74",
+      "ja": "木幡",
+      "kana": "こわた",
+      "ko": "고와타",
+      "koSource": "wiki",
+      "en": "Kowata",
+      "lat": 34.925664,
+      "lng": 135.796131,
+      "place": {
+        "ja": "京阪木幡",
+        "ko": "게이한 고와타",
+        "en": "Keihan Kowata"
+      }
+    },
+    {
+      "code": "KH75",
+      "ja": "黄檗",
+      "kana": "おうばく",
+      "ko": "오바쿠",
+      "koSource": "rule",
+      "en": "Obaku",
+      "lat": 34.914278,
+      "lng": 135.802556,
+      "place": {
+        "ja": "京阪黄檗",
+        "ko": "게이한 오바쿠",
+        "en": "Keihan Obaku"
+      }
+    },
+    {
+      "code": "KH76",
+      "ja": "三室戸",
+      "kana": "みむろど",
+      "ko": "미무로도",
+      "koSource": "wiki",
+      "en": "Mimurodo",
+      "lat": 34.898483,
+      "lng": 135.80645
+    },
+    {
+      "code": "KH77",
+      "ja": "宇治",
+      "kana": "うじ",
+      "ko": "우지",
+      "koSource": "wiki",
+      "en": "Uji",
+      "lat": 34.894583,
+      "lng": 135.806336,
+      "place": {
+        "ja": "京阪宇治",
+        "ko": "게이한 우지",
+        "en": "Keihan Uji"
+      }
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/京阪宇治線",
+    "https://ja.wikipedia.org/wiki/六地蔵駅_(京阪)",
+    "https://ja.wikipedia.org/wiki/黄檗駅_(京阪)",
+    "https://ja.wikipedia.org/wiki/宇治駅_(京阪)",
+    "https://ja.wikipedia.org/w/api.php (各駅記事のインフォボックス: よみがな・ローマ字・座標、韓国語版リンク)"
+  ],
+  "notes": "駅順・駅番号・種別別停車駅は日本語版Wikipediaの路線記事「駅一覧」の表から機械的に取った（2026年12月取得）。よみがな・ローマ字（長音記号を除去）・座標は各駅記事のインフォボックス（複数事業者の駅は当該事業者の欄）、韓国語名は韓国語版記事名から「역」「정류장」と曖昧さ回避括弧を除いたもの（koSource=rule は記事がないか他社と共用の記事のため外来語表記法で音写）。既存路線と同じ駅は既存ファイルの ja/kana/ko/en をそのまま使った。中書島 KH28〜宇治 KH77 の8駅、全駅京都府。普通のみで全列車が各駅に停車し、線内を折り返す（日中12分間隔、4両ワンマン）。京阪本線との直通は2003年に廃止されたので、淀屋橋・祇園四条・出町柳方面とは必ず中書島で乗り換える（中書島には特急が停車）。【同名別駅】宇治線の六地蔵・木幡・黄檗・宇治は、既存 kyoto.JR-D（JR奈良線）や地下鉄東西線の同名駅とは別の駅なので、place「京阪六地蔵」「京阪木幡」「京阪黄檗」「京阪宇治」を付けて合流させていない。このうち六地蔵は路線記事の接続路線欄に地下鉄東西線 (T01)・JR奈良線 (JR-D06) が載っている乗換駅（別の駅舎で、座標上は約170〜210m離れている）なので transfers 側の対応が必要。黄檗はJR黄檗と座標上約200m、木幡はJR木幡と約260mだが、接続路線欄には記載がないので乗換駅としては挙げていない（要判断）。京阪宇治とJR宇治は約700m離れている。木幡は京阪が「こわた」、JRが「こはた」。【その他】平等院へは終点の宇治から。路線色 #1D2088 はWikipedia路線情報の路線色（京阪本線と同じ）。"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "CM-1",
+  "operator": "千葉都市モノレール",
+  "operatorKo": "지바 도시 모노레일",
+  "operatorEn": "Chiba Urban Monorail",
+  "nameJa": "千葉都市モノレール1号線",
+  "nameKo": "지바 도시 모노레일 1호선",
+  "nameEn": "Chiba Urban Monorail Line 1",
+  "color": "#2843BA",
+  "circular": false,
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "junctionTermini": {
+    "atStation": "千葉",
+    "towardEnd": [
+      "千城台",
+      "動物公園"
+    ]
+  },
+  "continuations": [
+    {
+      "step": 1,
+      "atStation": "千葉",
+      "intoLine": "CM",
+      "intoStep": 1,
+      "note": "千城台행(2호선 직통)은 千葉에서 그대로 2호선 千葉公園·動物公園·都賀·千城台 방면으로 간다. 県庁前행은 2호선으로 가지 않는다."
+    }
+  ],
+  "services": [],
+  "stations": [
+    {
+      "code": "CM01",
+      "ja": "千葉みなと",
+      "kana": "ちばみなと",
+      "ko": "지바미나토",
+      "koSource": "wiki",
+      "en": "Chibaminato",
+      "lat": 35.607389,
+      "lng": 140.1025
+    },
+    {
+      "code": "CM02",
+      "ja": "市役所前",
+      "kana": "しやくしょまえ",
+      "ko": "시야쿠쇼마에",
+      "koSource": "wiki",
+      "en": "Shiyakusho-mae",
+      "lat": 35.607194,
+      "lng": 140.107778
+    },
+    {
+      "code": "CM03",
+      "ja": "千葉",
+      "kana": "ちば",
+      "ko": "지바",
+      "koSource": "wiki",
+      "en": "Chiba",
+      "lat": 35.612222,
+      "lng": 140.114306
+    },
+    {
+      "code": "CM16",
+      "ja": "栄町",
+      "kana": "さかえちょう",
+      "ko": "사카에초",
+      "koSource": "wiki",
+      "en": "Sakaecho",
+      "lat": 35.613,
+      "lng": 140.118611,
+      "place": {
+        "ja": "千葉栄町",
+        "ko": "지바 사카에초",
+        "en": "Sakaecho (Chiba)"
+      }
+    },
+    {
+      "code": "CM17",
+      "ja": "葭川公園",
+      "kana": "よしかわこうえん",
+      "ko": "요시카와코엔",
+      "koSource": "wiki",
+      "en": "Yoshikawa-koen",
+      "lat": 35.608889,
+      "lng": 140.120083
+    },
+    {
+      "code": "CM18",
+      "ja": "県庁前",
+      "kana": "けんちょうまえ",
+      "ko": "겐초마에",
+      "koSource": "wiki",
+      "en": "Kencho-mae",
+      "lat": 35.603667,
+      "lng": 140.122139
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/千葉都市モノレール1号線",
+    "https://ja.wikipedia.org/wiki/千葉都市モノレール2号線",
+    "https://ja.wikipedia.org/w/index.php?action=raw (각 역 문서: 좌표·よみがな)",
+    "https://www.wikidata.org/w/api.php (wbgetentities: 한국어·영어 위키백과 문서 제목)"
+  ],
+  "notes": "역 순서·번호(CM01 千葉みなと·CM02 市役所前·CM03 千葉·CM16 栄町·CM17 葭川公園·CM18 県庁前)는 일본어 위키백과 『千葉都市モノレール1号線』 駅一覧. 번호가 千葉(CM03) 다음에 CM16 으로 건너뛰는 것은 CM04〜CM15 가 2호선이기 때문이다. 전 열차 각 역 정차 → services 비움. 노선색 #2843BA 는 같은 문서 정보 상자의 路線色(2호선과 같은 색). 역 이름 읽기(kana)와 좌표는 각 역의 일본어 위키백과 문서(駅情報 よみがな·座標)에서, 한국어 표기는 그 문서에 연결된 한국어 위키백과 문서 제목에서(koSource=wiki), 영어 표기는 영어 위키백과 문서 제목에서 장음 부호를 뺀 것이다. 여러 회사가 함께 쓰는 역은 이 노선 회사의 승강장 좌표를 골랐다. 일본어 문서의 좌표가 소수 표기인 역은 그 값을 그대로 썼다. 【운행】 千葉みなと〜千葉 구간에는 1호선(県庁前행)과 2호선(千城台행) 열차가 함께 다닌다(낮 1시간 9편, 2023년 현재). 千城台행은 千葉에서 2호선으로 갈라지므로 栄町·葭川公園·県庁前에 가지 않는다 → junctionTermini(動物公園행은 2호선 문서의 '動物公園 발착 열차' 기술에 따름)와 continuations. 千葉〜県庁前은 이른 아침을 빼고 15분 간격(2022년 현재). 【栄町】 CM16 栄町은 都電荒川線 SA15 栄町(도쿄 기타구)과 이름이 같지만 전혀 다른 곳이라 place=千葉栄町 을 달아 합쳐지지 않게 했다(place 이름은 앱 구분용이고 실제 역명판은 '栄町'). 【환승】 千葉みなと(JR 京葉線 JE17), 千葉(JR, 2호선). 県庁前은 지바현청 앞."
+}

@@ -1,0 +1,155 @@
+{
+  "id": "NT",
+  "operator": "東京都交通局",
+  "operatorKo": "도쿄도 교통국",
+  "operatorEn": "Toei",
+  "nameJa": "日暮里・舎人ライナー",
+  "nameKo": "닛포리·도네리 라이너",
+  "nameEn": "Nippori-Toneri Liner",
+  "color": "#D53A77",
+  "circular": false,
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "stations": [
+    {
+      "code": "NT01",
+      "ja": "日暮里",
+      "kana": "にっぽり",
+      "ko": "닛포리",
+      "koSource": "wiki",
+      "en": "Nippori",
+      "lat": 35.728889,
+      "lng": 139.771306
+    },
+    {
+      "code": "NT02",
+      "ja": "西日暮里",
+      "kana": "にしにっぽり",
+      "ko": "니시닛포리",
+      "koSource": "wiki",
+      "en": "Nishi-Nippori",
+      "lat": 35.733611,
+      "lng": 139.768111
+    },
+    {
+      "code": "NT03",
+      "ja": "赤土小学校前",
+      "kana": "あかどしょうがっこうまえ",
+      "ko": "아카도쇼갓코마에",
+      "koSource": "wiki",
+      "en": "Akado-shogakkomae",
+      "lat": 35.742861,
+      "lng": 139.769
+    },
+    {
+      "code": "NT04",
+      "ja": "熊野前",
+      "kana": "くまのまえ",
+      "ko": "구마노마에",
+      "koSource": "wiki",
+      "en": "Kumanomae",
+      "lat": 35.748528,
+      "lng": 139.769861
+    },
+    {
+      "code": "NT05",
+      "ja": "足立小台",
+      "kana": "あだちおだい",
+      "ko": "아다치오다이",
+      "koSource": "wiki",
+      "en": "Adachi-Odai",
+      "lat": 35.754667,
+      "lng": 139.770389
+    },
+    {
+      "code": "NT06",
+      "ja": "扇大橋",
+      "kana": "おうぎおおはし",
+      "ko": "오기오하시",
+      "koSource": "wiki",
+      "en": "Ogi-ohashi",
+      "lat": 35.763944,
+      "lng": 139.770806
+    },
+    {
+      "code": "NT07",
+      "ja": "高野",
+      "kana": "こうや",
+      "ko": "고야",
+      "koSource": "wiki",
+      "en": "Koya",
+      "lat": 35.768417,
+      "lng": 139.770694
+    },
+    {
+      "code": "NT08",
+      "ja": "江北",
+      "kana": "こうほく",
+      "ko": "고호쿠",
+      "koSource": "wiki",
+      "en": "Kohoku",
+      "lat": 35.773889,
+      "lng": 139.770306,
+      "jaSub": "東京女子医大足立医療センター"
+    },
+    {
+      "code": "NT09",
+      "ja": "西新井大師西",
+      "kana": "にしあらいだいしにし",
+      "ko": "니시아라이다이시니시",
+      "koSource": "wiki",
+      "en": "Nishiaraidaishi-nishi",
+      "lat": 35.781472,
+      "lng": 139.770056
+    },
+    {
+      "code": "NT10",
+      "ja": "谷在家",
+      "kana": "やざいけ",
+      "ko": "야자이케",
+      "koSource": "wiki",
+      "en": "Yazaike",
+      "lat": 35.788778,
+      "lng": 139.770056
+    },
+    {
+      "code": "NT11",
+      "ja": "舎人公園",
+      "kana": "とねりこうえん",
+      "ko": "도네리코엔",
+      "koSource": "wiki",
+      "en": "Toneri-koen",
+      "lat": 35.796389,
+      "lng": 139.770167
+    },
+    {
+      "code": "NT12",
+      "ja": "舎人",
+      "kana": "とねり",
+      "ko": "도네리",
+      "koSource": "wiki",
+      "en": "Toneri",
+      "lat": 35.805667,
+      "lng": 139.770083
+    },
+    {
+      "code": "NT13",
+      "ja": "見沼代親水公園",
+      "kana": "みぬまだいしんすいこうえん",
+      "ko": "미누마다이신스이코엔",
+      "koSource": "wiki",
+      "en": "Minumadai-shinsuikoen",
+      "lat": 35.814528,
+      "lng": 139.770694
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/東京都交通局日暮里・舎人ライナー",
+    "https://ja.wikipedia.org/w/index.php?action=raw (각 역 문서: 좌표·よみがな)",
+    "https://www.wikidata.org/w/api.php (wbgetentities: 한국어·영어 위키백과 문서 제목)"
+  ],
+  "notes": "역 순서·번호(NT01 日暮里〜NT13 見沼代親水公園)는 일본어 위키백과 『東京都交通局日暮里・舎人ライナー』 駅一覧. 무인 자동 운전 신교통 시스템(AGT)으로 모든 열차가 각 역에 선다 → services 비움. 다른 노선과 직통하지 않는다. 노선색 #D53A77 은 같은 문서 정보 상자의 路線色(두 번째 색은 #69B444). 역 이름 읽기(kana)와 좌표는 각 역의 일본어 위키백과 문서(駅情報 よみがな·座標)에서, 한국어 표기는 그 문서에 연결된 한국어 위키백과 문서 제목에서(koSource=wiki), 영어 표기는 영어 위키백과 문서 제목에서 장음 부호를 뺀 것이다. 여러 회사가 함께 쓰는 역은 이 노선 회사의 승강장 좌표를 골랐다. 江北의 부역명(東京女子医大足立医療センター)은 같은 駅一覧 표의 괄호 표기. 【환승】 日暮里(JR 山手線·京浜東北線·常磐線快速, 京成), 西日暮里(JR 山手線·京浜東北線, 千代田線), 熊野前(都電荒川線 SA09). 구간 열차 여부는 확인하지 않았다."
+}

@@ -302,6 +302,13 @@
       "intoLine": "SI-y",
       "intoStep": 1,
       "note": "西武線直通列車は小竹向原から西武有楽町線に入る"
+    },
+    {
+      "step": -1,
+      "atStation": "和光市",
+      "intoLine": "TJ",
+      "intoStep": 1,
+      "note": "東武東上線直通列車は和光市から川越市・森林公園方面に入る"
     }
   ]
 }

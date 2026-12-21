@@ -1,0 +1,243 @@
+{
+ "id": "hiroshima.ML",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電循環線",
+ "nameKo": "히로덴 순환선",
+ "nameEn": "Hiroden Loop Line",
+ "color": "#763F8C",
+ "circular": true,
+ "stations": [
+  {
+   "code": "U07",
+   "ja": "広電本社前",
+   "kana": "ひろでんほんしゃまえ",
+   "ko": "히로덴혼샤마에",
+   "koSource": "rule",
+   "en": "Hiroden-honsha-mae",
+   "lat": 34.377486,
+   "lng": 132.458136
+  },
+  {
+   "code": "U08",
+   "ja": "御幸橋",
+   "kana": "みゆきばし",
+   "ko": "미유키바시",
+   "koSource": "rule",
+   "en": "Miyuki-bashi",
+   "lat": 34.375761,
+   "lng": 132.459369
+  },
+  {
+   "code": "U09",
+   "ja": "皆実町六丁目",
+   "kana": "みなみまちろくちょうめ",
+   "ko": "미나미마치로쿠초메",
+   "koSource": "rule",
+   "en": "Minami-machi 6-chome",
+   "lat": 34.3742,
+   "lng": 132.464056
+  },
+  {
+   "code": "H05",
+   "ja": "皆実町二丁目",
+   "kana": "みなみまちにちょうめ",
+   "ko": "미나미마치니초메",
+   "koSource": "rule",
+   "en": "Minami-machi 2-chome",
+   "lat": 34.377836,
+   "lng": 132.466103
+  },
+  {
+   "code": "H04",
+   "ja": "南区役所前",
+   "kana": "みなみくやくしょまえ",
+   "ko": "미나미쿠야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Minami-kuyakusho-mae",
+   "lat": 34.381144,
+   "lng": 132.467333
+  },
+  {
+   "code": "H03",
+   "ja": "比治山橋",
+   "kana": "ひじやまばし",
+   "ko": "히지야마바시",
+   "koSource": "rule",
+   "en": "Hijiyama-bashi",
+   "lat": 34.383206,
+   "lng": 132.468667
+  },
+  {
+   "code": "H02",
+   "ja": "比治山下",
+   "kana": "ひじやました",
+   "ko": "히지야마시타",
+   "koSource": "rule",
+   "en": "Hijiyama-shita",
+   "lat": 34.386942,
+   "lng": 132.471108
+  },
+  {
+   "code": "L02",
+   "ja": "段原一丁目",
+   "kana": "だんばらいっちょうめ",
+   "ko": "단바라잇초메",
+   "koSource": "rule",
+   "en": "Dambara itchome",
+   "lat": 34.390378,
+   "lng": 132.474064
+  },
+  {
+   "code": "L01",
+   "ja": "的場町",
+   "kana": "まとばちょう",
+   "ko": "마토바초",
+   "koSource": "rule",
+   "en": "Matoba-cho",
+   "lat": 34.393222,
+   "lng": 132.474592
+  },
+  {
+   "code": "M02",
+   "ja": "稲荷町",
+   "kana": "いなりまち",
+   "ko": "이나리마치",
+   "koSource": "wiki",
+   "en": "Inari-machi",
+   "lat": 34.392664,
+   "lng": 132.471217
+  },
+  {
+   "code": "M03",
+   "ja": "銀山町",
+   "kana": "かなやまちょう",
+   "ko": "가나야마초",
+   "koSource": "wiki",
+   "en": "Kanayama-cho",
+   "lat": 34.393247,
+   "lng": 132.466906
+  },
+  {
+   "code": "M04",
+   "ja": "胡町",
+   "kana": "えびすちょう",
+   "ko": "에비스초",
+   "koSource": "wiki",
+   "en": "Ebisu-cho",
+   "lat": 34.393569,
+   "lng": 132.464544
+  },
+  {
+   "code": "M05",
+   "ja": "八丁堀",
+   "kana": "はっちょうぼり",
+   "ko": "핫초보리",
+   "koSource": "wiki",
+   "en": "Hatchobori",
+   "lat": 34.394122,
+   "lng": 132.463642
+  },
+  {
+   "code": "M06",
+   "ja": "立町",
+   "kana": "たてまち",
+   "ko": "다테마치",
+   "koSource": "wiki",
+   "en": "Tate-machi",
+   "lat": 34.394331,
+   "lng": 132.461514
+  },
+  {
+   "code": "M07",
+   "ja": "紙屋町東",
+   "kana": "かみやちょうひがし",
+   "ko": "가미야초히가시",
+   "koSource": "rule",
+   "en": "Kamiya-cho-higashi",
+   "lat": 34.395034,
+   "lng": 132.45861
+  },
+  {
+   "code": "U01",
+   "ja": "本通",
+   "kana": "ほんどおり",
+   "ko": "혼도리",
+   "koSource": "wiki",
+   "en": "Hondori",
+   "lat": 34.393731,
+   "lng": 132.457136
+  },
+  {
+   "code": "U02",
+   "ja": "袋町",
+   "kana": "ふくろまち",
+   "ko": "후쿠로마치",
+   "koSource": "rule",
+   "en": "Fukuro-machi",
+   "lat": 34.391183,
+   "lng": 132.456211
+  },
+  {
+   "code": "U03",
+   "ja": "中電前",
+   "kana": "ちゅうでんまえ",
+   "ko": "주덴마에",
+   "koSource": "rule",
+   "en": "Chuden-mae",
+   "lat": 34.388558,
+   "lng": 132.455314
+  },
+  {
+   "code": "U04",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-mae",
+   "lat": 34.385789,
+   "lng": 132.454444
+  },
+  {
+   "code": "U05",
+   "ja": "鷹野橋",
+   "kana": "たかのばし",
+   "ko": "다카노바시",
+   "koSource": "rule",
+   "en": "Takanobashi",
+   "lat": 34.38315,
+   "lng": 132.454283
+  },
+  {
+   "code": "U06",
+   "ja": "日赤病院前",
+   "kana": "にっせきびょういんまえ",
+   "ko": "닛세키뵤인마에",
+   "koSource": "rule",
+   "en": "Nisseki-byoin-mae",
+   "lat": 34.380911,
+   "lng": 132.455886
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html"
+ ],
+ "notes": "2026年春開業の循環線。広電本社前→皆実町六丁目→比治山下→段原一丁目→的場町→稲荷町→八丁堀→紙屋町東→本通→市役所前→広電本社前の21停留場を一周（内回り・外回りの両方向）。原則10〜15時台のみ、約25分間隔、一周約44分。一部は広電本社前止まり。広島駅には行かない（稲荷町で1・2・5・6号線に乗り換え）。系統記号L、色はWikipedia本線記事の系統表（#763F8C）。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

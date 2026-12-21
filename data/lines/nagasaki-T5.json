@@ -1,0 +1,147 @@
+{
+ "id": "nagasaki.T5",
+ "region": "nagasaki",
+ "operator": "長崎電気軌道",
+ "operatorKo": "나가사키 전기궤도",
+ "operatorEn": "Nagasaki Electric Tramway",
+ "nameJa": "5号系統",
+ "nameKo": "5호 계통",
+ "nameEn": "Route 5",
+ "color": "#008000",
+ "circular": false,
+ "stations": [
+  {
+   "code": "N51",
+   "ja": "石橋",
+   "kana": "いしばし",
+   "ko": "이시바시",
+   "koSource": "rule",
+   "en": "Ishibashi",
+   "lat": 32.734347,
+   "lng": 129.872386
+  },
+  {
+   "code": "N50",
+   "ja": "大浦天主堂",
+   "kana": "おおうらてんしゅどう",
+   "ko": "오우라텐슈도",
+   "koSource": "rule",
+   "en": "Oura Cathedral",
+   "lat": 32.736258,
+   "lng": 129.870858
+  },
+  {
+   "code": "N48",
+   "ja": "大浦海岸通",
+   "kana": "おおうらかいがんどおり",
+   "ko": "오우라카이간도리",
+   "koSource": "rule",
+   "en": "Ourakaigan-dori",
+   "lat": 32.737833,
+   "lng": 129.870544
+  },
+  {
+   "code": "N47",
+   "ja": "メディカルセンター",
+   "kana": "めでぃかるせんたー",
+   "ko": "메디컬 센터",
+   "koSource": "rule",
+   "en": "Medical Center",
+   "lat": 32.740569,
+   "lng": 129.872439
+  },
+  {
+   "code": "N31",
+   "ja": "新地中華街",
+   "kana": "しんちちゅうかがい",
+   "ko": "신치추카가이",
+   "koSource": "rule",
+   "en": "Shinchi Chinatown",
+   "lat": 32.743444,
+   "lng": 129.875611
+  },
+  {
+   "code": "N36",
+   "ja": "浜町アーケード",
+   "kana": "はまのまちあーけーど",
+   "ko": "하마노마치 아케이드",
+   "koSource": "rule",
+   "en": "Hamano-machi Arcade",
+   "lat": 32.743764,
+   "lng": 129.877053
+  },
+  {
+   "code": "N37",
+   "ja": "めがね橋",
+   "kana": "めがねばし",
+   "ko": "메가네바시",
+   "koSource": "rule",
+   "en": "Meganebashi Bridge",
+   "lat": 32.747036,
+   "lng": 129.878447
+  },
+  {
+   "code": "N38",
+   "ja": "市役所",
+   "kana": "しやくしょ",
+   "ko": "시야쿠쇼",
+   "koSource": "rule",
+   "en": "City Hall",
+   "lat": 32.749117,
+   "lng": 129.880453
+  },
+  {
+   "code": "N39",
+   "ja": "諏訪神社",
+   "kana": "すわじんじゃ",
+   "ko": "스와진자",
+   "koSource": "rule",
+   "en": "Suwa-jinja Shrine",
+   "lat": 32.752083,
+   "lng": 129.882972
+  },
+  {
+   "code": "N40",
+   "ja": "新大工町",
+   "kana": "しんだいくまち",
+   "ko": "신다이쿠마치",
+   "koSource": "rule",
+   "en": "Shindaiku-machi",
+   "lat": 32.752292,
+   "lng": 129.886433
+  },
+  {
+   "code": "N41",
+   "ja": "新中川町",
+   "kana": "しんなかがわまち",
+   "ko": "신나카가와마치",
+   "koSource": "rule",
+   "en": "Shinnakagawa-machi",
+   "lat": 32.752294,
+   "lng": 129.890639
+  },
+  {
+   "code": "N43",
+   "ja": "蛍茶屋",
+   "kana": "ほたるぢゃや",
+   "ko": "호타루자야",
+   "koSource": "rule",
+   "en": "Hotarujaya",
+   "lat": 32.751361,
+   "lng": 129.893722
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/長崎電気軌道",
+  "https://ja.wikipedia.org/wiki/長崎電気軌道5号系統",
+  "https://ja.wikipedia.org/wiki/西浜町停留場",
+  "https://ja.wikipedia.org/wiki/浜町アーケード停留場",
+  "https://www.wikidata.org/wiki/Q133879106"
+ ],
+ "notes": "石橋–大浦天主堂–新地中華街–浜町アーケード–めがね橋–市役所–蛍茶屋。約9分間隔（Wikipedia『長崎電気軌道』）。石橋–大浦海岸通は単線。停留場番号は実際の番号にNを付けたもの。浜町アーケード（36）は2018年に西浜町から独立した蛍茶屋支線側の乗り場で、1号系統の西浜町（32）とは交差点をはさんだ別の停留場。Wikipediaの5号系統の表には西浜町(32)の行もあるが、5号系統の乗り場は浜町アーケードなので西浜町は入れていない。浜町アーケードの座標は日本語版記事が西浜町と同じ値のためWikidata（Q133879106）の値。路線色は系統色（緑）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

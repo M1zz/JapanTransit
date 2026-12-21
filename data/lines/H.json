@@ -273,5 +273,14 @@
     "https://www.wikidata.org/ (line-specific station items for some coordinates)",
     "https://ko.wikipedia.org/ (Korean station article titles via ja.wikipedia interlanguage links)"
   ],
-  "notes": "THライナー以外の定期列車は全て各駅停車。東急東横線との直通は2013年3月16日から休止中のため中目黒側の直通先はなし。throughTermini.endは日本語版Wikipediaに記載のある東武線内の始発・終着駅(東武動物公園・南栗橋が主、北春日部・北越谷・竹ノ塚・草加は朝夕の一部、久喜はTHライナーのみ)。日中は北千住止まりの線内列車も多い。また一部に南千住・六本木・広尾止まりの線内列車がある。秋葉原(H16)・上野(H18)の座標はWikidataの東京メトロ側駅項目の値。"
+  "notes": "THライナー以外の定期列車は全て各駅停車。東急東横線との直通は2013年3月16日から休止中のため中目黒側の直通先はなし。throughTermini.endは日本語版Wikipediaに記載のある東武線内の始発・終着駅(東武動物公園・南栗橋が主、北春日部・北越谷・竹ノ塚・草加は朝夕の一部、久喜はTHライナーのみ)。日中は北千住止まりの線内列車も多い。また一部に南千住・六本木・広尾止まりの線内列車がある。秋葉原(H16)・上野(H18)の座標はWikidataの東京メトロ側駅項目の値。",
+  "continuations": [
+    {
+      "step": 1,
+      "atStation": "北千住",
+      "intoLine": "TS",
+      "intoStep": 1,
+      "note": "東武線直通列車は北千住から東武スカイツリーライン（草加・春日部方面）に入る"
+    }
+  ]
 }

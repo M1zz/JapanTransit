@@ -70,6 +70,22 @@
           "exit": "1",
           "note": "약. 정문(南門)까지",
           "noteEn": "Time to the main South Gate (南門)."
+        },
+        {
+          "ja": "神宮前",
+          "line": "nagoya.NH",
+          "walkMinutes": 3,
+          "exit": null,
+          "note": "약. 동문(東門)까지",
+          "noteEn": "Time to the East Gate (東門)."
+        },
+        {
+          "ja": "熱田",
+          "line": "nagoya.CA",
+          "walkMinutes": 8,
+          "exit": null,
+          "note": "약. 동문(東門)까지",
+          "noteEn": "Time to the East Gate (東門)."
         }
       ],
       "tip": "名鉄 神宮前역도 가깝다. 지하철역 이름은 2023년 '神宮西', '伝馬町'에서 바뀌었다",

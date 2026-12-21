@@ -412,7 +412,8 @@
         "梅田",
         "東梅田",
         "西梅田",
-        "大阪"
+        "大阪",
+        "阪神大阪梅田"
       ],
       "outside": true,
       "source": "https://ja.wikipedia.org/wiki/阪急京都本線",
@@ -496,7 +497,8 @@
         "大阪",
         "梅田",
         "東梅田",
-        "大阪梅田"
+        "大阪梅田",
+        "阪神大阪梅田"
       ],
       "outside": true,
       "source": "https://ja.wikipedia.org/wiki/北新地駅",
@@ -567,7 +569,9 @@
       "stations": [
         "神戸三宮",
         "三宮",
-        "三宮・花時計前"
+        "三宮・花時計前",
+        "三ノ宮",
+        "阪神神戸三宮"
       ],
       "outside": true,
       "source": "https://ja.wikipedia.org/wiki/神戸三宮駅_(阪急)",
@@ -602,6 +606,627 @@
       "outside": false,
       "source": "https://ja.wikipedia.org/wiki/高速長田駅",
       "note": "연결 통로로 이어지는 환승역."
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "とうきょうスカイツリー",
+        "押上"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/東武伊勢崎線",
+      "note": "같은 역으로 치지만 개찰구 안으로는 이어지지 않는다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "牛田",
+        "京成関屋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/牛田駅_(東京都)",
+      "note": "길 건너 마주 보는 역. 개찰구를 나가 갈아탄다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "川越市",
+        "本川越"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/東武東上本線",
+      "note": "걸어서 갈아타는 역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "西武新宿",
+        "新宿"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/西武新宿駅",
+      "note": "수백 미터 떨어져 있다. 개찰구를 나가 걷는다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "成田",
+        "京成成田"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/成田線",
+      "note": "JR 나리타와 게이세이나리타는 따로 있는 역이다. 개찰구를 나가 걷는다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "川崎",
+        "京急川崎"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京浜東北線",
+      "note": "JR 가와사키와 게이큐가와사키는 따로 있는 역이다"
+    },
+    {
+      "region": "yokohama",
+      "stations": [
+        "鶴見",
+        "京急鶴見"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京浜東北線",
+      "note": "JR 쓰루미와 게이큐쓰루미는 따로 있는 역이다"
+    },
+    {
+      "region": "yokohama",
+      "stations": [
+        "新子安",
+        "京急新子安"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京浜東北線",
+      "note": "JR 신코야스와 게이큐신코야스는 따로 있는 역이다"
+    },
+    {
+      "region": "yokohama",
+      "stations": [
+        "東神奈川",
+        "京急東神奈川"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京浜東北線",
+      "note": "JR 히가시카나가와와 게이큐히가시카나가와는 따로 있는 역이다"
+    },
+    {
+      "region": "kamakura",
+      "stations": [
+        "江ノ島",
+        "片瀬江ノ島"
+      ],
+      "outside": true,
+      "source": "https://www.enoden.co.jp/train/station/enoshima/",
+      "note": "에노덴 에노시마역과 오다큐 가타세에노시마역은 다른 역. 에노덴 안내로 걸어서 10분쯤"
+    },
+    {
+      "region": "kamakura",
+      "stations": [
+        "江ノ島",
+        "湘南江の島"
+      ],
+      "outside": true,
+      "source": "https://www.enoden.co.jp/train/station/enoshima/",
+      "note": "에노덴 에노시마역과 쇼난 모노레일 쇼난에노시마역은 다른 역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "溝の口",
+        "武蔵溝ノ口"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/東急田園都市線",
+      "note": "도큐 미조노쿠치와 JR 난부선 무사시미조노쿠치는 이름만 다른 환승역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "京王八王子",
+        "八王子"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京王線",
+      "note": "게이오하치오지와 JR 하치오지는 떨어져 있어 밖으로 걸어서 갈아탄다"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "札幌",
+        "さっぽろ"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌駅",
+      "note": "JR 삿포로역(한자)과 지하철 삿포로역(히라가나)은 이름표가 다르다. 붙어 있고 지하상가로 이어진다"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "新札幌",
+        "新さっぽろ"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/新札幌駅",
+      "note": "JR 신삿포로역과 지하철 도자이선 신삿포로역은 붙어 있는 환승역"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "西4丁目",
+        "大通"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 니시 4초메 정류장에서 갈아타는 역이 지하철 오도리. 길 위 정류장이라 밖으로 걷는다"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "狸小路",
+        "大通"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 다누키코지 정류장에서 갈아타는 역. 길 위 정류장"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "すすきの",
+        "豊水すすきの"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 스스키노 정류장에서 도호선 호스이 스스키노로 갈아탄다"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "中央区役所前",
+        "西11丁目"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 정류장 일람의 환승 지정역"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "西15丁目",
+        "西18丁目"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 정류장 일람의 환승 지정역"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "静修学園前",
+        "幌平橋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 정류장 일람의 환승 지정역"
+    },
+    {
+      "region": "sapporo",
+      "stations": [
+        "山鼻9条",
+        "中島公園"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/札幌市電",
+      "note": "시덴 정류장 일람의 환승 지정역"
+    },
+    {
+      "region": "fukuoka",
+      "stations": [
+        "西鉄福岡",
+        "天神",
+        "天神南"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/西鉄福岡（天神）駅",
+      "note": "니시테쓰 후쿠오카(덴진)역은 지하철 덴진역과 덴진미나미역 사이에 있다. 덴진 지하상가로 이어진다"
+    },
+    {
+      "region": "fukuoka",
+      "stations": [
+        "二日市",
+        "西鉄二日市"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/二日市駅",
+      "note": "JR 후쓰카이치와 니시테쓰 후쓰카이치는 약 1.2km, 걸어서 12분쯤"
+    },
+    {
+      "region": "sendai",
+      "stations": [
+        "あおば通",
+        "仙台"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/あおば通駅",
+      "note": "센세키선 아오바도리역은 지하철 센다이역과 환승구로 이어진다"
+    },
+    {
+      "region": "kobe",
+      "stations": [
+        "神戸",
+        "高速神戸",
+        "ハーバーランド"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/JR神戸線",
+      "note": "JR 고베역에서 갈아타는 역. 개찰구를 나와 걷는다"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "阪神福島",
+        "福島",
+        "新福島"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/福島駅_(阪神)",
+      "note": "한신 후쿠시마는 JR 후쿠시마역 남쪽 약 100m 의 지하역. 지상으로 나가 걷는다"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "阪神野田",
+        "野田阪神",
+        "海老江"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/野田駅_(阪神)",
+      "note": "한신 노다에서 갈아타는 역은 지하철 노다한신과 JR 에비에. JR 순환선 노다와는 다른 곳이다"
+    },
+    {
+      "region": "nagoya",
+      "stations": [
+        "名古屋",
+        "名鉄名古屋",
+        "近鉄名古屋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/名鉄名古屋本線",
+      "note": "JR · 지하철 · 아오나미선의 나고야역과 메이테쓰 나고야, 긴테쓰 나고야는 붙어 있지만 개찰구가 따로다"
+    },
+    {
+      "region": "nagoya",
+      "stations": [
+        "八田",
+        "近鉄八田"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/近鉄名古屋線",
+      "note": "지하철 히가시야마선 핫타와 긴테쓰 핫타는 갈아타는 역"
+    },
+    {
+      "region": "nagoya",
+      "stations": [
+        "尾張一宮",
+        "名鉄一宮"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/名鉄名古屋本線",
+      "note": "JR 오와리이치노미야와 메이테쓰 이치노미야는 갈아타는 역"
+    },
+    {
+      "region": "nagoya",
+      "stations": [
+        "岐阜",
+        "名鉄岐阜"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/名鉄名古屋本線",
+      "note": "JR 기후와 메이테쓰 기후는 역 건물이 따로라 밖으로 나가 걷는다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "立川",
+        "立川北",
+        "立川南"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/立川北駅",
+      "note": "다마 모노레일 다치카와키타·다치카와미나미는 JR 다치카와에서 갈아타는 역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "新秋津",
+        "秋津"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/新秋津駅",
+      "note": "무사시노선 신아키쓰와 세이부 아키쓰는 길을 걸어 갈아탄다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "北朝霞",
+        "朝霞台"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/北朝霞駅",
+      "note": "역 앞 광장을 함께 쓰는 환승역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "南越谷",
+        "新越谷"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/南越谷駅",
+      "note": "무사시노선 미나미코시가야와 도부 신코시가야는 갈아타는 역"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "三ノ輪橋",
+        "三ノ輪"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/三ノ輪橋停留場",
+      "note": "걸어서 3분쯤"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "町屋駅前",
+        "町屋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/町屋駅",
+      "note": "게이세이 · 지요다선 마치야 사이에 도덴 정류장이 붙어 있다"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "王子駅前",
+        "王子"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/王子駅",
+      "note": "JR · 난보쿠선 오지 바로 앞"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "新庚申塚",
+        "西巣鴨"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/新庚申塚停留場",
+      "note": "하쿠산도리를 따라 약 250m"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "大塚駅前",
+        "大塚"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/大塚駅_(東京都)",
+      "note": "JR 오쓰카 바로 앞"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "東池袋四丁目",
+        "東池袋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/東池袋四丁目停留場",
+      "note": "유라쿠초선 히가시이케부쿠로와 갈아타는 정류장"
+    },
+    {
+      "region": "tokyo",
+      "stations": [
+        "鬼子母神前",
+        "雑司が谷"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/鬼子母神前停留場",
+      "note": "후쿠토신선 조시가야가 정류장 바로 아래"
+    },
+    {
+      "region": "kyoto",
+      "stations": [
+        "近鉄丹波橋",
+        "丹波橋"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/近鉄京都線",
+      "note": "긴테쓰 단바바시와 게이한 단바바시는 연결 통로로 이어진 다른 역(약 90m)"
+    },
+    {
+      "region": "kyoto",
+      "stations": [
+        "京阪六地蔵",
+        "六地蔵"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/京阪宇治線",
+      "note": "게이한 로쿠지조는 JR · 지하철 로쿠지조와 다른 역. 200m쯤 밖으로 걷는다"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "大阪阿部野橋",
+        "天王寺",
+        "天王寺駅前"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/近鉄南大阪線",
+      "note": "긴테쓰 아베노바시, JR · 지하철 덴노지, 한카이 덴노지에키마에는 길 하나 사이"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "JR難波",
+        "大阪難波",
+        "なんば"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/大和路線",
+      "note": "JR난바는 긴테쓰 · 한신 오사카난바까지 약 360m, 지하철 난바까지 약 460m"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "新今宮駅前",
+        "新今宮",
+        "動物園前"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/阪堺電気軌道阪堺線",
+      "note": "한카이 신이마미야에키마에는 JR · 난카이 신이마미야, 지하철 도부쓰엔마에와 갈아탄다"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "住吉鳥居前",
+        "住吉大社"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/阪堺電気軌道阪堺線",
+      "note": "한카이 스미요시토리이마에와 난카이 스미요시타이샤역은 약 90m"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "浜寺駅前",
+        "浜寺公園"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/阪堺電気軌道阪堺線",
+      "note": "한카이 종점 하마데라에키마에와 난카이 하마데라코엔역은 약 120m"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "神ノ木",
+        "住吉東"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/阪堺電気軌道上町線",
+      "note": "한카이 가미노키와 난카이 고야선 스미요시히가시는 약 320m"
+    },
+    {
+      "region": "osaka",
+      "stations": [
+        "中百舌鳥",
+        "なかもず"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/南海高野線",
+      "note": "난카이 나카모즈와 지하철 미도스지선 나카모즈는 표기만 다른 환승역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "紙屋町東",
+        "紙屋町西",
+        "本通",
+        "県庁前"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/紙屋町停留場",
+      "note": "히로덴은 가미야초히가시 · 가미야초니시 · 혼도리를 같은 정류장으로 친다. 아스트람 겐초마에는 지하상가 샤레오로 이어진다"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "広電宮島口",
+        "宮島口"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴 미야지마구치와 JR 미야지마구치는 다른 역. 페리 타는 곳은 히로덴 쪽이 더 가깝다"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "広電西広島",
+        "西広島"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "広電五日市",
+        "五日市"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "広電廿日市",
+        "廿日市"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "宮内",
+        "宮内串戸"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "広電阿品",
+        "阿品"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "hiroshima",
+      "stations": [
+        "商工センター入口",
+        "新井口"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+      "note": "히로덴과 JR 산요 본선이 갈아타는 역"
+    },
+    {
+      "region": "nagasaki",
+      "stations": [
+        "西浜町",
+        "浜町アーケード"
+      ],
+      "outside": true,
+      "source": "https://ja.wikipedia.org/wiki/西浜町停留場",
+      "note": "교차로를 사이에 둔 두 정류장. 1호(소후쿠지 쪽)와 5호(호타루자야 쪽)를 갈아탄다"
     }
   ],
   "separateSameName": [

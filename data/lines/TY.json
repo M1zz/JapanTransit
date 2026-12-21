@@ -1,0 +1,391 @@
+{
+  "id": "TY",
+  "operator": "東急電鉄",
+  "operatorKo": "도큐 전철",
+  "operatorEn": "Tokyu",
+  "nameJa": "東急東横線",
+  "nameKo": "도큐 도요코선",
+  "nameEn": "Tokyu Toyoko Line",
+  "color": "#DA0442",
+  "circular": false,
+  "stations": [
+    {
+      "code": "TY01",
+      "ja": "渋谷",
+      "kana": "しぶや",
+      "ko": "시부야",
+      "koSource": "wiki",
+      "en": "Shibuya",
+      "lat": 35.658611,
+      "lng": 139.701111
+    },
+    {
+      "code": "TY02",
+      "ja": "代官山",
+      "kana": "だいかんやま",
+      "ko": "다이칸야마",
+      "koSource": "wiki",
+      "en": "Daikan-yama",
+      "lat": 35.648111,
+      "lng": 139.703167
+    },
+    {
+      "code": "TY03",
+      "ja": "中目黒",
+      "kana": "なかめぐろ",
+      "ko": "나카메구로",
+      "koSource": "wiki",
+      "en": "Naka-meguro",
+      "lat": 35.6443,
+      "lng": 139.6992
+    },
+    {
+      "code": "TY04",
+      "ja": "祐天寺",
+      "kana": "ゆうてんじ",
+      "ko": "유텐지",
+      "koSource": "wiki",
+      "en": "Yutenji",
+      "lat": 35.637694,
+      "lng": 139.691139
+    },
+    {
+      "code": "TY05",
+      "ja": "学芸大学",
+      "kana": "がくげいだいがく",
+      "ko": "가쿠게이 대학",
+      "koSource": "wiki",
+      "en": "Gakugei-daigaku",
+      "lat": 35.628889,
+      "lng": 139.685278
+    },
+    {
+      "code": "TY06",
+      "ja": "都立大学",
+      "kana": "とりつだいがく",
+      "ko": "도립대학",
+      "koSource": "wiki",
+      "en": "Toritsu-daigaku",
+      "lat": 35.617833,
+      "lng": 139.676389
+    },
+    {
+      "code": "TY07",
+      "ja": "自由が丘",
+      "kana": "じゆうがおか",
+      "ko": "지유가오카",
+      "koSource": "wiki",
+      "en": "Jiyugaoka",
+      "lat": 35.6075,
+      "lng": 139.668889
+    },
+    {
+      "code": "TY08",
+      "ja": "田園調布",
+      "kana": "でんえんちょうふ",
+      "ko": "덴엔초후",
+      "koSource": "wiki",
+      "en": "Den-en-chofu",
+      "lat": 35.596889,
+      "lng": 139.667306
+    },
+    {
+      "code": "TY09",
+      "ja": "多摩川",
+      "kana": "たまがわ",
+      "ko": "다마가와",
+      "koSource": "wiki",
+      "en": "Tamagawa",
+      "lat": 35.58975,
+      "lng": 139.668833
+    },
+    {
+      "code": "TY10",
+      "ja": "新丸子",
+      "kana": "しんまるこ",
+      "ko": "신마루코",
+      "koSource": "wiki",
+      "en": "Shin-maruko",
+      "lat": 35.580556,
+      "lng": 139.661944
+    },
+    {
+      "code": "TY11",
+      "ja": "武蔵小杉",
+      "kana": "むさしこすぎ",
+      "ko": "무사시코스기",
+      "koSource": "wiki",
+      "en": "Musashi-Kosugi",
+      "lat": 35.576667,
+      "lng": 139.659444
+    },
+    {
+      "code": "TY12",
+      "ja": "元住吉",
+      "kana": "もとすみよし",
+      "ko": "모토스미요시",
+      "koSource": "wiki",
+      "en": "Motosumiyoshi",
+      "lat": 35.564167,
+      "lng": 139.653889
+    },
+    {
+      "code": "TY13",
+      "ja": "日吉",
+      "kana": "ひよし",
+      "ko": "히요시",
+      "koSource": "wiki",
+      "en": "Hiyoshi",
+      "lat": 35.553056,
+      "lng": 139.646778,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY14",
+      "ja": "綱島",
+      "kana": "つなしま",
+      "ko": "쓰나시마",
+      "koSource": "wiki",
+      "en": "Tsunashima",
+      "lat": 35.537,
+      "lng": 139.635,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY15",
+      "ja": "大倉山",
+      "kana": "おおくらやま",
+      "ko": "오쿠라야마",
+      "koSource": "wiki",
+      "en": "Okurayama",
+      "lat": 35.522028,
+      "lng": 139.629917,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY16",
+      "ja": "菊名",
+      "kana": "きくな",
+      "ko": "기쿠나",
+      "koSource": "wiki",
+      "en": "Kikuna",
+      "lat": 35.51,
+      "lng": 139.631389,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY17",
+      "ja": "妙蓮寺",
+      "kana": "みょうれんじ",
+      "ko": "묘렌지",
+      "koSource": "wiki",
+      "en": "Myorenji",
+      "lat": 35.498472,
+      "lng": 139.633139,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY18",
+      "ja": "白楽",
+      "kana": "はくらく",
+      "ko": "하쿠라쿠",
+      "koSource": "wiki",
+      "en": "Hakuraku",
+      "lat": 35.489694,
+      "lng": 139.627889,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY19",
+      "ja": "東白楽",
+      "kana": "ひがしはくらく",
+      "ko": "히가시하쿠라쿠",
+      "koSource": "wiki",
+      "en": "Higashi-hakuraku",
+      "lat": 35.483389,
+      "lng": 139.629361,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY20",
+      "ja": "反町",
+      "kana": "たんまち",
+      "ko": "단마치",
+      "koSource": "wiki",
+      "en": "Tammachi",
+      "lat": 35.474722,
+      "lng": 139.625278,
+      "region": "yokohama"
+    },
+    {
+      "code": "TY21",
+      "ja": "横浜",
+      "kana": "よこはま",
+      "ko": "요코하마",
+      "koSource": "wiki",
+      "en": "Yokohama",
+      "lat": 35.466111,
+      "lng": 139.6225,
+      "region": "yokohama"
+    }
+  ],
+  "throughTermini": {
+    "start": [
+      "和光市",
+      "池袋",
+      "新宿三丁目",
+      "森林公園",
+      "小川町",
+      "川越市",
+      "志木",
+      "小手指",
+      "飯能",
+      "所沢",
+      "清瀬",
+      "石神井公園",
+      "西武秩父"
+    ],
+    "end": [
+      "元町・中華街"
+    ]
+  },
+  "junctionTermini": {
+    "atStation": "日吉",
+    "towardEnd": [
+      "湘南台",
+      "海老名",
+      "大和",
+      "西谷"
+    ]
+  },
+  "continuations": [
+    {
+      "step": -1,
+      "atStation": "渋谷",
+      "intoLine": "F",
+      "intoStep": -1,
+      "note": "ほとんどの列車が渋谷から東京メトロ副都心線にそのまま直通する（日中は各駅停車の毎時2本だけが渋谷止まり）"
+    },
+    {
+      "step": 1,
+      "atStation": "横浜",
+      "intoLine": "yokohama.MM",
+      "intoStep": 1,
+      "note": "ほぼ全列車が横浜からみなとみらい線（元町・中華街行き）にそのまま直通する"
+    }
+  ],
+  "services": [
+    {
+      "id": "limited-express",
+      "signWords": [
+        "特急",
+        "Fライナー"
+      ],
+      "nameKo": "특급",
+      "nameEn": "Limited Express",
+      "stops": [
+        "渋谷",
+        "中目黒",
+        "自由が丘",
+        "武蔵小杉",
+        "菊名",
+        "横浜"
+      ],
+      "note": "追加料金不要。平日は日中のみ、土休日は早朝・深夜を除く終日。渋谷〜横浜最速26分。ほとんどが副都心線（線内急行）に直通し、みなとみらい線へも直通。日吉は通過。"
+    },
+    {
+      "id": "commuter-limited-express",
+      "signWords": [
+        "通勤特急",
+        "通特"
+      ],
+      "nameKo": "통근특급",
+      "nameEn": "Commuter Limited Express",
+      "stops": [
+        "渋谷",
+        "中目黒",
+        "自由が丘",
+        "武蔵小杉",
+        "日吉",
+        "菊名",
+        "横浜"
+      ],
+      "note": "平日の朝夕ラッシュ時と夜間のみ（土休日は運転なし）。特急停車駅＋日吉。追加料金不要。"
+    },
+    {
+      "id": "express",
+      "signWords": [
+        "急行"
+      ],
+      "nameKo": "급행",
+      "nameEn": "Express",
+      "stops": [
+        "渋谷",
+        "中目黒",
+        "学芸大学",
+        "自由が丘",
+        "田園調布",
+        "多摩川",
+        "武蔵小杉",
+        "日吉",
+        "綱島",
+        "菊名",
+        "横浜"
+      ],
+      "note": "終日運転。追加料金不要だが、平日夜の一部列車（渋谷発元町・中華街行き・元町・中華街発渋谷行き）は1両だけ有料座席指定車「Qシート」（5号車、列車指定券500円）で、ほかの車両は乗車券だけで乗れる。日吉から東急新横浜線・相鉄線（湘南台・海老名方面）へ入る急行があり、その列車は綱島・菊名・横浜へ行かない。"
+    },
+    {
+      "id": "s-train",
+      "signWords": [
+        "S-TRAIN"
+      ],
+      "nameKo": "S-TRAIN(좌석지정)",
+      "nameEn": "S-TRAIN (reserved)",
+      "stops": [
+        "渋谷",
+        "自由が丘",
+        "横浜"
+      ],
+      "paid": true,
+      "note": "全車座席指定で座席指定券が必要。土休日のみ2.5往復（元町・中華街行き2本・元町・中華街発3本）、副都心線経由で西武池袋線・西武秩父まで直通。中目黒・武蔵小杉・菊名には止まるが乗り降りできない。"
+    },
+    {
+      "id": "local",
+      "signWords": [
+        "各停",
+        "各駅停車"
+      ],
+      "nameKo": "각역정차",
+      "nameEn": "Local",
+      "stops": [
+        "渋谷",
+        "代官山",
+        "中目黒",
+        "祐天寺",
+        "学芸大学",
+        "都立大学",
+        "自由が丘",
+        "田園調布",
+        "多摩川",
+        "新丸子",
+        "武蔵小杉",
+        "元住吉",
+        "日吉",
+        "綱島",
+        "大倉山",
+        "菊名",
+        "妙蓮寺",
+        "白楽",
+        "東白楽",
+        "反町",
+        "横浜"
+      ],
+      "note": "全駅に停車。自由が丘・菊名で急行・特急（通勤特急）に接続することが多い。8両編成。"
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/東急東横線",
+    "ja.wikipedia.org 各駅記事（よみがな・ローマ字・所在地・座標・韓国語版リンク、MediaWiki API）"
+  ],
+  "notes": "駅順・駅番号（TY01 渋谷〜TY21 横浜）・種別別停車駅は日本語版Wikipedia「東急東横線」駅一覧の表から機械的に取り、同記事「列車種別」節の停車駅の文章と一致を確認した。【地域】TY13 日吉〜TY21 横浜は横浜市（港北区・神奈川区・西区）なので region \"yokohama\"。TY10 新丸子〜TY12 元住吉は川崎市中原区で tokyo のまま。【直通】渋谷で副都心線（F）、横浜でみなとみらい線（yokohama.MM）へ continuations。throughTermini.start は記事「列車種別」「直通運転」節に出てくる副都心線・東武東上線・西武線内の行先（和光市・池袋・新宿三丁目・森林公園・小川町〈土休日一部〉・川越市・志木・小手指・飯能・所沢・清瀬・石神井公園・西武秩父〈S-TRAINのみ〉）。保谷行き・西武球場前行き（臨時）は記事で定期の行先として確認できず入れていない。end は元町・中華街。【日吉の分岐】日吉から東急新横浜線・相鉄線へ入る急行（日中毎時2本ほか）の行先を junctionTermini.towardEnd に入れた（湘南台・海老名・大和〈着のみ〉・西谷。記事「相鉄線との相互直通運転」節）。新横浜止まりの東横線列車があるかは確認できず入れていない。東急新横浜線はアプリに無いので continuations は付けていない。【有料】S-TRAIN は全車指定で paid。Qシートは急行の1両だけなので急行の note に書いた。【省略】臨時列車（みなとみらい号など）は入れていない。武蔵小杉・元住吉・日吉・菊名・横浜止まりなど線内の途中駅止まりがある。目黒線（MG）と田園調布〜日吉は複々線で並走し、同じ駅名で乗り換えられる。路線色 #DA0442 は日本語版Wikipedia路線情報の路線色。【表記】kana・en は日本語版Wikipedia各駅記事の駅情報欄（よみがな・ローマ字、長音記号は除いた。駅名標の実物とは未照合）、ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの。すでにアプリにある駅（他路線と同じ駅）は既存データの kana・ko・en をそのまま使った。座標は日本語版Wikipedia各駅記事の代表点（複数事業者の駅は記事の代表座標）。"
+}

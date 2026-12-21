@@ -1,0 +1,352 @@
+{
+  "id": "osaka.HN",
+  "region": "osaka",
+  "operator": "阪堺電気軌道",
+  "operatorKo": "한카이 전기궤도",
+  "operatorEn": "Hankai Tramway",
+  "nameJa": "阪堺電車 阪堺線",
+  "nameKo": "한카이 전차 한카이선",
+  "nameEn": "Hankai Tramway Hankai Line",
+  "color": "#008000",
+  "circular": false,
+  "stations": [
+    {
+      "code": "HN51",
+      "ja": "恵美須町",
+      "jaSub": "日本橋筋",
+      "kana": "えびすちょう",
+      "ko": "에비스초",
+      "koSource": "wiki",
+      "en": "Ebisucho",
+      "lat": 34.653867,
+      "lng": 135.504878
+    },
+    {
+      "code": "HN52",
+      "ja": "新今宮駅前",
+      "kana": "しんいまみやえきまえ",
+      "ko": "신이마미야에키마에",
+      "koSource": "rule",
+      "en": "Shin-Imamiya-ekimae",
+      "lat": 34.649325,
+      "lng": 135.503208
+    },
+    {
+      "code": "HN53",
+      "ja": "今池",
+      "kana": "いまいけ",
+      "ko": "이마이케",
+      "koSource": "wiki",
+      "en": "Imaike",
+      "lat": 34.645547,
+      "lng": 135.502183
+    },
+    {
+      "code": "HN54",
+      "ja": "今船",
+      "kana": "いまふね",
+      "ko": "이마후네",
+      "koSource": "wiki",
+      "en": "Imafune",
+      "lat": 34.642789,
+      "lng": 135.501586
+    },
+    {
+      "code": "HN55",
+      "ja": "松田町",
+      "kana": "まつだちょう",
+      "ko": "마쓰다초",
+      "koSource": "wiki",
+      "en": "Matsudacho",
+      "lat": 34.639306,
+      "lng": 135.5009
+    },
+    {
+      "code": "HN56",
+      "ja": "北天下茶屋",
+      "kana": "きたてんがちゃや",
+      "ko": "기타텐가차야",
+      "koSource": "wiki",
+      "en": "Kita-Tengachaya",
+      "lat": 34.636519,
+      "lng": 135.500197
+    },
+    {
+      "code": "HN57",
+      "ja": "聖天坂",
+      "kana": "しょうてんさか",
+      "ko": "쇼텐사카",
+      "koSource": "wiki",
+      "en": "Shotensaka",
+      "lat": 34.632919,
+      "lng": 135.499372
+    },
+    {
+      "code": "HN58",
+      "ja": "天神ノ森",
+      "kana": "てんじんのもり",
+      "ko": "덴진노모리",
+      "koSource": "wiki",
+      "en": "Tenjinnomori",
+      "lat": 34.629458,
+      "lng": 135.497825
+    },
+    {
+      "code": "HN59",
+      "ja": "東玉出",
+      "kana": "ひがしたまで",
+      "ko": "히가시타마데",
+      "koSource": "wiki",
+      "en": "Higashi-Tamade",
+      "lat": 34.626594,
+      "lng": 135.495864
+    },
+    {
+      "code": "HN60",
+      "ja": "塚西",
+      "kana": "つかにし",
+      "ko": "쓰카니시",
+      "koSource": "wiki",
+      "en": "Tsukanishi",
+      "lat": 34.623522,
+      "lng": 135.49465
+    },
+    {
+      "code": "HN61",
+      "ja": "東粉浜",
+      "kana": "ひがしこはま",
+      "ko": "히가시코하마",
+      "koSource": "wiki",
+      "en": "Higashi-Kohama",
+      "lat": 34.618369,
+      "lng": 135.492728
+    },
+    {
+      "code": "HN10",
+      "ja": "住吉",
+      "kana": "すみよし",
+      "ko": "스미요시",
+      "koSource": "wiki",
+      "en": "Sumiyoshi",
+      "lat": 34.614417,
+      "lng": 135.491861
+    },
+    {
+      "code": "HN12",
+      "ja": "住吉鳥居前",
+      "kana": "すみよしとりいまえ",
+      "ko": "스미요시토리이마에",
+      "koSource": "wiki",
+      "en": "Sumiyoshitoriimae",
+      "lat": 34.6125,
+      "lng": 135.491139
+    },
+    {
+      "code": "HN13",
+      "ja": "細井川",
+      "kana": "ほそいがわ",
+      "ko": "호소이가와",
+      "koSource": "wiki",
+      "en": "Hosoigawa",
+      "lat": 34.609978,
+      "lng": 135.491219
+    },
+    {
+      "code": "HN14",
+      "ja": "安立町",
+      "kana": "あんりゅうまち",
+      "ko": "안류마치",
+      "koSource": "wiki",
+      "en": "Anryumachi",
+      "lat": 34.605367,
+      "lng": 135.49005
+    },
+    {
+      "code": "HN15",
+      "ja": "我孫子道",
+      "kana": "あびこみち",
+      "ko": "아비코미치",
+      "koSource": "wiki",
+      "en": "Abikomichi",
+      "lat": 34.600556,
+      "lng": 135.488828
+    },
+    {
+      "code": "HN16",
+      "ja": "大和川",
+      "kana": "やまとがわ",
+      "ko": "야마토가와",
+      "koSource": "wiki",
+      "en": "Yamatogawa",
+      "lat": 34.595039,
+      "lng": 135.486831
+    },
+    {
+      "code": "HN17",
+      "ja": "高須神社",
+      "kana": "たかすじんしゃ",
+      "ko": "다카스진샤",
+      "koSource": "wiki",
+      "en": "Takasujinsha",
+      "lat": 34.590656,
+      "lng": 135.485294
+    },
+    {
+      "code": "HN18",
+      "ja": "綾ノ町",
+      "kana": "あやのちょう",
+      "ko": "아야노초",
+      "koSource": "wiki",
+      "en": "Ayanocho",
+      "lat": 34.587856,
+      "lng": 135.483022
+    },
+    {
+      "code": "HN19",
+      "ja": "神明町",
+      "kana": "しんめいちょう",
+      "ko": "신메이초",
+      "koSource": "wiki",
+      "en": "Shinmeicho",
+      "lat": 34.585056,
+      "lng": 135.479861
+    },
+    {
+      "code": "HN20",
+      "ja": "妙国寺前",
+      "kana": "みょうこくじまえ",
+      "ko": "묘코쿠지마에",
+      "koSource": "wiki",
+      "en": "Myokokujimae",
+      "lat": 34.583542,
+      "lng": 135.478572
+    },
+    {
+      "code": "HN21",
+      "ja": "花田口",
+      "kana": "はなたぐち",
+      "ko": "하나타구치",
+      "koSource": "wiki",
+      "en": "Hanataguchi",
+      "lat": 34.581592,
+      "lng": 135.476783
+    },
+    {
+      "code": "HN22",
+      "ja": "大小路",
+      "kana": "おおしょうじ",
+      "ko": "오쇼지",
+      "koSource": "wiki",
+      "en": "Oshoji",
+      "lat": 34.579028,
+      "lng": 135.474383
+    },
+    {
+      "code": "HN23",
+      "ja": "宿院",
+      "kana": "しゅくいん",
+      "ko": "슈쿠인",
+      "koSource": "wiki",
+      "en": "Shukuin",
+      "lat": 34.576306,
+      "lng": 135.471864
+    },
+    {
+      "code": "HN24",
+      "ja": "寺地町",
+      "kana": "てらぢちょう",
+      "ko": "데라지초",
+      "koSource": "wiki",
+      "en": "Terajicho",
+      "lat": 34.573406,
+      "lng": 135.469161
+    },
+    {
+      "code": "HN25",
+      "ja": "御陵前",
+      "kana": "ごりょうまえ",
+      "ko": "고료마에",
+      "koSource": "wiki",
+      "en": "Goryomae",
+      "lat": 34.570417,
+      "lng": 135.466406
+    },
+    {
+      "code": "HN26",
+      "ja": "東湊",
+      "kana": "ひがしみなと",
+      "ko": "히가시미나토",
+      "koSource": "wiki",
+      "en": "Higashi-Minato",
+      "lat": 34.564403,
+      "lng": 135.462228
+    },
+    {
+      "code": "HN27",
+      "ja": "石津北",
+      "kana": "いしづきた",
+      "ko": "이시즈키타",
+      "koSource": "wiki",
+      "en": "Ishizu-Kita",
+      "lat": 34.560111,
+      "lng": 135.458806
+    },
+    {
+      "code": "HN28",
+      "ja": "石津",
+      "kana": "いしづ",
+      "ko": "이시즈",
+      "koSource": "wiki",
+      "en": "Ishizu",
+      "lat": 34.555333,
+      "lng": 135.454906
+    },
+    {
+      "code": "HN29",
+      "ja": "船尾",
+      "kana": "ふなお",
+      "ko": "후나오",
+      "koSource": "wiki",
+      "en": "Funao",
+      "lat": 34.550031,
+      "lng": 135.450717
+    },
+    {
+      "code": "HN31",
+      "ja": "浜寺駅前",
+      "kana": "はまでらえきまえ",
+      "ko": "하마데라에키마에",
+      "koSource": "wiki",
+      "en": "Hamadera-ekimae",
+      "lat": 34.541306,
+      "lng": 135.443194
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "junctionTermini": {
+    "atStation": "住吉",
+    "towardStart": [
+      "天王寺駅前"
+    ]
+  },
+  "continuations": [
+    {
+      "step": -1,
+      "atStation": "住吉",
+      "intoLine": "osaka.HN-u",
+      "intoStep": -1,
+      "note": "浜寺駅前・我孫子道から来る天王寺駅前行きは住吉から上町線に入る（恵美須町へは行かない）"
+    }
+  ],
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/阪堺電気軌道阪堺線",
+    "https://ja.wikipedia.org/wiki/阪堺電気軌道上町線",
+    "https://ja.wikipedia.org/wiki/恵美須町駅",
+    "https://ja.wikipedia.org/w/api.php (各駅記事のインフォボックス: よみがな・ローマ字・座標、韓国語版リンク)"
+  ],
+  "notes": "停留場順・停留場番号は日本語版Wikipediaの路線記事「停留場一覧」（2026年12月取得）。よみがな・ローマ字・座標は各停留場記事のインフォボックス（ローマ字は大文字表記を語頭大文字に直し、-ekimae は小文字にした。駅名標の実物は未確認）、韓国語名は韓国語版記事名から「정류장」「역」と括弧を除いたもの（koSource=rule は他社と共用の記事のため音写）。全停留場に停車する路面電車なので services は空。恵美須町 HN51〜浜寺駅前 HN31 の31停留場（番号は恵美須町〜東粉浜が HN51〜61、住吉 HN10、住吉鳥居前 HN12〜浜寺駅前 HN31。HN11 は廃止された住吉公園、HN30 は停留場一覧にない）。【運転系統】線路は恵美須町〜浜寺駅前でつながっているが、通しの電車はない（2013年に全廃）。実際の系統は (1) 恵美須町〜我孫子道（日中は平日28分・休日24分間隔と少ない）と、(2) 上町線の天王寺駅前〜住吉〜我孫子道・浜寺駅前（日中それぞれ12分間隔）。つまり住吉〜浜寺駅前の電車はほとんどが天王寺駅前発着で、堺・浜寺方面から来る「天王寺駅前」行きは住吉で阪堺線を離れる（junctionTermini.towardStart と continuations）。恵美須町〜東粉浜と、我孫子道より南（堺市内）を行き来するには我孫子道で乗り換える。大阪市内から堺・浜寺へは天王寺駅前から乗るのが普通。【乗換】恵美須町は Osaka Metro 堺筋線 恵美須町と同名の乗換停留場なので合流（阪堺の停留場には2020年から副駅名「通天閣前」がある。既存駅の記載に合わせ jaSub は付けていない）。名前の違う乗換は 新今宮駅前 ↔ 新今宮（JR・南海）・動物園前（Osaka Metro）、住吉鳥居前 ↔ 南海本線 住吉大社、浜寺駅前 ↔ 南海本線 浜寺公園（いずれも路線記事の接続路線欄）。transfers 側の対応が必要。住吉は上町線との乗換停留場（同じ停留場として合流）。【その他】路線色はWikipedia路線情報が色名「green」で示しているものを CSS の green (#008000) にした。公式のHEXは未確認。運賃・乗継ぎの扱い（我孫子道での乗継ぎなど）は未調査。"
+}

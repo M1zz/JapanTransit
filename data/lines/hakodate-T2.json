@@ -1,0 +1,254 @@
+{
+ "id": "hakodate.T2",
+ "region": "hakodate",
+ "operator": "函館市企業局交通部",
+ "operatorKo": "하코다테시 기업국 교통부",
+ "operatorEn": "Hakodate City Transportation Bureau",
+ "nameJa": "函館市電2系統",
+ "nameKo": "하코다테 시영전차 2계통",
+ "nameEn": "Hakodate City Tram Route 2",
+ "color": "#ED1A3D",
+ "circular": false,
+ "stations": [
+  {
+   "code": "DY01",
+   "ja": "湯の川",
+   "kana": "ゆのかわ",
+   "ko": "유노카와",
+   "koSource": "rule",
+   "en": "Yunokawa",
+   "lat": 41.781069,
+   "lng": 140.790092
+  },
+  {
+   "code": "DY02",
+   "ja": "湯の川温泉",
+   "kana": "ゆのかわおんせん",
+   "ko": "유노카와온센",
+   "koSource": "rule",
+   "en": "Yunokawa-Onsen",
+   "lat": 41.780031,
+   "lng": 140.785203
+  },
+  {
+   "code": "DY03",
+   "ja": "アリーナ前",
+   "jaSub": "函館サーモン・まるなまアリーナ前",
+   "kana": "ありーなまえ",
+   "ko": "아리나마에",
+   "koSource": "rule",
+   "en": "Arena-Mae",
+   "lat": 41.781894,
+   "lng": 140.782333
+  },
+  {
+   "code": "DY04",
+   "ja": "駒場車庫前",
+   "kana": "こまばしゃこまえ",
+   "ko": "고마바샤코마에",
+   "koSource": "rule",
+   "en": "Komaba-Shako-Mae",
+   "lat": 41.783228,
+   "lng": 140.779389
+  },
+  {
+   "code": "DY05",
+   "ja": "競馬場前",
+   "kana": "けいばじょうまえ",
+   "ko": "게이바조마에",
+   "koSource": "rule",
+   "en": "Keibajo-Mae",
+   "lat": 41.784358,
+   "lng": 140.775894
+  },
+  {
+   "code": "DY06",
+   "ja": "深堀町",
+   "kana": "ふかぼりちょう",
+   "ko": "후카보리초",
+   "koSource": "rule",
+   "en": "Fukabori-Cho",
+   "lat": 41.787153,
+   "lng": 140.770028
+  },
+  {
+   "code": "DY07",
+   "ja": "柏木町",
+   "kana": "かしわぎちょう",
+   "ko": "가시와기초",
+   "koSource": "rule",
+   "en": "Kashiwagi-Cho",
+   "lat": 41.787894,
+   "lng": 140.765233
+  },
+  {
+   "code": "DY08",
+   "ja": "杉並町",
+   "kana": "すぎなみちょう",
+   "ko": "스기나미초",
+   "koSource": "rule",
+   "en": "Suginami-Cho",
+   "lat": 41.788611,
+   "lng": 140.759233
+  },
+  {
+   "code": "DY09",
+   "ja": "五稜郭公園前",
+   "kana": "ごりょうかくこうえんまえ",
+   "ko": "고료카쿠코엔마에",
+   "koSource": "rule",
+   "en": "Goryokaku-Koen-Mae",
+   "lat": 41.789186,
+   "lng": 140.752211
+  },
+  {
+   "code": "DY10",
+   "ja": "中央病院前",
+   "kana": "ちゅうおうびょういんまえ",
+   "ko": "주오뵤인마에",
+   "koSource": "rule",
+   "en": "Chuo-Byoin-Mae",
+   "lat": 41.786592,
+   "lng": 140.7509
+  },
+  {
+   "code": "DY11",
+   "ja": "千代台",
+   "kana": "ちよがだい",
+   "ko": "지요가다이",
+   "koSource": "rule",
+   "en": "Chiyogadai",
+   "lat": 41.783978,
+   "lng": 140.748486
+  },
+  {
+   "code": "DY12",
+   "ja": "堀川町",
+   "kana": "ほりかわちょう",
+   "ko": "호리카와초",
+   "koSource": "rule",
+   "en": "Horikawa-Cho",
+   "lat": 41.7805,
+   "lng": 140.744028
+  },
+  {
+   "code": "DY13",
+   "ja": "昭和橋",
+   "kana": "しょうわばし",
+   "ko": "쇼와바시",
+   "koSource": "rule",
+   "en": "Showa-Bashi",
+   "lat": 41.777897,
+   "lng": 140.740728
+  },
+  {
+   "code": "DY14",
+   "ja": "千歳町",
+   "kana": "ちとせちょう",
+   "ko": "지토세초",
+   "koSource": "rule",
+   "en": "Chitose-Cho",
+   "lat": 41.775783,
+   "lng": 140.738114
+  },
+  {
+   "code": "DY15",
+   "ja": "新川町",
+   "kana": "しんかわちょう",
+   "ko": "신카와초",
+   "koSource": "rule",
+   "en": "Shinkawa-Cho",
+   "lat": 41.773575,
+   "lng": 140.735325
+  },
+  {
+   "code": "DY16",
+   "ja": "松風町",
+   "kana": "まつかぜちょう",
+   "ko": "마쓰카제초",
+   "koSource": "rule",
+   "en": "Matsukaze-Cho",
+   "lat": 41.771439,
+   "lng": 140.733078
+  },
+  {
+   "code": "DY17",
+   "ja": "函館駅前",
+   "kana": "はこだてえきまえ",
+   "ko": "하코다테에키마에",
+   "koSource": "rule",
+   "en": "Hakodate-Eki-Mae",
+   "lat": 41.772244,
+   "lng": 140.727767
+  },
+  {
+   "code": "DY18",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-Mae",
+   "lat": 41.769339,
+   "lng": 140.725403
+  },
+  {
+   "code": "DY19",
+   "ja": "魚市場通",
+   "kana": "うおいちばどおり",
+   "ko": "우오이치바도리",
+   "koSource": "rule",
+   "en": "Uoichiba-Dori",
+   "lat": 41.766675,
+   "lng": 140.722794
+  },
+  {
+   "code": "DY20",
+   "ja": "十字街",
+   "kana": "じゅうじがい",
+   "ko": "주지가이",
+   "koSource": "rule",
+   "en": "Jujigai",
+   "lat": 41.764081,
+   "lng": 140.718628
+  },
+  {
+   "code": "Y24",
+   "ja": "宝来町",
+   "kana": "ほうらいちょう",
+   "ko": "호라이초",
+   "koSource": "rule",
+   "en": "Horai-Cho",
+   "lat": 41.761111,
+   "lng": 140.719928
+  },
+  {
+   "code": "Y25",
+   "ja": "青柳町",
+   "kana": "あおやぎちょう",
+   "ko": "아오야기초",
+   "koSource": "rule",
+   "en": "Aoyagi-Cho",
+   "lat": 41.756514,
+   "lng": 140.718411
+  },
+  {
+   "code": "Y26",
+   "ja": "谷地頭",
+   "kana": "やちがしら",
+   "ko": "야치가시라",
+   "koSource": "rule",
+   "en": "Yachigashira",
+   "lat": 41.753242,
+   "lng": 140.716344
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/函館市企業局交通部"
+ ],
+ "notes": "湯の川–五稜郭公園前–函館駅前–十字街–谷地頭。湯の川–十字街は5系統と同じ線路（重複区間はおよそ5〜8分間隔、各系統は11〜16分間隔。2022年6月改正、Wikipedia）。停留場番号は実際の番号（DY01〜DY20、Y24〜Y26）。アリーナ前の正式名の括弧は jaSub。系統ごとの公式ラインカラーは確認できず、Wikipedia事業者インフォボックスの色（赤）を使った。函館は英語ローマ字欄が大文字のため先頭大文字に直した。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

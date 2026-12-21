@@ -1,0 +1,145 @@
+{
+  "region": "nara",
+  "spots": [
+    {
+      "id": "nara.horyuji",
+      "ko": "호류지",
+      "ja": "法隆寺",
+      "en": "Horyu-ji",
+      "aliases": [
+        "법륭사",
+        "호류사",
+        "세계 최고 목조건축",
+        "오층탑",
+        "이카루가"
+      ],
+      "category": "신사·절",
+      "lat": 34.6147,
+      "lng": 135.7342,
+      "stations": [
+        {
+          "ja": "法隆寺",
+          "line": "osaka.JR-Q",
+          "walkMinutes": 20,
+          "exit": "北口",
+          "note": "공식: JR法隆寺駅より 徒歩約20分. 버스는 「法隆寺参道」행을 타고 法隆寺参道 하차",
+          "noteEn": "Official: about 20 min on foot from JR 法隆寺 Station (north exit). Or take the bus bound for 法隆寺参道 and get off at the last stop."
+        }
+      ],
+      "tip": "오사카(덴노지·JR난바)에서는 야마토지 쾌속·쾌속으로 한 번에 간다. 보통 열차는 대부분 王寺까지만 가므로 쾌속으로 갈아탄다. 나라역에서는 야마토지선으로 세 정거장.",
+      "tipEn": "From Osaka (Tennoji / JR Namba) the Yamatoji Rapid or Rapid goes straight there. Most Local trains end at 王寺, so change to a Rapid. From Nara Station it is three stops on the Yamatoji Line.",
+      "sources": [
+        "https://www.horyuji.or.jp/annai/",
+        "https://ja.wikipedia.org/wiki/法隆寺駅",
+        "https://ja.wikipedia.org/wiki/法隆寺"
+      ]
+    },
+    {
+      "id": "nara.yoshinoyama",
+      "ko": "요시노산",
+      "ja": "吉野山",
+      "en": "Mount Yoshino",
+      "aliases": [
+        "요시노야마",
+        "요시노",
+        "요시노 벚꽃",
+        "긴푸센지",
+        "자오도",
+        "센본자쿠라"
+      ],
+      "category": "공원·자연",
+      "lat": 34.3564,
+      "lng": 135.8706,
+      "stations": [
+        {
+          "ja": "吉野",
+          "line": "nara.KN-Y",
+          "walkMinutes": 30,
+          "exit": null,
+          "note": "역 바로 앞 千本口에서 요시노 로프웨이를 타거나, 七曲がり 언덕길을 걸어 로프웨이 吉野山駅(시모센본)까지 약 30분. 거기서 金峯山寺 蔵王堂까지 徒歩約10分",
+          "noteEn": "Take the Yoshino Ropeway from 千本口 right in front of the station, or walk up the 七曲がり slope, about 30 min to the upper ropeway station 吉野山 (Shimo-senbon). From there 金峯山寺 Zao-do is about 10 min on foot."
+        }
+      ],
+      "tip": "오사카 아베노바시(덴노지)에서 긴테쓰 특급(특급권 필요)이나 급행으로 종점 吉野까지 간다. 로프웨이 운행 여부는 가기 전에 확인한다.",
+      "tipEn": "From Osaka-Abenobashi (Tennoji) take a Kintetsu Limited Express (extra ticket) or Express to the terminus 吉野. Check that the ropeway is running before you go.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/吉野山",
+        "https://ja.wikipedia.org/wiki/吉野駅_(奈良県)",
+        "https://ja.wikipedia.org/wiki/金峯山寺",
+        "https://ja.wikipedia.org/wiki/吉野ロープウェイ",
+        "https://koyo.walkerplus.com/detail/ar0729e154807/map.html"
+      ]
+    },
+    {
+      "id": "nara.kashihara-jingu",
+      "ko": "가시하라 신궁",
+      "ja": "橿原神宮",
+      "en": "Kashihara Jingu",
+      "aliases": [
+        "카시하라 신궁",
+        "가시하라진구",
+        "진무 천황",
+        "우네비산"
+      ],
+      "category": "신사·절",
+      "lat": 34.4883,
+      "lng": 135.7861,
+      "stations": [
+        {
+          "ja": "橿原神宮前",
+          "line": "osaka.KN-F",
+          "walkMinutes": 10,
+          "exit": "中央口",
+          "note": "공식: 橿原神宮前駅 中央口から徒歩約10分",
+          "noteEn": "Official: about 10 min on foot from the central exit of 橿原神宮前 Station."
+        },
+        {
+          "ja": "橿原神宮前",
+          "line": "nara.KN-Y",
+          "walkMinutes": 10,
+          "exit": "中央口",
+          "note": "공식: 橿原神宮前駅 中央口から徒歩約10分",
+          "noteEn": "Official: about 10 min on foot from the central exit of 橿原神宮前 Station."
+        }
+      ],
+      "tip": "오사카 아베노바시에서 미나미오사카선 급행·구간급행·특급으로 갈아타지 않고 간다. 준급은 河内長野행이 많으니 행선지를 확인한다.",
+      "tipEn": "From Osaka-Abenobashi take an Express, Section Express or Limited Express on the Minami-Osaka Line with no change. Many Semi-Express trains go to 河内長野 instead, so check the destination.",
+      "sources": [
+        "https://kashiharajingu.or.jp/access/",
+        "https://ja.wikipedia.org/wiki/橿原神宮"
+      ]
+    },
+    {
+      "id": "nara.hasedera",
+      "ko": "하세데라",
+      "ja": "長谷寺",
+      "en": "Hase-dera",
+      "aliases": [
+        "하세사",
+        "장곡사",
+        "꽃의 절",
+        "모란 절",
+        "노보리로"
+      ],
+      "category": "신사·절",
+      "lat": 34.5359,
+      "lng": 135.9068,
+      "stations": [
+        {
+          "ja": "長谷寺",
+          "line": "osaka.KN-D",
+          "walkMinutes": 23,
+          "exit": null,
+          "note": "近鉄大阪線 長谷寺駅より徒歩約23分",
+          "noteEn": "About 23 min on foot from 長谷寺 Station on the Kintetsu Osaka Line."
+        }
+      ],
+      "tip": "오사카 우에혼마치·쓰루하시에서 낮에는 구간급행, 그 밖의 시간에는 급행·준급이 선다. 쾌속급행과 특급은 서지 않는다.",
+      "tipEn": "From Osaka-Uehommachi or Tsuruhashi, Section Express trains stop here in the daytime, and Express or Semi-Express trains at other times. Rapid Express and Limited Express trains do not stop.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/長谷寺",
+        "https://ja.wikipedia.org/wiki/近鉄大阪線"
+      ]
+    }
+  ]
+}

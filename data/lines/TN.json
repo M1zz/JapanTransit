@@ -1,0 +1,80 @@
+{
+ "id": "TN",
+ "operator": "東武鉄道",
+ "operatorKo": "도부 철도",
+ "operatorEn": "Tobu Railway",
+ "nameJa": "東武日光線（東武動物公園〜南栗橋）",
+ "nameKo": "도부 닛코선(도부도부쓰코엔~미나미쿠리하시)",
+ "nameEn": "Tobu Nikko Line (Tobu-dobutsu-koen–Minami-Kurihashi)",
+ "color": "#FFA500",
+ "circular": false,
+ "stations": [
+  {
+   "code": "TS30",
+   "ja": "東武動物公園",
+   "kana": "とうぶどうぶつこうえん",
+   "ko": "도부 도부쓰코엔",
+   "koSource": "wiki",
+   "en": "Tobu-dobutsu-koen",
+   "lat": 36.024872,
+   "lng": 139.726786
+  },
+  {
+   "code": "TN01",
+   "ja": "杉戸高野台",
+   "kana": "すぎとたかのだい",
+   "ko": "스기토타카노다이",
+   "koSource": "wiki",
+   "en": "Sugito-takanodai",
+   "lat": 36.051556,
+   "lng": 139.714611
+  },
+  {
+   "code": "TN02",
+   "ja": "幸手",
+   "kana": "さって",
+   "ko": "삿테",
+   "koSource": "wiki",
+   "en": "Satte",
+   "lat": 36.074761,
+   "lng": 139.715142
+  },
+  {
+   "code": "TN03",
+   "ja": "南栗橋",
+   "kana": "みなみくりはし",
+   "ko": "미나미쿠리하시",
+   "koSource": "wiki",
+   "en": "Minami-kurihashi",
+   "lat": 36.113183,
+   "lng": 139.712872
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "中央林間",
+   "長津田",
+   "中目黒",
+   "浅草",
+   "北千住",
+   "南千住"
+  ],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/東武日光線",
+  "https://ja.wikipedia.org/wiki/東武伊勢崎線",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・韓国語版リンク) / 各駅記事の駅情報欄（よみがな・ローマ字）"
+ ],
+ "notes": "東武日光線은 특급을 뺀 모든 열차가 南栗橋에서 계통이 끊긴다(일본어 위키백과 『東武日光線』 運行概況: '全列車が南栗橋駅で系統分離…全線を直通運転する列車は存在しない'). 그래서 한 파일로 두면 東武動物公園→東武日光을 갈아타지 않는 것처럼 안내하게 되어, 東武動物公園〜南栗橋(이 파일 TN)과 南栗橋〜東武日光(TN-n.json)으로 나눴다. 이 구간은 半蔵門線 직통 急行·準急, 日比谷線 직통 普通(아침·저녁), 浅草·北千住 발착 区間急行·区間準急이 모두 각 역에 서므로 services 는 비웠다. 특급은 이 구간을 통과한다(일부만 杉戸高野台·南栗橋 정차) — 특급 안내는 TS.json·TN-n.json. throughTermini.start 는 東武動物公園 너머 행선지(中央林間·長津田 = 半蔵門線 직통, 中目黒·南千住 = 日比谷線 직통, 浅草·北千住 = 区間急行·区間準急). 東武動物公園의 역 번호는 伊勢崎線의 TS30. 역 번호는 공식 표기 'TN-01'에서 하이픈을 뺐다. 색 #FFA500 은 위키백과 路線色 'orange'를 CSS 색으로 옮긴 것(공식 지정 미확인). 【표기】ja 는 일본어 위키백과 역 문서명, kana·en 은 각 역 문서 정보란의 よみがな·ローマ字(장음 부호 제거, 역명판 실물 미확인), ko 는 한국어 위키백과 문서명에서 '역'과 괄호를 뺀 것. 이미 앱에 있는 역은 기존 파일의 kana·ko·en 을 그대로 썼다. 좌표는 일본어 위키백과 역 문서의 대표점(여러 회사가 쓰는 역은 문서 대표 좌표).",
+ "continuations": [
+  {
+   "step": -1,
+   "atStation": "東武動物公園",
+   "intoLine": "TS",
+   "intoStep": -1,
+   "note": "南栗橋発の列車はそのまま東武スカイツリーライン（北千住・押上・浅草方面）に入る"
+  }
+ ]
+}

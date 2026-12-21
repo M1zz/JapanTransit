@@ -368,6 +368,15 @@ final class RailNetwork {
         let present = Set(places.map(\.region))
         return Region.all.filter { present.contains($0.id) }
     }
+
+    /// 지방별로 묶은 도시, 북에서 남으로: 홋카이도(삿포로 · 하코다테) → … → 규슈 · 오키나와.
+    var regionsByArea: [(area: Region.Area, regions: [Region])] {
+        let all = regions
+        return Region.Area.allCases.compactMap { area in
+            let inArea = all.filter { $0.area == area }
+            return inArea.isEmpty ? nil : (area, inArea)
+        }
+    }
 }
 
 // MARK: - Regions
@@ -375,7 +384,28 @@ final class RailNetwork {
 /// A city. Station names are unique within one; a few lines run from one city
 /// into the next (Osaka ↔ Kyoto ↔ Nara).
 struct Region: Identifiable, Hashable {
+    /// 도시보다 큰 묶음(지방): 삿포로 · 하코다테는 홋카이도. 북에서 남으로.
+    enum Area: Int, CaseIterable, Identifiable {
+        case hokkaido, tohoku, kanto, chubu, kansai, chugoku, shikoku, kyushu
+
+        var id: Int { rawValue }
+        var name: String {
+            let korean = AppLanguage.isKorean
+            switch self {
+            case .hokkaido: return korean ? "홋카이도" : "Hokkaido"
+            case .tohoku: return korean ? "도호쿠" : "Tohoku"
+            case .kanto: return korean ? "간토" : "Kanto"
+            case .chubu: return korean ? "주부" : "Chubu"
+            case .kansai: return korean ? "간사이" : "Kansai"
+            case .chugoku: return korean ? "주고쿠" : "Chugoku"
+            case .shikoku: return korean ? "시코쿠" : "Shikoku"
+            case .kyushu: return korean ? "규슈 · 오키나와" : "Kyushu & Okinawa"
+            }
+        }
+    }
+
     let id: String
+    let area: Area
     let ko: String
     let en: String
     let ja: String
@@ -383,22 +413,30 @@ struct Region: Identifiable, Hashable {
     /// The city in the app's language: 도쿄 / Tokyo.
     var name: String { AppLanguage.isKorean ? ko : en }
 
-    static let tokyo = Region(id: "tokyo", ko: "도쿄", en: "Tokyo", ja: "東京")
+    static let tokyo = Region(id: "tokyo", area: .kanto, ko: "도쿄", en: "Tokyo", ja: "東京")
     /// 지금 있는 도시. 한 번 고르면 노선 목록 · 역 고르기가 함께 따른다 (도쿄에 있다가 오사카로 넘어갈 일은 드물다).
     static let homeKey = "home.region"
     static let all: [Region] = [
         tokyo,
-        Region(id: "yokohama", ko: "요코하마", en: "Yokohama", ja: "横浜"),
-        Region(id: "osaka", ko: "오사카", en: "Osaka", ja: "大阪"),
-        Region(id: "kyoto", ko: "교토", en: "Kyoto", ja: "京都"),
-        Region(id: "kobe", ko: "고베", en: "Kobe", ja: "神戸"),
-        Region(id: "nara", ko: "나라", en: "Nara", ja: "奈良"),
-        Region(id: "nagoya", ko: "나고야", en: "Nagoya", ja: "名古屋"),
-        Region(id: "hiroshima", ko: "히로시마", en: "Hiroshima", ja: "広島"),
-        Region(id: "fukuoka", ko: "후쿠오카", en: "Fukuoka", ja: "福岡"),
-        Region(id: "okinawa", ko: "오키나와", en: "Okinawa", ja: "沖縄"),
-        Region(id: "sapporo", ko: "삿포로", en: "Sapporo", ja: "札幌"),
-        Region(id: "sendai", ko: "센다이", en: "Sendai", ja: "仙台"),
+        Region(id: "yokohama", area: .kanto, ko: "요코하마", en: "Yokohama", ja: "横浜"),
+        Region(id: "kamakura", area: .kanto, ko: "가마쿠라 · 에노시마", en: "Kamakura & Enoshima", ja: "鎌倉・江ノ島"),
+        Region(id: "hakone", area: .kanto, ko: "하코네", en: "Hakone", ja: "箱根"),
+        Region(id: "osaka", area: .kansai, ko: "오사카", en: "Osaka", ja: "大阪"),
+        Region(id: "kyoto", area: .kansai, ko: "교토", en: "Kyoto", ja: "京都"),
+        Region(id: "kobe", area: .kansai, ko: "고베", en: "Kobe", ja: "神戸"),
+        Region(id: "nara", area: .kansai, ko: "나라", en: "Nara", ja: "奈良"),
+        Region(id: "nagoya", area: .chubu, ko: "나고야", en: "Nagoya", ja: "名古屋"),
+        Region(id: "okayama", area: .chugoku, ko: "오카야마", en: "Okayama", ja: "岡山"),
+        Region(id: "hiroshima", area: .chugoku, ko: "히로시마", en: "Hiroshima", ja: "広島"),
+        Region(id: "matsuyama", area: .shikoku, ko: "마쓰야마", en: "Matsuyama", ja: "松山"),
+        Region(id: "fukuoka", area: .kyushu, ko: "후쿠오카", en: "Fukuoka", ja: "福岡"),
+        Region(id: "nagasaki", area: .kyushu, ko: "나가사키", en: "Nagasaki", ja: "長崎"),
+        Region(id: "kumamoto", area: .kyushu, ko: "구마모토", en: "Kumamoto", ja: "熊本"),
+        Region(id: "kagoshima", area: .kyushu, ko: "가고시마", en: "Kagoshima", ja: "鹿児島"),
+        Region(id: "okinawa", area: .kyushu, ko: "오키나와", en: "Okinawa", ja: "沖縄"),
+        Region(id: "sapporo", area: .hokkaido, ko: "삿포로", en: "Sapporo", ja: "札幌"),
+        Region(id: "hakodate", area: .hokkaido, ko: "하코다테", en: "Hakodate", ja: "函館"),
+        Region(id: "sendai", area: .tohoku, ko: "센다이", en: "Sendai", ja: "仙台"),
     ]
 
     static func named(_ id: String) -> Region? { all.first { $0.id == id } }

@@ -1,0 +1,164 @@
+{
+ "id": "yokohama.KSL",
+ "region": "yokohama",
+ "operator": "横浜シーサイドライン",
+ "operatorKo": "요코하마 시사이드라인",
+ "operatorEn": "Yokohama Seaside Line",
+ "nameJa": "金沢シーサイドライン",
+ "nameKo": "가나자와 시사이드라인",
+ "nameEn": "Kanazawa Seaside Line",
+ "color": "#F68B1E",
+ "circular": false,
+ "stations": [
+  {
+   "code": "KSL01",
+   "ja": "新杉田",
+   "kana": "しんすぎた",
+   "ko": "신스기타",
+   "koSource": "wiki",
+   "en": "Shin-Sugita",
+   "lat": 35.386944,
+   "lng": 139.619444
+  },
+  {
+   "code": "KSL02",
+   "ja": "南部市場",
+   "kana": "なんぶしじょう",
+   "ko": "난부시조",
+   "koSource": "wiki",
+   "en": "Nambu-Shijo",
+   "lat": 35.380167,
+   "lng": 139.633222
+  },
+  {
+   "code": "KSL03",
+   "ja": "鳥浜",
+   "kana": "とりはま",
+   "ko": "도리하마",
+   "koSource": "wiki",
+   "en": "Torihama",
+   "lat": 35.377111,
+   "lng": 139.641722
+  },
+  {
+   "code": "KSL04",
+   "ja": "並木北",
+   "kana": "なみききた",
+   "ko": "나미키키타",
+   "koSource": "wiki",
+   "en": "Namiki-Kita",
+   "lat": 35.371889,
+   "lng": 139.642694
+  },
+  {
+   "code": "KSL05",
+   "ja": "並木中央",
+   "kana": "なみきちゅうおう",
+   "ko": "나미키추오",
+   "koSource": "wiki",
+   "en": "Namiki-Chuo",
+   "lat": 35.365444,
+   "lng": 139.642944
+  },
+  {
+   "code": "KSL06",
+   "ja": "幸浦",
+   "kana": "さちうら",
+   "ko": "사치우라",
+   "koSource": "wiki",
+   "en": "Sachiura",
+   "lat": 35.358333,
+   "lng": 139.643722
+  },
+  {
+   "code": "KSL07",
+   "ja": "産業振興センター",
+   "kana": "さんぎょうしんこうせんたー",
+   "ko": "산교신코센터",
+   "koSource": "wiki",
+   "en": "Sangyoshinko Center",
+   "lat": 35.353417,
+   "lng": 139.646278
+  },
+  {
+   "code": "KSL08",
+   "ja": "福浦",
+   "kana": "ふくうら",
+   "ko": "후쿠우라",
+   "koSource": "wiki",
+   "en": "Fukuura",
+   "lat": 35.349611,
+   "lng": 139.648556
+  },
+  {
+   "code": "KSL09",
+   "ja": "市大医学部",
+   "kana": "しだいいがくぶ",
+   "ko": "시다이이가쿠부",
+   "koSource": "wiki",
+   "en": "Shidai-Igakubu",
+   "lat": 35.344167,
+   "lng": 139.650139
+  },
+  {
+   "code": "KSL10",
+   "ja": "八景島",
+   "kana": "はっけいじま",
+   "ko": "핫케이지마",
+   "koSource": "wiki",
+   "en": "Hakkeijima",
+   "lat": 35.340889,
+   "lng": 139.64075
+  },
+  {
+   "code": "KSL11",
+   "ja": "海の公園柴口",
+   "kana": "うみのこうえんしばぐち",
+   "ko": "우미노코엔시바구치",
+   "koSource": "wiki",
+   "en": "Uminokoen-Shibaguchi",
+   "lat": 35.342111,
+   "lng": 139.635889
+  },
+  {
+   "code": "KSL12",
+   "ja": "海の公園南口",
+   "kana": "うみのこうえんみなみぐち",
+   "ko": "우미노코엔미나미구치",
+   "koSource": "wiki",
+   "en": "Uminokoen-Minamiguchi",
+   "lat": 35.337222,
+   "lng": 139.632083
+  },
+  {
+   "code": "KSL13",
+   "ja": "野島公園",
+   "kana": "のじまこうえん",
+   "ko": "노지마코엔",
+   "koSource": "wiki",
+   "en": "Nojimakoen",
+   "lat": 35.330556,
+   "lng": 139.6315
+  },
+  {
+   "code": "KSL14",
+   "ja": "金沢八景",
+   "kana": "かなざわはっけい",
+   "ko": "가나자와핫케이",
+   "koSource": "wiki",
+   "en": "Kanazawa-hakkei",
+   "lat": 35.331167,
+   "lng": 139.620222
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/金沢シーサイドライン",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+ ],
+ "notes": "金沢シーサイドライン 新杉田〜金沢八景の全線（14駅、すべて横浜市磯子区・金沢区で yokohama）。全列車が各駅停車の無人運転で、日中10分間隔、全線約25分。朝夜に並木中央発着がある。駅番号は公式には数字だけの 1〜14 なので、データ形式（英字＋数字）に合わせて KSL01〜KSL14 とした（KSL は便宜上の記号）。八景島駅が横浜・八景島シーパラダイスの最寄り。鳥浜・並木北・幸浦・産業振興センター・市大医学部・八景島の括弧書き副駅名（命名権など）は jaSub に入れていない。新杉田はJR根岸線、金沢八景は京急本線・逗子線と乗り換え。路線色 #F68B1E はWikipedia路線情報の路線色。駅名の ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの、en は日本語版Wikipedia各駅記事のローマ字欄から長音記号を除いたもの（駅名標の実物は未確認）、座標は各駅記事の代表点。既存路線にある駅は既存ファイルの表記に合わせた。「○○最寄駅」などの副駅名は jaSub に入れていない。"
+}

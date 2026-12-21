@@ -1,0 +1,119 @@
+{
+  "id": "nagoya.L",
+  "region": "nagoya",
+  "operator": "愛知高速交通",
+  "operatorKo": "아이치 고속교통",
+  "operatorEn": "Aichi Rapid Transit",
+  "nameJa": "リニモ",
+  "nameKo": "리니모",
+  "nameEn": "Linimo",
+  "color": "#0067C0",
+  "circular": false,
+  "stations": [
+    {
+      "code": "L01",
+      "ja": "藤が丘",
+      "kana": "ふじがおか",
+      "ko": "후지가오카",
+      "koSource": "wiki",
+      "en": "Fujigaoka",
+      "lat": 35.1825,
+      "lng": 137.021389
+    },
+    {
+      "code": "L02",
+      "ja": "はなみずき通",
+      "kana": "はなみずきどおり",
+      "ko": "하나미즈키도리",
+      "koSource": "wiki",
+      "en": "Hanamizuki-dori",
+      "lat": 35.1775,
+      "lng": 137.035556
+    },
+    {
+      "code": "L03",
+      "ja": "杁ヶ池公園",
+      "kana": "いりがいけこうえん",
+      "ko": "이리가이케코엔",
+      "koSource": "wiki",
+      "en": "Irigaike Koen",
+      "lat": 35.171806,
+      "lng": 137.037639
+    },
+    {
+      "code": "L04",
+      "ja": "長久手古戦場",
+      "kana": "ながくてこせんじょう",
+      "ko": "나가쿠테코센조",
+      "koSource": "wiki",
+      "en": "Nagakute Kosenjo",
+      "lat": 35.171389,
+      "lng": 137.049722,
+      "jaSub": "イオンモール長久手前"
+    },
+    {
+      "code": "L05",
+      "ja": "芸大通",
+      "kana": "げいだいどおり",
+      "ko": "게이다이도리",
+      "koSource": "wiki",
+      "en": "Geidai-dori",
+      "lat": 35.171667,
+      "lng": 137.061111,
+      "jaSub": "トヨタ博物館前"
+    },
+    {
+      "code": "L06",
+      "ja": "公園西",
+      "kana": "こうえんにし",
+      "ko": "고엔니시",
+      "koSource": "wiki",
+      "en": "Koen Nishi",
+      "lat": 35.174444,
+      "lng": 137.076944
+    },
+    {
+      "code": "L07",
+      "ja": "愛・地球博記念公園",
+      "kana": "あい・ちきゅうはくきねんこうえん",
+      "ko": "아이치큐하쿠키넨코엔",
+      "koSource": "wiki",
+      "en": "Ai・Chikyuhaku Kinen Koen",
+      "lat": 35.1775,
+      "lng": 137.0875,
+      "jaSub": "愛知県立大学前"
+    },
+    {
+      "code": "L08",
+      "ja": "陶磁資料館南",
+      "kana": "とうじしりょうかんみなみ",
+      "ko": "도지시료칸미나미",
+      "koSource": "wiki",
+      "en": "Tojishiryokan Minami",
+      "lat": 35.179444,
+      "lng": 137.097222
+    },
+    {
+      "code": "L09",
+      "ja": "八草",
+      "kana": "やくさ",
+      "ko": "야쿠사",
+      "koSource": "wiki",
+      "en": "Yakusa",
+      "lat": 35.176111,
+      "lng": 137.106667,
+      "jaSub": "愛知工業大学前"
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/愛知高速交通東部丘陵線",
+    "https://ghibli-park.jp/access/",
+    "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+  ],
+  "notes": "正式名は愛知高速交通東部丘陵線、愛称リニモ。藤が丘 L01〜八草 L09 の全9駅、全列車各駅停車（services なし）。藤が丘〜八草の所要は約17分、最終の藤が丘0:05発 愛・地球博記念公園行き以外は全線運転（Wikipedia運行形態節）。駅順・駅番号は日本語版Wikipedia『愛知高速交通東部丘陵線』駅一覧。【観光】ジブリパークは 愛・地球博記念公園 L07 下車すぐ（ジブリパーク公式アクセス）。【乗換】藤が丘は地下鉄東山線の藤が丘と同名で合流（リニモは地下、東山線は高架で改札は別）。八草で愛知環状鉄道に乗り換え（未収録）。【表記】jaSub（副駅名：長久手古戦場「イオンモール長久手前」、芸大通「トヨタ博物館前」、愛・地球博記念公園「愛知県立大学前」、八草「愛知工業大学前」）は駅一覧の括弧書きと各駅記事インフォボックスの副駅名で、現地の駅名標とは照合していない。路線色 #0067C0 はWikipedia路線情報の路線色で、公式の色指定は未確認。座標は日本語版Wikipedia各駅記事の座標（複数事業者の駅は記事の代表座標）。韓国語名は韓国語版記事名から「역」と曖昧さ回避括弧を除いたもの。よみがな・enは各駅記事インフォボックスの「よみがな」「ローマ字」欄（長音記号は除去）。"
+}

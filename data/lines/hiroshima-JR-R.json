@@ -1,0 +1,204 @@
+{
+ "id": "hiroshima.JR-R",
+ "region": "hiroshima",
+ "operator": "JR西日本",
+ "operatorKo": "JR 서일본",
+ "operatorEn": "JR West",
+ "nameJa": "JR山陽本線（広島–岩国）",
+ "nameKo": "JR 산요 본선 (히로시마–이와쿠니)",
+ "nameEn": "JR Sanyo Line (Hiroshima–Iwakuni)",
+ "color": "#D7322E",
+ "circular": false,
+ "stations": [
+  {
+   "code": "JR-R01",
+   "ja": "広島",
+   "kana": "ひろしま",
+   "ko": "히로시마",
+   "koSource": "wiki",
+   "en": "Hiroshima",
+   "lat": 34.39775,
+   "lng": 132.475472
+  },
+  {
+   "code": "JR-R02",
+   "ja": "新白島",
+   "kana": "しんはくしま",
+   "ko": "신하쿠시마",
+   "koSource": "wiki",
+   "en": "Shin-Hakushima",
+   "lat": 34.408361,
+   "lng": 132.461528
+  },
+  {
+   "code": "JR-R03",
+   "ja": "横川",
+   "kana": "よこがわ",
+   "ko": "요코가와",
+   "koSource": "wiki",
+   "en": "Yokogawa",
+   "lat": 34.409903,
+   "lng": 132.450144
+  },
+  {
+   "code": "JR-R04",
+   "ja": "西広島",
+   "kana": "にしひろしま",
+   "ko": "니시히로시마",
+   "koSource": "wiki",
+   "en": "Nishi-Hiroshima",
+   "lat": 34.397833,
+   "lng": 132.427978
+  },
+  {
+   "code": "JR-R05",
+   "ja": "新井口",
+   "kana": "しんいのくち",
+   "ko": "신이노구치",
+   "koSource": "wiki",
+   "en": "Shin-Inokuchi",
+   "lat": 34.375719,
+   "lng": 132.392039
+  },
+  {
+   "code": "JR-R06",
+   "ja": "五日市",
+   "kana": "いつかいち",
+   "ko": "이쓰카이치",
+   "koSource": "wiki",
+   "en": "Itsukaichi",
+   "lat": 34.366917,
+   "lng": 132.368136
+  },
+  {
+   "code": "JR-R07",
+   "ja": "廿日市",
+   "kana": "はつかいち",
+   "ko": "하쓰카이치",
+   "koSource": "wiki",
+   "en": "Hatsukaichi",
+   "lat": 34.357836,
+   "lng": 132.335658
+  },
+  {
+   "code": "JR-R08",
+   "ja": "宮内串戸",
+   "kana": "みやうちくしど",
+   "ko": "미야우치쿠시도",
+   "koSource": "wiki",
+   "en": "Miyauchi-Kushido",
+   "lat": 34.347942,
+   "lng": 132.323706
+  },
+  {
+   "code": "JR-R09",
+   "ja": "阿品",
+   "kana": "あじな",
+   "ko": "아지나",
+   "koSource": "wiki",
+   "en": "Ajina",
+   "lat": 34.323083,
+   "lng": 132.3143
+  },
+  {
+   "code": "JR-R10",
+   "ja": "宮島口",
+   "kana": "みやじまぐち",
+   "ko": "미야지마구치",
+   "koSource": "wiki",
+   "en": "Miyajimaguchi",
+   "lat": 34.312033,
+   "lng": 132.302964
+  },
+  {
+   "code": "JR-R11",
+   "ja": "前空",
+   "kana": "まえぞら",
+   "ko": "마에조라",
+   "koSource": "wiki",
+   "en": "Maezora",
+   "lat": 34.301028,
+   "lng": 132.289417
+  },
+  {
+   "code": "JR-R12",
+   "ja": "大野浦",
+   "kana": "おおのうら",
+   "ko": "오노우라",
+   "koSource": "wiki",
+   "en": "Onoura",
+   "lat": 34.284836,
+   "lng": 132.265569
+  },
+  {
+   "code": "JR-R13",
+   "ja": "玖波",
+   "kana": "くば",
+   "ko": "구바",
+   "koSource": "wiki",
+   "en": "Kuba",
+   "lat": 34.254986,
+   "lng": 132.227925
+  },
+  {
+   "code": "JR-R14",
+   "ja": "大竹",
+   "kana": "おおたけ",
+   "ko": "오타케",
+   "koSource": "wiki",
+   "en": "Otake",
+   "lat": 34.217886,
+   "lng": 132.223064
+  },
+  {
+   "code": "JR-R15",
+   "ja": "和木",
+   "kana": "わき",
+   "ko": "와키",
+   "koSource": "wiki",
+   "en": "Waki",
+   "lat": 34.204136,
+   "lng": 132.227636
+  },
+  {
+   "code": "JR-R16",
+   "ja": "岩国",
+   "kana": "いわくに",
+   "ko": "이와쿠니",
+   "koSource": "wiki",
+   "en": "Iwakuni",
+   "lat": 34.1719,
+   "lng": 132.2256
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "junctionTermini": {
+  "atStation": "横川",
+  "towardEnd": [
+   "あき亀山",
+   "緑井",
+   "梅林"
+  ]
+ },
+ "continuations": [
+  {
+   "step": -1,
+   "atStation": "広島",
+   "intoLine": "hiroshima.JR-G",
+   "intoStep": -1,
+   "note": "多くの列車が広島をまたいで西条・白市方面へ直通"
+  }
+ ],
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/山陽本線",
+  "https://ja.wikipedia.org/wiki/広島シティネットワーク",
+  "https://ja.wikipedia.org/wiki/可部線",
+  "https://ja.wikipedia.org/wiki/呉線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線"
+ ],
+ "notes": "広島–横川–西広島–宮島口–岩国（JR-R01〜R16）。宮島へは宮島口で下車しフェリー（JR西日本宮島フェリー・宮島松大汽船）。JR宮島口駅と広電宮島口駅は別の駅で、フェリー乗り場は広電側のほうが近い（Wikipedia『広島電鉄宮島線』）。広島–横川間には可部線の列車（あき亀山・緑井行き、平日朝は梅林行きも）が走り、横川で可部線へ分かれる（junctionTermini）。呉線からの直通列車も一部走る。岩国より先（徳山方面）へ直通する列車が一部あるが行先を確認できていないため throughTermini は空。新白島はアストラムライン新白島と、横川・広島は広電と同じ駅として合流。西広島は広電西広島（己斐）と隣接する別名の駅。駅・駅番号は日本語版Wikipedia『山陽本線』駅一覧。路線色は『広島シティネットワーク』記事の凡例色。日中は白市–広島–大野浦を普通が毎時4本直通し、大野浦–岩国は毎時2本（2025年3月15日改正時点、Wikipedia）。快速は土休日の『シティライナー』（広島–岩国5往復、白市→広島1本）と早朝の『通勤ライナー』だけで本数が少ないため services には入れていない。座標・かな・ローマ字は各駅記事、韓国語名は韓国語版Wikipedia記事名（寺家は記事なしのため rule）。"
+}

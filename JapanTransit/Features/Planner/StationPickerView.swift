@@ -95,21 +95,27 @@ struct StationPickerView: View {
                 } header: {
                     PaperHeader("\(Region.named(region)?.name ?? "") 노선")
                 }
-                Section {
-                    ForEach(network.regions.filter { $0.id != region }) { r in
-                        DisclosureGroup {
-                            ForEach(lines(in: r.id)) { line in
-                                NavigationLink { stations(of: line) } label: { lineRow(line) }
+                // 다른 도시는 지방별로 묶어 접어 둔다: 홋카이도 ▸ 삿포로 · 하코다테
+                ForEach(network.regionsByArea, id: \.area) { group in
+                    let others = group.regions.filter { $0.id != region }
+                    if !others.isEmpty {
+                        Section {
+                            ForEach(others) { r in
+                                DisclosureGroup {
+                                    ForEach(lines(in: r.id)) { line in
+                                        NavigationLink { stations(of: line) } label: { lineRow(line) }
+                                    }
+                                } label: {
+                                    HStack(spacing: 6) {
+                                        Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
+                                        Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
+                                    }
+                                }
                             }
-                        } label: {
-                            HStack(spacing: 6) {
-                                Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
-                                Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
-                            }
+                        } header: {
+                            PaperHeader(group.area.name)
                         }
                     }
-                } header: {
-                    PaperHeader("다른 도시")
                 }
             }
             if !spots.isEmpty {

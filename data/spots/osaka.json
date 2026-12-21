@@ -630,6 +630,22 @@
           "exit": null,
           "note": "약. 출처에 도보 시간 없음, 직선 약 1.3km로 계산. 난카이 본선(南海本線) 住吉大社역 도보 약 3분, 한카이선(阪堺線) 住吉鳥居前 바로 앞이 훨씬 가까움",
           "noteEn": "No official walk time; calculated from about 1.3 km straight-line. Much closer: 住吉大社 Station on the Nankai Main Line (南海本線), about 3 min on foot, or 住吉鳥居前 on the Hankai Line (阪堺線), right in front."
+        },
+        {
+          "ja": "住吉鳥居前",
+          "line": "osaka.HN",
+          "walkMinutes": 1,
+          "exit": null,
+          "note": "공식: 阪堺線 住吉鳥居前에서 徒歩すぐ(도리이 바로 앞). 덴노지에서는 天王寺駅前발 우에마치선 전차가 그대로 온다",
+          "noteEn": "Official: right in front of 住吉鳥居前 on the Hankai Line. From Tennoji, Uemachi Line trams from 天王寺駅前 run straight here."
+        },
+        {
+          "ja": "住吉東",
+          "line": "osaka.NK-K",
+          "walkMinutes": 5,
+          "exit": null,
+          "note": "공식: 南海高野線 住吉東駅에서 서쪽으로 徒歩5分. 각역정차만 선다",
+          "noteEn": "Official: 5 min on foot west of 住吉東 on the Nankai Koya Line. Only Local trains stop."
         }
       ],
       "tip": "난바에서 난카이 본선 보통 열차로 住吉大社역까지 가는 게 가장 편합니다.",

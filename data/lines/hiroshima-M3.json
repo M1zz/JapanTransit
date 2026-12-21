@@ -1,0 +1,216 @@
+{
+ "id": "hiroshima.M3",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電3号線",
+ "nameKo": "히로덴 3호선",
+ "nameEn": "Hiroden Route 3",
+ "color": "#4243BE",
+ "circular": false,
+ "stations": [
+  {
+   "code": "M18",
+   "ja": "広電西広島",
+   "jaSub": "己斐",
+   "kana": "ひろでんにしひろしま",
+   "ko": "히로덴니시히로시마",
+   "koSource": "wiki",
+   "en": "Hiroden-nishi-hiroshima",
+   "lat": 34.396856,
+   "lng": 132.42795
+  },
+  {
+   "code": "M17",
+   "ja": "福島町",
+   "kana": "ふくしまちょう",
+   "ko": "후쿠시마초",
+   "koSource": "rule",
+   "en": "Fukushima-cho",
+   "lat": 34.394875,
+   "lng": 132.433975
+  },
+  {
+   "code": "M16",
+   "ja": "西観音町",
+   "kana": "にしかんおんまち",
+   "ko": "니시칸온마치",
+   "koSource": "rule",
+   "en": "Nishi-kan-on-machi",
+   "lat": 34.394061,
+   "lng": 132.436672
+  },
+  {
+   "code": "M15",
+   "ja": "観音町",
+   "kana": "かんおんまち",
+   "ko": "간온마치",
+   "koSource": "rule",
+   "en": "Kan-on-machi",
+   "lat": 34.395503,
+   "lng": 132.438578
+  },
+  {
+   "code": "M14",
+   "ja": "天満町",
+   "kana": "てんまちょう",
+   "ko": "덴마초",
+   "koSource": "rule",
+   "en": "Temma-cho",
+   "lat": 34.3951,
+   "lng": 132.440878
+  },
+  {
+   "code": "M13",
+   "ja": "小網町",
+   "kana": "こあみちょう",
+   "ko": "고아미초",
+   "koSource": "rule",
+   "en": "Koami-cho",
+   "lat": 34.394456,
+   "lng": 132.44435
+  },
+  {
+   "code": "M12",
+   "ja": "土橋",
+   "kana": "どばし",
+   "ko": "도바시",
+   "koSource": "rule",
+   "en": "Dobashi",
+   "lat": 34.394475,
+   "lng": 132.446314
+  },
+  {
+   "code": "M11",
+   "ja": "十日市町",
+   "kana": "とうかいちまち",
+   "ko": "도카이치마치",
+   "koSource": "rule",
+   "en": "Tokaichi-machi",
+   "lat": 34.39735,
+   "lng": 132.44765
+  },
+  {
+   "code": "M10",
+   "ja": "本川町",
+   "kana": "ほんかわちょう",
+   "ko": "혼카와초",
+   "koSource": "rule",
+   "en": "Honkawa-cho",
+   "lat": 34.396839,
+   "lng": 132.450483
+  },
+  {
+   "code": "M09",
+   "ja": "原爆ドーム前",
+   "kana": "げんばくどーむまえ",
+   "ko": "겐바쿠돔마에",
+   "koSource": "wiki",
+   "en": "Genbaku Dome-mae",
+   "lat": 34.396153,
+   "lng": 132.453997
+  },
+  {
+   "code": "M08",
+   "ja": "紙屋町西",
+   "kana": "かみやちょうにし",
+   "ko": "가미야초니시",
+   "koSource": "rule",
+   "en": "Kamiya-cho-nishi",
+   "lat": 34.395475,
+   "lng": 132.456826
+  },
+  {
+   "code": "U01",
+   "ja": "本通",
+   "kana": "ほんどおり",
+   "ko": "혼도리",
+   "koSource": "wiki",
+   "en": "Hondori",
+   "lat": 34.393731,
+   "lng": 132.457136
+  },
+  {
+   "code": "U02",
+   "ja": "袋町",
+   "kana": "ふくろまち",
+   "ko": "후쿠로마치",
+   "koSource": "rule",
+   "en": "Fukuro-machi",
+   "lat": 34.391183,
+   "lng": 132.456211
+  },
+  {
+   "code": "U03",
+   "ja": "中電前",
+   "kana": "ちゅうでんまえ",
+   "ko": "주덴마에",
+   "koSource": "rule",
+   "en": "Chuden-mae",
+   "lat": 34.388558,
+   "lng": 132.455314
+  },
+  {
+   "code": "U04",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-mae",
+   "lat": 34.385789,
+   "lng": 132.454444
+  },
+  {
+   "code": "U05",
+   "ja": "鷹野橋",
+   "kana": "たかのばし",
+   "ko": "다카노바시",
+   "koSource": "rule",
+   "en": "Takanobashi",
+   "lat": 34.38315,
+   "lng": 132.454283
+  },
+  {
+   "code": "U06",
+   "ja": "日赤病院前",
+   "kana": "にっせきびょういんまえ",
+   "ko": "닛세키뵤인마에",
+   "koSource": "rule",
+   "en": "Nisseki-byoin-mae",
+   "lat": 34.380911,
+   "lng": 132.455886
+  },
+  {
+   "code": "U07",
+   "ja": "広電本社前",
+   "kana": "ひろでんほんしゃまえ",
+   "ko": "히로덴혼샤마에",
+   "koSource": "rule",
+   "en": "Hiroden-honsha-mae",
+   "lat": 34.377486,
+   "lng": 132.458136
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": [
+   "宇品二丁目"
+  ]
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html"
+ ],
+ "notes": "広電西広島–紙屋町西–本通–広電本社前。朝・夕のみ運行（日中は走らない）、約15分間隔。朝1本だけ宇品二丁目まで延長（throughTermini.end）。広電宮島口発の便が一部あるが宮島口行きの3号線はない。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

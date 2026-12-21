@@ -1,0 +1,294 @@
+{
+ "id": "hiroshima.M7",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電7号線",
+ "nameKo": "히로덴 7호선",
+ "nameEn": "Hiroden Route 7",
+ "color": "#228848",
+ "circular": false,
+ "stations": [
+  {
+   "code": "Y04",
+   "ja": "横川",
+   "kana": "よこがわ",
+   "ko": "요코가와",
+   "koSource": "wiki",
+   "en": "Yokogawa",
+   "lat": 34.409631,
+   "lng": 132.450536
+  },
+  {
+   "code": "Y03",
+   "ja": "横川一丁目",
+   "kana": "よこがわいっちょうめ",
+   "ko": "요코가와잇초메",
+   "koSource": "rule",
+   "en": "Yokogawa 1-chome",
+   "lat": 34.40705,
+   "lng": 132.449911
+  },
+  {
+   "code": "Y02",
+   "ja": "別院前",
+   "kana": "べついんまえ",
+   "ko": "베쓰인마에",
+   "koSource": "rule",
+   "en": "Betsuin-mae",
+   "lat": 34.404286,
+   "lng": 132.449289
+  },
+  {
+   "code": "Y01",
+   "ja": "寺町",
+   "kana": "てらまち",
+   "ko": "데라마치",
+   "koSource": "rule",
+   "en": "Tera-machi",
+   "lat": 34.400864,
+   "lng": 132.448133
+  },
+  {
+   "code": "M11",
+   "ja": "十日市町",
+   "kana": "とうかいちまち",
+   "ko": "도카이치마치",
+   "koSource": "rule",
+   "en": "Tokaichi-machi",
+   "lat": 34.39735,
+   "lng": 132.44765
+  },
+  {
+   "code": "M10",
+   "ja": "本川町",
+   "kana": "ほんかわちょう",
+   "ko": "혼카와초",
+   "koSource": "rule",
+   "en": "Honkawa-cho",
+   "lat": 34.396839,
+   "lng": 132.450483
+  },
+  {
+   "code": "M09",
+   "ja": "原爆ドーム前",
+   "kana": "げんばくどーむまえ",
+   "ko": "겐바쿠돔마에",
+   "koSource": "wiki",
+   "en": "Genbaku Dome-mae",
+   "lat": 34.396153,
+   "lng": 132.453997
+  },
+  {
+   "code": "M08",
+   "ja": "紙屋町西",
+   "kana": "かみやちょうにし",
+   "ko": "가미야초니시",
+   "koSource": "rule",
+   "en": "Kamiya-cho-nishi",
+   "lat": 34.395475,
+   "lng": 132.456826
+  },
+  {
+   "code": "U01",
+   "ja": "本通",
+   "kana": "ほんどおり",
+   "ko": "혼도리",
+   "koSource": "wiki",
+   "en": "Hondori",
+   "lat": 34.393731,
+   "lng": 132.457136
+  },
+  {
+   "code": "U02",
+   "ja": "袋町",
+   "kana": "ふくろまち",
+   "ko": "후쿠로마치",
+   "koSource": "rule",
+   "en": "Fukuro-machi",
+   "lat": 34.391183,
+   "lng": 132.456211
+  },
+  {
+   "code": "U03",
+   "ja": "中電前",
+   "kana": "ちゅうでんまえ",
+   "ko": "주덴마에",
+   "koSource": "rule",
+   "en": "Chuden-mae",
+   "lat": 34.388558,
+   "lng": 132.455314
+  },
+  {
+   "code": "U04",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-mae",
+   "lat": 34.385789,
+   "lng": 132.454444
+  },
+  {
+   "code": "U05",
+   "ja": "鷹野橋",
+   "kana": "たかのばし",
+   "ko": "다카노바시",
+   "koSource": "rule",
+   "en": "Takanobashi",
+   "lat": 34.38315,
+   "lng": 132.454283
+  },
+  {
+   "code": "U06",
+   "ja": "日赤病院前",
+   "kana": "にっせきびょういんまえ",
+   "ko": "닛세키뵤인마에",
+   "koSource": "rule",
+   "en": "Nisseki-byoin-mae",
+   "lat": 34.380911,
+   "lng": 132.455886
+  },
+  {
+   "code": "U07",
+   "ja": "広電本社前",
+   "kana": "ひろでんほんしゃまえ",
+   "ko": "히로덴혼샤마에",
+   "koSource": "rule",
+   "en": "Hiroden-honsha-mae",
+   "lat": 34.377486,
+   "lng": 132.458136
+  },
+  {
+   "code": "U08",
+   "ja": "御幸橋",
+   "kana": "みゆきばし",
+   "ko": "미유키바시",
+   "koSource": "rule",
+   "en": "Miyuki-bashi",
+   "lat": 34.375761,
+   "lng": 132.459369
+  },
+  {
+   "code": "U09",
+   "ja": "皆実町六丁目",
+   "kana": "みなみまちろくちょうめ",
+   "ko": "미나미마치로쿠초메",
+   "koSource": "rule",
+   "en": "Minami-machi 6-chome",
+   "lat": 34.3742,
+   "lng": 132.464056
+  },
+  {
+   "code": "U10",
+   "ja": "広大附属学校前",
+   "kana": "ひろだいふぞくがっこうまえ",
+   "ko": "히로다이후조쿠갓코마에",
+   "koSource": "rule",
+   "en": "Hirodai-fuzoku-gakko-mae",
+   "lat": 34.371864,
+   "lng": 132.464514
+  },
+  {
+   "code": "U11",
+   "ja": "県病院前",
+   "kana": "けんびょういんまえ",
+   "ko": "겐뵤인마에",
+   "koSource": "rule",
+   "en": "Kenbyoin-mae",
+   "lat": 34.368736,
+   "lng": 132.464739
+  },
+  {
+   "code": "U12",
+   "ja": "宇品二丁目",
+   "kana": "うじなにちょうめ",
+   "ko": "우지나니초메",
+   "koSource": "rule",
+   "en": "Ujina nichome",
+   "lat": 34.366075,
+   "lng": 132.464494
+  },
+  {
+   "code": "U13",
+   "ja": "宇品三丁目",
+   "kana": "うじなさんちょうめ",
+   "ko": "우지나산초메",
+   "koSource": "rule",
+   "en": "Ujina sanchome",
+   "lat": 34.364292,
+   "lng": 132.464367
+  },
+  {
+   "code": "U14",
+   "ja": "宇品四丁目",
+   "kana": "うじなよんちょうめ",
+   "ko": "우지나욘초메",
+   "koSource": "rule",
+   "en": "Ujina yonchome",
+   "lat": 34.360056,
+   "lng": 132.463944
+  },
+  {
+   "code": "U15",
+   "ja": "宇品五丁目",
+   "kana": "うじなごちょうめ",
+   "ko": "우지나고초메",
+   "koSource": "rule",
+   "en": "Ujina gochome",
+   "lat": 34.358322,
+   "lng": 132.463814
+  },
+  {
+   "code": "U16",
+   "ja": "海岸通",
+   "kana": "かいがんどおり",
+   "ko": "가이간도리",
+   "koSource": "rule",
+   "en": "Kaigan-dori",
+   "lat": 34.355494,
+   "lng": 132.462986
+  },
+  {
+   "code": "U17",
+   "ja": "元宇品口",
+   "kana": "もとうじなぐち",
+   "ko": "모토우지나구치",
+   "koSource": "rule",
+   "en": "Motoujina-guchi",
+   "lat": 34.353997,
+   "lng": 132.459547
+  },
+  {
+   "code": "U18",
+   "ja": "広島港",
+   "jaSub": "宇品",
+   "kana": "ひろしまこう",
+   "ko": "히로시마코",
+   "koSource": "rule",
+   "en": "Hiroshima Port",
+   "lat": 34.352694,
+   "lng": 132.455261
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html"
+ ],
+ "notes": "横川駅–十日市町–原爆ドーム前–紙屋町西–本通–広島港（宇品）、日中約12分間隔・約48分。一部は広電本社前止まり。広島駅へは行かない。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

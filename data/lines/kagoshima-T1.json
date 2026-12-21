@@ -1,0 +1,276 @@
+{
+ "id": "kagoshima.T1",
+ "region": "kagoshima",
+ "operator": "鹿児島市交通局",
+ "operatorKo": "가고시마시 교통국",
+ "operatorEn": "Kagoshima City Transportation Bureau",
+ "nameJa": "鹿児島市電1系統",
+ "nameKo": "가고시마 시영전차 1계통",
+ "nameEn": "Kagoshima City Tram Route 1",
+ "color": "#009EDD",
+ "circular": false,
+ "stations": [
+  {
+   "code": "I01",
+   "ja": "鹿児島駅前",
+   "kana": "かごしまえきまえ",
+   "ko": "가고시마에키마에",
+   "koSource": "rule",
+   "en": "Kagoshimaeki-mae",
+   "lat": 31.6013,
+   "lng": 130.562581
+  },
+  {
+   "code": "I02",
+   "ja": "桜島桟橋通",
+   "kana": "さくらじまさんばしどおり",
+   "ko": "사쿠라지마산바시도리",
+   "koSource": "rule",
+   "en": "Sakurajima sanbashidori",
+   "lat": 31.600069,
+   "lng": 130.560994
+  },
+  {
+   "code": "I03",
+   "ja": "水族館口",
+   "kana": "すいぞくかんぐち",
+   "ko": "스이조쿠칸구치",
+   "koSource": "rule",
+   "en": "Suizokukanguchi",
+   "lat": 31.599092,
+   "lng": 130.559833
+  },
+  {
+   "code": "I04",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Shiyakusho-mae",
+   "lat": 31.596792,
+   "lng": 130.557906
+  },
+  {
+   "code": "I05",
+   "ja": "朝日通",
+   "kana": "あさひどおり",
+   "ko": "아사히도리",
+   "koSource": "rule",
+   "en": "Asahidori",
+   "lat": 31.594697,
+   "lng": 130.557283
+  },
+  {
+   "code": "I06",
+   "ja": "いづろ通",
+   "kana": "いづろどおり",
+   "ko": "이즈로도리",
+   "koSource": "rule",
+   "en": "Izurodori",
+   "lat": 31.592286,
+   "lng": 130.557683
+  },
+  {
+   "code": "I07",
+   "ja": "天文館通",
+   "kana": "てんもんかんどおり",
+   "ko": "덴몬칸도리",
+   "koSource": "rule",
+   "en": "Tenmonkandori",
+   "lat": 31.590711,
+   "lng": 130.5553
+  },
+  {
+   "code": "I08",
+   "ja": "高見馬場",
+   "kana": "たかみばば",
+   "ko": "다카미바바",
+   "koSource": "rule",
+   "en": "Takamibaba",
+   "lat": 31.588465,
+   "lng": 130.550502
+  },
+  {
+   "code": "I09",
+   "ja": "甲東中学校前",
+   "kana": "こうとうちゅうがっこうまえ",
+   "ko": "고토추갓코마에",
+   "koSource": "rule",
+   "en": "Koto chugakko-mae",
+   "lat": 31.585956,
+   "lng": 130.552964
+  },
+  {
+   "code": "I10",
+   "ja": "新屋敷",
+   "kana": "しんやしき",
+   "ko": "신야시키",
+   "koSource": "rule",
+   "en": "Shinyashiki",
+   "lat": 31.584136,
+   "lng": 130.553675
+  },
+  {
+   "code": "I11",
+   "ja": "武之橋",
+   "kana": "たけのはし",
+   "ko": "다케노하시",
+   "koSource": "rule",
+   "en": "Takenohashi",
+   "lat": 31.579511,
+   "lng": 130.554083
+  },
+  {
+   "code": "I12",
+   "ja": "二中通",
+   "kana": "にちゅうどおり",
+   "ko": "니추도리",
+   "koSource": "rule",
+   "en": "Nichudori",
+   "lat": 31.577078,
+   "lng": 130.553658
+  },
+  {
+   "code": "I13",
+   "ja": "荒田八幡",
+   "kana": "あらたはちまん",
+   "ko": "아라타하치만",
+   "koSource": "rule",
+   "en": "Aratahachiman",
+   "lat": 31.573606,
+   "lng": 130.553025
+  },
+  {
+   "code": "I14",
+   "ja": "騎射場",
+   "kana": "きしゃば",
+   "ko": "기샤바",
+   "koSource": "rule",
+   "en": "Kishaba",
+   "lat": 31.569575,
+   "lng": 130.552028
+  },
+  {
+   "code": "I15",
+   "ja": "鴨池",
+   "kana": "かもいけ",
+   "ko": "가모이케",
+   "koSource": "rule",
+   "en": "Kamoike",
+   "lat": 31.565239,
+   "lng": 130.550381
+  },
+  {
+   "code": "I16",
+   "ja": "郡元",
+   "kana": "こおりもと",
+   "ko": "고리모토",
+   "koSource": "rule",
+   "en": "Korimoto",
+   "lat": 31.563014,
+   "lng": 130.549419
+  },
+  {
+   "code": "I17",
+   "ja": "郡元南側",
+   "kana": "こおりもとみなみがわ",
+   "ko": "고리모토미나미가와",
+   "koSource": "rule",
+   "en": "Korimoto (South)",
+   "lat": 31.562028,
+   "lng": 130.548742
+  },
+  {
+   "code": "I18",
+   "ja": "涙橋",
+   "kana": "なみだばし",
+   "ko": "나미다바시",
+   "koSource": "rule",
+   "en": "Namidabashi",
+   "lat": 31.559425,
+   "lng": 130.54695
+  },
+  {
+   "code": "I19",
+   "ja": "南鹿児島駅前",
+   "kana": "みなみかごしまえきまえ",
+   "ko": "미나미카고시마에키마에",
+   "koSource": "rule",
+   "en": "Minami kagoshimaeki-mae",
+   "lat": 31.5554,
+   "lng": 130.544142
+  },
+  {
+   "code": "I20",
+   "ja": "二軒茶屋",
+   "kana": "にけんぢゃや",
+   "ko": "니켄자야",
+   "koSource": "rule",
+   "en": "Nikenjaya",
+   "lat": 31.549986,
+   "lng": 130.541208
+  },
+  {
+   "code": "I21",
+   "ja": "宇宿一丁目",
+   "kana": "うすきいっちょうめ",
+   "ko": "우스키잇초메",
+   "koSource": "rule",
+   "en": "Usuki 1 chome",
+   "lat": 31.546975,
+   "lng": 130.539322
+  },
+  {
+   "code": "I22",
+   "ja": "脇田",
+   "kana": "わきだ",
+   "ko": "와키다",
+   "koSource": "rule",
+   "en": "Wakida",
+   "lat": 31.543997,
+   "lng": 130.537544
+  },
+  {
+   "code": "I23",
+   "ja": "笹貫",
+   "kana": "ささぬき",
+   "ko": "사사누키",
+   "koSource": "rule",
+   "en": "Sasanuki",
+   "lat": 31.539569,
+   "lng": 130.534014
+  },
+  {
+   "code": "I24",
+   "ja": "上塩屋",
+   "kana": "かみしおや",
+   "ko": "가미시오야",
+   "koSource": "rule",
+   "en": "Kamishioya",
+   "lat": 31.534589,
+   "lng": 130.528658
+  },
+  {
+   "code": "I25",
+   "ja": "谷山",
+   "kana": "たにやま",
+   "ko": "다니야마",
+   "koSource": "rule",
+   "en": "Taniyama",
+   "lat": 31.530108,
+   "lng": 130.523408
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/鹿児島市電",
+  "https://ja.wikipedia.org/wiki/鹿児島市電1系統",
+  "https://ja.wikipedia.org/wiki/郡元停留場",
+  "https://www.openstreetmap.org/node/270007902"
+ ],
+ "notes": "鹿児島駅前–天文館通–高見馬場–武之橋–騎射場–郡元–谷山。約7.5分間隔（Wikipedia『鹿児島市電』）。電停番号は実際の番号（I01〜I25）。鹿児島中央駅へは行かない（高見馬場までに2系統へ乗り換え）。郡元は2つの乗り場があり、1系統は郡元(I16)と郡元（南側）(I17)の両方に停車する。駅名標の『郡元（南側）』は括弧を使えないため ja を『郡元南側』とした。高見馬場の座標は日本語版記事の値が加治屋町と同じだったためOpenStreetMap（node 270007902）の値。路線色はWikipedia駅番号テンプレートの色。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

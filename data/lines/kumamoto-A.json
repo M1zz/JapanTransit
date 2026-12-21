@@ -1,0 +1,284 @@
+{
+ "id": "kumamoto.A",
+ "region": "kumamoto",
+ "operator": "熊本市交通局",
+ "operatorKo": "구마모토시 교통국",
+ "operatorEn": "Kumamoto City Transportation Bureau",
+ "nameJa": "熊本市電A系統",
+ "nameKo": "구마모토 시영전차 A계통",
+ "nameEn": "Kumamoto City Tram Line A",
+ "color": "#FF0000",
+ "circular": false,
+ "stations": [
+  {
+   "code": "A01",
+   "ja": "田崎橋",
+   "kana": "たさきばし",
+   "ko": "다사키바시",
+   "koSource": "rule",
+   "en": "Tasakibashi",
+   "lat": 32.785403,
+   "lng": 130.688639
+  },
+  {
+   "code": "A02",
+   "ja": "二本木口",
+   "kana": "にほんぎぐち",
+   "ko": "니혼기구치",
+   "koSource": "rule",
+   "en": "Nihongiguchi",
+   "lat": 32.787153,
+   "lng": 130.689097
+  },
+  {
+   "code": "A03",
+   "ja": "熊本駅前",
+   "kana": "くまもとえきまえ",
+   "ko": "구마모토에키마에",
+   "koSource": "rule",
+   "en": "Kumamoto-ekimae",
+   "lat": 32.789972,
+   "lng": 130.690194
+  },
+  {
+   "code": "A04",
+   "ja": "祇園橋",
+   "kana": "ぎおんばし",
+   "ko": "기온바시",
+   "koSource": "rule",
+   "en": "Gionbashi",
+   "lat": 32.792717,
+   "lng": 130.694489
+  },
+  {
+   "code": "A05",
+   "ja": "呉服町",
+   "kana": "ごふくまち",
+   "ko": "고후쿠마치",
+   "koSource": "rule",
+   "en": "Gofukumachi",
+   "lat": 32.795694,
+   "lng": 130.696889
+  },
+  {
+   "code": "A06",
+   "ja": "河原町",
+   "kana": "かわらまち",
+   "ko": "가와라마치",
+   "koSource": "rule",
+   "en": "Kawaramachi",
+   "lat": 32.794847,
+   "lng": 130.700903
+  },
+  {
+   "code": "A07",
+   "ja": "慶徳校前",
+   "kana": "けいとくこうまえ",
+   "ko": "게이토쿠코마에",
+   "koSource": "rule",
+   "en": "Keitokuko-mae",
+   "lat": 32.797542,
+   "lng": 130.702583
+  },
+  {
+   "code": "A08",
+   "ja": "辛島町",
+   "kana": "からしまちょう",
+   "ko": "가라시마초",
+   "koSource": "rule",
+   "en": "Karashimacho",
+   "lat": 32.799014,
+   "lng": 130.704958
+  },
+  {
+   "code": "A09",
+   "ja": "花畑町",
+   "kana": "はなばたちょう",
+   "ko": "하나바타초",
+   "koSource": "rule",
+   "en": "Hanabatacho",
+   "lat": 32.80125,
+   "lng": 130.705556
+  },
+  {
+   "code": "A10",
+   "ja": "熊本城・市役所前",
+   "kana": "くまもとじょう・しやくしょまえ",
+   "ko": "구마모토조·시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Kumamoto Castle / City Hall",
+   "lat": 32.803194,
+   "lng": 130.707194
+  },
+  {
+   "code": "A11",
+   "ja": "通町筋",
+   "kana": "とおりちょうすじ",
+   "ko": "도리초스지",
+   "koSource": "rule",
+   "en": "Torichosuji",
+   "lat": 32.803306,
+   "lng": 130.709736
+  },
+  {
+   "code": "A12",
+   "ja": "水道町",
+   "kana": "すいどうちょう",
+   "ko": "스이도초",
+   "koSource": "rule",
+   "en": "Suidocho",
+   "lat": 32.802403,
+   "lng": 130.712417
+  },
+  {
+   "code": "A13",
+   "ja": "九品寺交差点",
+   "kana": "くほんじこうさてん",
+   "ko": "구혼지코사텐",
+   "koSource": "rule",
+   "en": "Kuhonjikosaten",
+   "lat": 32.799514,
+   "lng": 130.717875
+  },
+  {
+   "code": "A14",
+   "ja": "交通局前",
+   "kana": "こうつうきょくまえ",
+   "ko": "고쓰쿄쿠마에",
+   "koSource": "rule",
+   "en": "Kotsukyoku-mae",
+   "lat": 32.798172,
+   "lng": 130.719417
+  },
+  {
+   "code": "A15",
+   "ja": "味噌天神前",
+   "kana": "みそてんじんまえ",
+   "ko": "미소텐진마에",
+   "koSource": "rule",
+   "en": "Misotenjin-mae",
+   "lat": 32.795819,
+   "lng": 130.723472
+  },
+  {
+   "code": "A16",
+   "ja": "新水前寺駅前",
+   "kana": "しんすいぜんじえきまえ",
+   "ko": "신스이젠지에키마에",
+   "koSource": "rule",
+   "en": "Shinsuizenji-ekimae",
+   "lat": 32.793431,
+   "lng": 130.727161
+  },
+  {
+   "code": "A17",
+   "ja": "国府",
+   "kana": "こくぶ",
+   "ko": "고쿠부",
+   "koSource": "rule",
+   "en": "Kokubu",
+   "lat": 32.791889,
+   "lng": 130.729292
+  },
+  {
+   "code": "A18",
+   "ja": "水前寺公園",
+   "kana": "すいぜんじこうえん",
+   "ko": "스이젠지코엔",
+   "koSource": "rule",
+   "en": "Suizenji Park",
+   "lat": 32.789667,
+   "lng": 130.732708
+  },
+  {
+   "code": "A19",
+   "ja": "市立体育館前",
+   "kana": "しりつたいいくかんまえ",
+   "ko": "시리쓰타이이쿠칸마에",
+   "koSource": "rule",
+   "en": "Shiritsutaiikukan-mae",
+   "lat": 32.788306,
+   "lng": 130.734875
+  },
+  {
+   "code": "A20",
+   "ja": "商業高校前",
+   "kana": "しょうぎょうこうこうまえ",
+   "ko": "쇼교코코마에",
+   "koSource": "rule",
+   "en": "Shogyokoko-mae",
+   "lat": 32.785403,
+   "lng": 130.739036
+  },
+  {
+   "code": "A21",
+   "ja": "八丁馬場",
+   "kana": "はっちょうばば",
+   "ko": "핫초바바",
+   "koSource": "rule",
+   "en": "Hacchobaba",
+   "lat": 32.783736,
+   "lng": 130.742125
+  },
+  {
+   "code": "A22",
+   "ja": "神水交差点",
+   "kana": "くわみずこうさてん",
+   "ko": "구와미즈코사텐",
+   "koSource": "rule",
+   "en": "Kuwamizu Kosaten",
+   "lat": 32.783431,
+   "lng": 130.746514
+  },
+  {
+   "code": "A23",
+   "ja": "健軍校前",
+   "kana": "けんぐんこうまえ",
+   "ko": "겐군코마에",
+   "koSource": "rule",
+   "en": "Kengunko-mae",
+   "lat": 32.781944,
+   "lng": 130.751
+  },
+  {
+   "code": "A24",
+   "ja": "動植物園入口",
+   "kana": "どうしょくぶつえんいりぐち",
+   "ko": "도쇼쿠부쓰엔이리구치",
+   "koSource": "rule",
+   "en": "Zoological and Botanical Gardens Entrance",
+   "lat": 32.780556,
+   "lng": 130.754736
+  },
+  {
+   "code": "A25",
+   "ja": "健軍交番前",
+   "kana": "けんぐんこうばんまえ",
+   "ko": "겐군코반마에",
+   "koSource": "rule",
+   "en": "Kengunkoban-mae",
+   "lat": 32.779569,
+   "lng": 130.757375
+  },
+  {
+   "code": "A26",
+   "ja": "健軍町",
+   "kana": "けんぐんまち",
+   "ko": "겐군마치",
+   "koSource": "rule",
+   "en": "Kengunmachi",
+   "lat": 32.778389,
+   "lng": 130.761028
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/熊本市交通局",
+  "https://ja.wikipedia.org/wiki/熊本市電A系統"
+ ],
+ "notes": "田崎橋–熊本駅前–辛島町–熊本城・市役所前–通町筋–水前寺公園–健軍町。電停番号は実際の番号（1〜26、英字なし）にAを付けたもの。熊本駅前止まり・交通局前発着などの区間便がある。路線色は系統色（赤）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

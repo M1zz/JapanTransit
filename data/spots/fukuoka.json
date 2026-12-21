@@ -113,6 +113,14 @@
           "exit": null,
           "note": "직결. 나나쿠마선 天神南駅 콘코스 서쪽 끝과 연결",
           "noteEn": "Directly connected at the west end of the concourse of 天神南駅 on the Nanakuma Line."
+        },
+        {
+          "ja": "西鉄福岡",
+          "line": "fukuoka.T",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "니시테쓰 후쿠오카(덴진)역",
+          "noteEn": "Nishitetsu Fukuoka (Tenjin) Station."
         }
       ],
       "tip": "",

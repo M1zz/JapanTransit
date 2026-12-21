@@ -1,0 +1,133 @@
+{
+ "region": "nagasaki",
+ "spots": [
+  {
+   "id": "nagasaki.peace-park",
+   "ko": "나가사키 평화공원",
+   "ja": "平和公園",
+   "en": "Nagasaki Peace Park",
+   "aliases": [
+    "평화공원",
+    "평화기념상",
+    "우라카미 천주당",
+    "浦上天主堂"
+   ],
+   "category": "공원·자연",
+   "lat": 32.775194,
+   "lng": 129.863056,
+   "stations": [
+    {
+     "ja": "平和公園",
+     "line": "nagasaki.T1",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "나가사키역 앞에서 아카사코행. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Tram bound for Akasako from Nagasaki Station. Walking time not verified."
+    },
+    {
+     "ja": "平和公園",
+     "line": "nagasaki.T3",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "나가사키역 앞에서 아카사코행. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Tram bound for Akasako from Nagasaki Station. Walking time not verified."
+    }
+   ],
+   "tip": "원폭자료관은 한 정거장 앞 原爆資料館 정류장",
+   "tipEn": "The Atomic Bomb Museum is one stop earlier, at 原爆資料館.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/長崎電気軌道1号系統",
+    "https://ja.wikipedia.org/wiki/平和公園"
+   ]
+  },
+  {
+   "id": "nagasaki.glover-garden",
+   "ko": "구라바엔 (글로버 가든)",
+   "ja": "グラバー園",
+   "en": "Glover Garden",
+   "aliases": [
+    "글로버 가든",
+    "글로버원",
+    "오우라 천주당",
+    "大浦天主堂",
+    "Oura Cathedral"
+   ],
+   "category": "명소",
+   "lat": 32.734358,
+   "lng": 129.869147,
+   "stations": [
+    {
+     "ja": "大浦天主堂",
+     "line": "nagasaki.T5",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "오우라 천주당과 같은 정류장. 언덕길을 오른다. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Same stop as Oura Cathedral; the way up is a slope. Walking time not verified."
+    }
+   ],
+   "tip": "나가사키역 앞에서는 1호 계통(소후쿠지행)을 타고 新地中華街에서 5호 계통(이시바시행)으로 갈아탄다",
+   "tipEn": "From Nagasaki Station take Route 1 (for Sofukuji) and change at 新地中華街 to Route 5 (for Ishibashi).",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/長崎電気軌道5号系統",
+    "https://ja.wikipedia.org/wiki/長崎電気軌道"
+   ]
+  },
+  {
+   "id": "nagasaki.dejima",
+   "ko": "데지마",
+   "ja": "出島",
+   "en": "Dejima",
+   "aliases": [
+    "데지마 네덜란드 상관 터",
+    "出島和蘭商館跡"
+   ],
+   "category": "명소",
+   "lat": 32.743519,
+   "lng": 129.873019,
+   "stations": [
+    {
+     "ja": "出島",
+     "line": "nagasaki.T1",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "나가사키역 앞에서 소후쿠지행으로 세 정거장. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Three stops from Nagasaki Station on the tram for Sofukuji. Walking time not verified."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/長崎電気軌道1号系統",
+    "https://ja.wikipedia.org/wiki/出島"
+   ]
+  },
+  {
+   "id": "nagasaki.meganebashi",
+   "ko": "메가네바시 (안경다리)",
+   "ja": "眼鏡橋",
+   "en": "Meganebashi (Spectacles Bridge)",
+   "aliases": [
+    "안경교",
+    "안경다리",
+    "나카시마강"
+   ],
+   "category": "명소",
+   "lat": 32.747181,
+   "lng": 129.880081,
+   "stations": [
+    {
+     "ja": "めがね橋",
+     "line": "nagasaki.T5",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가장 가까운 정류장. 걷는 시간은 확인하지 못했다",
+     "noteEn": "The nearest stop. Walking time not verified."
+    }
+   ],
+   "tip": "4호 계통은 2026년 2월부터 운휴 중이라, 나가사키역 앞에서는 3호 계통으로 市役所까지 가서 걷거나 5호 계통으로 갈아탄다",
+   "tipEn": "Route 4 has been suspended since February 2026; from Nagasaki Station take Route 3 to 市役所 and walk or change to Route 5.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/めがね橋停留場",
+    "https://ja.wikipedia.org/wiki/長崎電気軌道5号系統"
+   ]
+  }
+ ]
+}

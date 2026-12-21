@@ -1,0 +1,138 @@
+{
+  "id": "kyoto.E-k",
+  "region": "kyoto",
+  "operator": "叡山電鉄",
+  "operatorKo": "에이잔 전철",
+  "operatorEn": "Eizan Electric Railway",
+  "nameJa": "叡山電鉄 鞍馬線",
+  "nameKo": "에이잔 전철 구라마선",
+  "nameEn": "Eizan Kurama Line",
+  "color": "#FF0000",
+  "circular": false,
+  "stations": [
+    {
+      "code": "E06",
+      "ja": "宝ケ池",
+      "kana": "たからがいけ",
+      "ko": "다카라가이케",
+      "koSource": "wiki",
+      "en": "Takaragaike",
+      "lat": 35.058158,
+      "lng": 135.792342
+    },
+    {
+      "code": "E09",
+      "ja": "八幡前",
+      "kana": "はちまんまえ",
+      "ko": "하치만마에",
+      "koSource": "wiki",
+      "en": "Hachiman-mae",
+      "lat": 35.066431,
+      "lng": 135.792453
+    },
+    {
+      "code": "E10",
+      "ja": "岩倉",
+      "kana": "いわくら",
+      "ko": "이와쿠라",
+      "koSource": "wiki",
+      "en": "Iwakura",
+      "lat": 35.071294,
+      "lng": 135.786639
+    },
+    {
+      "code": "E11",
+      "ja": "木野",
+      "kana": "きの",
+      "ko": "기노",
+      "koSource": "wiki",
+      "en": "Kino",
+      "lat": 35.071164,
+      "lng": 135.776464
+    },
+    {
+      "code": "E12",
+      "ja": "京都精華大前",
+      "kana": "きょうとせいかだいまえ",
+      "ko": "교토세이카다이마에",
+      "koSource": "wiki",
+      "en": "Kyoto-Seikadai-mae",
+      "lat": 35.073092,
+      "lng": 135.768992
+    },
+    {
+      "code": "E13",
+      "ja": "二軒茶屋",
+      "jaSub": "京都産業大学前",
+      "kana": "にけんちゃや",
+      "ko": "니켄차야",
+      "koSource": "wiki",
+      "en": "Nikenchaya",
+      "lat": 35.077794,
+      "lng": 135.765844
+    },
+    {
+      "code": "E14",
+      "ja": "市原",
+      "kana": "いちはら",
+      "ko": "이치하라",
+      "koSource": "wiki",
+      "en": "Ichihara",
+      "lat": 35.088225,
+      "lng": 135.763
+    },
+    {
+      "code": "E15",
+      "ja": "二ノ瀬",
+      "kana": "にのせ",
+      "ko": "니노세",
+      "koSource": "wiki",
+      "en": "Ninose",
+      "lat": 35.097689,
+      "lng": 135.763069
+    },
+    {
+      "code": "E16",
+      "ja": "貴船口",
+      "kana": "きぶねぐち",
+      "ko": "기부네구치",
+      "koSource": "wiki",
+      "en": "Kibuneguchi",
+      "lat": 35.105981,
+      "lng": 135.763792
+    },
+    {
+      "code": "E17",
+      "ja": "鞍馬",
+      "kana": "くらま",
+      "ko": "구라마",
+      "koSource": "wiki",
+      "en": "Kurama",
+      "lat": 35.112969,
+      "lng": 135.772536
+    }
+  ],
+  "throughTermini": {
+    "start": [
+      "出町柳",
+      "修学院"
+    ],
+    "end": []
+  },
+  "continuations": [
+    {
+      "step": -1,
+      "atStation": "宝ケ池",
+      "intoLine": "kyoto.E",
+      "intoStep": -1,
+      "note": "全列車が宝ケ池から叡山本線に直通し出町柳へ（一部修学院止まり）"
+    }
+  ],
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/叡山電鉄鞍馬線",
+    "https://ja.wikipedia.org/wiki/叡山電鉄叡山本線",
+    "https://ja.wikipedia.org/w/api.php (各駅記事のインフォボックス: よみがな・ローマ字・座標、韓国語版リンク)"
+  ],
+  "notes": "駅順・駅番号・種別別停車駅は日本語版Wikipediaの路線記事「駅一覧」の表から機械的に取った（2026年12月取得）。よみがな・ローマ字（長音記号を除去）・座標は各駅記事のインフォボックス（複数事業者の駅は当該事業者の欄）、韓国語名は韓国語版記事名から「역」「정류장」と曖昧さ回避括弧を除いたもの（koSource=rule は記事がないか他社と共用の記事のため外来語表記法で音写）。既存路線と同じ駅は既存ファイルの ja/kana/ko/en をそのまま使った。宝ケ池 E06〜鞍馬 E17 の10駅（宝ケ池は叡山本線と共通、番号は E09 から）、全駅京都市左京区。全列車各駅停車で、すべての列車が叡山本線に直通する（日中は出町柳〜鞍馬が15分間隔。夜間は市原発着・修学院発着あり。2021年9月18日改正ダイヤの記述）。出町柳・修学院を throughTermini.start に入れた。貴船神社へは貴船口、鞍馬寺へは終点の鞍馬。二軒茶屋から先は単線。岩倉は地下鉄烏丸線 国際会館から約1km離れており乗換駅ではない（路線記事のコメント）。二軒茶屋の副駅名「京都産業大学前」は駅一覧の括弧書き。路線色 #FF0000 はWikipedia路線情報の路線色。"
+}

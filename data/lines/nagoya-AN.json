@@ -1,0 +1,136 @@
+{
+  "id": "nagoya.AN",
+  "region": "nagoya",
+  "operator": "名古屋臨海高速鉄道",
+  "operatorKo": "나고야 임해고속철도",
+  "operatorEn": "Nagoya Rinkai Rapid Transit",
+  "nameJa": "あおなみ線",
+  "nameKo": "아오나미선",
+  "nameEn": "Aonami Line",
+  "color": "#334FA0",
+  "circular": false,
+  "stations": [
+    {
+      "code": "AN01",
+      "ja": "名古屋",
+      "kana": "なごや",
+      "ko": "나고야",
+      "koSource": "wiki",
+      "en": "Nagoya",
+      "lat": 35.170694,
+      "lng": 136.881637
+    },
+    {
+      "code": "AN02",
+      "ja": "ささしまライブ",
+      "kana": "ささしまらいぶ",
+      "ko": "사사시마라이브",
+      "koSource": "wiki",
+      "en": "Sasashima-raibu",
+      "lat": 35.161944,
+      "lng": 136.881944
+    },
+    {
+      "code": "AN03",
+      "ja": "小本",
+      "kana": "こもと",
+      "ko": "고모토",
+      "koSource": "wiki",
+      "en": "Komoto",
+      "lat": 35.149167,
+      "lng": 136.861389
+    },
+    {
+      "code": "AN04",
+      "ja": "荒子",
+      "kana": "あらこ",
+      "ko": "아라코",
+      "koSource": "wiki",
+      "en": "Arako",
+      "lat": 35.14,
+      "lng": 136.86175
+    },
+    {
+      "code": "AN05",
+      "ja": "南荒子",
+      "kana": "みなみあらこ",
+      "ko": "미나미아라코",
+      "koSource": "wiki",
+      "en": "Minami-arako",
+      "lat": 35.131667,
+      "lng": 136.861819
+    },
+    {
+      "code": "AN06",
+      "ja": "中島",
+      "kana": "なかじま",
+      "ko": "나카지마",
+      "koSource": "wiki",
+      "en": "Nakajima",
+      "lat": 35.125,
+      "lng": 136.861389
+    },
+    {
+      "code": "AN07",
+      "ja": "港北",
+      "kana": "こうほく",
+      "ko": "고호쿠",
+      "koSource": "wiki",
+      "en": "Kohoku",
+      "lat": 35.114444,
+      "lng": 136.862778
+    },
+    {
+      "code": "AN08",
+      "ja": "荒子川公園",
+      "kana": "あらこがわこうえん",
+      "ko": "아라코가와코엔",
+      "koSource": "wiki",
+      "en": "Arakogawa-koen",
+      "lat": 35.104444,
+      "lng": 136.861194
+    },
+    {
+      "code": "AN09",
+      "ja": "稲永",
+      "kana": "いなえい",
+      "ko": "이나에이",
+      "koSource": "wiki",
+      "en": "Inaei",
+      "lat": 35.091389,
+      "lng": 136.863333
+    },
+    {
+      "code": "AN10",
+      "ja": "野跡",
+      "kana": "のせき",
+      "ko": "노세키",
+      "koSource": "wiki",
+      "en": "Noseki",
+      "lat": 35.075278,
+      "lng": 136.854167
+    },
+    {
+      "code": "AN11",
+      "ja": "金城ふ頭",
+      "kana": "きんじょうふとう",
+      "ko": "긴조후토",
+      "koSource": "wiki",
+      "en": "Kinjo-futo",
+      "lat": 35.048833,
+      "lng": 136.849056,
+      "jaSub": "ポートメッセなごや"
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/名古屋臨海高速鉄道あおなみ線",
+    "https://museum.jr-central.co.jp/access/",
+    "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+  ],
+  "notes": "名古屋 AN01〜金城ふ頭 AN11 の全11駅（信号場・貨物駅を除く）。定期列車はすべて各駅停車（services なし）。日中は毎時4本、朝夕は平日毎時6本、ほぼ全列車が名古屋〜金城ふ頭の全線運転で、朝（平日は夕方も）に稲永発名古屋行きがある（Wikipedia運行形態節）。沿線イベント時だけ名古屋〜金城ふ頭をノンストップで走る臨時列車「ノンストップ」があるが、臨時で時刻表に載らないため収録していない。駅順・駅番号は日本語版Wikipedia『名古屋臨海高速鉄道あおなみ線』駅一覧。【観光】金城ふ頭 AN11 がレゴランド・ジャパンとリニア・鉄道館（徒歩約2分、公式）の最寄り。【乗換】名古屋はJR・地下鉄の名古屋と同名で合流。名鉄名古屋・近鉄名古屋とは名前の違う乗換駅。【表記】金城ふ頭の jaSub「ポートメッセなごや」は駅一覧の括弧書きで、現地の駅名標とは照合していない。路線色 #334FA0 はWikipedia路線情報の路線色。座標は日本語版Wikipedia各駅記事の座標（複数事業者の駅は記事の代表座標）。韓国語名は韓国語版記事名から「역」と曖昧さ回避括弧を除いたもの。よみがな・enは各駅記事インフォボックスの「よみがな」「ローマ字」欄（長音記号は除去）。"
+}

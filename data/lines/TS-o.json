@@ -1,0 +1,68 @@
+{
+ "id": "TS-o",
+ "operator": "東武鉄道",
+ "operatorKo": "도부 철도",
+ "operatorEn": "Tobu Railway",
+ "nameJa": "東武スカイツリーライン（押上〜曳舟）",
+ "nameKo": "도부 스카이트리 라인(오시아게~히키후네)",
+ "nameEn": "Tobu Skytree Line (Oshiage–Hikifune)",
+ "color": "#0067C0",
+ "circular": false,
+ "stations": [
+  {
+   "code": "TS03",
+   "ja": "押上",
+   "kana": "おしあげ",
+   "ko": "오시아게",
+   "koSource": "wiki",
+   "en": "Oshiage",
+   "lat": 35.71075,
+   "lng": 139.812889
+  },
+  {
+   "code": "TS04",
+   "ja": "曳舟",
+   "kana": "ひきふね",
+   "ko": "히키후네",
+   "koSource": "wiki",
+   "en": "Hikifune",
+   "lat": 35.718083,
+   "lng": 139.816722
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "中央林間",
+   "長津田",
+   "鷺沼"
+  ],
+  "end": [
+   "久喜",
+   "南栗橋",
+   "東武動物公園",
+   "北越谷"
+  ]
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/東武伊勢崎線",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・韓国語版リンク) / 各駅記事の駅情報欄（よみがな・ローマ字）"
+ ],
+ "notes": "押上(TS03)〜曳舟(TS04) 1.3km 연결선(정식으로는 とうきょうスカイツリー〜曳舟의 선증 취급). 浅草 쪽 본선과 갈라져 있어 TS 와 따로 넣었다. 이 구간을 달리는 것은 半蔵門線·田園都市線 직통 急行·準急뿐이고 두 역 모두 정차하므로 services 는 비웠다(曳舟부터의 정차역은 TS.json 의 急行·準急). 押上 발착 보통열차는 없다. throughTermini: start 는 押上 너머 半蔵門線·田園都市線 행선지(위키백과 『東武伊勢崎線』 직통운전 절: 中央林間, 일부 長津田·鷺沼), end 는 曳舟 너머 행선지(久喜·南栗橋, 일부 北越谷·東武動物公園). 平日 상행 막차는 押上 종착. 押上의 ja·kana·ko·en·jaSub 는 기존 Z.json 과 같다. 【표기】ja 는 일본어 위키백과 역 문서명, kana·en 은 각 역 문서 정보란의 よみがな·ローマ字(장음 부호 제거, 역명판 실물 미확인), ko 는 한국어 위키백과 문서명에서 '역'과 괄호를 뺀 것. 이미 앱에 있는 역은 기존 파일의 kana·ko·en 을 그대로 썼다. 좌표는 일본어 위키백과 역 문서의 대표점(여러 회사가 쓰는 역은 문서 대표 좌표).",
+ "continuations": [
+  {
+   "step": -1,
+   "atStation": "押上",
+   "intoLine": "Z",
+   "intoStep": -1,
+   "note": "全列車が押上から半蔵門線（渋谷方面）に直通する"
+  },
+  {
+   "step": 1,
+   "atStation": "曳舟",
+   "intoLine": "TS",
+   "intoStep": 1,
+   "note": "曳舟から東武スカイツリーライン（北千住・春日部方面）に入る"
+  }
+ ]
+}

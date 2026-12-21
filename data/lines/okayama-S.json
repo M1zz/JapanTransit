@@ -1,0 +1,115 @@
+{
+ "id": "okayama.S",
+ "region": "okayama",
+ "operator": "岡山電気軌道",
+ "operatorKo": "오카야마 전기궤도",
+ "operatorEn": "Okayama Electric Tramway",
+ "nameJa": "清輝橋線",
+ "nameKo": "세이키바시선",
+ "nameEn": "Seikibashi Line",
+ "color": "#008000",
+ "circular": false,
+ "stations": [
+  {
+   "code": "S01",
+   "ja": "岡山駅前",
+   "kana": "おかやまえきまえ",
+   "ko": "오카야마에키마에",
+   "koSource": "rule",
+   "en": "Okayama-ekimae",
+   "lat": 34.665528,
+   "lng": 133.91975
+  },
+  {
+   "code": "S02",
+   "ja": "西川緑道公園",
+   "kana": "にしがわりょくどうこうえん",
+   "ko": "니시가와료쿠도코엔",
+   "koSource": "wiki",
+   "en": "Nishigawa-ryokudo-koen",
+   "lat": 34.665519,
+   "lng": 133.923117
+  },
+  {
+   "code": "S03",
+   "ja": "柳川",
+   "kana": "やながわ",
+   "ko": "야나가와",
+   "koSource": "wiki",
+   "en": "Yanagawa",
+   "lat": 34.665592,
+   "lng": 133.9256
+  },
+  {
+   "code": "S04",
+   "ja": "郵便局前",
+   "kana": "ゆうびんきょくまえ",
+   "ko": "유빈쿄쿠마에",
+   "koSource": "rule",
+   "en": "Yubinkyoku-mae",
+   "lat": 34.662739,
+   "lng": 133.926183
+  },
+  {
+   "code": "S05",
+   "ja": "田町",
+   "kana": "たまち",
+   "ko": "다마치",
+   "koSource": "rule",
+   "en": "Tamachi",
+   "lat": 34.660742,
+   "lng": 133.926211
+  },
+  {
+   "code": "S06",
+   "ja": "新西大寺町筋",
+   "kana": "しんさいだいじちょうすじ",
+   "ko": "신사이다이지초스지",
+   "koSource": "rule",
+   "en": "Shin-saidaiji-cho-suji",
+   "lat": 34.658653,
+   "lng": 133.926397
+  },
+  {
+   "code": "S07",
+   "ja": "大雲寺前",
+   "kana": "だいうんじまえ",
+   "ko": "다이운지마에",
+   "koSource": "rule",
+   "en": "Daiunji-mae",
+   "lat": 34.656664,
+   "lng": 133.92625
+  },
+  {
+   "code": "S08",
+   "ja": "東中央町",
+   "kana": "ひがしちゅうおうちょう",
+   "ko": "히가시추오초",
+   "koSource": "rule",
+   "en": "Higashi-chuocho",
+   "lat": 34.654608,
+   "lng": 133.926158
+  },
+  {
+   "code": "S09",
+   "ja": "清輝橋",
+   "kana": "せいきばし",
+   "ko": "세이키바시",
+   "koSource": "rule",
+   "en": "Seikibashi",
+   "lat": 34.651702,
+   "lng": 133.925778
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/岡山電気軌道",
+  "https://ja.wikipedia.org/wiki/岡山電気軌道清輝橋線",
+  "https://ja.wikipedia.org/wiki/岡山電気軌道東山本線"
+ ],
+ "notes": "岡山駅前–柳川–清輝橋。岡山駅前–柳川は東山線と同じ線路（番号はS01〜S03）、柳川で南へ分かれる。停留場番号は実際の番号（S01〜S09）。ローマ字は記事の欄が訓令式のため一部ヘボン式に直した。路線色はWikipedia駅番号テンプレートの色名（緑）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

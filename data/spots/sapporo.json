@@ -234,6 +234,14 @@
           "exit": null,
           "note": "약 4분, 3·4초메까지",
           "noteEn": "About 4 min, to the 3- and 4-chome blocks."
+        },
+        {
+          "ja": "狸小路",
+          "line": "sapporo.SC",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "시덴 다누키코지 정류장",
+          "noteEn": "Tanukikoji streetcar stop."
         }
       ],
       "tip": "",
@@ -465,6 +473,14 @@
           "exit": null,
           "note": "직결",
           "noteEn": "Directly connected."
+        },
+        {
+          "ja": "札幌",
+          "line": "sapporo.JR-H",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "JR 삿포로역 건물",
+          "noteEn": "In the JR Sapporo Station building."
         }
       ],
       "tip": "",
@@ -531,6 +547,14 @@
           "exit": null,
           "note": "역 출구가 공원 남쪽 입구",
           "noteEn": "The station exit is at the park's south entrance."
+        },
+        {
+          "ja": "中島公園通",
+          "line": "sapporo.SC",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "시덴 나카지마코엔도리 정류장",
+          "noteEn": "Nakajima-koen-dori streetcar stop."
         }
       ],
       "tip": "",

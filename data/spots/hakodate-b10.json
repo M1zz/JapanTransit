@@ -1,0 +1,153 @@
+{
+ "region": "hakodate",
+ "spots": [
+  {
+   "id": "hakodate.goryokaku",
+   "ko": "고료카쿠",
+   "ja": "五稜郭",
+   "en": "Goryokaku",
+   "aliases": [
+    "오릉곽",
+    "고료카쿠 타워",
+    "고료카쿠 공원",
+    "五稜郭タワー",
+    "五稜郭公園"
+   ],
+   "category": "명소",
+   "lat": 41.7969,
+   "lng": 140.756961,
+   "stations": [
+    {
+     "ja": "五稜郭公園前",
+     "line": "hakodate.T2",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "고료카쿠 타워 공식 안내 기준 徒歩約10分. 하코다테역 앞에서 유노카와행으로 약 16분",
+     "noteEn": "About 10 min on foot per Goryokaku Tower's official site. About 16 min by tram (for Yunokawa) from Hakodate Station."
+    },
+    {
+     "ja": "五稜郭公園前",
+     "line": "hakodate.T5",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "고료카쿠 타워 공식 안내 기준 徒歩約10分. 하코다테역 앞에서 유노카와행으로 약 16분",
+     "noteEn": "About 10 min on foot per Goryokaku Tower's official site. About 16 min by tram (for Yunokawa) from Hakodate Station."
+    }
+   ],
+   "sources": [
+    "https://www.goryokaku-tower.co.jp/access/",
+    "https://ja.wikipedia.org/wiki/五稜郭"
+   ]
+  },
+  {
+   "id": "hakodate.ropeway",
+   "ko": "하코다테야마 로프웨이",
+   "ja": "函館山ロープウェイ",
+   "en": "Mt. Hakodate Ropeway",
+   "aliases": [
+    "하코다테산",
+    "하코다테 야경",
+    "하코다테야마",
+    "函館山"
+   ],
+   "category": "전망대",
+   "lat": 41.760921,
+   "lng": 140.714177,
+   "stations": [
+    {
+     "ja": "十字街",
+     "line": "hakodate.T2",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "난부자카 언덕을 올라 산로쿠역까지 徒歩10分(Wikipedia 기준)",
+     "noteEn": "10 min on foot up Nambu-zaka slope to the lower station (per Wikipedia)."
+    },
+    {
+     "ja": "十字街",
+     "line": "hakodate.T5",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "난부자카 언덕을 올라 산로쿠역까지 徒歩10分(Wikipedia 기준)",
+     "noteEn": "10 min on foot up Nambu-zaka slope to the lower station (per Wikipedia)."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/函館山ロープウェイ",
+    "https://ja.wikipedia.org/wiki/十字街停留場",
+    "https://334.co.jp/access/",
+    "https://www.openstreetmap.org/node/326603233"
+   ]
+  },
+  {
+   "id": "hakodate.kanemori",
+   "ko": "가네모리 아카렌가 창고",
+   "ja": "金森赤レンガ倉庫",
+   "en": "Kanemori Red Brick Warehouse",
+   "aliases": [
+    "아카렌가 창고",
+    "붉은 벽돌 창고",
+    "베이 에어리어"
+   ],
+   "category": "쇼핑",
+   "lat": 41.766111,
+   "lng": 140.7175,
+   "stations": [
+    {
+     "ja": "十字街",
+     "line": "hakodate.T2",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 기준 徒歩約5分. 하코다테역 앞에서 야치가시라·돗쿠마에행으로 약 5분",
+     "noteEn": "About 5 min on foot per the official site. About 5 min by tram (for Yachigashira or Dock-mae) from Hakodate Station."
+    },
+    {
+     "ja": "十字街",
+     "line": "hakodate.T5",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 기준 徒歩約5分. 하코다테역 앞에서 야치가시라·돗쿠마에행으로 약 5분",
+     "noteEn": "About 5 min on foot per the official site. About 5 min by tram (for Yachigashira or Dock-mae) from Hakodate Station."
+    }
+   ],
+   "sources": [
+    "https://hakodate-kanemori.com/access",
+    "https://ja.wikipedia.org/wiki/十字街停留場"
+   ]
+  },
+  {
+   "id": "hakodate.yunokawa-onsen",
+   "ko": "유노카와 온천",
+   "ja": "湯の川温泉",
+   "en": "Yunokawa Onsen",
+   "aliases": [
+    "유노카와",
+    "유노카와 온센"
+   ],
+   "category": "명소",
+   "lat": 41.779722,
+   "lng": 140.785556,
+   "stations": [
+    {
+     "ja": "湯の川温泉",
+     "line": "hakodate.T2",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "온천가 입구 정류장. 숙소마다 거리가 다르다",
+     "noteEn": "The stop at the entrance to the hot-spring district; distance depends on your inn."
+    },
+    {
+     "ja": "湯の川温泉",
+     "line": "hakodate.T5",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "온천가 입구 정류장. 숙소마다 거리가 다르다",
+     "noteEn": "The stop at the entrance to the hot-spring district; distance depends on your inn."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/湯の川温泉停留場",
+    "https://ja.wikipedia.org/wiki/湯の川温泉 (北海道)"
+   ]
+  }
+ ]
+}

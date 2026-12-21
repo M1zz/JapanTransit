@@ -1,0 +1,167 @@
+{
+  "region": "hakone",
+  "spots": [
+    {
+      "id": "hakone.hakone-yumoto-onsen",
+      "ko": "하코네유모토 온천",
+      "ja": "箱根湯本温泉",
+      "en": "Hakone-Yumoto Onsen",
+      "aliases": [
+        "하코네 온천",
+        "유모토 온천",
+        "하코네유모토",
+        "하코네 온천가"
+      ],
+      "category": "명소",
+      "lat": 35.2333,
+      "lng": 139.1035,
+      "stations": [
+        {
+          "ja": "箱根湯本",
+          "line": "hakone.OH",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "역 앞이 바로 온천 마을. 역 앞 로터리에서 료칸 송영버스가 다닌다. 신주쿠에서 로망스카(유료)로 갈아타지 않고 올 수 있다",
+          "noteEn": "The onsen town starts right at the station; ryokan shuttle buses leave from the station rotary. Direct from Shinjuku by Romancecar (extra fare)."
+        }
+      ],
+      "tip": "고라 방면 등산전차는 여기서 갈아탄다",
+      "tipEn": "Change here for the mountain train toward Gora.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/箱根温泉",
+        "https://www.hakonenavi.jp/transportation/station/hakone-yumoto/"
+      ]
+    },
+    {
+      "id": "hakone.open-air-museum",
+      "ko": "조각의 숲 미술관",
+      "ja": "彫刻の森美術館",
+      "en": "Hakone Open-Air Museum",
+      "aliases": [
+        "하코네 조각의 숲",
+        "조코쿠노모리 미술관",
+        "하코네 야외 미술관",
+        "피카소관"
+      ],
+      "category": "박물관·미술관",
+      "lat": 35.2447,
+      "lng": 139.0515,
+      "stations": [
+        {
+          "ja": "彫刻の森",
+          "line": "hakone.OH-t",
+          "walkMinutes": 2,
+          "exit": null,
+          "note": "미술관 공식 안내 기준 彫刻の森駅 下車、徒歩2分. 오다와라에서 하코네유모토로 가서 등산전차로 갈아탄다",
+          "noteEn": "2 min on foot from Chokoku-no-Mori Station per the museum's official page. From Odawara go to Hakone-Yumoto and change to the mountain train."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/彫刻の森美術館",
+        "https://www.hakone-oam.or.jp/aboutus/access"
+      ]
+    },
+    {
+      "id": "hakone.gora",
+      "ko": "고라 (고라 공원)",
+      "ja": "強羅（強羅公園）",
+      "en": "Gora (Gora Park)",
+      "aliases": [
+        "고라",
+        "고라 공원",
+        "고라 온천",
+        "강라"
+      ],
+      "category": "공원·자연",
+      "lat": 35.2482,
+      "lng": 139.0436,
+      "stations": [
+        {
+          "ja": "強羅",
+          "line": "hakone.OH-t",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "등산전차 종점. 고라 공원까지 걷는 시간은 공식 안내에서 확인하지 못함. 같은 역 2번선 쪽 개찰구에서 케이블카(소운잔 방면)로 갈아탄다",
+          "noteEn": "Terminus of the mountain train. Walking time to Gora Park not verified from an official page. The cable car toward Sounzan leaves from the gate by platform 2."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/強羅公園",
+        "https://www.hakonenavi.jp/transportation/station/gora/"
+      ]
+    },
+    {
+      "id": "hakone.owakudani",
+      "ko": "오와쿠다니",
+      "ja": "大涌谷",
+      "en": "Owakudani",
+      "aliases": [
+        "오와쿠다니 계곡",
+        "대용곡",
+        "검은 달걀",
+        "하코네 로프웨이"
+      ],
+      "category": "공원·자연",
+      "lat": 35.2419,
+      "lng": 139.0208,
+      "stations": [
+        {
+          "ja": "強羅",
+          "line": "hakone.OH-t",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "걸어서 가는 곳이 아니다. 고라에서 케이블카로 소운잔까지 간 뒤 하코네 로프웨이로 갈아타 다음 역 大涌谷에서 내린다(로프웨이 한 구간 약 10분). 케이블카와 로프웨이는 이 앱의 노선에 없다",
+          "noteEn": "Not walkable. From Gora take the cable car to Sounzan, then the Hakone Ropeway one stop to Owakudani (about 10 min per ropeway section). The cable car and ropeway are not in this app's lines."
+        }
+      ],
+      "tip": "로프웨이는 강풍·악천후나 화산가스 농도에 따라 운휴할 수 있으니 당일 운행 정보를 확인한다",
+      "tipEn": "The ropeway may be suspended for strong wind, bad weather or volcanic gas levels; check the day's status.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/大涌谷",
+        "https://www.hakonenavi.jp/hakone-ropeway/",
+        "https://www.hakonenavi.jp/transportation/station/gora/"
+      ]
+    },
+    {
+      "id": "hakone.ashinoko",
+      "ko": "아시노코 호수",
+      "ja": "芦ノ湖",
+      "en": "Lake Ashi (Ashinoko)",
+      "aliases": [
+        "아시노코",
+        "아시 호수",
+        "하코네 해적선",
+        "도겐다이",
+        "모토하코네"
+      ],
+      "category": "공원·자연",
+      "lat": 35.2097,
+      "lng": 139.0044,
+      "stations": [
+        {
+          "ja": "強羅",
+          "line": "hakone.OH-t",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "걸어서 가는 곳이 아니다. 고라에서 케이블카로 소운잔, 이어서 하코네 로프웨이로 종점 桃源台(호숫가)까지 간다(로프웨이 한 구간 약 10분, 세 구간). 케이블카와 로프웨이는 이 앱의 노선에 없다",
+          "noteEn": "Not walkable. From Gora take the cable car to Sounzan, then the Hakone Ropeway to its last stop Togendai on the lakeshore (three sections, about 10 min each). The cable car and ropeway are not in this app's lines."
+        },
+        {
+          "ja": "箱根湯本",
+          "line": "hakone.OH",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "역 앞에서 하코네 등산버스(元箱根港·桃源台 방면)를 탄다. 버스 소요 시간은 확인하지 못함",
+          "noteEn": "Take a Hakone Tozan Bus from the station (toward Moto-Hakone-ko or Togendai). Bus travel time not verified."
+        }
+      ],
+      "tip": "로프웨이가 쉬는 날에는 하코네유모토에서 버스로 가는 편이 확실하다",
+      "tipEn": "When the ropeway is suspended, the bus from Hakone-Yumoto is the reliable way.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/芦ノ湖",
+        "https://www.hakonenavi.jp/hakone-ropeway/",
+        "https://www.hakonenavi.jp/transportation/station/hakone-yumoto/"
+      ]
+    }
+  ]
+}

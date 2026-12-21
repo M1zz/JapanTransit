@@ -1,0 +1,172 @@
+{
+  "id": "osaka.OM",
+  "region": "osaka",
+  "operator": "大阪モノレール",
+  "operatorKo": "오사카 모노레일",
+  "operatorEn": "Osaka Monorail",
+  "nameJa": "大阪モノレール本線",
+  "nameKo": "오사카 모노레일 본선",
+  "nameEn": "Osaka Monorail Main Line",
+  "color": "#111986",
+  "circular": false,
+  "stations": [
+    {
+      "code": "OM11",
+      "ja": "大阪空港",
+      "kana": "おおさかくうこう",
+      "ko": "오사카 공항",
+      "koSource": "wiki",
+      "en": "Osaka Airport",
+      "lat": 34.791444,
+      "lng": 135.442008
+    },
+    {
+      "code": "OM12",
+      "ja": "蛍池",
+      "kana": "ほたるがいけ",
+      "ko": "호타루가이케",
+      "koSource": "wiki",
+      "en": "Hotarugaike",
+      "lat": 34.794,
+      "lng": 135.449439
+    },
+    {
+      "code": "OM13",
+      "ja": "柴原阪大前",
+      "kana": "しばはらはんだいまえ",
+      "ko": "시바하라한다이마에",
+      "koSource": "wiki",
+      "en": "Shibahara-handai-mae",
+      "lat": 34.800397,
+      "lng": 135.45855
+    },
+    {
+      "code": "OM14",
+      "ja": "少路",
+      "kana": "しょうじ",
+      "ko": "쇼지",
+      "koSource": "wiki",
+      "en": "Shoji",
+      "lat": 34.804272,
+      "lng": 135.475447
+    },
+    {
+      "code": "OM15",
+      "ja": "千里中央",
+      "kana": "せんりちゅうおう",
+      "ko": "센리추오",
+      "koSource": "wiki",
+      "en": "Senri-chuo",
+      "lat": 34.807444,
+      "lng": 135.495111
+    },
+    {
+      "code": "OM16",
+      "ja": "山田",
+      "kana": "やまだ",
+      "ko": "야마다",
+      "koSource": "wiki",
+      "en": "Yamada",
+      "lat": 34.805631,
+      "lng": 135.515578
+    },
+    {
+      "code": "OM17",
+      "ja": "万博記念公園",
+      "kana": "ばんぱくきねんこうえん",
+      "ko": "반파쿠키넨코엔",
+      "koSource": "wiki",
+      "en": "Bampaku-kinen-koen",
+      "lat": 34.806758,
+      "lng": 135.530147
+    },
+    {
+      "code": "OM18",
+      "ja": "宇野辺",
+      "kana": "うのべ",
+      "ko": "우노베",
+      "koSource": "wiki",
+      "en": "Unobe",
+      "lat": 34.808044,
+      "lng": 135.554553
+    },
+    {
+      "code": "OM19",
+      "ja": "南茨木",
+      "kana": "みなみいばらき",
+      "ko": "미나미이바라키",
+      "koSource": "wiki",
+      "en": "Minami-ibaraki",
+      "lat": 34.803278,
+      "lng": 135.564756
+    },
+    {
+      "code": "OM20",
+      "ja": "沢良宜",
+      "kana": "さわらぎ",
+      "ko": "사와라기",
+      "koSource": "wiki",
+      "en": "Sawaragi",
+      "lat": 34.793125,
+      "lng": 135.565706
+    },
+    {
+      "code": "OM21",
+      "ja": "摂津",
+      "kana": "せっつ",
+      "ko": "셋쓰",
+      "koSource": "wiki",
+      "en": "Settsu",
+      "lat": 34.780178,
+      "lng": 135.561369
+    },
+    {
+      "code": "OM22",
+      "ja": "南摂津",
+      "kana": "みなみせっつ",
+      "ko": "미나미셋쓰",
+      "koSource": "wiki",
+      "en": "Minami-settsu",
+      "lat": 34.765431,
+      "lng": 135.568553
+    },
+    {
+      "code": "OM23",
+      "ja": "大日",
+      "kana": "だいにち",
+      "ko": "다이니치",
+      "koSource": "wiki",
+      "en": "Dainichi",
+      "lat": 34.748953,
+      "lng": 135.5788
+    },
+    {
+      "code": "OM24",
+      "ja": "門真市",
+      "kana": "かどまし",
+      "ko": "가도마시",
+      "koSource": "wiki",
+      "en": "Kadoma-shi",
+      "lat": 34.737297,
+      "lng": 135.582569
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "junctionTermini": {
+    "atStation": "万博記念公園",
+    "towardEnd": [
+      "彩都西"
+    ]
+  },
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/大阪モノレール本線",
+    "https://ja.wikipedia.org/wiki/大阪モノレール彩都線",
+    "https://ja.wikipedia.org/w/index.php?action=raw （各駅記事の座標・よみがな・ローマ字）",
+    "https://ja.wikipedia.org/w/api.php （韓国語版リンク）"
+  ],
+  "notes": "大阪モノレール線（本線）大阪空港〜門真市、21.2km・全14駅。駅順・駅番号は日本語版Wikipedia『大阪モノレール本線』駅一覧（2026年12月取得）。【駅番号】公式の駅番号は数字だけ（大阪空港 11 〜 門真市 24）で英字が無いため、code は「OM」を前に付けた OM11〜OM24 とした（OM は公式の記号ではなくこのデータ用）。全列車各駅停車なので services は空。日中は平日10分間隔、土休日は午前10分・午後12分間隔で大阪空港〜門真市の通し運転が基本。早朝・深夜を中心に南茨木・万博記念公園・千里中央止まりがある。【分岐】平日の朝と夕方以降は千里中央発の彩都線直通（彩都西行き）があり、万博記念公園から彩都線（osaka.OM-s）に入って宇野辺・南茨木・門真市方面へは行かない: junctionTermini.towardEnd に「彩都西」。それ以外の時間は万博記念公園で彩都線に乗り換え（大半の列車が接続）。直通は一部の時間帯だけなので continuations は付けていない。門真市〜瓜生堂の延伸（2033年予定）は未開業のため収録していない。【乗換】大阪空港は大阪国際（伊丹）空港ターミナル直結。蛍池（阪急宝塚線 osaka.HK-T）・千里中央（北大阪急行 osaka.KQ）・南茨木（阪急京都線 kyoto.HK）・大日（地下鉄谷町線 osaka.T）・門真市（京阪本線 kyoto.KH）は既存/同時追加の駅と同じ ja で結ばれる（座標は各駅記事のモノレール側、欄が無い駅は記事代表点）。山田は阪急千里線（未収録）の乗換駅。万博記念公園は万博記念公園・太陽の塔・EXPOCITY の最寄り。【表記】副駅名（大阪空港「伊丹空港」・柴原阪大前「市立豊中病院前」）は各駅記事にあるが駅一覧に無く駅名標を確認していないので jaSub に入れていない。英語は各駅記事ローマ字欄（長音記号なし: Osaka Airport, Senri-chuo, Bampaku-kinen-koen, Kadoma-shi）。路線色 #111986 はWikipedia路線情報の路線色。座標は日本語版Wikipedia各駅記事のインフォボックス座標（複数事業者の駅は当該事業者の欄の座標、欄に無い場合は記事代表点）。かな・英語は各駅記事の「よみがな」「ローマ字」欄（英語は長音記号を外した）。韓国語名は日本語版記事の韓国語版リンク先記事名から「역」と曖昧さ回避括弧を除いたもの（既存データと同じ駅は既存の ko をそのまま使った）。"
+}

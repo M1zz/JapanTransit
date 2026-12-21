@@ -1,0 +1,70 @@
+{
+ "region": "sapporo",
+ "spots": [
+  {
+   "id": "sapporo.otaru-canal",
+   "ko": "오타루 운하",
+   "ja": "小樽運河",
+   "en": "Otaru Canal",
+   "aliases": [
+    "오타루",
+    "오타루운하",
+    "小樽"
+   ],
+   "category": "명소",
+   "lat": 43.1997,
+   "lng": 141.0017,
+   "stations": [
+    {
+     "ja": "小樽",
+     "line": "sapporo.JR-S",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "오타루 관광협회 안내 기준 JR小樽駅から徒歩約10分. 역 앞 中央通り를 곧장 내려간다",
+     "noteEn": "About 10 min on foot from JR Otaru Station per the Otaru tourism association. Walk straight down Chuo-dori from the station."
+    }
+   ],
+   "tip": "삿포로역에서 쾌속 에어포트(小樽行き)로 갈아타지 않고 간다. 신치토세 공항에서도 小樽行き 쾌속이면 한 번에 간다",
+   "tipEn": "Rapid Airport trains bound for 小樽 run direct from Sapporo Station, and from New Chitose Airport too.",
+   "sources": [
+    "https://otaru.gr.jp/tourist/otarucanal",
+    "https://ja.wikipedia.org/wiki/小樽運河",
+    "https://ja.wikipedia.org/wiki/エアポート_(列車)"
+   ]
+  },
+  {
+   "id": "sapporo.moiwa-ropeway",
+   "ko": "모이와산 로프웨이",
+   "ja": "札幌もいわ山ロープウェイ",
+   "en": "Mt. Moiwa Ropeway",
+   "aliases": [
+    "모이와야마",
+    "모이와산",
+    "모이와산 전망대",
+    "삿포로 야경",
+    "藻岩山",
+    "もいわ山"
+   ],
+   "category": "전망대",
+   "lat": 43.0225,
+   "lng": 141.3222,
+   "stations": [
+    {
+     "ja": "ロープウェイ入口",
+     "line": "sapporo.SC",
+     "walkMinutes": 11,
+     "exit": null,
+     "note": "공식 안내: 전차 정류장에서 徒歩1分인 무료 셔틀버스 승강장에서 山麓駅까지 버스 2분(15분 간격). 걸으면 승강장에서 徒歩約10分(약 0.5km). 셔틀은 평일 17:17부터, 토·일·공휴일 10:17부터(겨울 10:47부터)",
+     "noteEn": "Per the official site: a free shuttle (every 15 min, 2 min ride) leaves from a stop 1 min from the tram stop to the ropeway base station; on foot it is about 10 min (0.5 km) from that stop. Shuttle runs from 17:17 on weekdays, 10:17 on weekends/holidays (10:47 in winter)."
+    }
+   ],
+   "tip": "좌표는 산 정상(전망대) 기준. 스스키노·니시 4초메에서 시덴을 타고 ロープウェイ入口에서 내린다",
+   "tipEn": "Coordinates are for the summit observatory. Take the streetcar from Susukino or Nishi 4-chome to ロープウェイ入口.",
+   "sources": [
+    "https://mt-moiwa.jp/access/shuttlebus-tram/",
+    "https://ja.wikipedia.org/wiki/藻岩山_(札幌市)",
+    "https://ja.wikipedia.org/wiki/札幌市電"
+   ]
+  }
+ ]
+}

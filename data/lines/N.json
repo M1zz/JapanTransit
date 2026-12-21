@@ -232,6 +232,13 @@
       "intoLine": "SR",
       "intoStep": 1,
       "note": "直通列車はそのまま乗り入れる"
+    },
+    {
+      "step": -1,
+      "atStation": "目黒",
+      "intoLine": "MG",
+      "intoStep": 1,
+      "note": "目黒から東急目黒線（日吉方面）にそのまま直通する"
     }
   ]
 }

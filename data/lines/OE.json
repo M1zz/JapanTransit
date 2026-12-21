@@ -1,0 +1,297 @@
+{
+ "id": "OE",
+ "operator": "小田急電鉄",
+ "operatorKo": "오다큐 전철",
+ "operatorEn": "Odakyu",
+ "nameJa": "小田急江ノ島線",
+ "nameKo": "오다큐 에노시마선",
+ "nameEn": "Odakyu Enoshima Line",
+ "color": "#2288CC",
+ "circular": false,
+ "stations": [
+  {
+   "code": "OH28",
+   "ja": "相模大野",
+   "kana": "さがみおおの",
+   "ko": "사가미오노",
+   "koSource": "wiki",
+   "en": "Sagami-Ono",
+   "lat": 35.531944,
+   "lng": 139.437778
+  },
+  {
+   "code": "OE01",
+   "ja": "東林間",
+   "kana": "ひがしりんかん",
+   "ko": "히가시린칸",
+   "koSource": "wiki",
+   "en": "Higashi-Rinkan",
+   "lat": 35.520556,
+   "lng": 139.438889
+  },
+  {
+   "code": "OE02",
+   "ja": "中央林間",
+   "kana": "ちゅうおうりんかん",
+   "ko": "주오린칸",
+   "koSource": "wiki",
+   "en": "Chuo-Rinkan",
+   "lat": 35.507639,
+   "lng": 139.445278
+  },
+  {
+   "code": "OE03",
+   "ja": "南林間",
+   "kana": "みなみりんかん",
+   "ko": "미나미린칸",
+   "koSource": "wiki",
+   "en": "Minami-Rinkan",
+   "lat": 35.495694,
+   "lng": 139.447917
+  },
+  {
+   "code": "OE04",
+   "ja": "鶴間",
+   "kana": "つるま",
+   "ko": "쓰루마",
+   "koSource": "wiki",
+   "en": "Tsuruma",
+   "lat": 35.490278,
+   "lng": 139.450833
+  },
+  {
+   "code": "OE05",
+   "ja": "大和",
+   "kana": "やまと",
+   "ko": "야마토",
+   "koSource": "wiki",
+   "en": "Yamato",
+   "lat": 35.47,
+   "lng": 139.461389
+  },
+  {
+   "code": "OE06",
+   "ja": "桜ヶ丘",
+   "kana": "さくらがおか",
+   "ko": "사쿠라가오카",
+   "koSource": "wiki",
+   "en": "Sakuragaoka",
+   "lat": 35.450556,
+   "lng": 139.465833
+  },
+  {
+   "code": "OE07",
+   "ja": "高座渋谷",
+   "kana": "こうざしぶや",
+   "ko": "고자시부야",
+   "koSource": "wiki",
+   "en": "Koza-Shibuya",
+   "lat": 35.4325,
+   "lng": 139.464722
+  },
+  {
+   "code": "OE08",
+   "ja": "長後",
+   "kana": "ちょうご",
+   "ko": "조고",
+   "koSource": "wiki",
+   "en": "Chogo",
+   "lat": 35.4125,
+   "lng": 139.465556,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE09",
+   "ja": "湘南台",
+   "kana": "しょうなんだい",
+   "ko": "쇼난다이",
+   "koSource": "wiki",
+   "en": "Shonandai",
+   "lat": 35.396389,
+   "lng": 139.466667,
+   "region": "yokohama"
+  },
+  {
+   "code": "OE10",
+   "ja": "六会日大前",
+   "kana": "むつあいにちだいまえ",
+   "ko": "무쓰아이니치다이마에",
+   "koSource": "wiki",
+   "en": "Mutsuai-Nichidai-mae",
+   "lat": 35.383611,
+   "lng": 139.470833,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE11",
+   "ja": "善行",
+   "kana": "ぜんぎょう",
+   "ko": "젠교",
+   "koSource": "wiki",
+   "en": "Zengyo",
+   "lat": 35.362778,
+   "lng": 139.473194,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE12",
+   "ja": "藤沢本町",
+   "kana": "ふじさわほんまち",
+   "ko": "후지사와혼마치",
+   "koSource": "wiki",
+   "en": "Fujisawa-hommachi",
+   "lat": 35.348056,
+   "lng": 139.476111,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE13",
+   "ja": "藤沢",
+   "kana": "ふじさわ",
+   "ko": "후지사와",
+   "koSource": "wiki",
+   "en": "Fujisawa",
+   "lat": 35.338889,
+   "lng": 139.487222,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE14",
+   "ja": "本鵠沼",
+   "kana": "ほんくげぬま",
+   "ko": "혼쿠게누마",
+   "koSource": "wiki",
+   "en": "Hon-Kugenuma",
+   "lat": 35.330833,
+   "lng": 139.475,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE15",
+   "ja": "鵠沼海岸",
+   "kana": "くげぬまかいがん",
+   "ko": "구게누마카이간",
+   "koSource": "wiki",
+   "en": "Kugenuma-kaigan",
+   "lat": 35.320833,
+   "lng": 139.471111,
+   "region": "kamakura"
+  },
+  {
+   "code": "OE16",
+   "ja": "片瀬江ノ島",
+   "kana": "かたせえのしま",
+   "ko": "가타세에노시마",
+   "koSource": "wiki",
+   "en": "Katase-Enoshima",
+   "lat": 35.308889,
+   "lng": 139.483333,
+   "region": "kamakura"
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "新宿",
+   "町田",
+   "北千住"
+  ],
+  "end": []
+ },
+ "continuations": [
+  {
+   "step": -1,
+   "atStation": "相模大野",
+   "intoLine": "OH",
+   "intoStep": -1,
+   "note": "新宿行きの快速急行・急行・ロマンスカーはそのまま小田原線に入る。相模大野止まりの各駅停車は乗り換え"
+  }
+ ],
+ "services": [
+  {
+   "id": "romancecarEnoshima",
+   "signWords": [
+    "えのしま"
+   ],
+   "nameKo": "로망스카 에노시마",
+   "nameEn": "Romancecar Enoshima",
+   "stops": [
+    "相模大野",
+    "大和",
+    "藤沢",
+    "片瀬江ノ島"
+   ],
+   "paid": true,
+   "note": "特急ロマンスカー「えのしま」（新宿〜片瀬江ノ島、一部は藤沢まで）。全席指定・特急券が必要。基本の停車駅は新宿・新百合ヶ丘・相模大野・大和・藤沢・片瀬江ノ島。平日は下り1本・上り3本だけで、土休日は下り6本・上り8本。土休日には千代田線北千住発着の「メトロえのしま」もある。夕方の下りは「ホームウェイ」の名前になる。"
+  },
+  {
+   "id": "kaisokuKyuko",
+   "signWords": [
+    "快速急行"
+   ],
+   "nameKo": "쾌속급행",
+   "nameEn": "Rapid Express",
+   "stops": [
+    "相模大野",
+    "中央林間",
+    "大和",
+    "湘南台",
+    "藤沢"
+   ],
+   "note": "新宿〜藤沢を結ぶ（日中毎時3本）。全列車が藤沢止まりで、片瀬江ノ島へは藤沢で各駅停車に乗り換える。"
+  },
+  {
+   "id": "kyuko",
+   "signWords": [
+    "急行"
+   ],
+   "nameKo": "급행",
+   "nameEn": "Express",
+   "stops": [
+    "相模大野",
+    "中央林間",
+    "南林間",
+    "大和",
+    "長後",
+    "湘南台",
+    "藤沢",
+    "片瀬江ノ島"
+   ],
+   "note": "朝夕のみ。下りはすべて藤沢行き。片瀬江ノ島発着は早朝の上りなどごく一部で、本鵠沼・鵠沼海岸は通過する。"
+  },
+  {
+   "id": "local",
+   "signWords": [
+    "各駅停車",
+    "各停"
+   ],
+   "nameKo": "각역정차",
+   "nameEn": "Local",
+   "stops": [
+    "相模大野",
+    "東林間",
+    "中央林間",
+    "南林間",
+    "鶴間",
+    "大和",
+    "桜ヶ丘",
+    "高座渋谷",
+    "長後",
+    "湘南台",
+    "六会日大前",
+    "善行",
+    "藤沢本町",
+    "藤沢",
+    "本鵠沼",
+    "鵠沼海岸",
+    "片瀬江ノ島"
+   ],
+   "note": "各駅に停車。藤沢で進行方向が変わるため、運転は相模大野（町田）〜藤沢と藤沢〜片瀬江ノ島に分かれていて、片瀬江ノ島へは藤沢で乗り換えるのが基本。"
+  }
+ ],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/小田急江ノ島線",
+  "https://ja.wikipedia.org/wiki/小田急ロマンスカー",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+ ],
+ "notes": "駅順・駅番号・停車駅は日本語版Wikipedia『小田急江ノ島線』駅一覧の表から機械的に取った。相模大野は小田原線の駅番号 OH28 のまま。【地域】相模原市・大和市の駅（相模大野〜高座渋谷）は tokyo、藤沢市の長後〜片瀬江ノ島は kamakura。ただし湘南台（藤沢市）は既存の横浜市営地下鉄ブルーライン B01 が region \"yokohama\" で収録されているため、乗換駅として合流するよう yokohama にした（地域ルールとは食い違う。調整者に報告）。【運転】快速急行は2022年3月改正から全列車藤沢折り返し。藤沢はスイッチバック駅で、藤沢〜片瀬江ノ島は主に線内折り返しの各駅停車。ロマンスカーの停車駅はWikipedia『小田急ロマンスカー』江ノ島線系統の「基本的に新宿・新百合ヶ丘・相模大野・大和・藤沢・片瀬江ノ島」に基づく（列車により差がある可能性、公式時刻表とは未照合）。throughTermini.start は小田原線方面の行先（北千住はメトロえのしま）。【乗換】片瀬江ノ島は江ノ電の江ノ島・湘南モノレールの湘南江の島とは別の駅（徒歩連絡）。中央林間は東急田園都市線、大和は相鉄本線、藤沢はJR東海道線・江ノ電と乗り換え。【表記】路線色 #2288CC はWikipedia路線情報の路線色。駅名の ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの、en は日本語版Wikipedia各駅記事のローマ字欄から長音記号を除いたもの（駅名標の実物は未確認）、座標は各駅記事の代表点。既存路線にある駅は既存ファイルの表記に合わせた。「○○最寄駅」などの副駅名は jaSub に入れていない。"
+}

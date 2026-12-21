@@ -1,0 +1,49 @@
+{
+ "region": "osaka",
+ "spots": [
+  {
+   "id": "osaka.expo70-park",
+   "ko": "만박기념공원 (태양의 탑)",
+   "ja": "万博記念公園",
+   "en": "Expo '70 Commemorative Park",
+   "aliases": [
+    "태양의 탑",
+    "太陽の塔",
+    "반파쿠 기념공원",
+    "엑스포 70 기념공원",
+    "만국박람회 기념공원",
+    "국립민족학박물관",
+    "엑스포시티",
+    "EXPOCITY"
+   ],
+   "category": "공원·자연",
+   "lat": 34.809639,
+   "lng": 135.532306,
+   "stations": [
+    {
+     "ja": "万博記念公園",
+     "line": "osaka.OM",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 北へ徒歩約5分 으로 自然文化園 中央口. 태양의 탑까지는 약 10분(위키백과), 일본정원 정문까지는 약 15분",
+     "noteEn": "About 5 min north to the Natural and Cultural Gardens central gate per the official guide. About 10 min to the Tower of the Sun (per Wikipedia) and about 15 min to the Japanese Garden main gate."
+    },
+    {
+     "ja": "公園東口",
+     "line": "osaka.OM-s",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 西へ徒歩約5分 으로 自然文化園 東口. 낮에는 万博記念公園역에서 사이토선으로 갈아타 한 정거장",
+     "noteEn": "About 5 min west to the east gate per the official guide. In the daytime, change to the Saito Line at 万博記念公園 and ride one stop."
+    }
+   ],
+   "tip": "우메다에서는 미도스지선·기타오사카큐코로 千里中央 까지 가서 모노레일로 두 정거장. 이타미 공항(大阪空港역)에서는 모노레일로 갈아타지 않고 온다",
+   "tipEn": "From Umeda, ride the Midosuji Line / Kita-Osaka Kyuko to 千里中央, then the monorail two stops. From Itami Airport (大阪空港 Station) the monorail runs here directly.",
+   "sources": [
+    "https://www.expo70-park.jp/guide/access/",
+    "https://ja.wikipedia.org/wiki/太陽の塔",
+    "https://ja.wikipedia.org/wiki/大阪モノレール本線"
+   ]
+  }
+ ]
+}

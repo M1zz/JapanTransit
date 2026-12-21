@@ -1,0 +1,298 @@
+{
+  "id": "JM",
+  "operator": "JR東日本",
+  "operatorKo": "JR 동일본",
+  "operatorEn": "JR East",
+  "nameJa": "武蔵野線",
+  "nameKo": "무사시노선",
+  "nameEn": "Musashino Line",
+  "color": "#F15A22",
+  "circular": false,
+  "throughTermini": {
+    "start": [],
+    "end": [
+      "東京",
+      "南船橋",
+      "新習志野",
+      "海浜幕張"
+    ]
+  },
+  "junctionTermini": {
+    "atStation": "武蔵浦和",
+    "towardStart": [
+      "大宮"
+    ]
+  },
+  "services": [],
+  "stations": [
+    {
+      "code": "JM35",
+      "ja": "府中本町",
+      "kana": "ふちゅうほんまち",
+      "ko": "후추혼마치",
+      "koSource": "wiki",
+      "en": "Fuchuhommachi",
+      "lat": 35.666194,
+      "lng": 139.477194
+    },
+    {
+      "code": "JM34",
+      "ja": "北府中",
+      "kana": "きたふちゅう",
+      "ko": "기타후추",
+      "koSource": "wiki",
+      "en": "Kita-Fuchu",
+      "lat": 35.680778,
+      "lng": 139.471806
+    },
+    {
+      "code": "JM33",
+      "ja": "西国分寺",
+      "kana": "にしこくぶんじ",
+      "ko": "니시코쿠분지",
+      "koSource": "wiki",
+      "en": "Nishi-Kokubunji",
+      "lat": 35.699778,
+      "lng": 139.465722
+    },
+    {
+      "code": "JM32",
+      "ja": "新小平",
+      "kana": "しんこだいら",
+      "ko": "신코다이라",
+      "koSource": "wiki",
+      "en": "Shin-Kodaira",
+      "lat": 35.730806,
+      "lng": 139.4705
+    },
+    {
+      "code": "JM31",
+      "ja": "新秋津",
+      "kana": "しんあきつ",
+      "ko": "신아키쓰",
+      "koSource": "wiki",
+      "en": "Shin-Akitsu",
+      "lat": 35.777867,
+      "lng": 139.493386
+    },
+    {
+      "code": "JM30",
+      "ja": "東所沢",
+      "kana": "ひがしところざわ",
+      "ko": "히가시토코로자와",
+      "koSource": "wiki",
+      "en": "Higashi-Tokorozawa",
+      "lat": 35.794722,
+      "lng": 139.514167
+    },
+    {
+      "code": "JM29",
+      "ja": "新座",
+      "kana": "にいざ",
+      "ko": "니자",
+      "koSource": "wiki",
+      "en": "Niiza",
+      "lat": 35.803847,
+      "lng": 139.556364
+    },
+    {
+      "code": "JM28",
+      "ja": "北朝霞",
+      "kana": "きたあさか",
+      "ko": "기타아사카",
+      "koSource": "wiki",
+      "en": "Kita-Asaka",
+      "lat": 35.81545,
+      "lng": 139.587186
+    },
+    {
+      "code": "JM27",
+      "ja": "西浦和",
+      "kana": "にしうらわ",
+      "ko": "니시우라와",
+      "koSource": "wiki",
+      "en": "Nishi-Urawa",
+      "lat": 35.844214,
+      "lng": 139.627919
+    },
+    {
+      "code": "JM26",
+      "ja": "武蔵浦和",
+      "kana": "むさしうらわ",
+      "ko": "무사시우라와",
+      "koSource": "wiki",
+      "en": "Musashi-Urawa",
+      "lat": 35.846114,
+      "lng": 139.647967
+    },
+    {
+      "code": "JM25",
+      "ja": "南浦和",
+      "kana": "みなみうらわ",
+      "ko": "미나미우라와",
+      "koSource": "wiki",
+      "en": "Minami-Urawa",
+      "lat": 35.847681,
+      "lng": 139.66915
+    },
+    {
+      "code": "JM24",
+      "ja": "東浦和",
+      "kana": "ひがしうらわ",
+      "ko": "히가시우라와",
+      "koSource": "wiki",
+      "en": "Higashi-Urawa",
+      "lat": 35.864111,
+      "lng": 139.704639
+    },
+    {
+      "code": "JM23",
+      "ja": "東川口",
+      "kana": "ひがしかわぐち",
+      "ko": "히가시카와구치",
+      "koSource": "wiki",
+      "en": "Higashi-Kawaguchi",
+      "lat": 35.875222,
+      "lng": 139.744139
+    },
+    {
+      "code": "JM22",
+      "ja": "南越谷",
+      "kana": "みなみこしがや",
+      "ko": "미나미코시가야",
+      "koSource": "wiki",
+      "en": "Minami-Koshigaya",
+      "lat": 35.876111,
+      "lng": 139.790472
+    },
+    {
+      "code": "JM21",
+      "ja": "越谷レイクタウン",
+      "kana": "こしがやれいくたうん",
+      "ko": "고시가야 레이크타운",
+      "koSource": "wiki",
+      "en": "Koshigaya-Laketown",
+      "lat": 35.876353,
+      "lng": 139.822178
+    },
+    {
+      "code": "JM20",
+      "ja": "吉川",
+      "kana": "よしかわ",
+      "ko": "요시카와",
+      "koSource": "wiki",
+      "en": "Yoshikawa",
+      "lat": 35.876547,
+      "lng": 139.843742
+    },
+    {
+      "code": "JM19",
+      "ja": "吉川美南",
+      "kana": "よしかわみなみ",
+      "ko": "요시카와미나미",
+      "koSource": "wiki",
+      "en": "Yoshikawaminami",
+      "lat": 35.868056,
+      "lng": 139.858167
+    },
+    {
+      "code": "JM18",
+      "ja": "新三郷",
+      "kana": "しんみさと",
+      "ko": "신미사토",
+      "koSource": "wiki",
+      "en": "Shim-Misato",
+      "lat": 35.858667,
+      "lng": 139.869342
+    },
+    {
+      "code": "JM17",
+      "ja": "三郷",
+      "kana": "みさと",
+      "ko": "미사토",
+      "koSource": "wiki",
+      "en": "Misato",
+      "lat": 35.844833,
+      "lng": 139.88675
+    },
+    {
+      "code": "JM16",
+      "ja": "南流山",
+      "kana": "みなみながれやま",
+      "ko": "미나미나가레야마",
+      "koSource": "wiki",
+      "en": "Minami-Nagareyama",
+      "lat": 35.838028,
+      "lng": 139.903889
+    },
+    {
+      "code": "JM15",
+      "ja": "新松戸",
+      "kana": "しんまつど",
+      "ko": "신마쓰도",
+      "koSource": "wiki",
+      "en": "Shim-Matsudo",
+      "lat": 35.825417,
+      "lng": 139.921111
+    },
+    {
+      "code": "JM14",
+      "ja": "新八柱",
+      "kana": "しんやはしら",
+      "ko": "신야하시라",
+      "koSource": "wiki",
+      "en": "Shin-Yahashira",
+      "lat": 35.791944,
+      "lng": 139.938333
+    },
+    {
+      "code": "JM13",
+      "ja": "東松戸",
+      "kana": "ひがしまつど",
+      "ko": "히가시마쓰도",
+      "koSource": "wiki",
+      "en": "Higashi-Matsudo",
+      "lat": 35.770611,
+      "lng": 139.943806
+    },
+    {
+      "code": "JM12",
+      "ja": "市川大野",
+      "kana": "いちかわおおの",
+      "ko": "이치카와오노",
+      "koSource": "wiki",
+      "en": "Ichikawaono",
+      "lat": 35.755,
+      "lng": 139.951389
+    },
+    {
+      "code": "JM11",
+      "ja": "船橋法典",
+      "kana": "ふなばしほうてん",
+      "ko": "후나바시호텐",
+      "koSource": "wiki",
+      "en": "Funabashihoten",
+      "lat": 35.73085,
+      "lng": 139.966569
+    },
+    {
+      "code": "JM10",
+      "ja": "西船橋",
+      "kana": "にしふなばし",
+      "ko": "니시후나바시",
+      "koSource": "wiki",
+      "en": "Nishi-Funabashi",
+      "lat": 35.707417,
+      "lng": 139.959083
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/武蔵野線",
+    "https://ja.wikipedia.org/wiki/むさしの号",
+    "https://ja.wikipedia.org/wiki/しもうさ号",
+    "https://ja.wikipedia.org/wiki/京葉線",
+    "https://ja.wikipedia.org/w/index.php?action=raw (각 역 문서: 좌표·よみがな)",
+    "https://www.wikidata.org/w/api.php (wbgetentities: 한국어·영어 위키백과 문서 제목)"
+  ],
+  "notes": "역 순서·번호(JM35 府中本町〜JM10 西船橋)는 일본어 위키백과 『武蔵野線』 駅一覧(府中本町駅 - 西船橋駅間). 번호가 府中本町 쪽이 크므로 파일은 번호 내림차순이다. 鶴見〜府中本町의 화물 전용 구간(武蔵野南線)과 화물역은 넣지 않았다. 노선색 #F15A22 는 같은 문서 정보 상자의 路線色. 2013년 3월 개정으로 東京 직통 열차도 京葉線 안까지 각 역 정차가 되어, 이 노선 안에서는 모든 정기 열차가 각 역에 선다 → services 는 비웠다. 역 이름 읽기(kana)와 좌표는 각 역의 일본어 위키백과 문서(駅情報 よみがな·座標)에서, 한국어 표기는 그 문서에 연결된 한국어 위키백과 문서 제목에서(koSource=wiki), 영어 표기는 영어 위키백과 문서 제목에서 장음 부호를 뺀 것이다. 여러 회사가 함께 쓰는 역은 이 노선 회사의 승강장 좌표를 골랐다. 【京葉線 직통】 대부분의 열차가 西船橋에서 京葉線으로 들어간다. 낮에는 1시간 6편이 東京행과 南船橋행으로 번갈아 다니고, 아침·저녁에는 西船橋 종착·海浜幕張행·新習志野행도 있다 → throughTermini.end. 東京행은 西船橋 다음에 市川塩浜·新浦安·舞浜(디즈니)·葛西臨海公園·新木場…東京 순으로 서고, 南船橋행은 舞浜·東京 쪽으로 가지 않는다. 【continuations 를 달지 못한 이유】 기존 JE(京葉線) 파일에는 西船橋가 없다(西船橋는 京葉線 지선 위의 역). 앱의 continuations 는 두 노선이 같은 역을 공유해야 성립하므로 西船橋↔JE 는 지금 구조로 표현할 수 없다. 그 결과 앱은 武蔵野線에서 舞浜·東京(京葉線)으로 '갈아타지 않고 그대로 가는' 경로를 만들지 못한다(보고서에 대안 적음). JE 쪽은 이미 種別 'musashino' 와 junctionTermini(市川塩浜)로 이 직통 열차를 다룬다. 【大宮 직통】 しもうさ号(海浜幕張·新習志野·西船橋 방면 ↔ 大宮)는 武蔵浦和에서 화물선으로 갈라져 大宮로 간다 → junctionTermini.towardStart=大宮(西浦和·北朝霞·府中本町 쪽으로 가지 않는다). むさしの号(八王子·府中本町 ↔ 大宮)는 北朝霞 다음에 갈라져 西浦和를 지나지 않고 大宮로 가며, 八王子 발착편은 新小平에서 中央線 쪽으로 갈라져 北府中·府中本町에 서지 않는다. junctionTermini 는 한 곳만 적을 수 있어 むさしの号(하루 몇 편)는 넣지 못했다: 府中本町 쪽에서 '大宮行'을 타면 西浦和·武蔵浦和·南浦和에 가지 못하고, 大宮발 '八王子行'은 府中本町에 가지 않는다. 【그 밖의 행선지】 아침·밤에 東所沢·南越谷 발착, 평일 아침 吉川美南 시발이 있다(선내 행선지라 따로 적지 않음). 【환승】 府中本町(南武線 JN), 西国分寺(中央線), 新秋津(西武池袋線 秋津: 걸어서 가는 다른 역), 北朝霞(東武東上線 朝霞台), 武蔵浦和(埼京線), 南浦和(京浜東北線), 東川口(埼玉高速鉄道), 南越谷(東武 新越谷), 南流山(つくばエクスプレス), 新松戸(常磐線各駅停車 JL), 新八柱(京成松戸線 八柱), 東松戸(北総線·成田スカイアクセス), 西船橋(総武線各駅停車·東西線·東葉高速線)."
+}

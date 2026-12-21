@@ -1,0 +1,60 @@
+{
+ "id": "fukuoka.D",
+ "region": "fukuoka",
+ "operator": "西日本鉄道",
+ "operatorKo": "니시테쓰 (서일본철도)",
+ "operatorEn": "Nishitetsu",
+ "nameJa": "西鉄太宰府線",
+ "nameKo": "니시테쓰 다자이후선",
+ "nameEn": "Nishitetsu Dazaifu Line",
+ "color": "#1065AB",
+ "circular": false,
+ "stations": [
+  {
+   "code": "T13",
+   "ja": "西鉄二日市",
+   "kana": "にしてつふつかいち",
+   "ko": "니시테쓰후쓰카이치",
+   "koSource": "wiki",
+   "en": "Nishitetsu-Futsukaichi",
+   "lat": 33.501964,
+   "lng": 130.517636
+  },
+  {
+   "code": "D01",
+   "ja": "西鉄五条",
+   "kana": "にしてつごじょう",
+   "ko": "니시테쓰고조",
+   "koSource": "wiki",
+   "en": "Nishitetsu-Gojo",
+   "lat": 33.511311,
+   "lng": 130.526308
+  },
+  {
+   "code": "D02",
+   "ja": "太宰府",
+   "kana": "だざいふ",
+   "ko": "다자이후",
+   "koSource": "wiki",
+   "en": "Dazaifu",
+   "lat": 33.519036,
+   "lng": 130.531408
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "西鉄小郡"
+  ],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/西鉄太宰府線",
+  "https://ja.wikipedia.org/wiki/西鉄天神大牟田線",
+  "https://www.nishitetsu.jp/train/rosen/",
+  "https://www.dazaifutenmangu.or.jp/access",
+  "https://ja.wikipedia.org/w/index.php?action=raw (各駅記事)",
+  "https://ko.wikipedia.org/ (駅記事の有無)"
+ ],
+ "notes": "西鉄二日市（T13）〜西鉄五条（D01）〜太宰府（D02）の2.4km。全列車が各駅に停車するため services は空（天神発の「急行 太宰府ゆき」も線内は各駅停車で、幕は急行のまま）。毎時4本・約15分間隔、大半が線内折り返し（日本語版Wikipedia『西鉄太宰府線』運行形態）。天神からの直通は午前中の下り（天神→太宰府）だけで、天神大牟田線側の continuations に入れた。太宰府発の一部（午前中）は西鉄二日市から天神大牟田線の西鉄小郡まで行く（throughTermini.start）。太宰府→天神の直通は記事に書かれておらず、帰りは西鉄二日市で乗り換え。正月三が日は天神〜太宰府の直通急行「初詣号」が両方向に走る（臨時、未反映）。日中の一部は観光列車「旅人」（追加料金なし）。【色】#1065AB はWikipedia路線情報の路線色（天神大牟田線と同色）。西鉄二日市の駅番号は天神大牟田線の T13 を使った。座標・かな・ローマ字は日本語版Wikipedia各駅記事のインフォボックス（複数事業者の駅は記事の先頭＝当該事業者の座標）。en はローマ字欄から長音記号を除いたもの。ko は韓国語版Wikipediaに同名記事があり本文に日本語駅名が載っているものを wiki、見つからなかったものは外来語表記法による rule。"
+}

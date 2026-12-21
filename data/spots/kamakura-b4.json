@@ -1,0 +1,288 @@
+{
+  "region": "kamakura",
+  "spots": [
+    {
+      "id": "kamakura.tsurugaoka-hachimangu",
+      "ko": "쓰루가오카하치만구",
+      "ja": "鶴岡八幡宮",
+      "en": "Tsurugaoka Hachimangu",
+      "aliases": [
+        "쓰루가오카 하치만구",
+        "츠루가오카 하치만구",
+        "하치만구",
+        "가마쿠라 신사"
+      ],
+      "category": "신사·절",
+      "lat": 35.3261,
+      "lng": 139.5564,
+      "stations": [
+        {
+          "ja": "鎌倉",
+          "line": "JO",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "에노덴 안내 기준 鎌倉駅から徒歩10分. 고마치도리나 와카미야오지를 따라 북쪽으로 걷는다",
+          "noteEn": "About 10 min on foot from Kamakura Station per Enoden's guide. Walk north along Komachi-dori or Wakamiya Oji."
+        },
+        {
+          "ja": "鎌倉",
+          "line": "kamakura.EN",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "에노덴 안내 기준 鎌倉駅から徒歩10分",
+          "noteEn": "About 10 min on foot from Kamakura Station per Enoden's guide."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/鶴岡八幡宮",
+        "https://www.enoden.co.jp/train/station/kamakura/"
+      ]
+    },
+    {
+      "id": "kamakura.daibutsu",
+      "ko": "가마쿠라 대불 (고토쿠인)",
+      "ja": "鎌倉大仏（高徳院）",
+      "en": "Great Buddha of Kamakura (Kotoku-in)",
+      "aliases": [
+        "가마쿠라 대불",
+        "가마쿠라 다이부쓰",
+        "고토쿠인",
+        "대불",
+        "큰 불상"
+      ],
+      "category": "신사·절",
+      "lat": 35.3167,
+      "lng": 139.5361,
+      "stations": [
+        {
+          "ja": "長谷",
+          "line": "kamakura.EN",
+          "walkMinutes": 7,
+          "exit": null,
+          "note": "고토쿠인 공식 안내 기준 長谷駅で下車、徒歩約7分 (에노덴 안내는 徒歩10分). 가마쿠라역이나 후지사와역에서 에노덴으로 갈아탄다",
+          "noteEn": "About 7 min on foot from Hase Station per Kotoku-in's official page (Enoden's guide says 10 min). Change to the Enoden at Kamakura or Fujisawa."
+        }
+      ],
+      "tip": "하세데라와 걸어서 가까워 함께 둘러보기 좋다",
+      "tipEn": "Hasedera is a short walk away, so the two are easy to visit together.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/高徳院",
+        "https://www.kotoku-in.jp/access.html",
+        "https://www.enoden.co.jp/train/station/hase/"
+      ]
+    },
+    {
+      "id": "kamakura.hasedera",
+      "ko": "하세데라",
+      "ja": "長谷寺",
+      "en": "Hasedera Temple",
+      "aliases": [
+        "하세데라 절",
+        "하세 관음",
+        "가마쿠라 하세데라",
+        "수국 절"
+      ],
+      "category": "신사·절",
+      "lat": 35.3125,
+      "lng": 139.5329,
+      "stations": [
+        {
+          "ja": "長谷",
+          "line": "kamakura.EN",
+          "walkMinutes": 5,
+          "exit": null,
+          "note": "에노덴 안내 기준 長谷駅より徒歩5分",
+          "noteEn": "About 5 min on foot from Hase Station per Enoden's guide."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/長谷寺 (鎌倉市)",
+        "https://www.enoden.co.jp/train/station/hase/"
+      ]
+    },
+    {
+      "id": "kamakura.komachi-dori",
+      "ko": "고마치도리",
+      "ja": "小町通り",
+      "en": "Komachi-dori Street",
+      "aliases": [
+        "코마치도리",
+        "고마치 거리",
+        "가마쿠라 먹자골목",
+        "고마치도오리"
+      ],
+      "category": "쇼핑",
+      "lat": 35.319,
+      "lng": 139.5506,
+      "stations": [
+        {
+          "ja": "鎌倉",
+          "line": "JO",
+          "walkMinutes": 1,
+          "exit": "東口",
+          "note": "JR鎌倉駅東口から徒歩1分. 동쪽 출구 왼편의 붉은 도리이가 입구",
+          "noteEn": "1 min on foot from the East Exit of JR Kamakura Station. The red torii to the left of the exit is the entrance."
+        },
+        {
+          "ja": "鎌倉",
+          "line": "kamakura.EN",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "에노덴 가마쿠라역은 서쪽에 있어 역 반대편(동쪽 출구 쪽)으로 건너가야 한다. 걷는 시간은 확인하지 못함",
+          "noteEn": "The Enoden platforms are on the west side, so cross to the East Exit side. Walking time not verified."
+        }
+      ],
+      "tip": "거리를 끝까지 걸으면 쓰루가오카하치만구 앞으로 이어진다",
+      "tipEn": "Walk to the end of the street and you come out near Tsurugaoka Hachimangu.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/小町通り",
+        "https://www.walkerplus.com/spot/ar0314s602750/"
+      ]
+    },
+    {
+      "id": "kamakura.enoshima",
+      "ko": "에노시마",
+      "ja": "江の島",
+      "en": "Enoshima",
+      "aliases": [
+        "에노시마 섬",
+        "에노섬",
+        "에노시마 신사",
+        "에노시마 전망대",
+        "江ノ島"
+      ],
+      "category": "명소",
+      "lat": 35.3004,
+      "lng": 139.4796,
+      "stations": [
+        {
+          "ja": "片瀬江ノ島",
+          "line": "OE",
+          "walkMinutes": 15,
+          "exit": null,
+          "note": "에노덴 안내 기준 에노시마 신사(江島神社)까지 片瀬江ノ島駅より徒歩15分. 다리를 건너 섬으로 들어간다",
+          "noteEn": "About 15 min on foot to Enoshima Shrine per Enoden's guide. Cross the bridge to the island."
+        },
+        {
+          "ja": "江ノ島",
+          "line": "kamakura.EN",
+          "walkMinutes": 15,
+          "exit": null,
+          "note": "에노덴 안내 기준 에노시마 신사(江島神社)까지 江ノ島駅より徒歩15分",
+          "noteEn": "About 15 min on foot to Enoshima Shrine per Enoden's guide."
+        },
+        {
+          "ja": "湘南江の島",
+          "line": "kamakura.SMR",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "쇼난 모노레일 종점. 에노덴 에노시마역 바로 근처이지만 섬까지 걷는 시간은 공식 안내에서 확인하지 못함",
+          "noteEn": "Terminus of the Shonan Monorail, right by Enoden's Enoshima Station. Walking time to the island not verified from an official page."
+        }
+      ],
+      "tip": "세 역은 이름이 비슷하지만 서로 다른 역이다. 신주쿠에서는 오다큐(후지사와에서 갈아타 가타세에노시마), 가마쿠라에서는 에노덴, 오후나에서는 쇼난 모노레일이 편하다",
+      "tipEn": "The three stations have similar names but are separate. From Shinjuku take Odakyu (change at Fujisawa for Katase-Enoshima), from Kamakura the Enoden, from Ofuna the Shonan Monorail.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/江の島",
+        "https://ja.wikipedia.org/wiki/江島神社",
+        "https://www.enoden.co.jp/train/station/enoshima/"
+      ]
+    },
+    {
+      "id": "kamakura.kamakurakoko-mae-crossing",
+      "ko": "가마쿠라코코마에 건널목 (슬램덩크)",
+      "ja": "鎌倉高校前の踏切",
+      "en": "Kamakurakokomae Crossing (Slam Dunk)",
+      "aliases": [
+        "슬램덩크 건널목",
+        "슬램덩크 성지",
+        "가마쿠라고교앞",
+        "가마쿠라코코마에",
+        "슬램덩크"
+      ],
+      "category": "명소",
+      "lat": 35.3067,
+      "lng": 139.5006,
+      "stations": [
+        {
+          "ja": "鎌倉高校前",
+          "line": "kamakura.EN",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "역 바로 근처의 건널목(鎌倉高校前1号踏切)으로 애니메이션 슬램덩크 오프닝에 나온다. 걷는 시간은 공식 안내에서 확인하지 못함",
+          "noteEn": "The crossing (Kamakurakokomae No. 1) near the station appears in the Slam Dunk anime opening. Walking time not verified from an official page."
+        }
+      ],
+      "tip": "주민이 사는 동네이고 차가 다니는 길이다. 차도에 서서 사진을 찍지 않는다",
+      "tipEn": "It is a residential area with car traffic. Do not stand in the road to take photos.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/鎌倉高校前駅",
+        "https://www.enoden.co.jp/train/station/kamakurakokomae/"
+      ]
+    },
+    {
+      "id": "kamakura.engakuji",
+      "ko": "엔가쿠지",
+      "ja": "円覚寺",
+      "en": "Engakuji Temple",
+      "aliases": [
+        "엔가쿠지 절",
+        "기타가마쿠라 절",
+        "원각사"
+      ],
+      "category": "신사·절",
+      "lat": 35.3377,
+      "lng": 139.5475,
+      "stations": [
+        {
+          "ja": "北鎌倉",
+          "line": "JO",
+          "walkMinutes": 1,
+          "exit": null,
+          "note": "엔가쿠지 공식 안내 기준 JR横須賀線 北鎌倉駅 下車徒歩1分",
+          "noteEn": "1 min on foot from Kita-Kamakura Station (JR Yokosuka Line) per the temple's official page."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/円覚寺",
+        "https://www.engakuji.or.jp/access/"
+      ]
+    },
+    {
+      "id": "kamakura.kenchoji",
+      "ko": "겐초지",
+      "ja": "建長寺",
+      "en": "Kenchoji Temple",
+      "aliases": [
+        "겐초지 절",
+        "켄초지",
+        "건장사"
+      ],
+      "category": "신사·절",
+      "lat": 35.3318,
+      "lng": 139.5553,
+      "stations": [
+        {
+          "ja": "北鎌倉",
+          "line": "JO",
+          "walkMinutes": 15,
+          "exit": null,
+          "note": "겐초지 공식 안내 기준 北鎌倉駅より徒歩約15分 (버스로는 5분, 建長寺 하차)",
+          "noteEn": "About 15 min on foot from Kita-Kamakura Station per the temple's official page (5 min by bus to 建長寺)."
+        },
+        {
+          "ja": "鎌倉",
+          "line": "JO",
+          "walkMinutes": 30,
+          "exit": null,
+          "note": "겐초지 공식 안내 기준 鎌倉駅より徒歩約30分 (버스로는 10분, 建長寺 하차)",
+          "noteEn": "About 30 min on foot from Kamakura Station per the temple's official page (10 min by bus to 建長寺)."
+        }
+      ],
+      "sources": [
+        "https://ja.wikipedia.org/wiki/建長寺",
+        "https://www.kenchoji.com/access/"
+      ]
+    }
+  ]
+}

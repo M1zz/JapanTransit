@@ -1,0 +1,163 @@
+{
+ "region": "hiroshima",
+ "spots": [
+  {
+   "id": "hiroshima.miyajima",
+   "ko": "미야지마 (이쓰쿠시마 신사)",
+   "ja": "厳島神社（宮島）",
+   "en": "Miyajima (Itsukushima Shrine)",
+   "aliases": [
+    "미야지마",
+    "이쓰쿠시마",
+    "이츠쿠시마 신사",
+    "엄도신사",
+    "바다 위 도리이",
+    "宮島",
+    "嚴島神社"
+   ],
+   "category": "신사·절",
+   "lat": 34.296022,
+   "lng": 132.319894,
+   "stations": [
+    {
+     "ja": "広電宮島口",
+     "line": "hiroshima.M2",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "역 바로 앞 미야지마구치 선착장에서 페리로 약 10분. 섬 선착장에서 신사까지 걷는 시간은 확인하지 못했다",
+     "noteEn": "The Miyajimaguchi ferry pier is right outside; the ferry takes about 10 min. Walking time from the island pier to the shrine is not verified."
+    },
+    {
+     "ja": "宮島口",
+     "line": "hiroshima.JR-R",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "미야지마구치 선착장에서 페리로 약 10분. 선착장은 히로덴 역 쪽이 더 가깝다",
+     "noteEn": "About 10 min by ferry from the Miyajimaguchi pier. The pier is closer to the Hiroden station than to the JR station."
+    }
+   ],
+   "tip": "페리는 JR 서일본 미야지마 페리와 미야지마 마쓰다이 기선 두 회사가 다닌다(철도가 아니라 앱 경로에는 나오지 않는다). 히로시마역·원폭돔에서는 히로덴 2호선이 갈아타지 않고 가지만 약 1시간 걸리고, JR 산요 본선이 더 빠르다",
+   "tipEn": "Two ferry companies (JR West Miyajima Ferry and Miyajima Matsudai Kisen) cross to the island; the ferry is not a rail line, so it does not appear in routes. Hiroden Route 2 runs direct from Hiroshima Station and the A-Bomb Dome but takes about an hour; the JR Sanyo Line is faster.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+    "https://www.miyajima.or.jp/access/access.html",
+    "https://www.hiroden.co.jp/train/route-guide/stop-guide/m38.html"
+   ]
+  },
+  {
+   "id": "hiroshima.genbaku-dome",
+   "ko": "원폭 돔",
+   "ja": "原爆ドーム",
+   "en": "Atomic Bomb Dome",
+   "aliases": [
+    "원폭돔",
+    "겐바쿠 돔",
+    "히로시마 평화기념비",
+    "A-Bomb Dome"
+   ],
+   "category": "명소",
+   "lat": 34.395556,
+   "lng": 132.453611,
+   "stations": [
+    {
+     "ja": "原爆ドーム前",
+     "line": "hiroshima.M2",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "정류장 바로 앞. 히로시마역에서 2호선(미야지마구치행)",
+     "noteEn": "Right in front of the stop. Route 2 (for Miyajima-guchi) from Hiroshima Station."
+    },
+    {
+     "ja": "原爆ドーム前",
+     "line": "hiroshima.M6",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "정류장 바로 앞. 히로시마역에서 6호선(에바행)",
+     "noteEn": "Right in front of the stop. Route 6 (for Eba) from Hiroshima Station."
+    },
+    {
+     "ja": "原爆ドーム前",
+     "line": "hiroshima.M7",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "정류장 바로 앞. 요코가와역에서 7호선",
+     "noteEn": "Right in front of the stop. Route 7 from Yokogawa Station."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/広島電鉄",
+    "https://ja.wikipedia.org/wiki/広島電鉄本線",
+    "https://www.hiroden.co.jp/train/route-guide/stop-guide/m09.html"
+   ]
+  },
+  {
+   "id": "hiroshima.peace-park",
+   "ko": "히로시마 평화기념공원",
+   "ja": "広島平和記念公園",
+   "en": "Hiroshima Peace Memorial Park",
+   "aliases": [
+    "평화공원",
+    "평화기념자료관",
+    "평화기념관",
+    "원폭 자료관",
+    "平和記念資料館",
+    "Peace Memorial Museum"
+   ],
+   "category": "공원·자연",
+   "lat": 34.392728,
+   "lng": 132.452374,
+   "stations": [
+    {
+     "ja": "原爆ドーム前",
+     "line": "hiroshima.M2",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "히로덴 정류장 안내의 주변 시설. 원폭 돔을 지나 강을 건너면 공원. 걷는 시간은 확인하지 못했다",
+     "noteEn": "Listed as a nearby facility in Hiroden's stop guide. Walk past the A-Bomb Dome and cross the river. Walking time not verified."
+    },
+    {
+     "ja": "本通",
+     "line": "hiroshima.M1",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "정류장 부이름이 平和記念公園東(평화기념공원 동쪽). 걷는 시간은 확인하지 못했다",
+     "noteEn": "The stop's sub-name is 平和記念公園東 (Peace Memorial Park East). Walking time not verified."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+    "https://www.hiroden.co.jp/train/route-guide/stop-guide/m09.html"
+   ]
+  },
+  {
+   "id": "hiroshima.shukkeien",
+   "ko": "슛케이엔",
+   "ja": "縮景園",
+   "en": "Shukkeien Garden",
+   "aliases": [
+    "축경원",
+    "슈케이엔",
+    "히로시마 현립미술관"
+   ],
+   "category": "공원·자연",
+   "lat": 34.399722,
+   "lng": 132.467472,
+   "stations": [
+    {
+     "ja": "縮景園前",
+     "line": "hiroshima.M9",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "내리면 바로(공식 안내 下車すぐ)",
+     "noteEn": "Right by the stop, per the official guide."
+    }
+   ],
+   "tip": "히로시마역에서는 1·2·6호선으로 핫초보리(八丁堀)까지 가서 하쿠시마선(9호선)으로 갈아탄다",
+   "tipEn": "From Hiroshima Station take Route 1, 2 or 6 to Hatchobori (八丁堀) and change to the Hakushima Line (Route 9).",
+   "sources": [
+    "https://shukkeien.jp/access/",
+    "https://ja.wikipedia.org/wiki/広島電鉄白島線"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "kamakura.SMR",
+ "region": "kamakura",
+ "operator": "湘南モノレール",
+ "operatorKo": "쇼난 모노레일",
+ "operatorEn": "Shonan Monorail",
+ "nameJa": "湘南モノレール江の島線",
+ "nameKo": "쇼난 모노레일",
+ "nameEn": "Shonan Monorail",
+ "color": "#FF0000",
+ "circular": false,
+ "stations": [
+  {
+   "code": "SMR1",
+   "ja": "大船",
+   "kana": "おおふな",
+   "ko": "오후나",
+   "koSource": "wiki",
+   "en": "Ofuna",
+   "lat": 35.353611,
+   "lng": 139.531111
+  },
+  {
+   "code": "SMR2",
+   "ja": "富士見町",
+   "kana": "ふじみちょう",
+   "ko": "후지미초",
+   "koSource": "wiki",
+   "en": "Fujimicho",
+   "lat": 35.345472,
+   "lng": 139.529306
+  },
+  {
+   "code": "SMR3",
+   "ja": "湘南町屋",
+   "kana": "しょうなんまちや",
+   "ko": "쇼난마치야",
+   "koSource": "wiki",
+   "en": "Shonan-Machiya",
+   "lat": 35.338,
+   "lng": 139.522639
+  },
+  {
+   "code": "SMR4",
+   "ja": "湘南深沢",
+   "kana": "しょうなんふかさわ",
+   "ko": "쇼난후카사와",
+   "koSource": "wiki",
+   "en": "Shonan-Fukasawa",
+   "lat": 35.332861,
+   "lng": 139.518889
+  },
+  {
+   "code": "SMR5",
+   "ja": "西鎌倉",
+   "kana": "にしかまくら",
+   "ko": "니시카마쿠라",
+   "koSource": "wiki",
+   "en": "Nishikamakura",
+   "lat": 35.319306,
+   "lng": 139.504167
+  },
+  {
+   "code": "SMR6",
+   "ja": "片瀬山",
+   "kana": "かたせやま",
+   "ko": "가타세야마",
+   "koSource": "wiki",
+   "en": "Kataseyama",
+   "lat": 35.31725,
+   "lng": 139.496056
+  },
+  {
+   "code": "SMR7",
+   "ja": "目白山下",
+   "kana": "めじろやました",
+   "ko": "메지로야마시타",
+   "koSource": "wiki",
+   "en": "Mejiroyamashita",
+   "lat": 35.313889,
+   "lng": 139.49125
+  },
+  {
+   "code": "SMR8",
+   "ja": "湘南江の島",
+   "kana": "しょうなんえのしま",
+   "ko": "쇼난에노시마",
+   "koSource": "wiki",
+   "en": "Shonan-Enoshima",
+   "lat": 35.311778,
+   "lng": 139.487722
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/湘南モノレール江の島線",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+ ],
+ "notes": "湘南モノレール江の島線 大船 SMR1〜湘南江の島 SMR8 の全線。全列車が各駅停車で、早朝・夜間を除き7.5分間隔。朝晩の一部に湘南深沢発着がある。全駅 kamakura（鎌倉市・藤沢市）。駅番号は実際の SMR1〜SMR8 をそのまま使用。湘南江の島駅は江ノ電の江ノ島・小田急の片瀬江ノ島とは別の駅で、名前が違うため自動では合流しない（transfers 側の対応が必要）。大船はJR東海道線・横須賀線・根岸線と乗り換え。路線色はWikipedia路線情報が「red」とだけ指定しているため #FF0000 とした（公式の色コードは未確認）。駅名の ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの、en は日本語版Wikipedia各駅記事のローマ字欄から長音記号を除いたもの（駅名標の実物は未確認）、座標は各駅記事の代表点。既存路線にある駅は既存ファイルの表記に合わせた。「○○最寄駅」などの副駅名は jaSub に入れていない。"
+}

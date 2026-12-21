@@ -1,0 +1,292 @@
+{
+ "id": "sapporo.SC",
+ "region": "sapporo",
+ "operator": "札幌市電",
+ "operatorKo": "삿포로 시영 전차",
+ "operatorEn": "Sapporo Streetcar",
+ "nameJa": "札幌市電",
+ "nameKo": "삿포로 시덴 (노면전차)",
+ "nameEn": "Sapporo Streetcar",
+ "color": "#FF0000",
+ "circular": true,
+ "circularForwardSign": "内回り",
+ "circularBackwardSign": "外回り",
+ "circularDirectionNote": "停留場番号が増える方向（西4丁目→西15丁目→中央図書館前→すすきの→西4丁目）が内回り。減る方向（西4丁目→すすきの→中央図書館前→西15丁目→西4丁目）が外回り。日本語版Wikipedia『札幌市電』停留場一覧（「番号は西4丁目から内回り方向かつ順番」）による。",
+ "stations": [
+  {
+   "code": "SC01",
+   "ja": "西4丁目",
+   "kana": "にしよんちょうめ",
+   "ko": "니시 4초메",
+   "koSource": "wiki",
+   "en": "Nishi yon chome",
+   "lat": 43.058917,
+   "lng": 141.351944
+  },
+  {
+   "code": "SC02",
+   "ja": "西8丁目",
+   "kana": "にしはっちょうめ",
+   "ko": "니시 8초메",
+   "koSource": "wiki",
+   "en": "Nishi hatchome",
+   "lat": 43.058194,
+   "lng": 141.346556
+  },
+  {
+   "code": "SC03",
+   "ja": "中央区役所前",
+   "kana": "ちゅうおうくやくしょまえ",
+   "ko": "주오쿠야쿠쇼마에",
+   "koSource": "wiki",
+   "en": "Chuo kuyakusho mae",
+   "lat": 43.057472,
+   "lng": 141.340944
+  },
+  {
+   "code": "SC04",
+   "ja": "西15丁目",
+   "kana": "にしじゅうごちょうめ",
+   "ko": "니시 15초메",
+   "koSource": "wiki",
+   "en": "Nishi jugo chome",
+   "lat": 43.056389,
+   "lng": 141.335194
+  },
+  {
+   "code": "SC05",
+   "ja": "西線6条",
+   "kana": "にしせんろくじょう",
+   "ko": "니시센6조",
+   "koSource": "wiki",
+   "en": "Nishisen roku jo",
+   "lat": 43.0515,
+   "lng": 141.335083
+  },
+  {
+   "code": "SC06",
+   "ja": "西線9条旭山公園通",
+   "kana": "にしせんくじょうあさひやまこうえんどおり",
+   "ko": "니시센9조아사히야마코엔도리",
+   "koSource": "wiki",
+   "en": "Nishisen ku jo Asahiyama koen dori",
+   "lat": 43.047722,
+   "lng": 141.3355
+  },
+  {
+   "code": "SC07",
+   "ja": "西線11条",
+   "kana": "にしせんじゅういちじょう",
+   "ko": "니시센11조",
+   "koSource": "wiki",
+   "en": "Nishisen juichi jo",
+   "lat": 43.044417,
+   "lng": 141.335917
+  },
+  {
+   "code": "SC08",
+   "ja": "西線14条",
+   "kana": "にしせんじゅうよじょう",
+   "ko": "니시센14조",
+   "koSource": "wiki",
+   "en": "Nishisen juyo jo",
+   "lat": 43.040639,
+   "lng": 141.336444
+  },
+  {
+   "code": "SC09",
+   "ja": "西線16条",
+   "kana": "にしせんじゅうろくじょう",
+   "ko": "니시센16조",
+   "koSource": "wiki",
+   "en": "Nishisen juroku jo",
+   "lat": 43.037222,
+   "lng": 141.336944
+  },
+  {
+   "code": "SC10",
+   "ja": "ロープウェイ入口",
+   "kana": "ろーぷうぇいいりぐち",
+   "ko": "로프웨이이리구치",
+   "koSource": "wiki",
+   "en": "Ropeway iriguchi",
+   "lat": 43.033861,
+   "lng": 141.337333
+  },
+  {
+   "code": "SC11",
+   "ja": "電車事業所前",
+   "kana": "でんしゃじぎょうしょまえ",
+   "ko": "덴샤지교쇼마에",
+   "koSource": "wiki",
+   "en": "Densha jigyosho mae",
+   "lat": 43.030611,
+   "lng": 141.337694
+  },
+  {
+   "code": "SC12",
+   "ja": "中央図書館前",
+   "kana": "ちゅうおうとしょかんまえ",
+   "ko": "주오토쇼칸마에",
+   "koSource": "wiki",
+   "en": "Chuo toshokan mae",
+   "lat": 43.030417,
+   "lng": 141.340083
+  },
+  {
+   "code": "SC13",
+   "ja": "石山通",
+   "kana": "いしやまどおり",
+   "ko": "이시야마도리",
+   "koSource": "wiki",
+   "en": "Ishiyama dori",
+   "lat": 43.030722,
+   "lng": 141.344222
+  },
+  {
+   "code": "SC14",
+   "ja": "東屯田通",
+   "kana": "ひがしとんでんどおり",
+   "ko": "히가시톤덴도리",
+   "koSource": "wiki",
+   "en": "Higashi tonden dori",
+   "lat": 43.031,
+   "lng": 141.348611
+  },
+  {
+   "code": "SC15",
+   "ja": "幌南小学校前",
+   "kana": "こうなんしょうがっこうまえ",
+   "ko": "고난쇼갓코마에",
+   "koSource": "wiki",
+   "en": "Konan shogakko mae",
+   "lat": 43.032306,
+   "lng": 141.351917
+  },
+  {
+   "code": "SC16",
+   "ja": "山鼻19条",
+   "kana": "やまはなじゅうくじょう",
+   "ko": "야마하나19조",
+   "koSource": "wiki",
+   "en": "Yamahana juku jo",
+   "lat": 43.035083,
+   "lng": 141.351556
+  },
+  {
+   "code": "SC17",
+   "ja": "静修学園前",
+   "kana": "せいしゅうがくえんまえ",
+   "ko": "세이슈가쿠엔마에",
+   "koSource": "wiki",
+   "en": "Seishugakuen mae",
+   "lat": 43.038389,
+   "lng": 141.351167
+  },
+  {
+   "code": "SC18",
+   "ja": "行啓通",
+   "kana": "ぎょうけいどおり",
+   "ko": "교케이도리",
+   "koSource": "wiki",
+   "en": "Gyokei dori",
+   "lat": 43.041611,
+   "lng": 141.35075
+  },
+  {
+   "code": "SC19",
+   "ja": "中島公園通",
+   "kana": "なかじまこうえんどおり",
+   "ko": "나카지마코엔도리",
+   "koSource": "wiki",
+   "en": "Nakajima koen dori",
+   "lat": 43.04575,
+   "lng": 141.350194
+  },
+  {
+   "code": "SC20",
+   "ja": "山鼻9条",
+   "kana": "やまはなくじょう",
+   "ko": "야마하나9조",
+   "koSource": "wiki",
+   "en": "Yamahana ku jo",
+   "lat": 43.048944,
+   "lng": 141.349778
+  },
+  {
+   "code": "SC21",
+   "ja": "東本願寺前",
+   "kana": "ひがしほんがんじまえ",
+   "ko": "히가시혼간지마에",
+   "koSource": "wiki",
+   "en": "Higashi honganji mae",
+   "lat": 43.051694,
+   "lng": 141.349528
+  },
+  {
+   "code": "SC22",
+   "ja": "資生館小学校前",
+   "kana": "しせいかんしょうがっこうまえ",
+   "ko": "시세이칸쇼갓코마에",
+   "koSource": "wiki",
+   "en": "Shiseikan shogakko mae",
+   "lat": 43.055056,
+   "lng": 141.349111
+  },
+  {
+   "code": "SC23",
+   "ja": "すすきの",
+   "kana": "すすきの",
+   "ko": "스스키노",
+   "koSource": "wiki",
+   "en": "Susukino",
+   "lat": 43.055694,
+   "lng": 141.353278
+  },
+  {
+   "code": "SC24",
+   "ja": "狸小路",
+   "kana": "たぬきこうじ",
+   "ko": "다누키코지",
+   "koSource": "wiki",
+   "en": "Tanuki koji",
+   "lat": 43.057278,
+   "lng": 141.352917
+  }
+ ],
+ "directionLandmarks": {
+  "pattern": "方向幕は1周以上回る電車が「内回り 循環」「外回り 循環」、中央図書館前止まりが「内回り 中央図書館前」「外回り 中央図書館前」。「○○方面」という表示規則はなく、majorStations は回る順を示すための目印。",
+  "majorStations": [
+   "西4丁目",
+   "西15丁目",
+   "中央図書館前",
+   "すすきの"
+  ],
+  "内回り": [
+   "西4丁目",
+   "西15丁目",
+   "中央図書館前",
+   "すすきの"
+  ],
+  "外回り": [
+   "西4丁目",
+   "すすきの",
+   "中央図書館前",
+   "西15丁目"
+  ]
+ },
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/札幌市電",
+  "https://ja.wikipedia.org/wiki/西4丁目停留場",
+  "https://ja.wikipedia.org/wiki/すすきの駅",
+  "https://www.stsp.or.jp/business/streetcar/map/",
+  "https://ja.wikipedia.org/w/index.php?action=raw (各停留場記事)",
+  "https://ko.wikipedia.org/ (記事の有無)"
+ ],
+ "notes": "一条線・山鼻西線・山鼻線・都心線の4線は実質1本の環状線（2015年12月20日環状化）なので1路線として収録。全24停留場、全電車が各停留場に停車するため services は空。停留場順・番号（SC01〜SC24）は日本語版Wikipedia『札幌市電』停留場一覧。周回運行が中心で中央図書館前（車庫）止まりがあり、平日朝は西線16条→西4丁目（外回り）・西8丁目→西線16条（内回り）の区間運転がある。平日日中7〜9分間隔、土休日約7.5分間隔。運賃は降りるとき払い、後ろ乗り前降り（札幌市交通事業振興公社の案内）。運行は札幌市交通事業振興公社、施設は札幌市交通局（上下分離）。【乗換】すすきの停留場は地下鉄南北線すすきの駅と同じ名前なので同じ駅として合流する（電停は地上の道路上、地下鉄は地下）。西4丁目↔大通、中央区役所前↔西11丁目、西15丁目↔西18丁目、静修学園前↔幌平橋、山鼻9条↔中島公園は停留場一覧の「接続路線（乗継指定駅）」に載る名前の違う乗換で、transfers.json 側の対応が必要。【色】#FF0000 はWikipedia各停留場記事の駅番号色「red」を展開したもので公式HEXは未確認。en はWikipedia各停留場記事のローマ字欄（「駅名標、市電HPの表記による」と注記あり、例: Nishi yon chome）。座標・かな・ローマ字は日本語版Wikipedia各駅記事のインフォボックス（複数事業者の駅は記事の先頭＝当該事業者の座標）。en はローマ字欄から長音記号を除いたもの。ko は韓国語版Wikipediaに同名記事があり本文に日本語駅名が載っているものを wiki、見つからなかったものは外来語表記法による rule。"
+}

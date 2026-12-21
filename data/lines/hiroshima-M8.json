@@ -1,0 +1,153 @@
+{
+ "id": "hiroshima.M8",
+ "region": "hiroshima",
+ "operator": "広島電鉄",
+ "operatorKo": "히로시마 전철",
+ "operatorEn": "Hiroden (Hiroshima Electric Railway)",
+ "nameJa": "広電8号線",
+ "nameKo": "히로덴 8호선",
+ "nameEn": "Hiroden Route 8",
+ "color": "#E56DB1",
+ "circular": false,
+ "stations": [
+  {
+   "code": "Y04",
+   "ja": "横川",
+   "kana": "よこがわ",
+   "ko": "요코가와",
+   "koSource": "wiki",
+   "en": "Yokogawa",
+   "lat": 34.409631,
+   "lng": 132.450536
+  },
+  {
+   "code": "Y03",
+   "ja": "横川一丁目",
+   "kana": "よこがわいっちょうめ",
+   "ko": "요코가와잇초메",
+   "koSource": "rule",
+   "en": "Yokogawa 1-chome",
+   "lat": 34.40705,
+   "lng": 132.449911
+  },
+  {
+   "code": "Y02",
+   "ja": "別院前",
+   "kana": "べついんまえ",
+   "ko": "베쓰인마에",
+   "koSource": "rule",
+   "en": "Betsuin-mae",
+   "lat": 34.404286,
+   "lng": 132.449289
+  },
+  {
+   "code": "Y01",
+   "ja": "寺町",
+   "kana": "てらまち",
+   "ko": "데라마치",
+   "koSource": "rule",
+   "en": "Tera-machi",
+   "lat": 34.400864,
+   "lng": 132.448133
+  },
+  {
+   "code": "M11",
+   "ja": "十日市町",
+   "kana": "とうかいちまち",
+   "ko": "도카이치마치",
+   "koSource": "rule",
+   "en": "Tokaichi-machi",
+   "lat": 34.39735,
+   "lng": 132.44765
+  },
+  {
+   "code": "M12",
+   "ja": "土橋",
+   "kana": "どばし",
+   "ko": "도바시",
+   "koSource": "rule",
+   "en": "Dobashi",
+   "lat": 34.394475,
+   "lng": 132.446314
+  },
+  {
+   "code": "E01",
+   "ja": "舟入町",
+   "kana": "ふないりまち",
+   "ko": "후나이리마치",
+   "koSource": "rule",
+   "en": "Funairi-machi",
+   "lat": 34.389403,
+   "lng": 132.444978
+  },
+  {
+   "code": "E02",
+   "ja": "舟入本町",
+   "kana": "ふないりほんまち",
+   "ko": "후나이리혼마치",
+   "koSource": "rule",
+   "en": "Funairi-hon-machi",
+   "lat": 34.385714,
+   "lng": 132.442714
+  },
+  {
+   "code": "E03",
+   "ja": "舟入幸町",
+   "kana": "ふないりさいわいちょう",
+   "ko": "후나이리사이와이초",
+   "koSource": "rule",
+   "en": "Funairi-saiwai-cho",
+   "lat": 34.383311,
+   "lng": 132.441183
+  },
+  {
+   "code": "E04",
+   "ja": "舟入川口町",
+   "kana": "ふないりかわぐちちょう",
+   "ko": "후나이리카와구치초",
+   "koSource": "rule",
+   "en": "Funairi-kawaguchi-cho",
+   "lat": 34.380453,
+   "lng": 132.439639
+  },
+  {
+   "code": "E05",
+   "ja": "舟入南",
+   "kana": "ふないりみなみ",
+   "ko": "후나이리미나미",
+   "koSource": "rule",
+   "en": "Funairi-minami",
+   "lat": 34.375125,
+   "lng": 132.437281
+  },
+  {
+   "code": "E06",
+   "ja": "江波",
+   "kana": "えば",
+   "ko": "에바",
+   "koSource": "rule",
+   "en": "Eba",
+   "lat": 34.372436,
+   "lng": 132.435847
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/広島電鉄",
+  "https://ja.wikipedia.org/wiki/広島電鉄本線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宇品線",
+  "https://ja.wikipedia.org/wiki/広島電鉄宮島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄江波線",
+  "https://ja.wikipedia.org/wiki/広島電鉄横川線",
+  "https://ja.wikipedia.org/wiki/広島電鉄皆実線",
+  "https://ja.wikipedia.org/wiki/広島電鉄白島線",
+  "https://ja.wikipedia.org/wiki/広島電鉄循環線",
+  "https://ja.wikipedia.org/wiki/紙屋町停留場",
+  "https://www.hiroden.co.jp/train/route-guide/route-all.html"
+ ],
+ "notes": "横川駅–十日市町–土橋–江波。公式サイトでは日中約20分間隔・約24分（Wikipediaの表は15分）。紙屋町・広島駅へは行かない。系統・停留場は日本語版Wikipedia『広島電鉄』運行系統表（2026年3月28日時点＝循環線開業後）と各路線記事の停留場一覧、および広島電鉄公式『路線一覧・運行系統』（2026年12月21日閲覧）で確認。2025年8月3日の駅前大橋ルート開業後の番号（M01広島駅〜、紙屋町東M07/紙屋町西M08）を使用。旧ルートの猿猴橋町は廃止、的場町・段原一丁目は循環線の停留場。路線色はWikipedia本線記事の系統表の色。駅番号は実際の番号。広島駅停留場・横川駅停留場は駅名標の『駅』を除き ja を『広島』『横川』としてJRと合流させた（かなも ひろしま/よこがわ にそろえた）。広電西広島（己斐）・広島港（宇品）・廿日市市役所前（平良）の括弧は jaSub。紙屋町東と紙屋町西は交差点をはさむ別の乗り場（約150m）で、本線だけを走る系統は両方に停車する。座標・かな・ローマ字は各停留場記事のインフォボックス（紙屋町東/西は同記事の乗り場別座標）。韓国語名は韓国語版Wikipedia記事があれば wiki、なければ かな からの表記法変換（rule）。"
+}

@@ -1,0 +1,132 @@
+{
+ "region": "fukuoka",
+ "spots": [
+  {
+   "id": "fukuoka.dazaifu-tenmangu",
+   "ko": "다자이후 텐만구",
+   "ja": "太宰府天満宮",
+   "en": "Dazaifu Tenmangu Shrine",
+   "aliases": [
+    "다자이후",
+    "다자이후 천만궁",
+    "다자이후 덴만구",
+    "태재부 천만궁",
+    "학문의 신"
+   ],
+   "category": "신사·절",
+   "lat": 33.5215,
+   "lng": 130.5349,
+   "stations": [
+    {
+     "ja": "太宰府",
+     "line": "fukuoka.D",
+     "walkMinutes": 5,
+     "exit": null,
+     "note": "공식 안내 기준 下車後 徒歩5分. 역 앞에서 참배길(参道)을 따라 곧장 걷는다",
+     "noteEn": "5 min on foot per the shrine's access page. Walk straight up the approach street (sando) from the station."
+    }
+   ],
+   "tip": "덴진에서는 西鉄福岡(天神)역에서 天神大牟田線을 타고 西鉄二日市에서 太宰府線으로 갈아탄다(공식 안내 약 35분). 오전에만 덴진발 太宰府行き 직통이 있다",
+   "tipEn": "From Tenjin, take the Nishitetsu Tenjin-Omuta Line from 西鉄福岡(天神) and change at 西鉄二日市 to the Dazaifu Line (about 35 min per the shrine). Direct 太宰府-bound trains run only in the morning.",
+   "sources": [
+    "https://www.dazaifutenmangu.or.jp/access",
+    "https://ja.wikipedia.org/wiki/太宰府天満宮",
+    "https://ja.wikipedia.org/wiki/西鉄太宰府線"
+   ]
+  },
+  {
+   "id": "fukuoka.kyushu-national-museum",
+   "ko": "규슈 국립박물관",
+   "ja": "九州国立博物館",
+   "en": "Kyushu National Museum",
+   "aliases": [
+    "규슈국립박물관",
+    "큐하쿠",
+    "九博"
+   ],
+   "category": "박물관·미술관",
+   "lat": 33.5184,
+   "lng": 130.5383,
+   "stations": [
+    {
+     "ja": "太宰府",
+     "line": "fukuoka.D",
+     "walkMinutes": 15,
+     "exit": null,
+     "note": "위키백과 일본어판 기준 徒歩15分. 다자이후 텐만구 경내에서 무지개 터널(虹のトンネル) 연결통로로 徒歩10分",
+     "noteEn": "About 15 min on foot per Japanese Wikipedia. From Dazaifu Tenmangu it is 10 min via the Rainbow Tunnel walkway."
+    }
+   ],
+   "tip": "다자이후 텐만구와 붙어 있어 함께 보기 좋다",
+   "tipEn": "Right next to Dazaifu Tenmangu, so the two are easy to see together.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/九州国立博物館",
+    "https://www.kyuhaku.jp/visit/visit_top.html"
+   ]
+  },
+  {
+   "id": "fukuoka.yanagawa-kawakudari",
+   "ko": "야나가와 뱃놀이",
+   "ja": "柳川川下り",
+   "en": "Yanagawa River Cruise",
+   "aliases": [
+    "야나가와",
+    "야나가와 가와쿠다리",
+    "야나가와 뱃놀이",
+    "돈코부네",
+    "お堀めぐり",
+    "柳川"
+   ],
+   "category": "명소",
+   "lat": 33.165,
+   "lng": 130.419,
+   "stations": [
+    {
+     "ja": "西鉄柳川",
+     "line": "fukuoka.T",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "야나가와시 관광 공식 안내: 승선장은 西鉄柳川駅에서 걸어서 5~10분 거리에 4곳. 회사마다 승선장과 코스가 다르다",
+     "noteEn": "Per Yanagawa's official tourism site, there are four boarding points 5-10 min on foot from 西鉄柳川 Station; each boat company has its own pier and course."
+    }
+   ],
+   "tip": "덴진(西鉄福岡)에서 특급으로 西鉄柳川까지 갈아타지 않고 간다(특급 요금 없음). 보통 코스는 약 60분",
+   "tipEn": "Take a Limited Express from Tenjin (西鉄福岡) straight to 西鉄柳川 with no change and no surcharge. The standard course takes about 60 min.",
+   "sources": [
+    "https://www.yanagawa-net.com/ohori/",
+    "https://ja.wikipedia.org/wiki/西鉄天神大牟田線",
+    "https://ja.wikipedia.org/wiki/柳川市"
+   ]
+  },
+  {
+   "id": "fukuoka.mojiko-retro",
+   "ko": "모지코 레트로",
+   "ja": "門司港レトロ",
+   "en": "Mojiko Retro",
+   "aliases": [
+    "모지코",
+    "모지항 레트로",
+    "모지코역",
+    "門司港"
+   ],
+   "category": "명소",
+   "lat": 33.9451,
+   "lng": 130.9615,
+   "stations": [
+    {
+     "ja": "門司港",
+     "line": "fukuoka.JA",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "JR 모지코역이 지구의 입구. 공식 안내 기준 小倉駅에서 門司港行き 전철로 약 15분, 博多駅에서 약 1시간 30분",
+     "noteEn": "JR Mojiko Station is the gateway to the district. Per the official guide, about 15 min by train from Kokura and about 1 hr 30 min from Hakata."
+    }
+   ],
+   "sources": [
+    "https://www.mojiko.info/about/access.html",
+    "https://ja.wikipedia.org/wiki/門司港レトロ",
+    "https://ja.wikipedia.org/wiki/鹿児島本線"
+   ]
+  }
+ ]
+}

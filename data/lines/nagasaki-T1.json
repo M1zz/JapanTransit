@@ -1,0 +1,274 @@
+{
+ "id": "nagasaki.T1",
+ "region": "nagasaki",
+ "operator": "長崎電気軌道",
+ "operatorKo": "나가사키 전기궤도",
+ "operatorEn": "Nagasaki Electric Tramway",
+ "nameJa": "1号系統",
+ "nameKo": "1호 계통",
+ "nameEn": "Route 1",
+ "color": "#0000FF",
+ "circular": false,
+ "stations": [
+  {
+   "code": "N11",
+   "ja": "赤迫",
+   "kana": "あかさこ",
+   "ko": "아카사코",
+   "koSource": "rule",
+   "en": "Akasako",
+   "lat": 32.794006,
+   "lng": 129.857364
+  },
+  {
+   "code": "N12",
+   "ja": "住吉",
+   "kana": "すみよし",
+   "ko": "스미요시",
+   "koSource": "rule",
+   "en": "Sumiyoshi",
+   "lat": 32.792153,
+   "lng": 129.859808
+  },
+  {
+   "code": "N13",
+   "ja": "千歳町",
+   "kana": "ちとせまち",
+   "ko": "지토세마치",
+   "koSource": "rule",
+   "en": "Chitose-machi",
+   "lat": 32.789583,
+   "lng": 129.861056
+  },
+  {
+   "code": "N14",
+   "ja": "若葉町",
+   "kana": "わかばまち",
+   "ko": "와카바마치",
+   "koSource": "rule",
+   "en": "Wakaba-machi",
+   "lat": 32.787833,
+   "lng": 129.861667
+  },
+  {
+   "code": "N15",
+   "ja": "長崎大学",
+   "kana": "ながさきだいがく",
+   "ko": "나가사키다이가쿠",
+   "koSource": "rule",
+   "en": "Nagasaki University",
+   "lat": 32.784917,
+   "lng": 129.862389
+  },
+  {
+   "code": "N16",
+   "ja": "岩屋橋",
+   "kana": "いわやばし",
+   "ko": "이와야바시",
+   "koSource": "rule",
+   "en": "Iwayabashi",
+   "lat": 32.782417,
+   "lng": 129.862333
+  },
+  {
+   "code": "N17",
+   "ja": "浦上車庫",
+   "kana": "うらかみしゃこ",
+   "ko": "우라카미샤코",
+   "koSource": "rule",
+   "en": "Urakami Tram Depot",
+   "lat": 32.780097,
+   "lng": 129.861669
+  },
+  {
+   "code": "N18",
+   "ja": "大橋",
+   "kana": "おおはし",
+   "ko": "오하시",
+   "koSource": "rule",
+   "en": "Ohashi",
+   "lat": 32.777953,
+   "lng": 129.861439
+  },
+  {
+   "code": "N19",
+   "ja": "平和公園",
+   "kana": "へいわこうえん",
+   "ko": "헤이와코엔",
+   "koSource": "rule",
+   "en": "Peace Park",
+   "lat": 32.774308,
+   "lng": 129.862008
+  },
+  {
+   "code": "N20",
+   "ja": "原爆資料館",
+   "kana": "げんばくしりょうかん",
+   "ko": "겐바쿠시료칸",
+   "koSource": "rule",
+   "en": "Atomic Bomb Museum",
+   "lat": 32.770528,
+   "lng": 129.863814
+  },
+  {
+   "code": "N21",
+   "ja": "大学病院",
+   "kana": "だいがくびょういん",
+   "ko": "다이가쿠뵤인",
+   "koSource": "rule",
+   "en": "University Hospital",
+   "lat": 32.768778,
+   "lng": 129.866167
+  },
+  {
+   "code": "N22",
+   "ja": "浦上駅前",
+   "kana": "うらかみえきまえ",
+   "ko": "우라카미에키마에",
+   "koSource": "rule",
+   "en": "Urakami-ekimae",
+   "lat": 32.765522,
+   "lng": 129.864189
+  },
+  {
+   "code": "N23",
+   "ja": "茂里町",
+   "kana": "もりまち",
+   "ko": "모리마치",
+   "koSource": "rule",
+   "en": "Mori-machi",
+   "lat": 32.762556,
+   "lng": 129.865139
+  },
+  {
+   "code": "N24",
+   "ja": "スタジアムシティノース",
+   "kana": "すたじあむしてぃのーす",
+   "ko": "스타디움시티 노스",
+   "koSource": "rule",
+   "en": "Stadium City North",
+   "lat": 32.760722,
+   "lng": 129.865417
+  },
+  {
+   "code": "N25",
+   "ja": "スタジアムシティサウス",
+   "kana": "すたじあむしてぃさうす",
+   "ko": "스타디움시티 사우스",
+   "koSource": "rule",
+   "en": "Stadium City South",
+   "lat": 32.758133,
+   "lng": 129.868644
+  },
+  {
+   "code": "N26",
+   "ja": "八千代町",
+   "kana": "やちよまち",
+   "ko": "야치요마치",
+   "koSource": "rule",
+   "en": "Yachiyo-machi",
+   "lat": 32.755222,
+   "lng": 129.870261
+  },
+  {
+   "code": "N27",
+   "ja": "長崎駅前",
+   "kana": "ながさきえきまえ",
+   "ko": "나가사키에키마에",
+   "koSource": "rule",
+   "en": "Nagasaki-ekimae",
+   "lat": 32.752336,
+   "lng": 129.871964
+  },
+  {
+   "code": "N28",
+   "ja": "五島町",
+   "kana": "ごとうまち",
+   "ko": "고토마치",
+   "koSource": "rule",
+   "en": "Goto-machi",
+   "lat": 32.749183,
+   "lng": 129.872292
+  },
+  {
+   "code": "N29",
+   "ja": "大波止",
+   "kana": "おおはと",
+   "ko": "오하토",
+   "koSource": "rule",
+   "en": "Ohato",
+   "lat": 32.745503,
+   "lng": 129.872042
+  },
+  {
+   "code": "N30",
+   "ja": "出島",
+   "kana": "でじま",
+   "ko": "데지마",
+   "koSource": "rule",
+   "en": "Dejima",
+   "lat": 32.743942,
+   "lng": 129.871744
+  },
+  {
+   "code": "N31",
+   "ja": "新地中華街",
+   "kana": "しんちちゅうかがい",
+   "ko": "신치추카가이",
+   "koSource": "rule",
+   "en": "Shinchi Chinatown",
+   "lat": 32.743444,
+   "lng": 129.875611
+  },
+  {
+   "code": "N32",
+   "ja": "西浜町",
+   "kana": "にしはまのまち",
+   "ko": "니시하마노마치",
+   "koSource": "rule",
+   "en": "Nishihamano-machi",
+   "lat": 32.743764,
+   "lng": 129.876081
+  },
+  {
+   "code": "N33",
+   "ja": "観光通",
+   "kana": "かんこうどおり",
+   "ko": "간코도리",
+   "koSource": "rule",
+   "en": "Kanko-dori",
+   "lat": 32.743294,
+   "lng": 129.877992
+  },
+  {
+   "code": "N34",
+   "ja": "思案橋",
+   "kana": "しあんばし",
+   "ko": "시안바시",
+   "koSource": "rule",
+   "en": "Shianbashi",
+   "lat": 32.742731,
+   "lng": 129.880222
+  },
+  {
+   "code": "N35",
+   "ja": "崇福寺",
+   "kana": "そうふくじ",
+   "ko": "소후쿠지",
+   "koSource": "rule",
+   "en": "Sofukuji Temple",
+   "lat": 32.741272,
+   "lng": 129.882506
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/長崎電気軌道",
+  "https://ja.wikipedia.org/wiki/長崎電気軌道1号系統"
+ ],
+ "notes": "赤迫–長崎駅前–出島–新地中華街–西浜町–崇福寺。約5分間隔（Wikipedia『長崎電気軌道』、会社概要2019）。停留場番号は実際の番号（11〜）にNを付けたもの（番号に英字がないため）。新地中華街は31A/31Bの2乗り場をN31にまとめた。赤迫行きのみ停車する昭和町通（13A、住吉–千歳町間）は片方向だけの停留場なので収録していない。5号系統への乗り換えは新地中華街。4号系統（蛍茶屋–崇福寺）は運転士不足で2026年2月18日から休止中、2号系統は深夜1便のみのため、どちらも収録していない。路線色は系統色（青）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

@@ -96,7 +96,8 @@ final class SpotTests: XCTestCase {
                 let line = network.line(a.line)
                 XCTAssertNotNil(line, "\(spot.id): 노선 \(a.line) 없음")
                 XCTAssertNotNil(network.place(for: a, in: spot), "\(spot.id): \(a.ja) 가 \(a.line) 에 없음")
-                XCTAssertEqual(line?.regionID, spot.region, "\(spot.id): 다른 도시 역")
+                // 도시를 넘는 노선(JR 고베선 · 요코스카선)도 있으니 노선이 아니라 그 역의 도시를 본다
+                XCTAssertEqual(network.place(for: a, in: spot)?.region, spot.region, "\(spot.id): 다른 도시 역")
             }
         }
     }
@@ -255,6 +256,53 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertTrue(planner.routes(from: "新宿", to: "osaka/梅田").isEmpty)
     }
 
+    /// 공항과 유명 관광지로 가는 길: 여행자가 가장 아쉬워할 곳은 빠지면 안 된다.
+    func testAirportsAndFamousSights() throws {
+        // (출발, 도착, 타는 노선 차례)
+        let trips: [(String, String, [String])] = [
+            ("sapporo/札幌", "sapporo/新千歳空港", ["sapporo.JR-H"]),                 // 신치토세 공항
+            ("sapporo/小樽", "sapporo/新千歳空港", ["sapporo.JR-S", "sapporo.JR-H"]),
+            ("nagoya/名鉄名古屋", "nagoya/中部国際空港", ["nagoya.NH", "nagoya.TA"]),   // 주부 공항
+            ("fukuoka/西鉄福岡", "fukuoka/太宰府", ["fukuoka.T", "fukuoka.D"]),          // 다자이후
+            ("hiroshima/原爆ドーム前", "hiroshima/広電宮島口", ["hiroshima.M2"]),       // 미야지마
+            ("東京", "kamakura/鎌倉", ["JO"]),                                          // 가마쿠라
+            ("下北沢", "hakone/箱根湯本", ["OH", "hakone.OH"]),                            // 하코네
+            ("東京", "成田空港", ["JO", "JO-n"]),
+            ("sendai/仙台", "sendai/仙台空港", ["sendai.SAT"]),
+            ("kobe/三宮", "kobe/神戸空港", ["kobe.P"]),
+            ("新宿", "高尾山口", ["KO", "KO-t"]),
+            ("kyoto/京都", "kobe/姫路", ["osaka.JR-A"]),
+            ("kyoto/京都", "nara/近鉄奈良", ["kyoto.KN-B", "osaka.KN"]),
+        ]
+        for (from, to, lines) in trips {
+            let routes = planner.routes(from: from, to: to)
+            XCTAssertTrue(routes.contains { $0.segments.map(\.line.id) == lines },
+                          "\(from)→\(to): \(routes.map { $0.segments.map(\.line.id) })")
+        }
+        // 그대로 타고 간다: 메이테쓰 나고야 → 주부 공항, 삿포로 쪽 오타루 → 공항
+        for (from, to) in [("nagoya/名鉄名古屋", "nagoya/中部国際空港"), ("sapporo/小樽", "sapporo/新千歳空港")] {
+            let r = try XCTUnwrap(planner.routes(from: from, to: to).first { $0.segments.count == 2 }, "\(from)→\(to)")
+            XCTAssertTrue(r.staysOnTrain(between: r.segments[0], and: r.segments[1]), "\(from)→\(to)")
+        }
+        // 이름이 다른 역을 걸어서 잇는다: 지하철 하카타 → 덴진 ↔ 니시테쓰 후쿠오카 → 다자이후
+        XCTAssertFalse(planner.routes(from: "fukuoka/博多", to: "fukuoka/太宰府").isEmpty)
+        XCTAssertFalse(planner.routes(from: "浅草", to: "東武日光").isEmpty)
+        // 신주쿠에서는 JR(쇼난신주쿠라인 → 도카이도선)로도 오다큐로도 간다. 어느 쪽이든 마지막은 하코네 등산철도.
+        XCTAssertEqual(planner.routes(from: "新宿", to: "hakone/箱根湯本").first?.segments.last?.line.id, "hakone.OH")
+        XCTAssertEqual(planner.routes(from: "新宿", to: "hakone/強羅").first?.segments.last?.line.id, "hakone.OH-t")
+        XCTAssertFalse(planner.routes(from: "nagasaki/長崎駅前", to: "nagasaki/大浦天主堂").isEmpty)
+    }
+
+    /// 지방으로 묶은 도시는 빠짐없이, 북에서 남으로.
+    func testRegionsAreGroupedByArea() {
+        let network = RailNetwork.shared
+        let groups = network.regionsByArea
+        XCTAssertEqual(groups.flatMap(\.regions).count, network.regions.count)
+        XCTAssertEqual(groups.first?.area, .hokkaido)
+        XCTAssertEqual(groups.first?.regions.map(\.id), ["sapporo", "hakodate"])
+        XCTAssertEqual(Set(network.places.map(\.region)).subtracting(Region.all.map(\.id)), [], "이름 없는 도시가 있다")
+    }
+
     func testSubwayRunsThroughOntoPartnerLines() throws {
         // 지하철이 다른 회사 구간으로 이어 달린다: 갈아타지 않고 그대로 타고 간다.
         for (from, to, first, second) in [("飯田橋", "浦和美園", "N", "SR"), ("東葉勝田台", "大手町", "TR", "T"),
@@ -296,7 +344,8 @@ final class RoutePlannerTests: XCTestCase {
         // 이름만 같은 다른 역은 한 역으로 합쳐지지 않는다. 표지판 글자는 그대로다.
         for (apart, shared, line) in [("kyoto/阪急嵐山", "kyoto/嵐山", "kyoto.HK-A"), ("TX浅草", "浅草", "TX"),
                                       ("osaka/近鉄今里", "osaka/今里", "osaka.KN"), ("kobe/阪神尼崎", "kobe/尼崎", "osaka.HS-N")] {
-            XCTAssertEqual(try XCTUnwrap(n.place(apart), apart).stops.map(\.lineID), [line])
+            // 그 역에 서는 노선이 늘 수 있다(近鉄今里 는 나라선 · 오사카선이 함께 선다)
+            XCTAssertTrue(try XCTUnwrap(n.place(apart), apart).stops.contains { $0.lineID == line }, apart)
             XCTAssertFalse(try XCTUnwrap(n.place(shared), shared).stops.contains { $0.lineID == line }, shared)
         }
         let hankyu = try XCTUnwrap(n.line("kyoto.HK-A"))
@@ -478,7 +527,7 @@ final class TripGuideTests: XCTestCase {
         let one = TripGuide(route: try XCTUnwrap(planner.routes(from: "渋谷", to: "浅草").first))
         XCTAssertEqual(one.steps, [.board(0), .ride(0), .leave])
         // 갈아타기: 미도스지선 → 게이한
-        let two = TripGuide(route: try XCTUnwrap(planner.routes(from: "osaka/梅田", to: "kyoto/祇園四条").first))
+        let two = TripGuide(route: try XCTUnwrap(planner.routes(from: "osaka/梅田", to: "kyoto/祇園四条").first { $0.segments.count == 2 }))
         XCTAssertEqual(two.legs.count, 2)
         XCTAssertEqual(two.steps, [.board(0), .ride(0), .change(0), .board(1), .ride(1), .leave])
     }

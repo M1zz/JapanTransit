@@ -1,0 +1,174 @@
+{
+ "id": "kamakura.EN",
+ "region": "kamakura",
+ "operator": "江ノ島電鉄",
+ "operatorKo": "에노시마 전철",
+ "operatorEn": "Enoden",
+ "nameJa": "江ノ電",
+ "nameKo": "에노덴",
+ "nameEn": "Enoden",
+ "color": "#F6BE18",
+ "circular": false,
+ "stations": [
+  {
+   "code": "EN01",
+   "ja": "藤沢",
+   "kana": "ふじさわ",
+   "ko": "후지사와",
+   "koSource": "wiki",
+   "en": "Fujisawa",
+   "lat": 35.338889,
+   "lng": 139.487222
+  },
+  {
+   "code": "EN02",
+   "ja": "石上",
+   "kana": "いしがみ",
+   "ko": "이시가미",
+   "koSource": "wiki",
+   "en": "Ishigami",
+   "lat": 35.332306,
+   "lng": 139.485556
+  },
+  {
+   "code": "EN03",
+   "ja": "柳小路",
+   "kana": "やなぎこうじ",
+   "ko": "야나기코지",
+   "koSource": "wiki",
+   "en": "Yanagikoji",
+   "lat": 35.327417,
+   "lng": 139.485139
+  },
+  {
+   "code": "EN04",
+   "ja": "鵠沼",
+   "kana": "くげぬま",
+   "ko": "구게누마",
+   "koSource": "wiki",
+   "en": "Kugenuma",
+   "lat": 35.321111,
+   "lng": 139.4825
+  },
+  {
+   "code": "EN05",
+   "ja": "湘南海岸公園",
+   "kana": "しょうなんかいがんこうえん",
+   "ko": "쇼난카이간코엔",
+   "koSource": "wiki",
+   "en": "Shonan-kaigan-koen",
+   "lat": 35.314861,
+   "lng": 139.483722
+  },
+  {
+   "code": "EN06",
+   "ja": "江ノ島",
+   "kana": "えのしま",
+   "ko": "에노시마",
+   "koSource": "wiki",
+   "en": "Enoshima",
+   "lat": 35.310972,
+   "lng": 139.4875
+  },
+  {
+   "code": "EN07",
+   "ja": "腰越",
+   "kana": "こしごえ",
+   "ko": "고시고에",
+   "koSource": "wiki",
+   "en": "Koshigoe",
+   "lat": 35.308333,
+   "lng": 139.493278
+  },
+  {
+   "code": "EN08",
+   "ja": "鎌倉高校前",
+   "kana": "かまくらこうこうまえ",
+   "ko": "가마쿠라코코마에",
+   "koSource": "wiki",
+   "en": "Kamakura-koko-mae",
+   "lat": 35.306694,
+   "lng": 139.500556
+  },
+  {
+   "code": "EN09",
+   "ja": "七里ヶ浜",
+   "kana": "しちりがはま",
+   "ko": "시치리가하마",
+   "koSource": "wiki",
+   "en": "Shichirigahama",
+   "lat": 35.30625,
+   "lng": 139.510278
+  },
+  {
+   "code": "EN10",
+   "ja": "稲村ヶ崎",
+   "kana": "いなむらがさき",
+   "ko": "이나무라가사키",
+   "koSource": "wiki",
+   "en": "Inamuragasaki",
+   "lat": 35.304278,
+   "lng": 139.522278
+  },
+  {
+   "code": "EN11",
+   "ja": "極楽寺",
+   "kana": "ごくらくじ",
+   "ko": "고쿠라쿠지",
+   "koSource": "wiki",
+   "en": "Gokurakuji",
+   "lat": 35.309222,
+   "lng": 139.528722
+  },
+  {
+   "code": "EN12",
+   "ja": "長谷",
+   "kana": "はせ",
+   "ko": "하세",
+   "koSource": "wiki",
+   "en": "Hase",
+   "lat": 35.311306,
+   "lng": 139.536028
+  },
+  {
+   "code": "EN13",
+   "ja": "由比ヶ浜",
+   "kana": "ゆいがはま",
+   "ko": "유이가하마",
+   "koSource": "wiki",
+   "en": "Yuigahama",
+   "lat": 35.312778,
+   "lng": 139.541472
+  },
+  {
+   "code": "EN14",
+   "ja": "和田塚",
+   "kana": "わだづか",
+   "ko": "와다즈카",
+   "koSource": "wiki",
+   "en": "Wadazuka",
+   "lat": 35.313694,
+   "lng": 139.545417
+  },
+  {
+   "code": "EN15",
+   "ja": "鎌倉",
+   "kana": "かまくら",
+   "ko": "가마쿠라",
+   "koSource": "wiki",
+   "en": "Kamakura",
+   "lat": 35.319028,
+   "lng": 139.550417
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/江ノ島電鉄線",
+  "https://ja.wikipedia.org/w/api.php (各駅記事の座標・よみがな・ローマ字・韓国語版リンク)"
+ ],
+ "notes": "江ノ島電鉄線（江ノ電）藤沢 EN01〜鎌倉 EN15 の全線。全列車が各駅停車で、早朝・深夜を除き14分間隔、全線約37分（2023年3月18日改正）。朝夜の一部に極楽寺・江ノ島発着の区間列車がある。全駅 kamakura（藤沢市・鎌倉市）。駅順・駅番号はWikipedia駅一覧の表から（峰ヶ原信号場は除外）。江ノ島駅は小田急の片瀬江ノ島・湘南モノレールの湘南江の島とは別の駅で、名前が違うため自動では合流しない（transfers 側の対応が必要）。藤沢はJR・小田急、鎌倉はJR横須賀線と乗り換え。路線色 #F6BE18 はWikipedia路線情報の路線色。駅名の ko は韓国語版Wikipedia記事名から「역」と曖昧さ回避括弧を除いたもの、en は日本語版Wikipedia各駅記事のローマ字欄から長音記号を除いたもの（駅名標の実物は未確認）、座標は各駅記事の代表点。既存路線にある駅は既存ファイルの表記に合わせた。「○○最寄駅」などの副駅名は jaSub に入れていない。"
+}

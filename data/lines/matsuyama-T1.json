@@ -1,0 +1,237 @@
+{
+ "id": "matsuyama.T1",
+ "region": "matsuyama",
+ "operator": "伊予鉄道",
+ "operatorKo": "이요 철도",
+ "operatorEn": "Iyotetsu",
+ "nameJa": "市内電車 環状線（1・2号線）",
+ "nameKo": "시내전차 순환선 (1·2호선)",
+ "nameEn": "City Tram Loop Line (Routes 1 & 2)",
+ "color": "#FFA500",
+ "circular": true,
+ "stations": [
+  {
+   "code": "T01",
+   "ja": "松山市",
+   "kana": "まつやまし",
+   "ko": "마쓰야마시",
+   "koSource": "wiki",
+   "en": "Matsuyama City",
+   "lat": 33.8356,
+   "lng": 132.7622
+  },
+  {
+   "code": "T02",
+   "ja": "南堀端",
+   "kana": "みなみほりばた",
+   "ko": "미나미호리바타",
+   "koSource": "rule",
+   "en": "Minami-Horibata",
+   "lat": 33.839376,
+   "lng": 132.761262
+  },
+  {
+   "code": "T03",
+   "ja": "西堀端",
+   "kana": "にしほりばた",
+   "ko": "니시호리바타",
+   "koSource": "rule",
+   "en": "Nishi-Horibata",
+   "lat": 33.8401,
+   "lng": 132.758397
+  },
+  {
+   "code": "T04",
+   "ja": "大手町",
+   "kana": "おおてまち",
+   "ko": "오테마치",
+   "koSource": "wiki",
+   "en": "Otemachi",
+   "lat": 33.839744,
+   "lng": 132.755358
+  },
+  {
+   "code": "T05",
+   "ja": "JR松山駅前",
+   "kana": "じぇいあーるまつやまえきまえ",
+   "ko": "JR 마쓰야마에키마에",
+   "koSource": "rule",
+   "en": "JR Matsuyama-ekimae",
+   "lat": 33.841083,
+   "lng": 132.752333
+  },
+  {
+   "code": "T06",
+   "ja": "宮田町",
+   "kana": "みやたちょう",
+   "ko": "미야타초",
+   "koSource": "rule",
+   "en": "Miyatacho",
+   "lat": 33.843921,
+   "lng": 132.752531
+  },
+  {
+   "code": "T07",
+   "ja": "古町",
+   "kana": "こまち",
+   "ko": "고마치",
+   "koSource": "wiki",
+   "en": "Komachi",
+   "lat": 33.847086,
+   "lng": 132.755258
+  },
+  {
+   "code": "T08",
+   "ja": "萱町六丁目",
+   "kana": "かやまちろくちょうめ",
+   "ko": "가야마치로쿠초메",
+   "koSource": "rule",
+   "en": "Kayamachi 6",
+   "lat": 33.8512,
+   "lng": 132.756297
+  },
+  {
+   "code": "T09",
+   "ja": "本町六丁目",
+   "kana": "ほんまちろくちょうめ",
+   "ko": "혼마치로쿠초메",
+   "koSource": "rule",
+   "en": "Hommachi 6",
+   "lat": 33.853542,
+   "lng": 132.759108
+  },
+  {
+   "code": "T10",
+   "ja": "木屋町",
+   "kana": "きやちょう",
+   "ko": "기야초",
+   "koSource": "rule",
+   "en": "Kiyacho",
+   "lat": 33.853511,
+   "lng": 132.760622
+  },
+  {
+   "code": "T11",
+   "ja": "高砂町",
+   "kana": "たかさごちょう",
+   "ko": "다카사고초",
+   "koSource": "rule",
+   "en": "Takasagocho",
+   "lat": 33.851375,
+   "lng": 132.762478
+  },
+  {
+   "code": "T12",
+   "ja": "清水町",
+   "kana": "しみずまち",
+   "ko": "시미즈마치",
+   "koSource": "rule",
+   "en": "Shimizumachi",
+   "lat": 33.849144,
+   "lng": 132.764697
+  },
+  {
+   "code": "T13",
+   "ja": "鉄砲町",
+   "kana": "てっぽうちょう",
+   "ko": "뎃포초",
+   "koSource": "rule",
+   "en": "Teppocho",
+   "lat": 33.848044,
+   "lng": 132.769186
+  },
+  {
+   "code": "T14",
+   "ja": "赤十字病院前",
+   "kana": "せきじゅうじびょういんまえ",
+   "ko": "세키주지뵤인마에",
+   "koSource": "rule",
+   "en": "Red Cross Hospital",
+   "lat": 33.848019,
+   "lng": 132.772469
+  },
+  {
+   "code": "T15",
+   "ja": "平和通一丁目",
+   "kana": "へいわどおりいっちょうめ",
+   "ko": "헤이와도리잇초메",
+   "koSource": "rule",
+   "en": "Heiwadori 1",
+   "lat": 33.847611,
+   "lng": 132.774522
+  },
+  {
+   "code": "T16",
+   "ja": "上一万",
+   "kana": "かみいちまん",
+   "ko": "가미이치만",
+   "koSource": "rule",
+   "en": "Kamiichiman",
+   "lat": 33.846597,
+   "lng": 132.775514
+  },
+  {
+   "code": "T17",
+   "ja": "警察署前",
+   "kana": "けいさつしょまえ",
+   "ko": "게이사쓰쇼마에",
+   "koSource": "rule",
+   "en": "Police",
+   "lat": 33.844333,
+   "lng": 132.775403
+  },
+  {
+   "code": "T18",
+   "ja": "勝山町",
+   "kana": "かつやまちょう",
+   "ko": "가쓰야마초",
+   "koSource": "rule",
+   "en": "Katsuyamacho",
+   "lat": 33.841681,
+   "lng": 132.774867
+  },
+  {
+   "code": "T19",
+   "ja": "大街道",
+   "kana": "おおかいどう",
+   "ko": "오카이도",
+   "koSource": "rule",
+   "en": "Okaido",
+   "lat": 33.841211,
+   "lng": 132.769894
+  },
+  {
+   "code": "T20",
+   "ja": "県庁前",
+   "kana": "けんちょうまえ",
+   "ko": "겐초마에",
+   "koSource": "rule",
+   "en": "Ehime Pref. Office",
+   "lat": 33.841078,
+   "lng": 132.766494
+  },
+  {
+   "code": "T21",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Matsuyama City Hall",
+   "lat": 33.840033,
+   "lng": 132.764936
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/伊予鉄道",
+  "https://ja.wikipedia.org/wiki/伊予鉄道城北線",
+  "https://ja.wikipedia.org/wiki/伊予鉄道城南線",
+  "https://ja.wikipedia.org/wiki/伊予鉄道大手町線",
+  "https://ja.wikipedia.org/wiki/伊予鉄道花園線"
+ ],
+ "notes": "松山市駅を起終点に松山城のまわりを一周する環状線。1号線が松山市駅→JR松山駅前→古町→木屋町→鉄砲町→上一万→大街道→松山市駅、2号線がその逆回り。日中各10分間隔、21停留場（Wikipedia『伊予鉄道』運転系統表、伊予鉄道公式路線図2026年6月閲覧分に基づく）。松山市駅は南堀端から分かれた行き止まりの乗り場なので、電車は市役所前→南堀端→松山市駅と南堀端を2度通る（データ上は市役所前の次が松山市駅）。道後温泉へは行かない（3号線・5号線、または上一万・大街道で乗り換え）。停留場番号は実際の番号（01〜24、英字なし）にTを付けたもの。松山市駅は『駅』を除いて ja=松山市。大手町は正式名『大手町駅前』だが方向幕・路線図の表記に合わせた。6号線（本町線、平日13時台までのみ）と坊っちゃん列車（土日祝のみ、別料金）は収録していない。路線色はWikipedia各線記事の路線色（オレンジ）。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

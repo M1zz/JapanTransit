@@ -1,0 +1,85 @@
+{
+  "id": "kobe.R",
+  "region": "kobe",
+  "operator": "神戸新交通",
+  "operatorKo": "고베 신교통",
+  "operatorEn": "Kobe New Transit",
+  "nameJa": "六甲ライナー",
+  "nameKo": "롯코라이너",
+  "nameEn": "Rokko Liner",
+  "color": "#9686BD",
+  "circular": false,
+  "stations": [
+    {
+      "code": "R01",
+      "ja": "住吉",
+      "kana": "すみよし",
+      "ko": "스미요시",
+      "koSource": "wiki",
+      "en": "Sumiyoshi",
+      "lat": 34.719483,
+      "lng": 135.262314
+    },
+    {
+      "code": "R02",
+      "ja": "魚崎",
+      "kana": "うおざき",
+      "ko": "우오자키",
+      "koSource": "wiki",
+      "en": "Uozaki",
+      "lat": 34.713714,
+      "lng": 135.268581
+    },
+    {
+      "code": "R03",
+      "ja": "南魚崎",
+      "kana": "みなみうおざき",
+      "ko": "미나미우오자키",
+      "koSource": "wiki",
+      "en": "Minami uozaki",
+      "lat": 34.706806,
+      "lng": 135.267694
+    },
+    {
+      "code": "R04",
+      "ja": "アイランド北口",
+      "kana": "あいらんどきたぐち",
+      "ko": "아일랜드 기타구치",
+      "koSource": "wiki",
+      "en": "Island Kitaguchi",
+      "lat": 34.693333,
+      "lng": 135.268667
+    },
+    {
+      "code": "R05",
+      "ja": "アイランドセンター",
+      "kana": "あいらんどせんたー",
+      "ko": "아일랜드 센터",
+      "koSource": "wiki",
+      "en": "Island Center",
+      "lat": 34.689167,
+      "lng": 135.269306
+    },
+    {
+      "code": "R06",
+      "ja": "マリンパーク",
+      "kana": "まりんぱーく",
+      "ko": "마린 파크",
+      "koSource": "wiki",
+      "en": "Marine Park",
+      "lat": 34.68425,
+      "lng": 135.270111
+    }
+  ],
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/神戸新交通六甲アイランド線",
+    "https://ja.wikipedia.org/w/index.php?action=raw （各駅記事の座標・よみがな・ローマ字）",
+    "https://ja.wikipedia.org/w/api.php （韓国語版リンク）"
+  ],
+  "notes": "神戸新交通六甲アイランド線（愛称六甲ライナー）住吉 R01〜マリンパーク R06、4.5km・全6駅。駅順・駅番号は日本語版Wikipedia『神戸新交通六甲アイランド線』駅一覧（2026年12月取得）。全列車各駅停車・線内折り返しのみで直通はない。日中6分間隔、朝夕2〜4分間隔。【乗換】住吉はJR神戸線の住吉（osaka.JR-A）と同じ駅（同じ ja・ko で結ばれる。座標は神戸新交通側）。魚崎は阪神本線の魚崎（kobe.HS）と同じ ja で結ばれる乗換駅（座標は神戸新交通側、阪神の駅と約140m）。阪神の住吉（kobe.HS、place「阪神住吉」）は離れた別の駅で六甲ライナーは通らない。【表記】副駅名（南魚崎「酒蔵の道」・アイランド北口「小磯記念美術館前」・アイランドセンター「ファッションマート前」・マリンパーク「神戸国際大学前」）は各駅記事にあるが、路線記事の駅一覧に無く駅名標も確認していないので jaSub に入れていない。英語は各駅記事ローマ字欄（Island Kitaguchi, Island Center, Marine Park, Minami uozaki は記事どおり）。路線色 #9686BD はWikipedia路線情報の路線色。座標は日本語版Wikipedia各駅記事のインフォボックス座標（複数事業者の駅は当該事業者の欄の座標、欄に無い場合は記事代表点）。かな・英語は各駅記事の「よみがな」「ローマ字」欄（英語は長音記号を外した）。韓国語名は日本語版記事の韓国語版リンク先記事名から「역」と曖昧さ回避括弧を除いたもの（既存データと同じ駅は既存の ko をそのまま使った）。"
+}

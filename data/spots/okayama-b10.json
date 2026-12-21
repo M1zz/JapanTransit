@@ -1,0 +1,64 @@
+{
+ "region": "okayama",
+ "spots": [
+  {
+   "id": "okayama.korakuen",
+   "ko": "오카야마 고라쿠엔",
+   "ja": "後楽園",
+   "en": "Okayama Korakuen Garden",
+   "aliases": [
+    "고라쿠엔",
+    "후락원",
+    "일본 3대 정원"
+   ],
+   "category": "공원·자연",
+   "lat": 34.668125,
+   "lng": 133.935139,
+   "stations": [
+    {
+     "ja": "城下",
+     "line": "okayama.H",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가장 가까운 정류장(Wikipedia 기준). 걷는 시간은 확인하지 못했다",
+     "noteEn": "The nearest stop (per Wikipedia). Walking time not verified."
+    }
+   ],
+   "tip": "오카야마역 앞에서 히가시야마선(히가시야마행). 세이키바시행은 야나가와에서 갈라지므로 타지 않는다",
+   "tipEn": "From Okayama Station take the Higashiyama Line (for Higashiyama). Trams for Seikibashi branch off at Yanagawa, so do not take them.",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/城下停留場",
+    "https://ja.wikipedia.org/wiki/後楽園"
+   ]
+  },
+  {
+   "id": "okayama.okayama-castle",
+   "ko": "오카야마성",
+   "ja": "岡山城",
+   "en": "Okayama Castle",
+   "aliases": [
+    "오카야마조",
+    "우조",
+    "까마귀성",
+    "烏城"
+   ],
+   "category": "명소",
+   "lat": 34.6653,
+   "lng": 133.9361,
+   "stations": [
+    {
+     "ja": "城下",
+     "line": "okayama.H",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "가장 가까운 정류장(Wikipedia 기준). 걷는 시간은 확인하지 못했다",
+     "noteEn": "The nearest stop (per Wikipedia). Walking time not verified."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/城下停留場",
+    "https://ja.wikipedia.org/wiki/岡山城"
+   ]
+  }
+ ]
+}

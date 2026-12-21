@@ -75,6 +75,13 @@
       "intoLine": "F",
       "intoStep": 1,
       "note": "渋谷・元町・中華街方面行きは小竹向原から副都心線に直通する"
+    },
+    {
+      "step": 1,
+      "atStation": "練馬",
+      "intoLine": "SI",
+      "intoStep": 1,
+      "note": "練馬から西武池袋線（石神井公園・所沢・飯能方面）に入る"
     }
   ],
   "services": [

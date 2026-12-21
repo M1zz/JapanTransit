@@ -97,6 +97,8 @@ struct RoutePlanner {
 
     /// A change of trains: walking to the other platform and waiting.
     static let transferMinutes: Double = 8
+    /// 직통으로 다른 노선에 들어갈 때: 내리지 않으니 갈아타는 값은 없고, 같은 값이면 한 노선으로 가는 길을 먼저 고르게 조금만 둔다.
+    static let throughCost: Double = 1
 
     /// Fastest route, then the ones that differ from it: fewest transfers, fewest
     /// company changes (each company charges its own fare), and a way that does
@@ -184,11 +186,21 @@ struct RoutePlanner {
             // Transfers: the same station name on another line, or a station
             // you walk to inside (浜松町 → 大門) for a little more.
             let name = line.placeID(line.stations[n.index])
+            // 여기까지 타고 온 방향. 이 방향으로 다른 노선에 그대로 들어가는 열차(직통)는 갈아타는 것이 아니다.
+            let arrivingStep = prev[n].flatMap { p in p.line == n.line ? (line.circular ? ((n.index - p.index + count) % count == 1 ? 1 : -1) : (n.index > p.index ? 1 : -1)) : nil }
+            let through = Set((line.continuations ?? [])
+                .filter { $0.atStation == line.stations[n.index].ja && $0.step == arrivingStep }
+                .map(\.intoLine))
             for other in network.transferNames(at: name) {
                 // Walking to a differently named station, or out on the street, costs more.
                 let walk = (other == name ? 0 : 2.0) + (network.isOutsideTransfer(from: name, to: other) ? 4 : 0)
                 for s in network.place(other)?.stops ?? [] {
                     guard !avoiding.contains(s.lineID), let li = lineIndex[s.lineID], li != n.line || other != name else { continue }
+                    // 직통: 앉은 채로 넘어간다. 두 노선이 여러 역을 함께 쓸 때(札幌 · 苗穂 · 白石) 직통역에서 넘어가게 한다.
+                    if other == name, through.contains(lines[li].id) {
+                        out.append((Node(line: li, index: s.index), Self.throughCost))
+                        continue
+                    }
                     let fare = lines[li].operator == line.operator ? 0 : operatorCost
                     out.append((Node(line: li, index: s.index), transferCost + walk + fare))
                 }

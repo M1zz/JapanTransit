@@ -1,0 +1,210 @@
+{
+ "id": "sendai.JR-S",
+ "region": "sendai",
+ "operator": "JR東日本",
+ "operatorKo": "JR 동일본",
+ "operatorEn": "JR East",
+ "nameJa": "JR仙石線",
+ "nameKo": "JR 센세키선",
+ "nameEn": "JR Senseki Line",
+ "color": "#00AAEE",
+ "circular": false,
+ "stations": [
+  {
+   "code": "SS01",
+   "ja": "あおば通",
+   "kana": "あおばどおり",
+   "ko": "아오바도리",
+   "koSource": "wiki",
+   "en": "Aobadori",
+   "lat": 38.26075,
+   "lng": 140.878444
+  },
+  {
+   "code": "SS02",
+   "ja": "仙台",
+   "kana": "せんだい",
+   "ko": "센다이",
+   "koSource": "wiki",
+   "en": "Sendai",
+   "lat": 38.260278,
+   "lng": 140.882222
+  },
+  {
+   "code": "SS03",
+   "ja": "榴ケ岡",
+   "kana": "つつじがおか",
+   "ko": "쓰쓰지가오카",
+   "koSource": "wiki",
+   "en": "Tsutsujigaoka",
+   "lat": 38.258806,
+   "lng": 140.89375
+  },
+  {
+   "code": "SS04",
+   "ja": "宮城野原",
+   "kana": "みやぎのはら",
+   "ko": "미야기노하라",
+   "koSource": "wiki",
+   "en": "Miyaginohara",
+   "lat": 38.261083,
+   "lng": 140.905139
+  },
+  {
+   "code": "SS05",
+   "ja": "陸前原ノ町",
+   "kana": "りくぜんはらのまち",
+   "ko": "리쿠젠하라노마치",
+   "koSource": "wiki",
+   "en": "Rikuzen-Haranomachi",
+   "lat": 38.266194,
+   "lng": 140.910889
+  },
+  {
+   "code": "SS06",
+   "ja": "苦竹",
+   "kana": "にがたけ",
+   "ko": "니가타케",
+   "koSource": "wiki",
+   "en": "Nigatake",
+   "lat": 38.268694,
+   "lng": 140.918806
+  },
+  {
+   "code": "SS07",
+   "ja": "小鶴新田",
+   "kana": "こづるしんでん",
+   "ko": "고즈루신덴",
+   "koSource": "wiki",
+   "en": "Kozurushinden",
+   "lat": 38.273403,
+   "lng": 140.935275
+  },
+  {
+   "code": "SS08",
+   "ja": "福田町",
+   "kana": "ふくだまち",
+   "ko": "후쿠다마치",
+   "koSource": "wiki",
+   "en": "Fukudamachi",
+   "lat": 38.274903,
+   "lng": 140.958467
+  },
+  {
+   "code": "SS09",
+   "ja": "陸前高砂",
+   "kana": "りくぜんたかさご",
+   "ko": "리쿠젠타카사고",
+   "koSource": "wiki",
+   "en": "Rikuzen-Takasago",
+   "lat": 38.273422,
+   "lng": 140.967947
+  },
+  {
+   "code": "SS10",
+   "ja": "中野栄",
+   "kana": "なかのさかえ",
+   "ko": "나카노사카에",
+   "koSource": "wiki",
+   "en": "Nakanosakae",
+   "lat": 38.280544,
+   "lng": 140.984783
+  },
+  {
+   "code": "SS11",
+   "ja": "多賀城",
+   "kana": "たがじょう",
+   "ko": "다가조",
+   "koSource": "wiki",
+   "en": "Tagajo",
+   "lat": 38.291747,
+   "lng": 141.006264
+  },
+  {
+   "code": "SS12",
+   "ja": "下馬",
+   "kana": "げば",
+   "ko": "게바",
+   "koSource": "wiki",
+   "en": "Geba",
+   "lat": 38.305658,
+   "lng": 141.015114
+  },
+  {
+   "code": "SS13",
+   "ja": "西塩釜",
+   "kana": "にししおがま",
+   "ko": "니시시오가마",
+   "koSource": "wiki",
+   "en": "Nishi-Shiogama",
+   "lat": 38.311961,
+   "lng": 141.018433
+  },
+  {
+   "code": "SS14",
+   "ja": "本塩釜",
+   "kana": "ほんしおがま",
+   "ko": "혼시오가마",
+   "koSource": "wiki",
+   "en": "Hon-Shiogama",
+   "lat": 38.31775,
+   "lng": 141.022583
+  },
+  {
+   "code": "SS15",
+   "ja": "東塩釜",
+   "kana": "ひがししおがま",
+   "ko": "히가시시오가마",
+   "koSource": "wiki",
+   "en": "Higashi-Shiogama",
+   "lat": 38.325453,
+   "lng": 141.031881
+  },
+  {
+   "code": "SS16",
+   "ja": "陸前浜田",
+   "kana": "りくぜんはまだ",
+   "ko": "리쿠젠하마다",
+   "koSource": "wiki",
+   "en": "Rikuzen-Hamada",
+   "lat": 38.350961,
+   "lng": 141.042014
+  },
+  {
+   "code": "SS17",
+   "ja": "松島海岸",
+   "kana": "まつしまかいがん",
+   "ko": "마쓰시마카이간",
+   "koSource": "wiki",
+   "en": "Matsushimakaigan",
+   "lat": 38.368142,
+   "lng": 141.058789
+  },
+  {
+   "code": "SS18",
+   "ja": "高城町",
+   "kana": "たかぎまち",
+   "ko": "다카기마치",
+   "koSource": "wiki",
+   "en": "Takagimachi",
+   "lat": 38.382664,
+   "lng": 141.073172
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": [
+   "石巻",
+   "矢本",
+   "陸前小野"
+  ]
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/仙石線",
+  "https://ja.wikipedia.org/wiki/あおば通駅",
+  "https://ja.wikipedia.org/w/index.php?action=raw (各駅記事)",
+  "https://ko.wikipedia.org/ (駅記事の有無)"
+ ],
+ "notes": "仙石線（あおば通〜石巻）のうち、松島観光の下車駅・松島海岸の次で折り返し列車の多い高城町までの18駅を収録した（日本語版Wikipedia『仙石線』駅一覧・運行形態）。あおば通〜高城町は2015年5月30日以降すべて普通（各駅停車）なので services は空。日中毎時4〜6本で、多賀城・東塩釜・松島海岸・高城町止まりと石巻行きがある。高城町より先へ行く列車の行先（石巻・矢本・陸前小野）を throughTermini.end に入れた。下りの行先表示は「松島海岸・高城町」「松島海岸・石巻」のように松島海岸を併記し、上りは「仙台・あおば通」と表示する。【収録していないもの】仙石東北ライン（仙台〜石巻の快速・特別快速）は仙台〜高城町を東北本線経由で走り、松島海岸・本塩釜などこの区間の駅には停まらないため入れていない（石巻方面へ急ぐなら仙台駅の東北本線ホームから。松島海岸へは仙石線の普通）。東北本線の松島駅は別の駅（瑞巌寺まで徒歩25分）。【駅番号】仙石線には駅番号がないため SS01〜SS18 を付けた（創作）。【乗換】仙台は地下鉄の仙台と同じ駅として合流。あおば通は地下鉄仙台駅への乗換駅（Wikipedia『あおば通駅』乗換欄）で、名前が違うため transfers.json 側の対応が必要。【表記】榴ケ岡は記事名・駅名標どおり大きい「ケ」。【色】#00AAEE はWikipedia路線情報の路線色。座標・かな・ローマ字は日本語版Wikipedia各駅記事のインフォボックス（複数事業者の駅は記事の先頭＝当該事業者の座標）。en はローマ字欄から長音記号を除いたもの。ko は韓国語版Wikipediaに同名記事があり本文に日本語駅名が載っているものを wiki、見つからなかったものは外来語表記法による rule。"
+}

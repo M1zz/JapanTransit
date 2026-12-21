@@ -69,6 +69,14 @@
           "exit": null,
           "note": "아사쿠사선. 하네다·나리타 공항에서 직통 열차. 4층 정면 입구까지 약 7분",
           "noteEn": "Asakusa Line. Direct trains from Haneda and Narita airports. About 7 min to the 4th-floor main entrance."
+        },
+        {
+          "ja": "とうきょうスカイツリー",
+          "line": "TS",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "도부 스카이트리라인",
+          "noteEn": "Tobu Skytree Line."
         }
       ],
       "tip": "전망대 매표소는 4층 정면 입구입니다. 역 개찰구에서 에스컬레이터로 4층까지 올라가세요.",
@@ -1207,6 +1215,22 @@
           "exit": "公園口",
           "note": "주오·소부선 각역정차",
           "noteEn": "Chuo-Sobu Line local."
+        },
+        {
+          "ja": "井の頭公園",
+          "line": "IN",
+          "walkMinutes": 1,
+          "exit": null,
+          "note": "이노카시라선(各停만 정차)",
+          "noteEn": "Inokashira Line (local trains only)."
+        },
+        {
+          "ja": "吉祥寺",
+          "line": "IN",
+          "walkMinutes": 5,
+          "exit": null,
+          "note": "이노카시라선",
+          "noteEn": "Inokashira Line."
         }
       ],
       "tip": "기치조지역 남쪽 '공원 출구(公園口)'로 나오세요.",
@@ -1245,6 +1269,22 @@
           "exit": null,
           "note": "이노카시라 공원을 지나서. 남쪽 출구에서 노선버스도 있음",
           "noteEn": "Walk through Inokashira Park. Regular buses also run from the South Exit."
+        },
+        {
+          "ja": "吉祥寺",
+          "line": "IN",
+          "walkMinutes": 15,
+          "exit": null,
+          "note": "이노카시라선. 공식 안내 徒歩約15分",
+          "noteEn": "Inokashira Line. About 15 min on foot per the official guide."
+        },
+        {
+          "ja": "井の頭公園",
+          "line": "IN",
+          "walkMinutes": 15,
+          "exit": null,
+          "note": "이노카시라선(各停만 정차). 공식 안내 徒歩約15分",
+          "noteEn": "Inokashira Line (local trains only). About 15 min on foot per the official guide."
         }
       ],
       "tip": "입장권은 날짜·시간 지정 예약제입니다. 현장에서는 살 수 없어요.",
@@ -1493,6 +1533,14 @@
           "exit": null,
           "note": "약. 걸어가기엔 멂(井の頭線 선로로 3.0km). 京王井の頭線으로 시모키타자와까지 가는 편이 좋음",
           "noteEn": "Too far to walk (3.0 km along the 井の頭線 tracks). Better to ride the 京王井の頭線 to Shimokitazawa."
+        },
+        {
+          "ja": "下北沢",
+          "line": "IN",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "이노카시라선. 시부야에서 急行으로 한 정거장",
+          "noteEn": "Inokashira Line. One stop from Shibuya by 急行."
         }
       ],
       "tip": "시부야에서 게이오 이노카시라선을 타면 가장 빠릅니다.",
@@ -1532,6 +1580,14 @@
           "exit": null,
           "note": "약. 직선 약 780m 기준. 야마노테선",
           "noteEn": "Based on about 780 m straight-line. Yamanote Line."
+        },
+        {
+          "ja": "代官山",
+          "line": "TY",
+          "walkMinutes": 5,
+          "exit": null,
+          "note": "도요코선(各停만 정차). 티사이트 안내 徒歩5分",
+          "noteEn": "Toyoko Line (local trains only). 5 min on foot per T-Site's guide."
         }
       ],
       "tip": "좌표는 다이칸야마 티사이트(츠타야 서점).",
@@ -1567,6 +1623,14 @@
           "exit": null,
           "note": "히비야선. 東急東横線 같은 역. 승강장 끝이 메구로강 바로 위",
           "noteEn": "Hibiya Line. Same station as the 東急東横線. The end of the platform sits right above the Meguro River."
+        },
+        {
+          "ja": "中目黒",
+          "line": "TY",
+          "walkMinutes": 1,
+          "exit": null,
+          "note": "도요코선. 히비야선과 같은 역",
+          "noteEn": "Toyoko Line. Same station as the Hibiya Line."
         }
       ],
       "tip": "벚꽃 철 주말엔 역 앞부터 몹시 붐빕니다.",

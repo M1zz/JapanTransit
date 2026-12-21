@@ -1,0 +1,165 @@
+{
+  "region": "nagoya",
+  "spots": [
+    {
+      "id": "nagoya.ghibli-park",
+      "ko": "지브리 파크",
+      "ja": "ジブリパーク",
+      "en": "Ghibli Park",
+      "aliases": [
+        "지브리파크",
+        "지브리 공원",
+        "아이치 지브리",
+        "모리코로 파크",
+        "愛・地球博記念公園"
+      ],
+      "category": "테마파크",
+      "lat": 35.1728,
+      "lng": 137.0897,
+      "stations": [
+        {
+          "ja": "愛・地球博記念公園",
+          "line": "nagoya.L",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "공식 안내는 '下車すぐ'(내리면 바로). 분 단위 안내는 없다. 지하철 히가시야마선 종점 藤が丘에서 리니모로 갈아탄다",
+          "noteEn": "The official guide says 'right outside the station' and gives no minutes. Change from the Higashiyama subway line to Linimo at 藤が丘 (Fujigaoka)."
+        }
+      ],
+      "tip": "역 이름은 '지브리'가 아니라 '아이·치큐하쿠 기넨코엔(愛・地球博記念公園)'이다",
+      "tipEn": "The station is not called 'Ghibli': get off at 'Ai・Chikyuhaku Kinen Koen (愛・地球博記念公園)'.",
+      "sources": [
+        "https://ghibli-park.jp/access/",
+        "https://ja.wikipedia.org/wiki/ジブリパーク",
+        "https://ja.wikipedia.org/wiki/愛知高速交通東部丘陵線"
+      ]
+    },
+    {
+      "id": "nagoya.legoland-japan",
+      "ko": "레고랜드 재팬",
+      "ja": "レゴランド・ジャパン",
+      "en": "Legoland Japan",
+      "aliases": [
+        "레고랜드",
+        "레고랜드 재팬 리조트",
+        "나고야 레고랜드",
+        "LEGOLAND"
+      ],
+      "category": "테마파크",
+      "lat": 35.0505,
+      "lng": 136.843611,
+      "stations": [
+        {
+          "ja": "金城ふ頭",
+          "line": "nagoya.AN",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "약. 워커플러스 안내 기준(徒歩10分). 공식 사이트의 교통 안내는 확인하지 못했다. 아오나미선 종점",
+          "noteEn": "About 10 min per Walkerplus; the official access page could not be checked. Last stop of the Aonami Line."
+        }
+      ],
+      "tip": "아오나미선은 나고야역에서 출발한다. 종점 긴조후토(金城ふ頭)까지 타면 된다",
+      "tipEn": "The Aonami Line starts at Nagoya Station. Ride to the last stop, Kinjo-futo (金城ふ頭).",
+      "sources": [
+        "https://www.walkerplus.com/spot/ar0623s189034/data.html",
+        "https://ja.wikipedia.org/wiki/レゴランド・ジャパン",
+        "https://ja.wikipedia.org/wiki/名古屋臨海高速鉄道あおなみ線"
+      ]
+    },
+    {
+      "id": "nagoya.scmaglev-railway-park",
+      "ko": "리니어·철도관",
+      "ja": "リニア・鉄道館",
+      "en": "SCMaglev and Railway Park",
+      "aliases": [
+        "리니어 철도관",
+        "리니어철도관",
+        "JR 도카이 철도 박물관",
+        "철도 박물관"
+      ],
+      "category": "박물관·미술관",
+      "lat": 35.04895,
+      "lng": 136.851064,
+      "stations": [
+        {
+          "ja": "金城ふ頭",
+          "line": "nagoya.AN",
+          "walkMinutes": 2,
+          "exit": null,
+          "note": "약. 공식 안내 기준(徒歩約2分). 아오나미선 종점",
+          "noteEn": "About 2 min per the official guide. Last stop of the Aonami Line."
+        }
+      ],
+      "sources": [
+        "https://museum.jr-central.co.jp/access/",
+        "https://ja.wikipedia.org/wiki/リニア・鉄道館"
+      ]
+    },
+    {
+      "id": "nagoya.inuyama-castle",
+      "ko": "이누야마성",
+      "ja": "犬山城",
+      "en": "Inuyama Castle",
+      "aliases": [
+        "이누야마 성",
+        "이누야마조",
+        "국보 이누야마성",
+        "犬山城下町"
+      ],
+      "category": "명소",
+      "lat": 35.388322,
+      "lng": 136.939261,
+      "stations": [
+        {
+          "ja": "犬山",
+          "line": "nagoya.IY",
+          "walkMinutes": 20,
+          "exit": "西口",
+          "note": "약. 공식 안내 기준. 서쪽 출구에서 혼마치 교차로를 오른쪽으로 돌아 혼마치도리(本町通)를 곧장 걷는다",
+          "noteEn": "About 20 min per the official guide. From the West Exit, turn right at the Honmachi crossing and walk straight up Honmachi-dori (本町通)."
+        }
+      ],
+      "tip": "메이테쓰 나고야역에서 이누야마선 급행·특급으로 약 25분부터(공식 안내). 특급의 일반차는 추가 요금이 없다",
+      "tipEn": "From Meitetsu Nagoya it takes about 25 min or more by Inuyama Line express or limited express (official guide). Ordinary cars on the limited express need no extra ticket.",
+      "sources": [
+        "https://inuyama-castle.jp/access",
+        "https://ja.wikipedia.org/wiki/犬山城",
+        "https://ja.wikipedia.org/wiki/名鉄犬山線"
+      ]
+    },
+    {
+      "id": "nagoya.tokoname-pottery-path",
+      "ko": "도코나메 야키모노 산책길",
+      "ja": "常滑やきもの散歩道",
+      "en": "Tokoname Pottery Footpath",
+      "aliases": [
+        "야키모노 산포미치",
+        "도코나메 도자기 산책로",
+        "도코나메",
+        "토관 언덕",
+        "土管坂"
+      ],
+      "category": "명소",
+      "lat": 34.887917,
+      "lng": 136.839167,
+      "stations": [
+        {
+          "ja": "常滑",
+          "line": "nagoya.TA",
+          "walkMinutes": 10,
+          "exit": null,
+          "note": "도코나메시 관광 안내 기준, 산책길 출발점인 도자기회관(陶磁器会館)까지 걸어서 5~10분",
+          "noteEn": "Per the Tokoname tourism guide, 5 to 10 min on foot to the Ceramics Hall (陶磁器会館), where the footpath starts."
+        }
+      ],
+      "tip": "주부 국제공항에서 메이테쓰로 두 정거장이라 출국 전후에 들르기 좋다",
+      "tipEn": "Two stops from Central Japan International Airport on Meitetsu, so it fits before or after a flight.",
+      "sources": [
+        "https://www.tokoname-kankou.net/contents/miru01.html",
+        "https://www.tokoname-kankou.net/spot/detail/7/",
+        "https://ja.wikipedia.org/wiki/廻船問屋瀧田家",
+        "https://ja.wikipedia.org/wiki/名鉄空港線"
+      ]
+    }
+  ]
+}

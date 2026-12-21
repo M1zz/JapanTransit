@@ -1,0 +1,337 @@
+{
+  "id": "SA",
+  "operator": "東京都交通局",
+  "operatorKo": "도쿄도 교통국",
+  "operatorEn": "Toei",
+  "nameJa": "都電荒川線",
+  "nameKo": "도덴 아라카와선 (도쿄 사쿠라 트램)",
+  "nameEn": "Toden Arakawa Line (Tokyo Sakura Tram)",
+  "color": "#EE86A7",
+  "circular": false,
+  "throughTermini": {
+    "start": [],
+    "end": []
+  },
+  "services": [],
+  "stations": [
+    {
+      "code": "SA01",
+      "ja": "三ノ輪橋",
+      "kana": "みのわばし",
+      "ko": "미노와바시",
+      "koSource": "wiki",
+      "en": "Minowabashi",
+      "lat": 35.732139,
+      "lng": 139.791528
+    },
+    {
+      "code": "SA02",
+      "ja": "荒川一中前",
+      "kana": "あらかわいっちゅうまえ",
+      "ko": "아라카와잇추마에",
+      "koSource": "wiki",
+      "en": "Arakawa-itchumae",
+      "lat": 35.733722,
+      "lng": 139.788889,
+      "jaSub": "ジョイフル三ノ輪前"
+    },
+    {
+      "code": "SA03",
+      "ja": "荒川区役所前",
+      "kana": "あらかわくやくしょまえ",
+      "ko": "아라카와쿠야쿠쇼마에",
+      "koSource": "wiki",
+      "en": "Arakawa-kuyakushomae",
+      "lat": 35.734972,
+      "lng": 139.786389
+    },
+    {
+      "code": "SA04",
+      "ja": "荒川二丁目",
+      "kana": "あらかわにちょうめ",
+      "ko": "아라카와니초메",
+      "koSource": "wiki",
+      "en": "Arakawa-nichome",
+      "lat": 35.738583,
+      "lng": 139.784722,
+      "jaSub": "ゆいの森あらかわ前"
+    },
+    {
+      "code": "SA05",
+      "ja": "荒川七丁目",
+      "kana": "あらかわななちょうめ",
+      "ko": "아라카와나나초메",
+      "koSource": "wiki",
+      "en": "Arakawa-nanachome",
+      "lat": 35.741944,
+      "lng": 139.784167
+    },
+    {
+      "code": "SA06",
+      "ja": "町屋駅前",
+      "kana": "まちやえきまえ",
+      "ko": "마치야에키마에",
+      "koSource": "rule",
+      "en": "Machiya-ekimae",
+      "lat": 35.742778,
+      "lng": 139.780833
+    },
+    {
+      "code": "SA07",
+      "ja": "町屋二丁目",
+      "kana": "まちやにちょうめ",
+      "ko": "마치야니초메",
+      "koSource": "wiki",
+      "en": "Machiya-nichome",
+      "lat": 35.743694,
+      "lng": 139.776944
+    },
+    {
+      "code": "SA08",
+      "ja": "東尾久三丁目",
+      "kana": "ひがしおぐさんちょうめ",
+      "ko": "히가시오구산초메",
+      "koSource": "wiki",
+      "en": "Higashi-ogu-sanchome",
+      "lat": 35.745389,
+      "lng": 139.774389
+    },
+    {
+      "code": "SA09",
+      "ja": "熊野前",
+      "kana": "くまのまえ",
+      "ko": "구마노마에",
+      "koSource": "wiki",
+      "en": "Kumanomae",
+      "lat": 35.749167,
+      "lng": 139.769222,
+      "jaSub": "東京都立大学荒川キャンパス前"
+    },
+    {
+      "code": "SA10",
+      "ja": "宮ノ前",
+      "kana": "みやのまえ",
+      "ko": "미야노마에",
+      "koSource": "wiki",
+      "en": "Miyanomae",
+      "lat": 35.750083,
+      "lng": 139.765
+    },
+    {
+      "code": "SA11",
+      "ja": "小台",
+      "kana": "おだい",
+      "ko": "오다이",
+      "koSource": "wiki",
+      "en": "Odai",
+      "lat": 35.750528,
+      "lng": 139.761639
+    },
+    {
+      "code": "SA12",
+      "ja": "荒川遊園地前",
+      "kana": "あらかわゆうえんちまえ",
+      "ko": "아라카와유엔치마에",
+      "koSource": "wiki",
+      "en": "Arakawa-yuenchimae",
+      "lat": 35.750667,
+      "lng": 139.757722
+    },
+    {
+      "code": "SA13",
+      "ja": "荒川車庫前",
+      "kana": "あらかわしゃこまえ",
+      "ko": "아라카와샤코마에",
+      "koSource": "wiki",
+      "en": "Arakawa-shakomae",
+      "lat": 35.750861,
+      "lng": 139.75275
+    },
+    {
+      "code": "SA14",
+      "ja": "梶原",
+      "kana": "かじわら",
+      "ko": "가지와라",
+      "koSource": "wiki",
+      "en": "Kajiwara",
+      "lat": 35.751139,
+      "lng": 139.747472
+    },
+    {
+      "code": "SA15",
+      "ja": "栄町",
+      "kana": "さかえちょう",
+      "ko": "사카에초",
+      "koSource": "wiki",
+      "en": "Sakaecho",
+      "lat": 35.750917,
+      "lng": 139.742194
+    },
+    {
+      "code": "SA16",
+      "ja": "王子駅前",
+      "kana": "おうじえきまえ",
+      "ko": "오지에키마에",
+      "koSource": "rule",
+      "en": "Oji-ekimae",
+      "lat": 35.752722,
+      "lng": 139.738278
+    },
+    {
+      "code": "SA17",
+      "ja": "飛鳥山",
+      "kana": "あすかやま",
+      "ko": "아스카야마",
+      "koSource": "wiki",
+      "en": "Asukayama",
+      "lat": 35.750167,
+      "lng": 139.737417
+    },
+    {
+      "code": "SA18",
+      "ja": "滝野川一丁目",
+      "kana": "たきのがわいっちょうめ",
+      "ko": "다키노가와잇초메",
+      "koSource": "wiki",
+      "en": "Takinogawa-itchome",
+      "lat": 35.747361,
+      "lng": 139.735389
+    },
+    {
+      "code": "SA19",
+      "ja": "西ヶ原四丁目",
+      "kana": "にしがはらよんちょうめ",
+      "ko": "니시가하라욘초메",
+      "koSource": "wiki",
+      "en": "Nishigahara-yonchome",
+      "lat": 35.744444,
+      "lng": 139.732778
+    },
+    {
+      "code": "SA20",
+      "ja": "新庚申塚",
+      "kana": "しんこうしんづか",
+      "ko": "신코신즈카",
+      "koSource": "wiki",
+      "en": "Shin-koshinzuka",
+      "lat": 35.741333,
+      "lng": 139.730444
+    },
+    {
+      "code": "SA21",
+      "ja": "庚申塚",
+      "kana": "こうしんづか",
+      "ko": "고신즈카",
+      "koSource": "wiki",
+      "en": "Koshinzuka",
+      "lat": 35.739528,
+      "lng": 139.729639
+    },
+    {
+      "code": "SA22",
+      "ja": "巣鴨新田",
+      "kana": "すがもしんでん",
+      "ko": "스가모신덴",
+      "koSource": "wiki",
+      "en": "Sugamoshinden",
+      "lat": 35.735444,
+      "lng": 139.727778
+    },
+    {
+      "code": "SA23",
+      "ja": "大塚駅前",
+      "kana": "おおつかえきまえ",
+      "ko": "오쓰카에키마에",
+      "koSource": "rule",
+      "en": "Otsuka-ekimae",
+      "lat": 35.731583,
+      "lng": 139.729333
+    },
+    {
+      "code": "SA24",
+      "ja": "向原",
+      "kana": "むこうはら",
+      "ko": "무코하라",
+      "koSource": "wiki",
+      "en": "Mukohara",
+      "lat": 35.728889,
+      "lng": 139.724889
+    },
+    {
+      "code": "SA25",
+      "ja": "東池袋四丁目",
+      "kana": "ひがしいけぶくろよんちょうめ",
+      "en": "Higashi-ikebukuro-yonchome",
+      "lat": 35.725361,
+      "lng": 139.720444,
+      "jaSub": "サンシャイン前",
+      "ko": "히가시이케부쿠로욘초메",
+      "koSource": "rule"
+    },
+    {
+      "code": "SA26",
+      "ja": "都電雑司ヶ谷",
+      "kana": "とでんぞうしがや",
+      "ko": "도덴 조시가야",
+      "koSource": "wiki",
+      "en": "Toden-zoshigaya",
+      "lat": 35.72425,
+      "lng": 139.718
+    },
+    {
+      "code": "SA27",
+      "ja": "鬼子母神前",
+      "kana": "きしぼじんまえ",
+      "ko": "기시보진마에",
+      "koSource": "wiki",
+      "en": "Kishibojimmae",
+      "lat": 35.720333,
+      "lng": 139.715
+    },
+    {
+      "code": "SA28",
+      "ja": "学習院下",
+      "kana": "がくしゅういんした",
+      "ko": "가쿠슈인시타",
+      "koSource": "wiki",
+      "en": "Gakushuinshita",
+      "lat": 35.716222,
+      "lng": 139.7125
+    },
+    {
+      "code": "SA29",
+      "ja": "面影橋",
+      "kana": "おもかげばし",
+      "ko": "오모카게바시",
+      "koSource": "wiki",
+      "en": "Omokagebashi",
+      "lat": 35.712917,
+      "lng": 139.714528
+    },
+    {
+      "code": "SA30",
+      "ja": "早稲田",
+      "kana": "わせだ",
+      "ko": "와세다",
+      "koSource": "wiki",
+      "en": "Waseda",
+      "lat": 35.711833,
+      "lng": 139.718889,
+      "place": {
+        "ja": "都電早稲田",
+        "ko": "도덴 와세다",
+        "en": "Toden Waseda"
+      }
+    }
+  ],
+  "sources": [
+    "https://ja.wikipedia.org/wiki/都電荒川線",
+    "https://ja.wikipedia.org/wiki/町屋駅",
+    "https://ja.wikipedia.org/wiki/王子駅",
+    "https://ja.wikipedia.org/wiki/大塚駅_(東京都)",
+    "https://ja.wikipedia.org/wiki/早稲田停留場",
+    "https://ja.wikipedia.org/w/index.php?action=raw (각 역 문서: 좌표·よみがな)",
+    "https://www.wikidata.org/w/api.php (wbgetentities: 한국어·영어 위키백과 문서 제목)"
+  ],
+  "notes": "정류장 순서·번호(SA01 三ノ輪橋〜SA30 早稲田)와 부이름(괄호 표기 → jaSub)은 일본어 위키백과 『都電荒川線』 停留場一覧. 애칭은 東京さくらトラム. 노면전차 1량 원맨 운행, 전 정류장 정차 → services 비움. 계통은 하나뿐이고 전 구간 열차 외에 王子駅前·荒川車庫前·町屋駅前·大塚駅前 발착 구간 열차가 있다(선내 행선지). 낮 6〜7분 간격, 전 구간 약 56분. 노선색 #EE86A7 은 같은 문서 정보 상자의 路線色. 역 이름 읽기(kana)와 좌표는 각 역의 일본어 위키백과 문서(駅情報 よみがな·座標)에서, 한국어 표기는 그 문서에 연결된 한국어 위키백과 문서 제목에서(koSource=wiki), 영어 표기는 영어 위키백과 문서 제목에서 장음 부호를 뺀 것이다. 여러 회사가 함께 쓰는 역은 이 노선 회사의 승강장 좌표를 골랐다. 【이름】 SA06·SA16·SA23 의 정류장 이름은 표와 각 문서 정보 상자대로 町屋駅前·王子駅前·大塚駅前이다(위키백과에는 정류장 단독 문서가 없어 町屋駅·王子駅·大塚駅 문서의 都電 정보 상자에서 よみがな·ローマ字·좌표를 가져왔고, 한국어는 표기법으로 옮겼다: koSource=rule). 東池袋四丁目도 한국어 문서가 없어 rule. 이 이름들은 JR·지하철의 町屋·王子·大塚과 달라 앱에서 자동으로 합쳐지지 않는다 → 보고서의 TRANSFER GROUPS. 【早稲田】 都電 早稲田 정류장은 東西線 早稲田역에서 직선으로 약 600m 떨어져 있고 환승역이 아니다(『早稲田停留場』). 같은 이름으로 합쳐지지 않게 place=都電早稲田 을 달았다. 【栄町】 SA15 栄町(기타구)는 지바 모노레일 1호선의 栄町(CM-1)과 이름이 같다. 그쪽에 place 를 달아 구분했다. 【환승】 三ノ輪橋(日比谷線 三ノ輪, 걸어서 3분쯤), 町屋駅前(京成·千代田線 町屋), 熊野前(日暮里・舎人ライナー NT04), 王子駅前(JR 京浜東北線·南北線 王子), 新庚申塚(三田線 西巣鴨, 약 250m), 大塚駅前(JR 山手線 大塚), 東池袋四丁目(有楽町線 東池袋), 鬼子母神前(副都心線 雑司が谷, 바로 아래)."
+}

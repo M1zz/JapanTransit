@@ -1,0 +1,135 @@
+{
+ "id": "matsuyama.T3",
+ "region": "matsuyama",
+ "operator": "伊予鉄道",
+ "operatorKo": "이요 철도",
+ "operatorEn": "Iyotetsu",
+ "nameJa": "市内電車 3号線（市駅線）",
+ "nameKo": "시내전차 3호선 (시역선)",
+ "nameEn": "City Tram Route 3 (Shieki Line)",
+ "color": "#FFA500",
+ "circular": false,
+ "stations": [
+  {
+   "code": "T01",
+   "ja": "松山市",
+   "kana": "まつやまし",
+   "ko": "마쓰야마시",
+   "koSource": "wiki",
+   "en": "Matsuyama City",
+   "lat": 33.8356,
+   "lng": 132.7622
+  },
+  {
+   "code": "T02",
+   "ja": "南堀端",
+   "kana": "みなみほりばた",
+   "ko": "미나미호리바타",
+   "koSource": "rule",
+   "en": "Minami-Horibata",
+   "lat": 33.839376,
+   "lng": 132.761262
+  },
+  {
+   "code": "T21",
+   "ja": "市役所前",
+   "kana": "しやくしょまえ",
+   "ko": "시야쿠쇼마에",
+   "koSource": "rule",
+   "en": "Matsuyama City Hall",
+   "lat": 33.840033,
+   "lng": 132.764936
+  },
+  {
+   "code": "T20",
+   "ja": "県庁前",
+   "kana": "けんちょうまえ",
+   "ko": "겐초마에",
+   "koSource": "rule",
+   "en": "Ehime Pref. Office",
+   "lat": 33.841078,
+   "lng": 132.766494
+  },
+  {
+   "code": "T19",
+   "ja": "大街道",
+   "kana": "おおかいどう",
+   "ko": "오카이도",
+   "koSource": "rule",
+   "en": "Okaido",
+   "lat": 33.841211,
+   "lng": 132.769894
+  },
+  {
+   "code": "T18",
+   "ja": "勝山町",
+   "kana": "かつやまちょう",
+   "ko": "가쓰야마초",
+   "koSource": "rule",
+   "en": "Katsuyamacho",
+   "lat": 33.841681,
+   "lng": 132.774867
+  },
+  {
+   "code": "T17",
+   "ja": "警察署前",
+   "kana": "けいさつしょまえ",
+   "ko": "게이사쓰쇼마에",
+   "koSource": "rule",
+   "en": "Police",
+   "lat": 33.844333,
+   "lng": 132.775403
+  },
+  {
+   "code": "T16",
+   "ja": "上一万",
+   "kana": "かみいちまん",
+   "ko": "가미이치만",
+   "koSource": "rule",
+   "en": "Kamiichiman",
+   "lat": 33.846597,
+   "lng": 132.775514
+  },
+  {
+   "code": "T22",
+   "ja": "南町",
+   "kana": "みなみまち",
+   "ko": "미나미마치",
+   "koSource": "rule",
+   "en": "Minamimachi",
+   "lat": 33.847475,
+   "lng": 132.780044
+  },
+  {
+   "code": "T23",
+   "ja": "道後公園",
+   "kana": "どうごこうえん",
+   "ko": "도고코엔",
+   "koSource": "rule",
+   "en": "Dogo Park",
+   "lat": 33.848339,
+   "lng": 132.784936
+  },
+  {
+   "code": "T24",
+   "ja": "道後温泉",
+   "kana": "どうごおんせん",
+   "ko": "도고온센",
+   "koSource": "rule",
+   "en": "Dogo Onsen",
+   "lat": 33.850417,
+   "lng": 132.785
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/伊予鉄道",
+  "https://ja.wikipedia.org/wiki/伊予鉄道城南線",
+  "https://ja.wikipedia.org/wiki/伊予鉄道花園線"
+ ],
+ "notes": "松山市駅–大街道–道後温泉（市駅線）。日中12分間隔、11停留場（Wikipedia『伊予鉄道』運転系統表）。松山城ロープウェイは大街道、道後温泉本館は道後温泉が最寄り。停留場番号は実際の番号にTを付けたもの。路線色はWikipedia各線記事の路線色（オレンジ）。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

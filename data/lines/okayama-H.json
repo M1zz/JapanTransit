@@ -1,0 +1,126 @@
+{
+ "id": "okayama.H",
+ "region": "okayama",
+ "operator": "岡山電気軌道",
+ "operatorKo": "오카야마 전기궤도",
+ "operatorEn": "Okayama Electric Tramway",
+ "nameJa": "東山線",
+ "nameKo": "히가시야마선",
+ "nameEn": "Higashiyama Line",
+ "color": "#FF0000",
+ "circular": false,
+ "stations": [
+  {
+   "code": "H01",
+   "ja": "岡山駅前",
+   "kana": "おかやまえきまえ",
+   "ko": "오카야마에키마에",
+   "koSource": "rule",
+   "en": "Okayama-ekimae",
+   "lat": 34.665528,
+   "lng": 133.91975
+  },
+  {
+   "code": "H02",
+   "ja": "西川緑道公園",
+   "kana": "にしがわりょくどうこうえん",
+   "ko": "니시가와료쿠도코엔",
+   "koSource": "wiki",
+   "en": "Nishigawa-ryokudo-koen",
+   "lat": 34.665519,
+   "lng": 133.923117
+  },
+  {
+   "code": "H03",
+   "ja": "柳川",
+   "kana": "やながわ",
+   "ko": "야나가와",
+   "koSource": "wiki",
+   "en": "Yanagawa",
+   "lat": 34.665592,
+   "lng": 133.9256
+  },
+  {
+   "code": "H04",
+   "ja": "城下",
+   "kana": "しろした",
+   "ko": "시로시타",
+   "koSource": "rule",
+   "en": "Shiroshita",
+   "lat": 34.665636,
+   "lng": 133.929822
+  },
+  {
+   "code": "H05",
+   "ja": "県庁通り",
+   "kana": "けんちょうどおり",
+   "ko": "겐초도리",
+   "koSource": "rule",
+   "en": "Kencho-dori",
+   "lat": 34.662556,
+   "lng": 133.930444
+  },
+  {
+   "code": "H06",
+   "ja": "西大寺町",
+   "jaSub": "岡山芸術創造劇場ハレノワ前",
+   "kana": "さいだいじちょう",
+   "ko": "사이다이지초",
+   "koSource": "rule",
+   "en": "Saidaiji-cho",
+   "lat": 34.658492,
+   "lng": 133.930583
+  },
+  {
+   "code": "H07",
+   "ja": "小橋",
+   "kana": "こばし",
+   "ko": "고바시",
+   "koSource": "rule",
+   "en": "Kobashi",
+   "lat": 34.6577,
+   "lng": 133.936308
+  },
+  {
+   "code": "H08",
+   "ja": "中納言",
+   "kana": "ちゅうなごん",
+   "ko": "주나곤",
+   "koSource": "rule",
+   "en": "Chunagon",
+   "lat": 34.657542,
+   "lng": 133.937744
+  },
+  {
+   "code": "H09",
+   "ja": "門田屋敷",
+   "kana": "かどたやしき",
+   "ko": "가도타야시키",
+   "koSource": "rule",
+   "en": "Kadotayashiki",
+   "lat": 34.656239,
+   "lng": 133.938972
+  },
+  {
+   "code": "H10",
+   "ja": "東山",
+   "jaSub": "おかでんミュージアム駅",
+   "kana": "ひがしやま",
+   "ko": "히가시야마",
+   "koSource": "rule",
+   "en": "Higashiyama",
+   "lat": 34.65623,
+   "lng": 133.942673
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": []
+ },
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/岡山電気軌道",
+  "https://ja.wikipedia.org/wiki/岡山電気軌道東山本線"
+ ],
+ "notes": "岡山駅前–柳川–城下–東山・おかでんミュージアム駅。停留場番号は実際の番号（H01〜H10）。岡山城・後楽園は城下が最寄り。西大寺町・岡山芸術創造劇場ハレノワ前と東山・おかでんミュージアム駅は『・』の後ろを jaSub にした。臨時停留場の京橋（朝市開催時のみ）は収録していない。ローマ字は記事の欄が訓令式・表記ゆれのため一部ヘボン式に直した。路線色はWikipedia駅番号テンプレートの色名（赤）で公式HEXは未確認。座標・かな・ローマ字は日本語版Wikipedia各停留場記事のインフォボックス（JR駅と同じ記事の場合は電停側の欄）。『…駅前』の英語は記事のローマ字欄が『… Station』のためローマ字読み（-ekimae）にした。韓国語名は韓国語版記事があれば wiki、なければ かな からの表記法変換（rule）。全便が各停留場に停車するので services は空。"
+}

@@ -1,0 +1,67 @@
+{
+ "region": "sendai",
+ "spots": [
+  {
+   "id": "sendai.zuiganji",
+   "ko": "즈이간지",
+   "ja": "瑞巌寺",
+   "en": "Zuiganji Temple",
+   "aliases": [
+    "마쓰시마",
+    "즈이간지 절",
+    "서암사",
+    "松島"
+   ],
+   "category": "신사·절",
+   "lat": 38.3722,
+   "lng": 141.0596,
+   "stations": [
+    {
+     "ja": "松島海岸",
+     "line": "sendai.JR-S",
+     "walkMinutes": 10,
+     "exit": null,
+     "note": "절 공식 안내 기준 仙石線 JR松島海岸駅より徒歩10分. 東北本線 松島駅은 다른 역으로 徒歩25分",
+     "noteEn": "10 min on foot from JR Matsushima-Kaigan Station (Senseki Line) per the temple. Matsushima Station on the Tohoku Main Line is a different station, 25 min away."
+    }
+   ],
+   "tip": "센다이역·아오바도리역에서 센세키선 보통(松島海岸·高城町 방면)을 탄다. 센세키 도호쿠 라인 쾌속은 松島海岸에 서지 않는다",
+   "tipEn": "Take a Senseki Line local (bound for 松島海岸・高城町 or 石巻) from Sendai or Aoba-dori. Senseki-Tohoku Line rapids do not stop at Matsushima-Kaigan.",
+   "sources": [
+    "https://www.zuiganji.or.jp/guide/",
+    "https://ja.wikipedia.org/wiki/瑞巌寺",
+    "https://ja.wikipedia.org/wiki/仙石線"
+   ]
+  },
+  {
+   "id": "sendai.godaido",
+   "ko": "고다이도",
+   "ja": "五大堂",
+   "en": "Godaido Hall",
+   "aliases": [
+    "마쓰시마",
+    "마쓰시마 고다이도",
+    "오대당",
+    "松島"
+   ],
+   "category": "신사·절",
+   "lat": 38.3697,
+   "lng": 141.0642,
+   "stations": [
+    {
+     "ja": "松島海岸",
+     "line": "sendai.JR-S",
+     "walkMinutes": 7,
+     "exit": null,
+     "note": "마쓰시마 관광협회 안내 기준 JR仙石線松島海岸駅から徒歩7分. 유람선이 떠나는 中央桟橋 옆",
+     "noteEn": "7 min on foot from JR Matsushima-Kaigan Station per the Matsushima tourism association, next to the central pier for sightseeing boats."
+    }
+   ],
+   "sources": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=141",
+    "https://ja.wikipedia.org/wiki/五大堂",
+    "https://ja.wikipedia.org/wiki/仙石線"
+   ]
+  }
+ ]
+}

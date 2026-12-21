@@ -1,0 +1,164 @@
+{
+ "id": "hiroshima.JR-G",
+ "region": "hiroshima",
+ "operator": "JR西日本",
+ "operatorKo": "JR 서일본",
+ "operatorEn": "JR West",
+ "nameJa": "JR山陽本線（白市–広島）",
+ "nameKo": "JR 산요 본선 (시라이치–히로시마)",
+ "nameEn": "JR Sanyo Line (Shiraichi–Hiroshima)",
+ "color": "#5A9934",
+ "circular": false,
+ "stations": [
+  {
+   "code": "JR-G12",
+   "ja": "白市",
+   "kana": "しらいち",
+   "ko": "시라이치",
+   "koSource": "wiki",
+   "en": "Shiraichi",
+   "lat": 34.443272,
+   "lng": 132.832383
+  },
+  {
+   "code": "JR-G11",
+   "ja": "西高屋",
+   "kana": "にしたかや",
+   "ko": "니시타카야",
+   "koSource": "wiki",
+   "en": "Nishitakaya",
+   "lat": 34.446431,
+   "lng": 132.788039
+  },
+  {
+   "code": "JR-G10",
+   "ja": "西条",
+   "kana": "さいじょう",
+   "ko": "사이조",
+   "koSource": "wiki",
+   "en": "Saijo",
+   "lat": 34.431333,
+   "lng": 132.743639
+  },
+  {
+   "code": "JR-G09",
+   "ja": "寺家",
+   "kana": "じけ",
+   "ko": "지케",
+   "koSource": "rule",
+   "en": "Jike",
+   "lat": 34.439222,
+   "lng": 132.722722
+  },
+  {
+   "code": "JR-G08",
+   "ja": "八本松",
+   "kana": "はちほんまつ",
+   "ko": "하치혼마쓰",
+   "koSource": "wiki",
+   "en": "Hachihommatsu",
+   "lat": 34.445636,
+   "lng": 132.688394
+  },
+  {
+   "code": "JR-G07",
+   "ja": "瀬野",
+   "kana": "せの",
+   "ko": "세노",
+   "koSource": "wiki",
+   "en": "Seno",
+   "lat": 34.421917,
+   "lng": 132.596583
+  },
+  {
+   "code": "JR-G06",
+   "ja": "中野東",
+   "kana": "なかのひがし",
+   "ko": "나카노히가시",
+   "koSource": "wiki",
+   "en": "Nakanohigashi",
+   "lat": 34.403917,
+   "lng": 132.578917
+  },
+  {
+   "code": "JR-G05",
+   "ja": "安芸中野",
+   "kana": "あきなかの",
+   "ko": "아키나카노",
+   "koSource": "wiki",
+   "en": "Aki-Nakano",
+   "lat": 34.391064,
+   "lng": 132.563286
+  },
+  {
+   "code": "JR-G04",
+   "ja": "海田市",
+   "kana": "かいたいち",
+   "ko": "가이타이치",
+   "koSource": "wiki",
+   "en": "Kaitaichi",
+   "lat": 34.372089,
+   "lng": 132.530542
+  },
+  {
+   "code": "JR-G03",
+   "ja": "向洋",
+   "kana": "むかいなだ",
+   "ko": "무카이나다",
+   "koSource": "wiki",
+   "en": "Mukainada",
+   "lat": 34.376583,
+   "lng": 132.505889
+  },
+  {
+   "code": "JR-G02",
+   "ja": "天神川",
+   "kana": "てんじんがわ",
+   "ko": "덴진가와",
+   "koSource": "wiki",
+   "en": "Tenjingawa",
+   "lat": 34.389944,
+   "lng": 132.498319
+  },
+  {
+   "code": "JR-G01",
+   "ja": "広島",
+   "kana": "ひろしま",
+   "ko": "히로시마",
+   "koSource": "wiki",
+   "en": "Hiroshima",
+   "lat": 34.39775,
+   "lng": 132.475472
+  }
+ ],
+ "throughTermini": {
+  "start": [
+   "三原",
+   "糸崎"
+  ],
+  "end": []
+ },
+ "junctionTermini": {
+  "atStation": "海田市",
+  "towardStart": [
+   "広"
+  ]
+ },
+ "continuations": [
+  {
+   "step": 1,
+   "atStation": "広島",
+   "intoLine": "hiroshima.JR-R",
+   "intoStep": 1,
+   "note": "多くの列車が広島をまたいで宮島口・岩国方面へ直通"
+  }
+ ],
+ "services": [],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/山陽本線",
+  "https://ja.wikipedia.org/wiki/広島シティネットワーク",
+  "https://ja.wikipedia.org/wiki/可部線",
+  "https://ja.wikipedia.org/wiki/呉線"
+ ],
+ "notes": "白市–西条–海田市–広島（JR-G12〜G01）。駅番号JR-Gは糸崎(G17)まで続くが、広島空港連絡バスが出る白市までを収録し、その先（三原・糸崎方面）は throughTermini.start。広島–海田市間には呉線の列車（快速『安芸路ライナー』を含む、広行きなど）が走り、海田市で呉線へ分かれる（junctionTermini。呉線の行先は広以外未確認）。瀬野–八本松間は急勾配の『瀬野八』。駅・駅番号は日本語版Wikipedia『山陽本線』駅一覧。路線色は『広島シティネットワーク』記事の凡例色。日中は白市–広島–大野浦を普通が毎時4本直通し、大野浦–岩国は毎時2本（2025年3月15日改正時点、Wikipedia）。快速は土休日の『シティライナー』（広島–岩国5往復、白市→広島1本）と早朝の『通勤ライナー』だけで本数が少ないため services には入れていない。座標・かな・ローマ字は各駅記事、韓国語名は韓国語版Wikipedia記事名（寺家は記事なしのため rule）。"
+}

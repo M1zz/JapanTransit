@@ -1,0 +1,86 @@
+{
+ "region": "matsuyama",
+ "spots": [
+  {
+   "id": "matsuyama.dogo-onsen",
+   "ko": "도고 온천 본관",
+   "ja": "道後温泉本館",
+   "en": "Dogo Onsen Honkan",
+   "aliases": [
+    "도고 온천",
+    "도고온센",
+    "봇짱 온천",
+    "道後温泉"
+   ],
+   "category": "명소",
+   "lat": 33.852056,
+   "lng": 132.786389,
+   "stations": [
+    {
+     "ja": "道後温泉",
+     "line": "matsuyama.T5",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "JR 마쓰야마역 앞에서 도고온센행 시내전차로 약 25분(공식 안내). 역에서 걷는 시간은 확인하지 못했다",
+     "noteEn": "About 25 min by city tram from JR Matsuyama Station (official guide). Walking time from the stop is not verified."
+    },
+    {
+     "ja": "道後温泉",
+     "line": "matsuyama.T3",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "마쓰야마시역에서 도고온센행 시내전차로 약 20분(공식 안내). 역에서 걷는 시간은 확인하지 못했다",
+     "noteEn": "About 20 min by city tram from Matsuyama-shi Station (official guide). Walking time from the stop is not verified."
+    }
+   ],
+   "sources": [
+    "https://dogo.jp/access",
+    "https://ja.wikipedia.org/wiki/伊予鉄道"
+   ]
+  },
+  {
+   "id": "matsuyama.matsuyama-castle",
+   "ko": "마쓰야마성",
+   "ja": "松山城",
+   "en": "Matsuyama Castle",
+   "aliases": [
+    "마쓰야마조",
+    "마쓰야마성 로프웨이",
+    "松山城ロープウェイ"
+   ],
+   "category": "명소",
+   "lat": 33.8455,
+   "lng": 132.7657,
+   "stations": [
+    {
+     "ja": "大街道",
+     "line": "matsuyama.T3",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "로프웨이 타는 곳에서 가장 가까운 정류장. 로프웨이 산정역에서 천수까지 徒歩約10分(공식 안내)",
+     "noteEn": "The nearest stop to the ropeway station. From the upper ropeway station it is about 10 min on foot to the keep (official guide)."
+    },
+    {
+     "ja": "大街道",
+     "line": "matsuyama.T5",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "로프웨이 타는 곳에서 가장 가까운 정류장. 로프웨이 산정역에서 천수까지 徒歩約10分(공식 안내)",
+     "noteEn": "The nearest stop to the ropeway station. From the upper ropeway station it is about 10 min on foot to the keep (official guide)."
+    },
+    {
+     "ja": "大街道",
+     "line": "matsuyama.T1",
+     "walkMinutes": null,
+     "exit": null,
+     "note": "순환선으로도 갈 수 있다",
+     "noteEn": "Also reachable on the loop line."
+    }
+   ],
+   "sources": [
+    "https://ja.wikipedia.org/wiki/大街道停留場",
+    "https://www.matsuyamajo.jp/ropeway/"
+   ]
+  }
+ ]
+}

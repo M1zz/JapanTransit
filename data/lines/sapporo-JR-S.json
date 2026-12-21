@@ -1,0 +1,405 @@
+{
+ "id": "sapporo.JR-S",
+ "region": "sapporo",
+ "operator": "JR北海道",
+ "operatorKo": "JR 홋카이도",
+ "operatorEn": "JR Hokkaido",
+ "nameJa": "JR函館本線",
+ "nameKo": "JR 하코다테 본선",
+ "nameEn": "JR Hakodate Main Line",
+ "color": "#ED1C23",
+ "circular": false,
+ "stations": [
+  {
+   "code": "S15",
+   "ja": "小樽",
+   "kana": "おたる",
+   "ko": "오타루",
+   "koSource": "wiki",
+   "en": "Otaru",
+   "lat": 43.197556,
+   "lng": 140.993861
+  },
+  {
+   "code": "S14",
+   "ja": "南小樽",
+   "kana": "みなみおたる",
+   "ko": "미나미오타루",
+   "koSource": "wiki",
+   "en": "Minami-Otaru",
+   "lat": 43.187083,
+   "lng": 141.007722
+  },
+  {
+   "code": "S13",
+   "ja": "小樽築港",
+   "kana": "おたるちっこう",
+   "ko": "오타루칫코",
+   "koSource": "wiki",
+   "en": "Otaruchikko",
+   "lat": 43.180861,
+   "lng": 141.027806
+  },
+  {
+   "code": "S12",
+   "ja": "朝里",
+   "kana": "あさり",
+   "ko": "아사리",
+   "koSource": "wiki",
+   "en": "Asari",
+   "lat": 43.176861,
+   "lng": 141.064389
+  },
+  {
+   "code": "S11",
+   "ja": "銭函",
+   "kana": "ぜにばこ",
+   "ko": "제니바코",
+   "koSource": "wiki",
+   "en": "Zenibako",
+   "lat": 43.143656,
+   "lng": 141.159675
+  },
+  {
+   "code": "S10",
+   "ja": "ほしみ",
+   "kana": "ほしみ",
+   "ko": "호시미",
+   "koSource": "wiki",
+   "en": "Hoshimi",
+   "lat": 43.13375,
+   "lng": 141.191389
+  },
+  {
+   "code": "S09",
+   "ja": "星置",
+   "kana": "ほしおき",
+   "ko": "호시오키",
+   "koSource": "wiki",
+   "en": "Hoshioki",
+   "lat": 43.132317,
+   "lng": 141.210881
+  },
+  {
+   "code": "S08",
+   "ja": "稲穂",
+   "kana": "いなほ",
+   "ko": "이나호",
+   "koSource": "wiki",
+   "en": "Inaho",
+   "lat": 43.128069,
+   "lng": 141.222853
+  },
+  {
+   "code": "S07",
+   "ja": "手稲",
+   "kana": "ていね",
+   "ko": "데이네",
+   "koSource": "wiki",
+   "en": "Teine",
+   "lat": 43.120158,
+   "lng": 141.243789
+  },
+  {
+   "code": "S06",
+   "ja": "稲積公園",
+   "kana": "いなづみこうえん",
+   "ko": "이나즈미코엔",
+   "koSource": "wiki",
+   "en": "Inazumikoen",
+   "lat": 43.111972,
+   "lng": 141.257089
+  },
+  {
+   "code": "S05",
+   "ja": "発寒",
+   "kana": "はっさむ",
+   "ko": "핫사무",
+   "koSource": "wiki",
+   "en": "Hassamu",
+   "lat": 43.099794,
+   "lng": 141.277267
+  },
+  {
+   "code": "S04",
+   "ja": "発寒中央",
+   "kana": "はっさむちゅうおう",
+   "ko": "핫사무추오",
+   "koSource": "wiki",
+   "en": "Hassamuchuo",
+   "lat": 43.089564,
+   "lng": 141.294128
+  },
+  {
+   "code": "S03",
+   "ja": "琴似",
+   "kana": "ことに",
+   "ko": "고토니",
+   "koSource": "wiki",
+   "en": "Kotoni",
+   "lat": 43.081522,
+   "lng": 141.307569,
+   "place": {
+    "ja": "JR琴似",
+    "ko": "JR 고토니",
+    "en": "JR Kotoni"
+   }
+  },
+  {
+   "code": "S02",
+   "ja": "桑園",
+   "kana": "そうえん",
+   "ko": "소엔",
+   "koSource": "wiki",
+   "en": "Soen",
+   "lat": 43.070981,
+   "lng": 141.331358
+  },
+  {
+   "code": "S01",
+   "ja": "札幌",
+   "kana": "さっぽろ",
+   "ko": "삿포로",
+   "koSource": "wiki",
+   "en": "Sapporo",
+   "lat": 43.068611,
+   "lng": 141.350778
+  },
+  {
+   "code": "H02",
+   "ja": "苗穂",
+   "kana": "なえぼ",
+   "ko": "나에보",
+   "koSource": "wiki",
+   "en": "Naebo",
+   "lat": 43.06858,
+   "lng": 141.373313
+  },
+  {
+   "code": "H03",
+   "ja": "白石",
+   "kana": "しろいし",
+   "ko": "시로이시",
+   "koSource": "wiki",
+   "en": "Shiroishi",
+   "lat": 43.054917,
+   "lng": 141.41375,
+   "place": {
+    "ja": "JR白石",
+    "ko": "JR 시로이시",
+    "en": "JR Shiroishi"
+   }
+  },
+  {
+   "code": "A04",
+   "ja": "厚別",
+   "kana": "あつべつ",
+   "ko": "아쓰베쓰",
+   "koSource": "wiki",
+   "en": "Atsubetsu",
+   "lat": 43.045094,
+   "lng": 141.463683
+  },
+  {
+   "code": "A05",
+   "ja": "森林公園",
+   "kana": "しんりんこうえん",
+   "ko": "신린코엔",
+   "koSource": "wiki",
+   "en": "Shinrinkoen",
+   "lat": 43.056489,
+   "lng": 141.481281
+  },
+  {
+   "code": "A06",
+   "ja": "大麻",
+   "kana": "おおあさ",
+   "ko": "오아사",
+   "koSource": "wiki",
+   "en": "Oasa",
+   "lat": 43.072492,
+   "lng": 141.497258
+  },
+  {
+   "code": "A07",
+   "ja": "野幌",
+   "kana": "のっぽろ",
+   "ko": "놋포로",
+   "koSource": "wiki",
+   "en": "Nopporo",
+   "lat": 43.092664,
+   "lng": 141.529578
+  },
+  {
+   "code": "A08",
+   "ja": "高砂",
+   "kana": "たかさご",
+   "ko": "다카사고",
+   "koSource": "wiki",
+   "en": "Takasago",
+   "lat": 43.099978,
+   "lng": 141.540667
+  },
+  {
+   "code": "A09",
+   "ja": "江別",
+   "kana": "えべつ",
+   "ko": "에베쓰",
+   "koSource": "wiki",
+   "en": "Ebetsu",
+   "lat": 43.110642,
+   "lng": 141.557169
+  },
+  {
+   "code": "A10",
+   "ja": "豊幌",
+   "kana": "とよほろ",
+   "ko": "도요호로",
+   "koSource": "wiki",
+   "en": "Toyohoro",
+   "lat": 43.135747,
+   "lng": 141.623708
+  },
+  {
+   "code": "A11",
+   "ja": "幌向",
+   "kana": "ほろむい",
+   "ko": "호로무이",
+   "koSource": "wiki",
+   "en": "Horomui",
+   "lat": 43.151464,
+   "lng": 141.655553
+  },
+  {
+   "code": "A12",
+   "ja": "上幌向",
+   "kana": "かみほろむい",
+   "ko": "가미호로무이",
+   "koSource": "wiki",
+   "en": "Kami-Horomui",
+   "lat": 43.181222,
+   "lng": 141.714086
+  },
+  {
+   "code": "A13",
+   "ja": "岩見沢",
+   "kana": "いわみざわ",
+   "ko": "이와미자와",
+   "koSource": "wiki",
+   "en": "Iwamizawa",
+   "lat": 43.203972,
+   "lng": 141.759639
+  }
+ ],
+ "throughTermini": {
+  "start": [],
+  "end": [
+   "滝川",
+   "旭川"
+  ]
+ },
+ "junctionTermini": {
+  "atStation": "札幌",
+  "towardEnd": [
+   "新千歳空港",
+   "千歳",
+   "苫小牧"
+  ]
+ },
+ "continuations": [
+  {
+   "step": 1,
+   "atStation": "札幌",
+   "intoLine": "sapporo.JR-H",
+   "intoStep": 1,
+   "note": "新千歳空港・千歳・苫小牧行きは札幌からそのまま千歳線に入る（快速・特別快速エアポート）。岩見沢・江別行きは函館本線をそのまま進む。"
+  }
+ ],
+ "services": [
+  {
+   "id": "tokubetsuKaisoku",
+   "signWords": [
+    "特別快速"
+   ],
+   "nameKo": "특별쾌속 에어포트",
+   "nameEn": "Special Rapid Airport",
+   "stops": [
+    "小樽",
+    "南小樽",
+    "小樽築港",
+    "手稲",
+    "琴似",
+    "桑園",
+    "札幌"
+   ],
+   "note": "特別快速「エアポート」。日中毎時1本、小樽〜札幌〜新千歳空港。小樽〜小樽築港と琴似〜札幌は各駅、その間は手稲だけ停車。"
+  },
+  {
+   "id": "kaisoku",
+   "signWords": [
+    "快速"
+   ],
+   "nameKo": "쾌속 에어포트",
+   "nameEn": "Rapid Airport",
+   "stops": [
+    "小樽",
+    "南小樽",
+    "小樽築港",
+    "手稲",
+    "琴似",
+    "桑園",
+    "札幌"
+   ],
+   "note": "快速「エアポート」。小樽発着は日中毎時1本。日中（小樽発10〜14時台・札幌発10〜16時台）は手稲〜小樽の各駅（稲穂・星置・ほしみ・銭函・朝里）にも停車する。朝（札幌着9時30分以前）と夜（札幌発20時台以降）の小樽発着は札幌より西が普通列車扱いで各駅停車。"
+  },
+  {
+   "id": "local",
+   "signWords": [
+    "普通"
+   ],
+   "nameKo": "보통",
+   "nameEn": "Local",
+   "stops": [
+    "小樽",
+    "南小樽",
+    "小樽築港",
+    "朝里",
+    "銭函",
+    "ほしみ",
+    "星置",
+    "稲穂",
+    "手稲",
+    "稲積公園",
+    "発寒",
+    "発寒中央",
+    "琴似",
+    "桑園",
+    "札幌",
+    "苗穂",
+    "白石",
+    "厚別",
+    "森林公園",
+    "大麻",
+    "野幌",
+    "高砂",
+    "江別",
+    "豊幌",
+    "幌向",
+    "上幌向",
+    "岩見沢"
+   ],
+   "note": "札幌をまたいで小樽・手稲方面と江別・岩見沢方面を直通する列車が中心。札幌〜手稲は毎時7〜8本、札幌〜江別は毎時4〜5本、手稲〜小樽と江別〜岩見沢は毎時2〜3本。札幌より東（苗穂〜岩見沢）は普通だけ。"
+  }
+ ],
+ "sources": [
+  "https://ja.wikipedia.org/wiki/函館本線",
+  "https://ja.wikipedia.org/wiki/エアポート_(列車)",
+  "https://ja.wikipedia.org/wiki/千歳線",
+  "https://www.jrhokkaido.co.jp/airport/",
+  "https://ja.wikipedia.org/wiki/琴似駅_(JR北海道)",
+  "https://ja.wikipedia.org/wiki/白石駅_(JR北海道)",
+  "https://ja.wikipedia.org/w/index.php?action=raw (各駅記事)",
+  "https://ko.wikipedia.org/ (駅記事の有無)"
+ ],
+ "notes": "函館本線のうち札幌近郊の小樽〜札幌〜岩見沢を収録（日本語版Wikipedia『函館本線』駅一覧 小樽駅 - 札幌駅間／札幌駅 - 旭川駅間、運行形態は2024年3月16日改正ダイヤの記述）。駅順は小樽（S15）→札幌→岩見沢（A13）。小樽〜札幌の種別別停車駅は『函館本線』駅一覧と『エアポート (列車)』停車駅表で一致を確認した。快速の日中だけの停車駅（稲穂・星置・ほしみ・銭函・朝里）は「乗ったら通過された」を避けるため stops に入れず note に書いた。区間快速エアポートは札幌〜新千歳空港だけで、この線には来ない。札幌〜岩見沢は特急（カムイ・ライラック等、別料金）以外すべて普通。朝の手稲→札幌のホームライナー、倶知安方面からの快速ニセコライナーは本数が少なく未収録。岩見沢より先（滝川・旭川）へ直通する普通は朝夕中心で throughTermini.end。小樽より西（余市・倶知安方面）は小樽で乗り換えが基本のため throughTermini.start は空（直通列車の行先は未確認）。札幌から千歳線へ入る列車の行先を junctionTermini.towardEnd に入れた。【駅番号】札幌の実際の表示は「01」のため S01 とした（創作）。苗穂 H02・白石 H03 は千歳線と共通の番号、厚別から A04〜。【同名別駅】JR琴似は地下鉄東西線の琴似（T03）と、JR白石は地下鉄の白石（T13）と離れた別の駅なので place「JR琴似」「JR白石」を付けた。【色】#ED1C23 は小樽〜札幌の区間カラー（駅番号 S）。札幌〜岩見沢の区間カラーは #F7931D（駅番号 A）だが1色にまとめた。座標・かな・ローマ字は日本語版Wikipedia各駅記事のインフォボックス（複数事業者の駅は記事の先頭＝当該事業者の座標）。en はローマ字欄から長音記号を除いたもの。ko は韓国語版Wikipediaに同名記事があり本文に日本語駅名が載っているものを wiki、見つからなかったものは外来語表記法による rule。"
+}

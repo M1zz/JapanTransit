@@ -1,0 +1,42 @@
+{
+  "region": "osaka",
+  "spots": [
+    {
+      "id": "osaka.koyasan",
+      "ko": "고야산",
+      "ja": "高野山",
+      "en": "Koyasan (Mount Koya)",
+      "aliases": [
+        "코야산",
+        "고야상",
+        "곤고부지",
+        "금강봉사",
+        "오쿠노인",
+        "단조가란",
+        "템플스테이",
+        "슈쿠보"
+      ],
+      "category": "신사·절",
+      "lat": 34.2141,
+      "lng": 135.5842,
+      "stations": [
+        {
+          "ja": "極楽橋",
+          "line": "osaka.NK-K",
+          "walkMinutes": null,
+          "exit": null,
+          "note": "역에서 걸어갈 수 없다. 極楽橋에서 고야산 케이블(5분)로 高野山駅까지 올라가 南海りんかんバス로 갈아탄다. 高野山駅에서 중심부로 가는 길은 버스 전용이라 보행 금지",
+          "noteEn": "Not walkable from the station. At 極楽橋 change to the Koyasan Cable (5 min) up to 高野山 Station, then take a Nankai Rinkan bus. The road from 高野山 Station into town is bus-only; pedestrians are not allowed."
+        }
+      ],
+      "tip": "난바에서 특급 고야(전석 지정, 특급권 필요)가 極楽橋까지 직통이다. 그 밖에는 급행·쾌속급행으로 橋本까지 가서 極楽橋행 각역정차로 갈아탄다. 위치는 와카야마현이다.",
+      "tipEn": "From Namba the Limited Express Koya (all reserved, extra ticket) runs through to 極楽橋. Otherwise take an Express or Rapid Express to 橋本 and change to a Local for 極楽橋. Koyasan is in Wakayama Prefecture.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/南海高野線",
+        "https://ja.wikipedia.org/wiki/南海鋼索線",
+        "https://ja.wikipedia.org/wiki/高野山駅",
+        "https://ja.wikipedia.org/wiki/金剛峯寺"
+      ]
+    }
+  ]
+}
