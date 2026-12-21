@@ -108,6 +108,15 @@ final class SpotTests: XCTestCase {
         XCTAssertEqual(spot?.id.hasPrefix("tokyo."), true)
         XCTAssertTrue(spot?.stations.contains { $0.ja == "国際展示場" } ?? false)
     }
+
+    /// 관광지 · 도시에 적은 사진 이름은 모두 에셋에 있다 — 틀리면 카드 머리가 빈칸이 된다.
+    func testEveryPhotoExists() {
+        let spotPhotos = network.spots.compactMap(\.photo)
+        XCTAssertGreaterThanOrEqual(spotPhotos.count, 15)
+        for name in spotPhotos + Region.all.compactMap(\.photo) {
+            XCTAssertNotNil(UIImage(named: name), name)
+        }
+    }
 }
 
 final class DictionaryOrderTests: XCTestCase {

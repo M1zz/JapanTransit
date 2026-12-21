@@ -33,6 +33,9 @@ struct Spot: Codable, Identifiable, Hashable {
     let stations: [Access]
     let tip: String?
     let tipEn: String?
+    /// 카드 머리에 까는 사진(에셋 이름). 이름난 곳만 있고, 없으면 아이콘 머리 그대로다.
+    /// 사진은 모두 CC0 · 퍼블릭 도메인 — 출처는 docs/engineering/photo-credits.md.
+    let photo: String?
 
     /// Name and tip in the app's language.
     var name: String { AppLanguage.isKorean ? ko : en }

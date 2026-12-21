@@ -409,32 +409,34 @@ struct Region: Identifiable, Hashable {
     let ko: String
     let en: String
     let ja: String
+    /// 노선 탭 머리에 까는 도시 사진(에셋 이름). 없으면 머리 없이 목록만.
+    var photo: String? = nil
 
     /// The city in the app's language: 도쿄 / Tokyo.
     var name: String { AppLanguage.isKorean ? ko : en }
 
-    static let tokyo = Region(id: "tokyo", area: .kanto, ko: "도쿄", en: "Tokyo", ja: "東京")
+    static let tokyo = Region(id: "tokyo", area: .kanto, ko: "도쿄", en: "Tokyo", ja: "東京", photo: "RegionTokyo")
     /// 지금 있는 도시. 한 번 고르면 노선 목록 · 역 고르기가 함께 따른다 (도쿄에 있다가 오사카로 넘어갈 일은 드물다).
     static let homeKey = "home.region"
     static let all: [Region] = [
         tokyo,
-        Region(id: "yokohama", area: .kanto, ko: "요코하마", en: "Yokohama", ja: "横浜"),
-        Region(id: "kamakura", area: .kanto, ko: "가마쿠라 · 에노시마", en: "Kamakura & Enoshima", ja: "鎌倉・江ノ島"),
-        Region(id: "hakone", area: .kanto, ko: "하코네", en: "Hakone", ja: "箱根"),
-        Region(id: "osaka", area: .kansai, ko: "오사카", en: "Osaka", ja: "大阪"),
-        Region(id: "kyoto", area: .kansai, ko: "교토", en: "Kyoto", ja: "京都"),
-        Region(id: "kobe", area: .kansai, ko: "고베", en: "Kobe", ja: "神戸"),
-        Region(id: "nara", area: .kansai, ko: "나라", en: "Nara", ja: "奈良"),
-        Region(id: "nagoya", area: .chubu, ko: "나고야", en: "Nagoya", ja: "名古屋"),
-        Region(id: "okayama", area: .chugoku, ko: "오카야마", en: "Okayama", ja: "岡山"),
-        Region(id: "hiroshima", area: .chugoku, ko: "히로시마", en: "Hiroshima", ja: "広島"),
-        Region(id: "matsuyama", area: .shikoku, ko: "마쓰야마", en: "Matsuyama", ja: "松山"),
+        Region(id: "yokohama", area: .kanto, ko: "요코하마", en: "Yokohama", ja: "横浜", photo: "RegionYokohama"),
+        Region(id: "kamakura", area: .kanto, ko: "가마쿠라 · 에노시마", en: "Kamakura & Enoshima", ja: "鎌倉・江ノ島", photo: "SpotKamakuraDaibutsu"),
+        Region(id: "hakone", area: .kanto, ko: "하코네", en: "Hakone", ja: "箱根", photo: "RegionHakone"),
+        Region(id: "osaka", area: .kansai, ko: "오사카", en: "Osaka", ja: "大阪", photo: "SpotOsakaCastle"),
+        Region(id: "kyoto", area: .kansai, ko: "교토", en: "Kyoto", ja: "京都", photo: "SpotKiyomizudera"),
+        Region(id: "kobe", area: .kansai, ko: "고베", en: "Kobe", ja: "神戸", photo: "RegionKobe"),
+        Region(id: "nara", area: .kansai, ko: "나라", en: "Nara", ja: "奈良", photo: "RegionNara"),
+        Region(id: "nagoya", area: .chubu, ko: "나고야", en: "Nagoya", ja: "名古屋", photo: "SpotNagoyaCastle"),
+        Region(id: "okayama", area: .chugoku, ko: "오카야마", en: "Okayama", ja: "岡山", photo: "SpotKorakuen"),
+        Region(id: "hiroshima", area: .chugoku, ko: "히로시마", en: "Hiroshima", ja: "広島", photo: "SpotMiyajima"),
+        Region(id: "matsuyama", area: .shikoku, ko: "마쓰야마", en: "Matsuyama", ja: "松山", photo: "SpotDogoOnsen"),
         Region(id: "fukuoka", area: .kyushu, ko: "후쿠오카", en: "Fukuoka", ja: "福岡"),
-        Region(id: "nagasaki", area: .kyushu, ko: "나가사키", en: "Nagasaki", ja: "長崎"),
-        Region(id: "kumamoto", area: .kyushu, ko: "구마모토", en: "Kumamoto", ja: "熊本"),
-        Region(id: "kagoshima", area: .kyushu, ko: "가고시마", en: "Kagoshima", ja: "鹿児島"),
-        Region(id: "okinawa", area: .kyushu, ko: "오키나와", en: "Okinawa", ja: "沖縄"),
-        Region(id: "sapporo", area: .hokkaido, ko: "삿포로", en: "Sapporo", ja: "札幌"),
+        Region(id: "nagasaki", area: .kyushu, ko: "나가사키", en: "Nagasaki", ja: "長崎", photo: "RegionNagasaki"),
+        Region(id: "kumamoto", area: .kyushu, ko: "구마모토", en: "Kumamoto", ja: "熊本", photo: "SpotKumamotoCastle"),
+        Region(id: "kagoshima", area: .kyushu, ko: "가고시마", en: "Kagoshima", ja: "鹿児島", photo: "RegionKagoshima"),
+        Region(id: "okinawa", area: .kyushu, ko: "오키나와", en: "Okinawa", ja: "沖縄", photo: "RegionOkinawa"),
+        Region(id: "sapporo", area: .hokkaido, ko: "삿포로", en: "Sapporo", ja: "札幌", photo: "SpotOdoriPark"),
         Region(id: "hakodate", area: .hokkaido, ko: "하코다테", en: "Hakodate", ja: "函館"),
         Region(id: "sendai", area: .tohoku, ko: "센다이", en: "Sendai", ja: "仙台"),
     ]

@@ -11,17 +11,10 @@ struct SpotCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .top, spacing: 12) {
-                Image(systemName: spot.symbol)
-                    .font(.system(size: 15, weight: .bold))
-                    .foregroundStyle(.white)
-                    .frame(width: 34, height: 34)
-                    .background(Theme.vermilionFill, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
-                VStack(alignment: .leading, spacing: 1) {
-                    Text(spot.name).font(.headline).foregroundStyle(Theme.ink)
-                    Text("\(spot.ja) · \(spot.categoryName)").font(.caption).foregroundStyle(Theme.inkSoft)
-                }
-                Spacer(minLength: 0)
+            if let photo = spot.photo {
+                PhotoHeader(photo: photo) { header(onPhoto: true) }
+            } else {
+                header(onPhoto: false)
             }
 
             Text(purpose.spotCaption)
@@ -39,6 +32,22 @@ struct SpotCard: View {
                     .font(.caption)
                     .foregroundStyle(Theme.caution)
             }
+        }
+    }
+
+    private func header(onPhoto: Bool) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: spot.symbol)
+                .font(.system(size: 15, weight: .bold))
+                .foregroundStyle(.white)
+                .frame(width: 34, height: 34)
+                .background(Theme.vermilionFill, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            VStack(alignment: .leading, spacing: 1) {
+                Text(spot.name).font(.headline).foregroundStyle(onPhoto ? .white : Theme.ink)
+                Text("\(spot.ja) · \(spot.categoryName)").font(.caption)
+                    .foregroundStyle(onPhoto ? .white.opacity(0.85) : Theme.inkSoft)
+            }
+            Spacer(minLength: 0)
         }
     }
 
@@ -93,5 +102,31 @@ struct SpotCard: View {
             if !note.isEmpty { parts.append(note) }
         }
         return parts.joined(separator: " · ")
+    }
+}
+
+/// 사진을 깔고 아래쪽을 어둡게 한 머리. 흰 글자가 밝은 사진 위에서도 읽힌다.
+/// 높이는 최소만 정하고 글씨가 커지면 같이 커진다. 사진은 꾸밈이라 읽어 주지 않는다.
+struct PhotoHeader<Content: View>: View {
+    let photo: String
+    var minHeight: CGFloat = 140
+    @ViewBuilder let content: Content
+
+    var body: some View {
+        content
+            .padding(12)
+            .frame(maxWidth: .infinity, minHeight: minHeight, alignment: .bottomLeading)
+            .background {
+                Image(photo)
+                    .resizable()
+                    .scaledToFill()
+                    .overlay {
+                        LinearGradient(stops: [.init(color: .clear, location: 0.35),
+                                               .init(color: .black.opacity(0.7), location: 1)],
+                                       startPoint: .top, endPoint: .bottom)
+                    }
+                    .accessibilityHidden(true)
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
     }
 }
