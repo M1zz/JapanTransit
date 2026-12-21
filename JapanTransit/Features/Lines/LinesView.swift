@@ -62,6 +62,20 @@ struct LinesView: View {
     private var list: some View {
         NavigationStack(path: linePath) {
             List {
+                // 지금 도시의 사진 머리 — 사진이 있는 도시만
+                if let city = Region.named(region), let photo = city.photo {
+                    Section {
+                        PhotoHeader(photo: photo, minHeight: 150) {
+                            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                                Text(city.name).font(.title2.weight(.bold)).foregroundStyle(.white)
+                                Text(city.ja).font(.subheadline).foregroundStyle(.white.opacity(0.85))
+                            }
+                            .accessibilityElement(children: .combine)
+                        }
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                    }
+                }
                 ForEach(groups, id: \.0) { name, lines in
                     Section {
                         ForEach(lines) { line in

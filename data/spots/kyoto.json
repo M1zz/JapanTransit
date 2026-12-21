@@ -6,6 +6,7 @@
       "ko": "후시미이나리 신사",
       "ja": "伏見稲荷大社",
       "en": "Fushimi Inari Taisha",
+      "photo": "SpotFushimiInari",
       "aliases": [
         "후시미이나리",
         "후시미이나리 대사",
@@ -38,6 +39,7 @@
       "ko": "기요미즈데라",
       "ja": "清水寺",
       "en": "Kiyomizu-dera",
+      "photo": "SpotKiyomizudera",
       "aliases": [
         "기요미즈",
         "청수사",
@@ -69,6 +71,7 @@
       "ko": "금각사",
       "ja": "金閣寺",
       "en": "Kinkaku-ji",
+      "photo": "SpotKinkakuji",
       "aliases": [
         "킨카쿠지",
         "금각",
@@ -171,6 +174,7 @@
       "ko": "아라시야마",
       "ja": "嵐山",
       "en": "Arashiyama",
+      "photo": "SpotArashiyama",
       "aliases": [
         "도게쓰교",
         "도게츠쿄",
@@ -262,6 +266,7 @@
       "ko": "기온",
       "ja": "祇園",
       "en": "Gion",
+      "photo": "SpotGion",
       "aliases": [
         "하나미코지",
         "기온 거리",

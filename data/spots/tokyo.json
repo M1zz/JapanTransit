@@ -44,6 +44,7 @@
       "ko": "도쿄 스카이트리",
       "ja": "東京スカイツリー",
       "en": "Tokyo Skytree",
+      "photo": "SpotSkytree",
       "aliases": [
         "스카이트리",
         "소라마치",
@@ -92,6 +93,7 @@
       "ko": "센소지",
       "ja": "浅草寺",
       "en": "Senso-ji Temple",
+      "photo": "SpotSensoji",
       "aliases": [
         "아사쿠사",
         "아사쿠사 절",
@@ -134,6 +136,7 @@
       "ko": "도쿄 타워",
       "ja": "東京タワー",
       "en": "Tokyo Tower",
+      "photo": "SpotTokyoTower",
       "aliases": [
         "도쿄타워",
         "시바공원",
@@ -179,6 +182,7 @@
       "ko": "메이지 신궁",
       "ja": "明治神宮",
       "en": "Meiji Jingu",
+      "photo": "SpotMeijiJingu",
       "aliases": [
         "메이지진구",
         "메이지 진구",
