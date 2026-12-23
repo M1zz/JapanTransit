@@ -86,7 +86,7 @@ struct SettingsView: View {
     }
 }
 
-/// 설정 맨 위 ▸ 요금제와 응원(내 회원 카드 · 응원). 팁 상품은 앱이 뜬 뒤에 오므로 `LeeoTipJar` 를 따로 지켜보고,
+/// 설정 맨 위 ▸ 요금제와 응원(개발자 응원하기). 팁 상품은 앱이 뜬 뒤에 오므로 `LeeoTipJar` 를 따로 지켜보고,
 /// 팔 팁이 없으면 머리만 남은 빈 칸을 세우지 않는다.
 private struct TipSection: View {
     @ObservedObject private var tipJar = JapanTransitSpec.tipJar
@@ -94,8 +94,6 @@ private struct TipSection: View {
     var body: some View {
         if tipJar.isAvailable {
             Section {
-                // 내 회원 카드 - 응원 등급이 있을 때만 선다.
-                LeeoMemberCardRow<JapanTransitSpec>()
                 LeeoTipJarLink<JapanTransitSpec>(tipJar: tipJar)
             } header: {
                 PaperHeader(LeeoTipText.planSection)
