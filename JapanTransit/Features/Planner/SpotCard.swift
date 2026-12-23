@@ -116,15 +116,18 @@ struct PhotoHeader<Content: View>: View {
         content
             .padding(12)
             .frame(maxWidth: .infinity, minHeight: minHeight, alignment: .bottomLeading)
+            // 그늘은 사진이 아니라 보이는 칸에 맞춘다. 사진은 칸보다 크게 깔려 잘리므로, 사진에 맞추면 글자 자리에서 옅어진다.
+            // 글자가 서는 아래 3분의 1은 0.6 이상: 새하얀 사진 위의 흰 글자도 대비 4.5:1 을 넘는다.
+            .background {
+                LinearGradient(stops: [.init(color: .clear, location: 0.2),
+                                       .init(color: .black.opacity(0.6), location: 0.6),
+                                       .init(color: .black.opacity(0.75), location: 1)],
+                               startPoint: .top, endPoint: .bottom)
+            }
             .background {
                 Image(photo)
                     .resizable()
                     .scaledToFill()
-                    .overlay {
-                        LinearGradient(stops: [.init(color: .clear, location: 0.35),
-                                               .init(color: .black.opacity(0.7), location: 1)],
-                                       startPoint: .top, endPoint: .bottom)
-                    }
                     .accessibilityHidden(true)
             }
             .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))

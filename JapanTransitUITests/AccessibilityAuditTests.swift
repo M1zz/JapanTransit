@@ -23,15 +23,15 @@ final class AccessibilityAuditTests: XCTestCase {
     /// 길찾기 첫 화면: 출발 · 도착 고르기, 바꾸기, 설정
     func testPlannerScreen() throws {
         app.launch()
-        XCTAssertTrue(app.tabBars.buttons.element(boundBy: 0).waitForExistence(timeout: 10))
+        XCTAssertTrue(waitForTabBar())
         try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
     }
 
-    /// 노선 탭: 도시별 노선 목록
+    /// 노선 탭: 도시별 노선 목록. 반투명 탭 막대가 덮은 줄은 대비로 걸리므로, 막대를 숨기고 목록의 모든 줄을 점검한다.
     func testLinesScreen() throws {
-        app.launchArguments += ["-linesTab"]
+        app.launchArguments += ["-linesTab", "-hideTabBar"]
         app.launch()
-        XCTAssertTrue(app.tabBars.buttons.element(boundBy: 1).waitForExistence(timeout: 10))
+        XCTAssertTrue(app.cells.firstMatch.waitForExistence(timeout: 10))
         try app.performAccessibilityAudit(for: .all) { Self.isSystemDrawn($0) }
     }
 
@@ -55,6 +55,14 @@ final class AccessibilityAuditTests: XCTestCase {
     func testStationPickerDark() throws {
         XCUIDevice.shared.appearance = .dark
         try testStationPicker()
+    }
+
+    /// 탭 막대가 설 때까지 기다린다. 아이폰 듀오를 펴면 시스템 탭 막대 대신 앱의 막대(FoldTabBar)가 서므로,
+    /// 막대의 종류가 아니라 칸 이름으로 찾는다.
+    private func waitForTabBar() -> Bool {
+        let names = ["길찾기", "노선", "Routes", "Lines"]
+        return app.buttons.matching(NSPredicate(format: "label IN %@", names)).element(boundBy: 1)
+            .waitForExistence(timeout: 10)
     }
 
     /// 시스템이 그린 것(탭 막대 · 검색창 · 세그먼트 같은 UIKit 표준 요소)은 앱이 고칠 수 없다.

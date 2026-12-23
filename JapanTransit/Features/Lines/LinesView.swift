@@ -65,15 +65,14 @@ struct LinesView: View {
                 // 지금 도시의 사진 머리 — 사진이 있는 도시만
                 if let city = Region.named(region), let photo = city.photo {
                     Section {
-                        PhotoHeader(photo: photo, minHeight: 150) {
-                            HStack(alignment: .firstTextBaseline, spacing: 8) {
-                                Text(city.name).font(.title2.weight(.bold)).foregroundStyle(.white)
-                                Text(city.ja).font(.subheadline).foregroundStyle(.white.opacity(0.85))
-                            }
-                            .accessibilityElement(children: .combine)
-                        }
-                        .listRowInsets(EdgeInsets())
-                        .listRowBackground(Color.clear)
+                        // 이름은 바로 위 제목이 말하므로 사진에는 글자를 얹지 않는다. 꾸밈이라 읽어 주지 않는다.
+                        Color.clear
+                            .frame(height: 150)
+                            .background { Image(photo).resizable().scaledToFill() }
+                            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            .accessibilityHidden(true)
+                            .listRowInsets(EdgeInsets())
+                            .listRowBackground(Color.clear)
                     }
                 }
                 ForEach(groups, id: \.0) { name, lines in
@@ -85,7 +84,7 @@ struct LinesView: View {
                                     VStack(alignment: .leading, spacing: 1) {
                                         Text(line.name).font(.body.weight(.bold)).foregroundStyle(Theme.ink)
                                         Text("\(line.nameJa) · \(line.stations.count)개 역")
-                                            .font(.caption).foregroundStyle(Theme.inkSoft)
+                                            .font(.body).foregroundStyle(Theme.inkSoft)
                                     }
                                 }
                                 .padding(.vertical, 2)
@@ -113,6 +112,8 @@ struct LinesView: View {
             .scrollContentBackground(.hidden)
             .background(Theme.paper)
             .crispBottomEdge()
+            // `-hideTabBar`: 접근성 점검이 막대에 가리는 줄 없이 목록 전체를 보게 한다 (시험용)
+            .toolbar(ProcessInfo.processInfo.arguments.contains("-hideTabBar") ? .hidden : .automatic, for: .tabBar)
             // 도시는 설정에서 고른다 (길찾기 ▸ 톱니바퀴)
             .navigationTitle("\(Region.named(region)?.name ?? "") 노선")
             .navigationDestination(for: RailLine.self) { LineDetailView(line: $0) }

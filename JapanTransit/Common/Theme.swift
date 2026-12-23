@@ -85,7 +85,7 @@ struct PaperHeader: View {
     private let text: Text
     init(_ key: LocalizedStringKey) { text = Text(key) }
     @_disfavoredOverload init<S: StringProtocol>(_ content: S) { text = Text(content) }
-    var body: some View { text.foregroundStyle(Theme.inkSoft) }
+    var body: some View { text.font(.body).foregroundStyle(Theme.inkSoft) }
 }
 
 // MARK: - Station number mark
