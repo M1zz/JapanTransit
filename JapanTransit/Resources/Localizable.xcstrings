@@ -276,7 +276,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toward %@"
+            "value" : "Bound for %@"
           }
         },
         "ko" : {
@@ -428,7 +428,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 칸이에요. %@(%@)는 %@에서 떨어져 %@으로 가요"
+            "value" : "%@ 칸이에요. %@(%@)는 %@에서 떨어져 %@ 쪽으로 가요"
           }
         }
       }
@@ -476,7 +476,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ 타지 않는 길을 엽니다"
+            "value" : "%@ 타지 않는 길을 열어요"
           }
         }
       }
@@ -642,7 +642,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "You switch from %@ to %@. You'll go through another ticket gate and pay a separate fare. IC cards (Suica, ICOCA, etc.) just tap through."
+            "value" : "You switch from %@ to %@. You'll go through another ticket gate and pay a separate fare. With an IC card (Suica, ICOCA, etc.), just tap as usual."
           }
         },
         "ko" : {
@@ -1208,7 +1208,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "가까운 역에서 고른 역까지 열차로 몇 분 걸리는지, 몇 번 갈아타는지 알려 줍니다. 열차 시간표는 보지 않는 대략의 시간이에요."
+            "value" : "가까운 역에서 고른 역까지 열차로 몇 분 걸리는지, 몇 번 갈아타는지 알려 줘요. 열차 시간표는 보지 않는 대략의 시간이에요."
           }
         }
       }
@@ -2394,7 +2394,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turn on Settings ▸ Japan Transit ▸ Camera"
+            "value" : "Turn on Camera in Settings ▸ Japan Transit"
           }
         },
         "ko" : {
@@ -2508,7 +2508,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Check on the platform whether it's your train"
+            "value" : "On the platform, use the camera to check whether it's your train"
           }
         },
         "ko" : {
@@ -3280,7 +3280,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "요금은 두 회사 합산 · IC 카드면 저절로 계산돼요"
+            "value" : "요금은 두 회사 합산 · 교통카드면 저절로 계산돼요"
           }
         }
       }
@@ -3326,7 +3326,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "With these words, it's only the same route as far as %@. Get off there and transfer to the %@."
+            "value" : "Trains showing these words only go your way as far as %@. Get off there and transfer to the %@."
           }
         },
         "ko" : {
@@ -3742,7 +3742,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "종이 표와 패스는 다른 회사 열차를 그대로 탈 수 있어요. 교통카드는 해당되지 않아요"
+            "value" : "종이 표와 패스로는 다른 회사 열차를 그대로 탈 수 있어요. 교통카드는 해당되지 않아요"
           }
         }
       }
@@ -3790,7 +3790,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 역이 다르면 눌러 바로잡습니다"
+            "value" : "지금 역이 다르면 눌러 바로잡아요"
           }
         }
       }
@@ -3806,7 +3806,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 위치를 몰라요. 앱에서 ‘가까운 역’을 한 번 눌러 위치를 허용해 주세요."
+            "value" : "지금 위치를 몰라요. 앱에서 ‘내 근처 역 찾기’를 한 번 눌러 위치를 허용해 주세요."
           }
         }
       }
@@ -3822,7 +3822,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 이 역이면 눌러 맞춥니다"
+            "value" : "지금 이 역이면 눌러 맞춰요"
           }
         }
       }
@@ -3854,7 +3854,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 있는 곳에서 가장 가까운 역부터 고른 역까지 가는 길을 엽니다."
+            "value" : "지금 있는 곳에서 가장 가까운 역부터 고른 역까지 가는 길을 열어요."
           }
         }
       }
@@ -3870,7 +3870,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 있는 곳에서 가장 가까운 역을 알려 줍니다."
+            "value" : "지금 있는 곳에서 가장 가까운 역을 알려 줘요."
           }
         }
       }
@@ -3938,7 +3938,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금까지 열차 %lld번을 카메라로 확인하고 탔어요"
+            "value" : "지금까지 열차를 %lld번 카메라로 확인하고 탔어요"
           }
         }
       }
@@ -4144,7 +4144,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "카메라 권한이 필요합니다"
+            "value" : "카메라 권한이 필요해요"
           }
         }
       }
@@ -4454,7 +4454,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "표지판에서 %@ 를 찾으세요. %@"
+            "value" : "표지판에서 %@ 글자를 찾으세요. %@"
           }
         }
       }
@@ -4594,7 +4594,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "잠금화면 · 다이내믹 아일랜드"
+            "value" : "잠금 화면 · 다이내믹 아일랜드"
           }
         }
       }
@@ -4620,13 +4620,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "When off, guidance shows only in the app. While guiding, you can also tap End on the Lock Screen card"
+            "value" : "When off, guidance shows only in the app. During guidance, you can also tap End on the Lock Screen card."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금화면 카드의 끝내기를 눌러도 돼요"
+            "value" : "끄면 안내는 앱 안에서만 보여요. 안내 중에 잠금 화면 카드의 끝내기를 눌러도 돼요"
           }
         }
       }
@@ -4770,7 +4770,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@(으)로 돌아가는 열차를 전광판에서 확인하세요. 最終이 붙은 열차가 마지막이에요."
+            "value" : "%@까지 돌아가는 열차를 전광판에서 확인하세요. 最終이 붙은 열차가 마지막이에요."
           }
         }
       }
@@ -4844,7 +4844,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shows sights next to the station you get off at to reach them"
+            "value" : "Shows the names of sights next to the stations where you get off to visit them"
           }
         },
         "ko" : {
