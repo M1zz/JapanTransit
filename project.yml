@@ -46,6 +46,8 @@ targets:
         buildPhase: resources
       - path: data/transfers.json
         buildPhase: resources
+      - path: data/fares.json
+        buildPhase: resources
       - path: data/spots
         type: folder
         buildPhase: resources

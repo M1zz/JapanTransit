@@ -92,6 +92,12 @@ struct RouteDetailView: View {
                     .foregroundStyle(Theme.inkSoft)
                 Spacer()
             }
+            if let fare = route.fare {
+                Text("교통카드 \(fare.ic)엔 · 표 \(fare.ticket)엔")
+                    .font(.body.weight(.semibold))
+                    .monospacedDigit()
+                    .foregroundStyle(Theme.ink)
+            }
             RouteStrip(route: route, height: 10)
             Button { TripSession.shared.start(route) } label: {
                 Label("이 길로 안내 시작", systemImage: "location.north.line.fill")

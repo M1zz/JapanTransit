@@ -55,6 +55,7 @@ struct RouteBoardRow: View {
                         .font(.system(.largeTitle, design: .rounded, weight: .heavy))
                         .monospacedDigit()
                     Text("분").font(.headline)
+                    FareText(route: route)
                     Spacer()
                     Text(label)
                         .font(.subheadline.weight(.bold))
@@ -74,12 +75,29 @@ struct RouteBoardRow: View {
     }
 }
 
+/// 시간 옆의 요금: 교통카드 기준. 요금표가 없는 회사가 끼면 아무것도 보이지 않는다.
+struct FareText: View {
+    let route: Route
+
+    var body: some View {
+        if let fare = route.fare {
+            Text("\(fare.ic)엔")
+                .font(.title3.weight(.bold))
+                .monospacedDigit()
+                .padding(.leading, 8)
+                .accessibilityLabel(Text("교통카드 \(fare.ic)엔"))
+        }
+    }
+}
+
 extension Route {
     /// "8정거장 · 환승 1번 · 직통으로 그대로 가요": 경로 목록의 요약 한 줄.
     var summaryLine: String {
         var parts = [String(localized: "\(stopCount)정거장")]
         parts.append(transferCount == 0 ? String(localized: "갈아타지 않아요") : String(localized: "환승 \(transferCount)번"))
         if throughCount > 0 { parts.append(String(localized: "직통으로 그대로 가요")) }
+        // 금액이 보이면 요금이 어떻게 붙는지는 말하지 않는다
+        if fare != nil { return parts.joined(separator: " · ") }
         if faresAddedOnTrain { parts.append(String(localized: "요금은 두 회사 합산")) }
         else if operatorChanges > 0 { parts.append(String(localized: "회사가 바뀌어 요금이 따로")) }
         return parts.joined(separator: " · ")

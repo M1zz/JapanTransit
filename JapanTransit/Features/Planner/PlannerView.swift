@@ -421,6 +421,7 @@ struct RouteSummaryCard: View {
                     .font(.system(.largeTitle, design: .rounded, weight: .heavy))
                     .monospacedDigit()
                 Text("분").font(.headline)
+                FareText(route: route)
                 Spacer()
                 Text(label)
                     .font(.caption.weight(.heavy))

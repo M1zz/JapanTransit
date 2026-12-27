@@ -201,6 +201,31 @@ final class RoutePlannerTests: XCTestCase {
         }
     }
 
+    /// 공표된 요금과 같은지. 메트로는 실제 탄 길이 아니라 가장 짧은 길로 셈한다.
+    func testFaresMatchPublishedFares() throws {
+        func fare(_ from: String, _ to: String, only operators: Set<String>) throws -> Fare? {
+            let others = Set(RailNetwork.shared.lines.filter { !operators.contains($0.operator) }.map(\.id))
+            return try XCTUnwrap(planner.routes(from: from, to: to, avoiding: others).first, "\(from) → \(to)").fare
+        }
+        let metro: Set = ["東京メトロ"], toei: Set = ["都営地下鉄"]
+        // 新宿御苑前 → 東銀座: 타는 길은 6.2km 지만 가장 짧은 길 5.9km 로 셈해 178엔 (영업 규정 제82조의 예)
+        XCTAssertEqual(try fare("新宿御苑前", "東銀座", only: metro), Fare(ic: 178, ticket: 180))
+        XCTAssertEqual(try fare("渋谷", "浅草", only: metro), Fare(ic: 252, ticket: 260))
+        XCTAssertEqual(try fare("綾瀬", "北千住", only: metro), Fare(ic: 155, ticket: 160))
+        XCTAssertEqual(try fare("新宿", "本八幡", only: toei), Fare(ic: 377, ticket: 380))
+        XCTAssertEqual(try fare("目黒", "白金高輪", only: toei), Fare(ic: 178, ticket: 180))
+        // 갈아타는 할인 70엔: 渋谷 → 青山一丁目(메트로 178) + 青山一丁目 → 六本木(도에이 178)
+        let shibuyaRoppongi = try XCTUnwrap(planner.routes(from: "渋谷", to: "六本木", avoiding: ["H"])
+            .first { $0.segments.map(\.line.operator) == ["東京メトロ", "都営地下鉄"] })
+        XCTAssertEqual(shibuyaRoppongi.fare, Fare(ic: 178 + 178 - 70, ticket: 180 + 180 - 70))
+    }
+
+    /// 요금표가 없는 회사가 끼면 금액을 말하지 않는다.
+    func testFareIsUnknownOutsideTheTable() throws {
+        XCTAssertNil(try XCTUnwrap(planner.routes(from: "品川", to: "田町").first).fare)
+        XCTAssertNil(try XCTUnwrap(planner.routes(from: "osaka/梅田", to: "osaka/なんば").first).fare)
+    }
+
     func testRouteWithTransfer() throws {
         let routes = planner.routes(from: "池袋", to: "銀座")
         XCTAssertFalse(routes.isEmpty)

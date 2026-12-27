@@ -141,6 +141,10 @@ struct RoutePlanner {
     static func label(for route: Route, in routes: [Route]) -> String {
         guard let first = routes.first, route != first else { return String(localized: "추천") }
         if route.transferCount < first.transferCount { return String(localized: "환승 적게") }
+        // 두 길의 요금을 다 알면 금액으로 말하고, 모를 때만 회사 수로 어림한다
+        if let fare = route.fare, let firstFare = first.fare {
+            return fare.ic < firstFare.ic ? String(localized: "더 싼 길") : String(localized: "다른 길")
+        }
         if route.operatorChanges < first.operatorChanges {
             return route.operatorChanges == 0 ? String(localized: "요금 한 번") : String(localized: "요금 덜 나뉨")
         }
@@ -559,7 +563,7 @@ enum LastTrain {
 // MARK: - Min-heap
 
 /// Binary min-heap keyed by cost — the Dijkstra frontier.
-private struct MinHeap<Element> {
+struct MinHeap<Element> {
     private var items: [(cost: Double, element: Element)] = []
 
     mutating func push(_ element: Element, _ cost: Double) {

@@ -4854,6 +4854,134 @@
           }
         }
       }
+    },
+    "더 싼 길" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cheaper"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 싼 길"
+          }
+        }
+      }
+    },
+    "%lld엔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¥%lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld엔"
+          }
+        }
+      }
+    },
+    "교통카드 %lld엔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¥%lld with an IC card"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "교통카드 %lld엔"
+          }
+        }
+      }
+    },
+    "교통카드 %lld엔 · 표 %lld엔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IC card ¥%1$lld · Ticket ¥%2$lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "교통카드 %1$lld엔 · 표 %2$lld엔"
+          }
+        }
+      }
+    },
+    "도쿄 지하철 요금을 금액으로" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tokyo subway fares in yen"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도쿄 지하철 요금을 금액으로"
+          }
+        }
+      }
+    },
+    "도쿄메트로와 도에이로 가는 길마다 교통카드 요금을 보여 드려요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See the IC card fare for every Tokyo Metro and Toei route."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도쿄메트로와 도에이로 가는 길마다 교통카드 요금을 보여 드려요."
+          }
+        }
+      }
+    },
+    "JR과 다른 도시 요금도" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fares for JR and other cities"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JR과 다른 도시 요금도"
+          }
+        }
+      }
+    },
+    "JR과 사철, 오사카 같은 다른 도시의 요금도 차례로 넣어요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JR, private railways and cities like Osaka will follow."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JR과 사철, 오사카 같은 다른 도시의 요금도 차례로 넣어요."
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
