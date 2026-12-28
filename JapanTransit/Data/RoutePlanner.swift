@@ -85,6 +85,31 @@ struct Route: Hashable, Identifiable {
     }
 }
 
+/// 가장 싼 길보다 돈을 더 내고 얻는 것.
+struct Tradeoff: Hashable {
+    enum Gain: Hashable { case faster(minutes: Int), fewerTransfers(Int), sameTime, slower }
+    let baseYen: Int
+    let extraYen: Int
+    let gain: Gain
+
+    /// 더 내는 만큼 얻는 것이 있는지
+    var isWorthConsidering: Bool {
+        switch gain {
+        case .faster, .fewerTransfers: true
+        case .sameTime, .slower: false
+        }
+    }
+
+    var text: String {
+        switch gain {
+        case .faster(let minutes): String(localized: "\(baseYen)엔 길보다 \(extraYen)엔 더 들지만 약 \(minutes)분 빨라요")
+        case .fewerTransfers(let count): String(localized: "\(baseYen)엔 길보다 \(extraYen)엔 더 들지만 \(count)번 덜 갈아타요")
+        case .sameTime: String(localized: "\(baseYen)엔 길과 시간은 비슷한데 \(extraYen)엔 더 들어요")
+        case .slower: String(localized: "\(baseYen)엔 길보다 느린데 \(extraYen)엔 더 들어요")
+        }
+    }
+}
+
 // MARK: - Planner
 
 struct RoutePlanner {
@@ -117,7 +142,13 @@ struct RoutePlanner {
         }
         add(shortest(from: from, to: to, transferCost: Self.transferMinutes, avoiding: avoiding))
         guard let fastest = result.first else { return [] }
-        add(shortest(from: from, to: to, transferCost: 30, avoiding: avoiding))
+        // 가장 덜 갈아타는 길: 안 갈아타고 갈 수 있으면 반드시 보인다. 너무 돌아가면 조금 덜 갈아타는 길로 물러선다.
+        if let r = shortest(from: from, to: to, transferCost: 1000, avoiding: avoiding),
+           r.estimatedMinutes <= fastest.estimatedMinutes + Self.savingMinutes {
+            add(r)
+        } else {
+            add(shortest(from: from, to: to, transferCost: 30, avoiding: avoiding))
+        }
         // 회사를 덜 바꾸는 길: 회사마다 요금을 따로 내므로 대개 더 싸다. 실제로 덜 바꿀 때만.
         if fastest.operatorChanges > 0,
            let r = shortest(from: from, to: to, transferCost: Self.transferMinutes, operatorCost: 40, avoiding: avoiding),
@@ -130,22 +161,68 @@ struct RoutePlanner {
            r.estimatedMinutes <= fastest.estimatedMinutes + Self.detourMinutes {
             add(r)
         }
-        return result.sorted { ($0.estimatedMinutes, $0.transferCount) < ($1.estimatedMinutes, $1.transferCount) }
+        // 가장 싼 길: 요금을 아는 회사만으로 가는 길을 따로 찾아, 지금까지 나온 길보다 쌀 때만.
+        if fastest.segments.contains(where: { FareTable.shared.knows($0.line.operator) }) {
+            let known = result.compactMap(\.fare?.ic).min() ?? .max
+            let cheapest = FareTable.companySets
+                .compactMap { companies in
+                    let others = Set(network.lines.filter { !companies.contains($0.operator) }.map(\.id))
+                    return shortest(from: from, to: to, transferCost: Self.transferMinutes, avoiding: avoiding.union(others))
+                }
+                .filter { $0.estimatedMinutes <= fastest.estimatedMinutes + Self.savingMinutes }
+                .compactMap { r in r.fare.map { (route: r, yen: $0.ic) } }
+                .min { ($0.yen, $0.route.estimatedMinutes) < ($1.yen, $1.route.estimatedMinutes) }
+            if let cheapest, cheapest.yen < known { add(cheapest.route) }
+        }
+        return Self.pickFirst(result.sorted { ($0.estimatedMinutes, $0.transferCount) < ($1.estimatedMinutes, $1.transferCount) })
+    }
+
+    /// 맨 앞은 추천이다. 가장 빠른 길이 더 비싸기만 하고 얻는 것이 없으면 가장 싼 길을 앞에 둔다.
+    private static func pickFirst(_ routes: [Route]) -> [Route] {
+        guard let first = routes.first, let trade = tradeoff(for: first, in: routes), !trade.isWorthConsidering,
+              let i = routes.firstIndex(where: { $0.fare?.ic == trade.baseYen }) else { return routes }
+        var picked = routes
+        picked.insert(picked.remove(at: i), at: 0)
+        return picked
     }
 
     /// A different way is worth showing only when it costs at most this much more time.
     static let detourMinutes = 15
+    /// 덜 갈아타거나 돈을 아끼려고 이만큼까지는 더 걸려도 보여 준다.
+    static let savingMinutes = 30
+
+    /// 목록에서 가장 싼 길. 요금을 모르는 길이 섞이면 가장 싸다고 말하지 않는다.
+    static func isCheapest(_ route: Route, in routes: [Route]) -> Bool {
+        let fares = routes.compactMap(\.fare?.ic)
+        guard let mine = route.fare?.ic, fares.count == routes.count, let low = fares.min(), let high = fares.max() else { return false }
+        return mine == low && low < high
+    }
+
+    /// 돈을 더 낼 만한 길인지: 목록에서 가장 싼 길과 견준다. 요금을 모르거나 더 비싸지 않으면 nil.
+    static func tradeoff(for route: Route, in routes: [Route]) -> Tradeoff? {
+        let priced = routes.compactMap { r in r.fare.map { (route: r, yen: $0.ic) } }
+        guard let yen = route.fare?.ic,
+              let base = priced.min(by: { ($0.yen, $0.route.estimatedMinutes) < ($1.yen, $1.route.estimatedMinutes) }),
+              yen > base.yen else { return nil }
+        // 시간은 어림이다. 5분이나 두 길의 20% 안쪽 차이는 빠르다 · 느리다고 말하지 않는다.
+        let slack = max(5, Int((Double(max(route.estimatedMinutes, base.route.estimatedMinutes)) * 0.2).rounded(.up)))
+        let saved = base.route.estimatedMinutes - route.estimatedMinutes
+        let fewer = base.route.transferCount - route.transferCount
+        let gain: Tradeoff.Gain
+        if saved > slack { gain = .faster(minutes: saved) }
+        else if saved < -slack { gain = .slower }
+        else { gain = fewer > 0 ? .fewerTransfers(fewer) : .sameTime }
+        return Tradeoff(baseYen: base.yen, extraYen: yen - base.yen, gain: gain)
+    }
 
     /// Label for a route in a list sorted by `routes(from:to:)`: the first is the
     /// pick; a later one says what it really does better.
     static func label(for route: Route, in routes: [Route]) -> String {
+        if isCheapest(route, in: routes) { return String(localized: "가장 싼 길") }
         guard let first = routes.first, route != first else { return String(localized: "추천") }
         if route.transferCount < first.transferCount { return String(localized: "환승 적게") }
-        // 두 길의 요금을 다 알면 금액으로 말하고, 모를 때만 회사 수로 어림한다
-        if let fare = route.fare, let firstFare = first.fare {
-            return fare.ic < firstFare.ic ? String(localized: "더 싼 길") : String(localized: "다른 길")
-        }
-        if route.operatorChanges < first.operatorChanges {
+        // 금액이 보이는 두 길이면 요금은 숫자가 말한다. 모를 때만 회사 수로 어림한다
+        if (route.fare == nil || first.fare == nil), route.operatorChanges < first.operatorChanges {
             return route.operatorChanges == 0 ? String(localized: "요금 한 번") : String(localized: "요금 덜 나뉨")
         }
         return String(localized: "다른 길")

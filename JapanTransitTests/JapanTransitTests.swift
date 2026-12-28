@@ -192,7 +192,7 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertGreaterThan(routes.count, 1)
         XCTAssertEqual(Set(routes).count, routes.count)
         for r in routes { check(r, from: r.segments.first!.boarding.ja, to: r.segments.last!.alighting.ja) }
-        XCTAssertEqual(RoutePlanner.label(for: routes[0], in: routes), String(localized: "추천"))
+        XCTAssertTrue([String(localized: "추천"), String(localized: "가장 싼 길")].contains(RoutePlanner.label(for: routes[0], in: routes)))
         for r in routes.dropFirst() {
             XCTAssertLessThanOrEqual(r.estimatedMinutes, routes[0].estimatedMinutes + RoutePlanner.detourMinutes + 1)
             let label = RoutePlanner.label(for: r, in: routes)
@@ -220,10 +220,89 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertEqual(shibuyaRoppongi.fare, Fare(ic: 178 + 178 - 70, ticket: 180 + 180 - 70))
     }
 
-    /// 요금표가 없는 회사가 끼면 금액을 말하지 않는다.
+    /// JR동일본: 2026-03-14 개정 뒤 공표된 구간 요금. 지하철로 갈아타면 할인 없이 더한다.
+    func testJRFares() throws {
+        func fare(_ from: String, _ to: String) throws -> Fare? {
+            let others = Set(RailNetwork.shared.lines.filter { $0.operator != "JR東日本" }.map(\.id))
+            return try XCTUnwrap(planner.routes(from: from, to: to, avoiding: others).first, "\(from) → \(to)").fare
+        }
+        XCTAssertEqual(try fare("東京", "神田"), Fare(ic: 155, ticket: 160))
+        XCTAssertEqual(try fare("東京", "新宿"), Fare(ic: 253, ticket: 260))
+        XCTAssertEqual(try fare("新宿", "大宮"), Fare(ic: 528, ticket: 530))
+        // 따로 정한 구간: 보통 요금표보다 싸다
+        XCTAssertEqual(try fare("渋谷", "吉祥寺"), Fare(ic: 281, ticket: 290))
+
+        let mixed = try XCTUnwrap(planner.routes(from: "原宿", to: "六本木").first { r in
+            r.segments.map(\.line.operator) == ["JR東日本", "東京メトロ"] && r.segments[0].alighting.ja == "恵比寿"
+        })
+        XCTAssertEqual(mixed.fare, Fare(ic: 155 + 178, ticket: 160 + 180))
+    }
+
+    /// 가장 싼 길은 빠른 길 후보에 없어도 따로 찾아 보이고, 요금을 모르는 길이 섞이면 싸다고 말하지 않는다.
+    func testCheapestRouteIsOffered() throws {
+        // 新宿 → 東京: JR 253엔, 메트로 209엔
+        let routes = planner.routes(from: "新宿", to: "東京")
+        XCTAssertEqual(routes.compactMap(\.fare?.ic).min(), 209)
+        for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原")] {
+            let routes = planner.routes(from: from, to: to)
+            let fares = routes.compactMap(\.fare?.ic)
+            for r in routes where RoutePlanner.isCheapest(r, in: routes) {
+                XCTAssertEqual(fares.count, routes.count, "\(from) → \(to)")
+                XCTAssertEqual(r.fare?.ic, fares.min(), "\(from) → \(to)")
+            }
+        }
+    }
+
+    /// 더 비싼 길에는 더 내고 무엇을 얻는지 말한다. 시간은 어림이라 비슷하면 비슷하다고 한다.
+    func testTradeoffSaysWhatTheExtraYenBuys() throws {
+        var seen = Set<Bool>()
+        for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原"), ("新宿", "六本木"), ("上野", "六本木"), ("渋谷", "大手町")] {
+            let routes = planner.routes(from: from, to: to)
+            let low = routes.compactMap(\.fare?.ic).min()
+            // 추천(맨 앞)은 더 비싸기만 한 길이 아니다
+            if let first = routes.first { XCTAssertNotEqual(RoutePlanner.tradeoff(for: first, in: routes)?.isWorthConsidering, false, "\(from) → \(to)") }
+            for r in routes {
+                let t = RoutePlanner.tradeoff(for: r, in: routes)
+                guard let yen = r.fare?.ic, let low, yen > low else { XCTAssertNil(t, "\(from) → \(to)"); continue }
+                let note = try XCTUnwrap(t, "\(from) → \(to)")
+                XCTAssertEqual(note.baseYen + note.extraYen, yen)
+                let base = try XCTUnwrap(routes.filter { $0.fare?.ic == low }.min { $0.estimatedMinutes < $1.estimatedMinutes })
+                let saved = base.estimatedMinutes - r.estimatedMinutes
+                switch note.gain {
+                case .faster(let minutes): XCTAssertEqual(minutes, saved); XCTAssertGreaterThan(saved, 5)
+                case .fewerTransfers(let n): XCTAssertEqual(n, base.transferCount - r.transferCount); XCTAssertGreaterThan(n, 0)
+                case .sameTime: XCTAssertGreaterThanOrEqual(r.transferCount, base.transferCount)
+                case .slower: XCTAssertLessThan(saved, -5)
+                }
+                seen.insert(note.isWorthConsidering)
+            }
+        }
+        XCTAssertFalse(seen.isEmpty, "더 비싼 길이 하나도 없어 확인하지 못했다")
+    }
+
+    /// 안 갈아타고 갈 수 있으면 그 길이 목록에 있고, 갈아타면 어디서 무엇으로인지 말한다.
+    func testTransferNeedIsStated() throws {
+        XCTAssertTrue(planner.routes(from: "新宿", to: "東京").contains { $0.transferCount == 0 })
+        for r in planner.routes(from: "池袋", to: "浅草") { XCTAssertEqual(r.transferSteps.count, r.transferCount) }
+    }
+
+    /// 요금표가 없는 회사가 끼거나 규칙이 갈리면 금액을 말하지 않는다.
     func testFareIsUnknownOutsideTheTable() throws {
-        XCTAssertNil(try XCTUnwrap(planner.routes(from: "品川", to: "田町").first).fare)
         XCTAssertNil(try XCTUnwrap(planner.routes(from: "osaka/梅田", to: "osaka/なんば").first).fare)
+        // 나리타공항은 공항 추가 요금이 따로 붙는다
+        let narita = try XCTUnwrap(planner.routes(from: "千葉", to: "成田空港").first { $0.segments.allSatisfy { $0.line.operator == "JR東日本" } })
+        XCTAssertNil(narita.fare)
+        // 할인 환승역으로 지정되지 않은 곳(메트로 新宿 → 도에이 新宿)에서 갈아타는 길
+        let network = RailNetwork.shared
+        func ride(_ line: String, _ from: String, _ to: String) throws -> RouteSegment {
+            let l = try XCTUnwrap(network.line(line))
+            let a = try XCTUnwrap(l.stations.firstIndex { $0.ja == from }), b = try XCTUnwrap(l.stations.firstIndex { $0.ja == to })
+            return RouteSegment(line: l, indices: a < b ? Array(a...b) : Array((b...a).reversed()), step: a < b ? 1 : -1)
+        }
+        XCTAssertNil(Route(segments: [try ride("M", "西新宿", "新宿"), try ride("S", "新宿", "曙橋")]).fare)
+        XCTAssertNotNil(Route(segments: [try ride("M", "西新宿", "新宿三丁目"), try ride("S", "新宿三丁目", "曙橋")]).fare)
+        // JR 와 메트로 사이에 개찰구가 없는 역
+        XCTAssertNil(Route(segments: [try ride("JC", "高円寺", "中野"), try ride("T", "中野", "落合")]).fare)
     }
 
     func testRouteWithTransfer() throws {

@@ -35,6 +35,19 @@ NETWORKS = [
      "override": {}, "joined": [("東日本橋", "馬喰横山")],
      "fixed": [(["目黒", "白金台", "白金高輪"], 178, 180)]},
 ]
+# JR동일본 幹線 A표 (運賃改定のご案内 17쪽, https://www.jreast.co.jp/2026unchin-kaitei/assets/pdf/pamphlet.pdf)
+JR_BANDS = [(3, 155, 160), (6, 199, 200), (10, 209, 210), (15, 253, 260), (20, 341, 350), (25, 440, 440),
+            (30, 528, 530), (35, 616, 620), (40, 715, 720), (45, 803, 810), (50, 902, 910), (60, 1034, 1040),
+            (70, 1221, 1230), (80, 1408, 1410), (90, 1595, 1600), (100, 1782, 1790), (120, 2090, 2090),
+            (140, 2420, 2420), (160, 2750, 2750)]
+# 개찰구 없이 이어지는 JR ↔ 메트로 역: 어디까지가 어느 회사 요금인지 갈려 금액을 말하지 않는다
+OPEN_GATES = ["綾瀬", "北千住", "中野", "西船橋"]
+# 메트로 ↔ 도에이로 지정된 환승역 [메트로 역, 도에이 역]
+# https://www.tokyometro.jp/ticket/guide/transfertime/index.html 과 개찰구 안에서 갈아타는 九段下 · 白金高輪(같은 역사인 目黒 · 白金台 포함)
+TRANSFERS = [[n, n] for n in ("浅草 日本橋 新橋 新宿三丁目 大手町 人形町 東銀座 日比谷 神保町 市ケ谷 中野坂上 青山一丁目 六本木 "
+             "麻布十番 月島 門前仲町 本郷三丁目 飯田橋 清澄白河 住吉 押上 東新宿 九段下 白金高輪 白金台 目黒").split()] + [
+    ["淡路町", "小川町"], ["新御茶ノ水", "小川町"], ["水天宮前", "人形町"], ["有楽町", "日比谷"], ["上野広小路", "上野御徒町"],
+    ["仲御徒町", "上野御徒町"], ["後楽園", "春日"], ["新宿", "新宿西口"], ["秋葉原", "岩本町"]]
 
 
 def fetch(url, path):
@@ -113,12 +126,49 @@ def main():
     bad, total = check_toei(result[1], json.loads(texts[-1]))
     print(f"도에이 공개 요금 {total}건 대조, 다름 {len(bad)}건")
     for b in bad[:40]: print("  ", *b)
+    jr, wrong = jr_east()
+    bad += wrong
     if bad: sys.exit(1)
+    result.append(jr)
+    stations = [{same(x) for a, b, _ in n["links"] for x in (a, b)} for n in result[:2]]
+    for m, t in TRANSFERS:
+        if m not in stations[0] or t not in stations[1]: sys.exit(f"환승역 이름이 틀렸다: {m} {t}")
     data = {"about": "역 사이 요금 계산용 킬로와 회사별 요금표. scripts/make_fares.py 가 만든다. 손으로 고치지 않는다.",
-            "transferDiscount": {"operators": ["東京メトロ", "都営地下鉄"], "yen": 70}, "networks": result}
+            "transferDiscount": {"operators": ["東京メトロ", "都営地下鉄"], "yen": 70, "stations": TRANSFERS},
+            "openGates": {"operators": ["東京メトロ", "JR東日本"], "stations": OPEN_GATES}, "networks": result}
     text = json.dumps(data, ensure_ascii=False, indent=1)
     text = re.sub(r"\[\s+(\"[^\]]*?)\s+\]", lambda m: "[" + re.sub(r"\s*\n\s*", " ", m.group(1)) + "]", text)
     (ROOT / "data/fares.json").write_text(text + "\n", encoding="utf-8")
+
+
+def jr_east():
+    """킬로 표로 셈한 요금을 공표된 구간 요금과 맞춰 보고, 따로 정한 구간만 fixed 로 남긴다."""
+    def lines(name):
+        return [l.split() for l in (ROOT / "scripts" / name).read_text(encoding="utf-8").splitlines() if l and l[0] != "#"]
+    links = []
+    for row in lines("jr_east_km.txt"):
+        stops = list(zip(row[::2], map(float, row[1::2])))
+        links += [[a, b, round(y - x, 1)] for (a, x), (b, y) in zip(stops, stops[1:])]
+    assert all(km > 0 for _, _, km in links)
+    fixed, bad, rows = [], [], lines("jr_east_published.txt")
+    for a, b, kind, ic, ticket in rows:
+        km = cheapest(links, a)[b]
+        got = next((i, t) for k, i, t in JR_BANDS if km <= k)
+        want = (int(ic), int(ticket))
+        if got == want: continue
+        if kind == "継": fixed.append({"stations": [a, b], "ic": want[0], "ticket": want[1]})
+        else: bad.append((a, b, km, got, want))
+    print(f"JR동일본 공표 구간 {len(rows)}건 대조, 다름 {len(bad)}건, 따로 정한 요금 {len(fixed)}건")
+    for b in bad: print("  ", *b)
+    known, missing = {same(x) for a, b, _ in links for x in (a, b)}, set()
+    for f in (ROOT / "data/lines").glob("*.json"):
+        line = json.loads(f.read_text(encoding="utf-8"))
+        if line["operator"] == "JR東日本" and line.get("region") != "sendai":
+            missing |= {s["ja"] for s in line["stations"]} - {x for x in known} - {"空港第2ビル", "成田空港"}
+    missing = {m for m in missing if same(m) not in known}
+    if missing: sys.exit(f"킬로가 없는 JR 역: {sorted(missing)}")
+    return {"operator": "JR東日本", "since": "2026-03-14", "source": "https://www.jreast.co.jp/2026unchin-kaitei/assets/pdf/pamphlet.pdf",
+            "bands": [{"km": k, "ic": i, "ticket": t} for k, i, t in JR_BANDS], "links": links, "fixed": fixed}, bad
 
 
 def check_toei(net, rows):

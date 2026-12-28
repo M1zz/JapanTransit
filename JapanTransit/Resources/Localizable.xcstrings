@@ -4855,38 +4855,6 @@
         }
       }
     },
-    "더 싼 길" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cheaper"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "더 싼 길"
-          }
-        }
-      }
-    },
-    "%lld엔" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¥%lld"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld엔"
-          }
-        }
-      }
-    },
     "교통카드 %lld엔" : {
       "localizations" : {
         "en" : {
@@ -4919,66 +4887,162 @@
         }
       }
     },
-    "도쿄 지하철 요금을 금액으로" : {
+    "도쿄 지하철과 JR 요금을 금액으로" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tokyo subway fares in yen"
+            "value" : "Tokyo subway and JR fares in yen"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "도쿄 지하철 요금을 금액으로"
+            "value" : "도쿄 지하철과 JR 요금을 금액으로"
           }
         }
       }
     },
-    "도쿄메트로와 도에이로 가는 길마다 교통카드 요금을 보여 드려요." : {
+    "도쿄메트로, 도에이, 수도권 JR로 가는 길마다 교통카드 요금을 보여 드려요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See the IC card fare for every Tokyo Metro and Toei route."
+            "value" : "See the IC card fare for routes on Tokyo Metro, Toei and JR around Tokyo."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "도쿄메트로와 도에이로 가는 길마다 교통카드 요금을 보여 드려요."
+            "value" : "도쿄메트로, 도에이, 수도권 JR로 가는 길마다 교통카드 요금을 보여 드려요."
           }
         }
       }
     },
-    "JR과 다른 도시 요금도" : {
+    "사철과 다른 도시 요금도" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fares for JR and other cities"
+            "value" : "Fares for private railways and other cities"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "JR과 다른 도시 요금도"
+            "value" : "사철과 다른 도시 요금도"
           }
         }
       }
     },
-    "JR과 사철, 오사카 같은 다른 도시의 요금도 차례로 넣어요." : {
+    "도쿄의 사철과 오사카 같은 다른 도시의 요금도 차례로 넣어요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "JR, private railways and cities like Osaka will follow."
+            "value" : "Tokyo's private railways and cities like Osaka will follow."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "JR과 사철, 오사카 같은 다른 도시의 요금도 차례로 넣어요."
+            "value" : "도쿄의 사철과 오사카 같은 다른 도시의 요금도 차례로 넣어요."
+          }
+        }
+      }
+    },
+    "가장 싼 길" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cheapest"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가장 싼 길"
+          }
+        }
+      }
+    },
+    "%@에서 %@ 갈아타요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At %1$@, change to the %2$@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@에서 %2$@ 갈아타요"
+          }
+        }
+      }
+    },
+    "%lld엔 길보다 %lld엔 더 들지만 약 %lld분 빨라요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¥%2$lld more than the ¥%1$lld route, but about %3$lld min faster"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld엔 길보다 %2$lld엔 더 들지만 약 %3$lld분 빨라요"
+          }
+        }
+      }
+    },
+    "%lld엔 길보다 %lld엔 더 들지만 %lld번 덜 갈아타요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¥%2$lld more than the ¥%1$lld route, with fewer transfers (%3$lld less)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld엔 길보다 %2$lld엔 더 들지만 %3$lld번 덜 갈아타요"
+          }
+        }
+      }
+    },
+    "%lld엔 길과 시간은 비슷한데 %lld엔 더 들어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About the same time as the ¥%1$lld route, but ¥%2$lld more"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld엔 길과 시간은 비슷한데 %2$lld엔 더 들어요"
+          }
+        }
+      }
+    },
+    "%lld엔 길보다 느린데 %lld엔 더 들어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slower than the ¥%1$lld route and ¥%2$lld more"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld엔 길보다 느린데 %2$lld엔 더 들어요"
           }
         }
       }

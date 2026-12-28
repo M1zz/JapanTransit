@@ -169,7 +169,7 @@ struct PlannerView: View {
                     } else {
                         ForEach(routes) { route in
                             NavigationLink(value: route) {
-                                RouteBoardRow(route: route, label: RoutePlanner.label(for: route, in: routes))
+                                RouteBoardRow(route: route, label: RoutePlanner.label(for: route, in: routes), tradeoff: RoutePlanner.tradeoff(for: route, in: routes))
                             }
                             // 노선 색 띠가 줄 왼쪽 끝에 닿게
                             .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 16))
@@ -340,7 +340,7 @@ struct PlannerView: View {
             VStack(alignment: .leading, spacing: 10) {
                 ForEach(routes) { route in
                     NavigationLink(value: route) {
-                        RouteSummaryCard(route: route, label: RoutePlanner.label(for: route, in: routes))
+                        RouteSummaryCard(route: route, label: RoutePlanner.label(for: route, in: routes), tradeoff: RoutePlanner.tradeoff(for: route, in: routes))
                     }
                     .buttonStyle(.plain)
                     .foldShown(fold.isUnfolded && route == shown(in: routes))
@@ -409,25 +409,20 @@ extension View {
 
 // MARK: - Route summary
 
-/// 경로 한 장: 큰 시간, 노선색 띠, 탈 노선, 요약.
+/// 경로 한 장: 환승과 요금, 노선색 띠, 탈 노선, 갈아타는 곳.
 struct RouteSummaryCard: View {
     let route: Route
     let label: String
+    var tradeoff: Tradeoff? = nil
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text("\(route.estimatedMinutes)")
-                    .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                    .monospacedDigit()
-                Text("분").font(.headline)
-                FareText(route: route)
-                Spacer()
+            RouteHeadline(route: route) {
                 Text(label)
-                    .font(.caption.weight(.heavy))
+                    .font(.body.weight(.heavy))
                     .padding(.horizontal, 10).padding(.vertical, 5)
-                    .foregroundStyle(label == String(localized: "추천") ? .white : Theme.indigo)
-                    .background(label == String(localized: "추천") ? Theme.indigoFill : Theme.indigo.opacity(0.12), in: Capsule())
+                    .foregroundStyle(isPick ? .white : Theme.indigo)
+                    .background(isPick ? Theme.indigoFill : Theme.indigo.opacity(0.12), in: Capsule())
             }
             .foregroundStyle(Theme.ink)
 
@@ -437,15 +432,14 @@ struct RouteSummaryCard: View {
                 ForEach(route.segments) { LineChip(line: $0.line) }
             }
 
-            Text(summary)
-                .font(.footnote)
-                .foregroundStyle(Theme.inkSoft)
+            if let tradeoff { TradeoffNote(tradeoff: tradeoff) }
+            RouteSteps(route: route)
         }
         .card()
         .accessibilityElement(children: .combine)
     }
 
-    private var summary: String { route.summaryLine }
+    private var isPick: Bool { [String(localized: "추천"), String(localized: "가장 싼 길")].contains(label) }
 }
 
 // MARK: - Shapes & layout
@@ -505,7 +499,7 @@ struct FlowRow: Layout {
         let width = proposal.width ?? .infinity
         var x: CGFloat = 0, y: CGFloat = 0, line: CGFloat = 0, widest: CGFloat = 0
         for v in subviews {
-            let s = v.sizeThatFits(.unspecified)
+            let s = size(of: v, within: width)
             if x > 0, x + s.width > width { y += line + spacing; x = 0; line = 0 }
             x += s.width + spacing
             widest = max(widest, x - spacing)
@@ -514,10 +508,16 @@ struct FlowRow: Layout {
         return CGSize(width: min(widest, width), height: y + line)
     }
 
+    /// 한 줄보다 긴 칩은 밖으로 넘치지 않고 그 안에서 줄을 바꾼다.
+    private func size(of view: LayoutSubview, within width: CGFloat) -> CGSize {
+        let ideal = view.sizeThatFits(.unspecified)
+        return ideal.width > width + 0.5 ? view.sizeThatFits(ProposedViewSize(width: width, height: nil)) : ideal
+    }
+
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         var x = bounds.minX, y = bounds.minY, line: CGFloat = 0
         for v in subviews {
-            let s = v.sizeThatFits(.unspecified)
+            let s = size(of: v, within: bounds.width)
             // 반올림 오차로 마지막 칩이 다음 줄로 밀리지 않게 조금 봐준다
             if x > bounds.minX, x + s.width > bounds.maxX + 0.5 { y += line + spacing; x = bounds.minX; line = 0 }
             v.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(s))

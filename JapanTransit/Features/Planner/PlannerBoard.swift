@@ -37,10 +37,11 @@ struct PlannerStationRow: View {
     }
 }
 
-/// 경로 한 줄: 왼쪽 끝에 탈 노선 색 띠(열차마다 한 토막), 큰 시간, 탈 노선, 요약 한 줄.
+/// 경로 한 줄: 왼쪽 끝에 탈 노선 색 띠(열차마다 한 토막), 환승과 요금, 탈 노선, 갈아타는 곳.
 struct RouteBoardRow: View {
     let route: Route
     let label: String
+    var tradeoff: Tradeoff? = nil
 
     var body: some View {
         HStack(spacing: 14) {
@@ -50,24 +51,17 @@ struct RouteBoardRow: View {
             .frame(width: 8)
             .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 8) {
-                HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text("\(route.estimatedMinutes)")
-                        .font(.system(.largeTitle, design: .rounded, weight: .heavy))
-                        .monospacedDigit()
-                    Text("분").font(.headline)
-                    FareText(route: route)
-                    Spacer()
+                RouteHeadline(route: route) {
                     Text(label)
-                        .font(.subheadline.weight(.bold))
+                        .font(.body.weight(.bold))
                         .foregroundStyle(Theme.inkSoft)
                 }
                 .foregroundStyle(Theme.ink)
                 FlowRow(spacing: 10) {
                     ForEach(route.segments) { LineChip(line: $0.line) }
                 }
-                Text(route.summaryLine)
-                    .font(.footnote)
-                    .foregroundStyle(Theme.inkSoft)
+                if let tradeoff { TradeoffNote(tradeoff: tradeoff) }
+                RouteSteps(route: route)
             }
             .padding(.vertical, 12)
         }
@@ -75,26 +69,68 @@ struct RouteBoardRow: View {
     }
 }
 
-/// 시간 옆의 요금: 교통카드 기준. 요금표가 없는 회사가 끼면 아무것도 보이지 않는다.
-struct FareText: View {
+/// 확실히 아는 것부터 크게: 갈아타는지, 얼마인지. 시간은 어림이라 아래에 작게 둔다.
+struct RouteHeadline<Tag: View>: View {
+    let route: Route
+    @ViewBuilder let tag: Tag
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
+                    .font(.title2.weight(.heavy))
+                Spacer()
+                tag
+            }
+            if let fare = route.fare {
+                Text("교통카드 \(fare.ic)엔")
+                    .font(.title3.weight(.bold))
+                    .monospacedDigit()
+            }
+        }
+    }
+}
+
+/// 돈을 더 낼 만한지 한 줄. 얻는 것이 없으면 느낌표로 눈에 띄게.
+struct TradeoffNote: View {
+    let tradeoff: Tradeoff
+
+    var body: some View {
+        Label(tradeoff.text, systemImage: tradeoff.isWorthConsidering ? "arrow.left.arrow.right.circle" : "exclamationmark.circle.fill")
+            .font(.body.weight(tradeoff.isWorthConsidering ? .regular : .bold))
+            .foregroundStyle(Theme.ink)
+    }
+}
+
+/// 어디서 무엇으로 갈아타는지 한 줄씩, 그 아래 요약.
+struct RouteSteps: View {
     let route: Route
 
     var body: some View {
-        if let fare = route.fare {
-            Text("\(fare.ic)엔")
-                .font(.title3.weight(.bold))
-                .monospacedDigit()
-                .padding(.leading, 8)
-                .accessibilityLabel(Text("교통카드 \(fare.ic)엔"))
+        VStack(alignment: .leading, spacing: 4) {
+            ForEach(route.transferSteps, id: \.self) { step in
+                Label(step, systemImage: "arrow.triangle.swap")
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(Theme.ink)
+            }
+            Text(route.summaryLine)
+                .font(.body)
+                .foregroundStyle(Theme.inkSoft)
         }
     }
 }
 
 extension Route {
-    /// "8정거장 · 환승 1번 · 직통으로 그대로 가요": 경로 목록의 요약 한 줄.
+    /// "오테마치에서 한조몬선으로 갈아타요": 정말 내려서 갈아타는 곳만. 직통은 빼 둔다.
+    var transferSteps: [String] {
+        zip(segments, segments.dropFirst())
+            .filter { !staysOnTrain(between: $0, and: $1) }
+            .map { String(localized: "\($0.alighting.name)에서 \(Josa.ro($1.line.name)) 갈아타요") }
+    }
+
+    /// "약 32분 · 8정거장 · 직통으로 그대로 가요": 경로 목록의 요약 한 줄.
     var summaryLine: String {
-        var parts = [String(localized: "\(stopCount)정거장")]
-        parts.append(transferCount == 0 ? String(localized: "갈아타지 않아요") : String(localized: "환승 \(transferCount)번"))
+        var parts = [String(localized: "약 \(estimatedMinutes)분"), String(localized: "\(stopCount)정거장")]
         if throughCount > 0 { parts.append(String(localized: "직통으로 그대로 가요")) }
         // 금액이 보이면 요금이 어떻게 붙는지는 말하지 않는다
         if fare != nil { return parts.joined(separator: " · ") }
