@@ -82,11 +82,34 @@ struct RouteHeadline<Tag: View>: View {
                 Spacer()
                 tag
             }
-            if let fare = route.fare {
-                Text("교통카드 \(fare.ic)엔")
-                    .font(.title3.weight(.bold))
-                    .monospacedDigit()
-            }
+            if let fare = route.fare { FareLine(fare: fare) }
+        }
+    }
+}
+
+/// 표와 교통카드 값을 심볼로 가른다. 큰 숫자는 설정에서 고른 기본 요금 하나뿐이고, 다른 값은 옆에서 조용히 거든다.
+struct FareLine: View {
+    let fare: Fare
+    @AppStorage(FareBasis.key) private var basis = FareBasis.ticket
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 14) {
+            price(basis)
+                .font(.title2.weight(.heavy))
+                .foregroundStyle(Theme.ink)
+            price(basis.other)
+                .font(.body)
+                .foregroundStyle(Theme.inkSoft)
+        }
+        .monospacedDigit()
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(basis == .ticket ? Text("표 \(fare.ticket)엔, 교통카드 \(fare.ic)엔") : Text("교통카드 \(fare.ic)엔, 표 \(fare.ticket)엔"))
+    }
+
+    private func price(_ basis: FareBasis) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 5) {
+            Image(systemName: basis.symbol).imageScale(.small)
+            Text("\(fare.yen(basis))엔")
         }
     }
 }

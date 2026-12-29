@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/M1zz/TrainBoardKit",
       "state" : {
-        "revision" : "0806b0802673f1abb212901b902befb941d07ec3",
-        "version" : "1.2.0"
+        "branch" : "camera-zoom-and-front",
+        "revision" : "45df6573da3a481088d86a5f08a9fda3fc25c17b"
       }
     }
   ],

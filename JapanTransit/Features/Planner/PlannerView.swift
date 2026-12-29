@@ -19,12 +19,14 @@ struct PlannerView: View {
     private let network = RailNetwork.shared
     @AppStorage(Region.homeKey) private var home = Region.tokyo.id
     @State private var showSettings = false
+    @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
     @AppStorage(NewDesign.key) private var newDesign = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
 
     private var routes: [Route] {
         guard let from, let to else { return [] }
+        _ = fareBasis   // 설정에서 기본 요금을 바꾸면 순서와 비교도 다시 셈한다
         return RoutePlanner(network: network).routes(from: from.id, to: to.id)
     }
 
@@ -112,8 +114,7 @@ struct PlannerView: View {
             }
             .sheet(isPresented: $showSettings) { SettingsView() }
             .sheet(item: $picking) { field in
-                StationPickerView(purpose: field == .from ? .departure : .arrival,
-                                  region: (field == .from ? to ?? from : from ?? to)?.region ?? home) { place in
+                StationPickerView(purpose: field == .from ? .departure : .arrival, region: home) { place in
                     if field == .from { fromJa = place.id } else { toJa = place.id }
                 }
             }

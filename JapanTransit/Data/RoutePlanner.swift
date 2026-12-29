@@ -46,6 +46,16 @@ struct RouteSegment: Hashable, Identifiable {
         return total
     }
 
+    /// Which way a ride from station index `a` to `b` goes. The one rule for a ride
+    /// just planned and one restored from a save: they must agree, or the restored
+    /// ride points off the end of the line.
+    /// Only a loop wraps round; on a two-station line (上飯田線) the wrap would
+    /// read 平安通 → 上飯田 as going up.
+    static func step(from a: Int, to b: Int, on line: RailLine) -> Int {
+        let count = line.stations.count
+        return line.circular ? ((b - a + count) % count == 1 ? 1 : -1) : (b > a ? 1 : -1)
+    }
+
     static func minutes(_ a: RailStation, _ b: RailStation) -> Double {
         minutes(run: RailNetwork.haversine(a.lat, a.lng, b.lat, b.lng))
     }
@@ -163,14 +173,14 @@ struct RoutePlanner {
         }
         // 가장 싼 길: 요금을 아는 회사만으로 가는 길을 따로 찾아, 지금까지 나온 길보다 쌀 때만.
         if fastest.segments.contains(where: { FareTable.shared.knows($0.line.operator) }) {
-            let known = result.compactMap(\.fare?.ic).min() ?? .max
+            let known = result.compactMap(\.fare?.yen).min() ?? .max
             let cheapest = FareTable.companySets
                 .compactMap { companies in
                     let others = Set(network.lines.filter { !companies.contains($0.operator) }.map(\.id))
                     return shortest(from: from, to: to, transferCost: Self.transferMinutes, avoiding: avoiding.union(others))
                 }
                 .filter { $0.estimatedMinutes <= fastest.estimatedMinutes + Self.savingMinutes }
-                .compactMap { r in r.fare.map { (route: r, yen: $0.ic) } }
+                .compactMap { r in r.fare.map { (route: r, yen: $0.yen) } }
                 .min { ($0.yen, $0.route.estimatedMinutes) < ($1.yen, $1.route.estimatedMinutes) }
             if let cheapest, cheapest.yen < known { add(cheapest.route) }
         }
@@ -180,7 +190,7 @@ struct RoutePlanner {
     /// 맨 앞은 추천이다. 가장 빠른 길이 더 비싸기만 하고 얻는 것이 없으면 가장 싼 길을 앞에 둔다.
     private static func pickFirst(_ routes: [Route]) -> [Route] {
         guard let first = routes.first, let trade = tradeoff(for: first, in: routes), !trade.isWorthConsidering,
-              let i = routes.firstIndex(where: { $0.fare?.ic == trade.baseYen }) else { return routes }
+              let i = routes.firstIndex(where: { $0.fare?.yen == trade.baseYen }) else { return routes }
         var picked = routes
         picked.insert(picked.remove(at: i), at: 0)
         return picked
@@ -193,15 +203,15 @@ struct RoutePlanner {
 
     /// 목록에서 가장 싼 길. 요금을 모르는 길이 섞이면 가장 싸다고 말하지 않는다.
     static func isCheapest(_ route: Route, in routes: [Route]) -> Bool {
-        let fares = routes.compactMap(\.fare?.ic)
-        guard let mine = route.fare?.ic, fares.count == routes.count, let low = fares.min(), let high = fares.max() else { return false }
+        let fares = routes.compactMap(\.fare?.yen)
+        guard let mine = route.fare?.yen, fares.count == routes.count, let low = fares.min(), let high = fares.max() else { return false }
         return mine == low && low < high
     }
 
     /// 돈을 더 낼 만한 길인지: 목록에서 가장 싼 길과 견준다. 요금을 모르거나 더 비싸지 않으면 nil.
     static func tradeoff(for route: Route, in routes: [Route]) -> Tradeoff? {
-        let priced = routes.compactMap { r in r.fare.map { (route: r, yen: $0.ic) } }
-        guard let yen = route.fare?.ic,
+        let priced = routes.compactMap { r in r.fare.map { (route: r, yen: $0.yen) } }
+        guard let yen = route.fare?.yen,
               let base = priced.min(by: { ($0.yen, $0.route.estimatedMinutes) < ($1.yen, $1.route.estimatedMinutes) }),
               yen > base.yen else { return nil }
         // 시간은 어림이다. 5분이나 두 길의 20% 안쪽 차이는 빠르다 · 느리다고 말하지 않는다.
@@ -325,12 +335,8 @@ struct RoutePlanner {
             defer { run = [] }
             guard run.count >= 2 else { return }
             let line = lines[run[0].line]
-            let count = line.stations.count
-            let a = run[0].index, b = run[1].index
-            // Only a loop wraps round; on a two-station line (上飯田線) the
-            // wrap would read 平安通 → 上飯田 as going up.
-            let step = line.circular ? ((b - a + count) % count == 1 ? 1 : -1) : (b > a ? 1 : -1)
-            segs.append(RouteSegment(line: line, indices: run.map(\.index), step: step))
+            segs.append(RouteSegment(line: line, indices: run.map(\.index),
+                                     step: RouteSegment.step(from: run[0].index, to: run[1].index, on: line)))
         }
         for n in path {
             if let last = run.last, last.line != n.line { flush() }
@@ -445,10 +451,13 @@ extension RouteSegment {
             forward.subtract(junctionTermini.wrong)
             backward.subtract(forward)
             backward.remove(all[board].ja)
-            let n = all[board + step].ja
-            if !forward.contains(n) {
-                next.insert(n)
-                backward.remove(n)
+            // 다음 역이 없으면(끝 역에서 밖으로 향하는 잘못된 구간) 죽지 말고 다음 역 힌트만 뺀다
+            if all.indices.contains(board + step) {
+                let n = all[board + step].ja
+                if !forward.contains(n) {
+                    next.insert(n)
+                    backward.remove(n)
+                }
             }
         }
 

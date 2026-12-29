@@ -48,6 +48,7 @@ struct BoardScannerView: View {
             await camera.start()
         }
         .onDisappear { camera.stop() }
+        .cameraControls(camera, alignment: .trailing, vertical: true)
     }
 
     // MARK: 새 짜임

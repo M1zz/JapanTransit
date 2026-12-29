@@ -14,6 +14,21 @@ struct Fare: Hashable {
 
     static func + (a: Fare, b: Fare) -> Fare { Fare(ic: a.ic + b.ic, ticket: a.ticket + b.ticket) }
     func discounted(by yen: Int) -> Fare { Fare(ic: ic - yen, ticket: ticket - yen) }
+
+    /// 크게 보이고, 길끼리 견주는 금액.
+    var yen: Int { yen(FareBasis.current) }
+    func yen(_ basis: FareBasis) -> Int { basis == .ticket ? ticket : ic }
+}
+
+/// 어느 금액을 기본으로 볼지 (설정 ▸ 기본 요금). 1엔 단위가 낯선 사람이 많아 표가 기본이다.
+enum FareBasis: String, CaseIterable {
+    case ticket, card
+
+    static let key = "fare.basis"
+    static var current: FareBasis { UserDefaults.standard.string(forKey: key).flatMap(FareBasis.init) ?? .ticket }
+
+    var other: FareBasis { self == .ticket ? .card : .ticket }
+    var symbol: String { self == .ticket ? "ticket.fill" : "creditcard.fill" }
 }
 
 final class FareTable {

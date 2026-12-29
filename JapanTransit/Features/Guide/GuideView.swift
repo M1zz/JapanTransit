@@ -13,6 +13,8 @@ struct GuideView: View {
     @State private var cameraHidden = false
     /// 타고 가는 동안 지금 역 바로잡기
     @State private var fixingHere = false
+    /// 타고 가는 동안 역 표지판을 비추는 카메라 창을 열었는가 (배터리를 아끼려고 누를 때만 켠다)
+    @State private var checkingSign = false
     @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {
@@ -26,7 +28,7 @@ struct GuideView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .id(session.stepIndex)   // 단계가 바뀌면 맨 위부터
-                .onChange(of: session.stepIndex) { showPast = false }
+                .onChange(of: session.stepIndex) { showPast = false; checkingSign = false }
                 footer(step)
             }
             .background(Theme.paper.ignoresSafeArea())
@@ -182,6 +184,7 @@ struct GuideView: View {
                 }
                 if left > 0 { stopsStrip(left: left, color: line.swiftColor) }
                 alightCard(leg, left: left)
+                signPane(leg)
             }
             .sensoryFeedback(.warning, trigger: left <= 1)
             .animation(.spring(response: 0.4), value: here)
@@ -201,6 +204,37 @@ struct GuideView: View {
             }
             .presentationDetents([.medium, .large])
         }
+    }
+
+    /// 여기서 내려도 되는지: 역 이름 표지판을 비추면 답한다.
+    @ViewBuilder private func signPane(_ leg: TripGuide.Leg) -> some View {
+        if checkingSign, let guide = session.guide {
+            StationSignScanner(judge: StationSignJudge(leg: leg, route: guide.route, alternatives: alternatives(to: guide.route))) {
+                session.setHere($0)
+            }
+            .id(leg)
+        } else {
+            Button {
+                withAnimation(.easeInOut(duration: 0.2)) { checkingSign = true }
+            } label: {
+                Label("여기서 내려도 되는지 확인", systemImage: "camera.viewfinder")
+                    .font(.body.weight(.bold))
+                    .foregroundStyle(leg.first.line.swiftColor)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 14).padding(.vertical, 12)
+                    .background(leg.first.line.swiftColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            }
+            .buttonStyle(.plain)
+            .accessibilityHint("역 이름 표지판을 카메라로 비춥니다")
+        }
+    }
+
+    /// 같은 출발 · 도착의 다른 길: 지나가는 역에서 갈아타면 얼마나 더 드는지 견준다.
+    private func alternatives(to route: Route) -> [Route] {
+        guard let first = route.segments.first, let last = route.segments.last else { return [] }
+        return RoutePlanner(network: .shared)
+            .routes(from: first.line.placeID(first.boarding), to: last.line.placeID(last.alighting))
+            .filter { $0 != route }
     }
 
     /// 현재 역(작게) · 다음 역(크게, 노선 색). 누르면 지금 역을 바로잡는다.

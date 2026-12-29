@@ -30,6 +30,7 @@ struct InlineBoardScanner: View {
             content
         }
         .frame(height: 230)
+        .cameraControls(camera)
         .clipShape(RoundedRectangle(cornerRadius: corner, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: corner, style: .continuous)
             .strokeBorder((newDesign && !camera.denied ? model.verdictFill : model.verdictColor) ?? .white.opacity(0.3), lineWidth: 6))

@@ -78,44 +78,19 @@ struct StationPickerView: View {
     }
 
     private var list: some View {
-        // With a query, look in every city: someone typing 도톤보리 while 도쿄 is
-        // selected still finds it. Without one, the selected city's lines: 노선 → 역.
-        let spots = network.searchSpots(query)
-        let places = query.isEmpty ? [] : network.search(query, preferring: region)
+        // 고른 도시만 보인다: 노선 → 역. 도쿄를 고른 채 도톤보리를 찾듯 이 도시에 없는 이름일 때만 다른 도시에서 찾는다.
+        let (spots, places) = network.find(query, in: region)
         return List {
             if query.isEmpty {
                 Section { nearbyRow } header: {
                     if purpose == .departure { PaperHeader("지금 있는 역") }
                 }
-                // 도시를 먼저 고르지 않고 노선을 바로 고른다: 지금 도시 노선이 맨 위, 다른 도시는 접어 둔다
                 Section {
                     ForEach(lines(in: region)) { line in
                         NavigationLink { stations(of: line) } label: { lineRow(line) }
                     }
                 } header: {
                     PaperHeader("\(Region.named(region)?.name ?? "") 노선")
-                }
-                // 다른 도시는 지방별로 묶어 접어 둔다: 홋카이도 ▸ 삿포로 · 하코다테
-                ForEach(network.regionsByArea, id: \.area) { group in
-                    let others = group.regions.filter { $0.id != region }
-                    if !others.isEmpty {
-                        Section {
-                            ForEach(others) { r in
-                                DisclosureGroup {
-                                    ForEach(lines(in: r.id)) { line in
-                                        NavigationLink { stations(of: line) } label: { lineRow(line) }
-                                    }
-                                } label: {
-                                    HStack(spacing: 6) {
-                                        Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
-                                        Text(r.ja).font(.subheadline).foregroundStyle(Theme.inkSoft)
-                                    }
-                                }
-                            }
-                        } header: {
-                            PaperHeader(group.area.name)
-                        }
-                    }
                 }
             }
             if !spots.isEmpty {
@@ -195,8 +170,8 @@ struct StationPickerView: View {
     }
 
     private func pick(_ place: Place) {
-        // 고른 역의 도시를 기억한다: 다음엔 그 도시 노선이 맨 위
-        home = place.region
+        // 출발역이 있는 곳이 지금 있는 도시다. 도착역은 다른 도시여도 지금 있는 도시를 바꾸지 않는다.
+        if purpose == .departure { home = place.region }
         onPick(place)
         dismiss()
     }

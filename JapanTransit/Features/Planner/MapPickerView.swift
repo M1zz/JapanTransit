@@ -36,7 +36,9 @@ struct MapPickerView: View {
     /// city needs to stay readable.
     private var visiblePlaces: [Place] {
         let places = network.places.filter { $0.region == region }
-        return span > 0.09 ? places.filter { Set($0.stops.map(\.lineID)).count > 1 } : places
+        let hubs = places.filter { Set($0.stops.map(\.lineID)).count > 1 }
+        // 오키나와처럼 노선이 하나뿐인 도시는 갈아타는 역이 없다: 멀리서도 모든 역을 보인다
+        return span > 0.09 && !hubs.isEmpty ? hubs : places
     }
 
     private var spots: [Spot] { network.spots.filter { $0.region == region } }

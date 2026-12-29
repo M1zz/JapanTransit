@@ -444,9 +444,28 @@ struct Region: Identifiable, Hashable {
     static func named(_ id: String) -> Region? { all.first { $0.id == id } }
 }
 
+extension Region {
+    /// 지금 있는 도시를 바꾼다. 찾아 둔 길이 그 도시와 상관없으면 비워, 옮긴 도시에서 새로 시작하게 한다.
+    static func move(to id: String, defaults: UserDefaults = .standard) {
+        defaults.set(id, forKey: homeKey)
+        let ends = ["planner.from", "planner.to"]
+        let touches = ends.compactMap { defaults.string(forKey: $0) }
+            .compactMap { RailNetwork.shared.place($0) }
+            .contains { $0.region == id }
+        if !touches { ends.forEach { defaults.removeObject(forKey: $0) } }
+    }
+}
+
 // MARK: - Search
 
 extension RailNetwork {
+    /// 역 고르기의 검색: 고른 도시에서만 찾고, 역도 관광지도 하나도 없을 때만 다른 도시까지 넓힌다.
+    func find(_ query: String, in region: String) -> (spots: [Spot], places: [Place]) {
+        guard !query.isEmpty else { return ([], []) }
+        let here = (spots: searchSpots(query, region: region), places: search(query, region: region))
+        return here.spots.isEmpty && here.places.isEmpty ? (searchSpots(query), search(query)) : here
+    }
+
     /// Matches Korean (신주쿠), Japanese (新宿, しんじゅく, シンジュク), English
     /// (Shinjuku) and station codes (M08, m8). Prefix matches first.
     /// `region` limits the search to one city; `preferring` keeps every city but

@@ -157,6 +157,7 @@ final class SearchTests: XCTestCase {
 
 final class RoutePlannerTests: XCTestCase {
     private let planner = RoutePlanner(network: RailNetwork.shared)
+    private let network = RailNetwork.shared
 
     private func check(_ route: Route, from: String, to: String, file: StaticString = #filePath, line: UInt = #line) {
         XCTAssertEqual(route.segments.first?.boarding.ja, from, file: file, line: line)
@@ -238,46 +239,132 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertEqual(mixed.fare, Fare(ic: 155 + 178, ticket: 160 + 180))
     }
 
+    /// 역 표지판을 비추면: 내릴 역, 아직, 지나옴, 반대 방향을 가려 말한다.
+    func testStationSignSaysWhetherToGetOff() throws {
+        // 긴자선 渋谷(G01) → 上野(G16): 表参道 · 赤坂見附 · 銀座 를 지나간다
+        let route = try XCTUnwrap(planner.routes(from: "渋谷", to: "上野").first { $0.segments.count == 1 })
+        let guide = TripGuide(route: route)
+        let judge = StationSignJudge(leg: guide.legs[0], route: route, alternatives: planner.routes(from: "渋谷", to: "上野").filter { $0 != route })
+        XCTAssertEqual(judge.judge(rows: ["上野", "うえの"]), .alight(station: "上野", transfer: false))
+        // 표지판에는 앞뒤 역도 적혀 있다: 가운데가 이 역
+        XCTAssertEqual(judge.judge(rows: ["稲荷町 上野 上野広小路"]), .alight(station: "上野", transfer: false))
+        XCTAssertEqual(judge.judge(rows: ["上野", "稲荷町", "上野広小路"]), .alight(station: "上野", transfer: false))
+        guard case .stay(_, let left, _)? = judge.judge(rows: ["外苑前"]) else { return XCTFail("外苑前 은 아직 내릴 역이 아니다") }
+        XCTAssertEqual(left, route.segments[0].stations.count - 1 - (route.segments[0].stations.firstIndex { $0.ja == "外苑前" } ?? 0))
+        XCTAssertEqual(judge.judge(rows: ["稲荷町"]), .passed(station: "稲荷町", back: 1))
+        // 한쪽만 보이면 어느 역인지 모른다
+        XCTAssertEqual(judge.judge(rows: ["上野", "稲荷町"]), .unclear)
+        XCTAssertNil(judge.judge(rows: ["新宿", "出口"]))
+        // 갈아탈 수 있는 역: 내리지 말라고만 하지 않고 그대로 가라고 말한다
+        guard case .stay(_, _, let yen)? = judge.judge(rows: ["表参道"]) else { return XCTFail() }
+        XCTAssertNotNil(yen)
+        XCTAssertEqual(judge.judge(rows: ["表参道"])?.title, String(localized: "그대로 앉아 계세요"))
+        // 지금 여기를 맞출 자리: 탄 역이 0
+        XCTAssertEqual(judge.stopIndex(of: .alight(station: "上野", transfer: false)), guide.legs[0].stops.count - 1)
+
+        // 반대 방향: 新橋 → 上野 인데 虎ノ門 표지판이 보인다
+        let short = try XCTUnwrap(planner.routes(from: "新橋", to: "上野").first { $0.segments.count == 1 && $0.segments[0].line.id == "G" })
+        let back = StationSignJudge(leg: TripGuide(route: short).legs[0], route: short)
+        guard case .wrongWay(let station, let stops)? = back.judge(rows: ["虎ノ門"]) else { return XCTFail("반대 방향을 알아채지 못했다") }
+        XCTAssertEqual(station, "虎ノ門")
+        XCTAssertEqual(stops, short.segments[0].stopCount + 1)
+
+        // 갈아타는 길: 첫 열차의 내릴 역에서는 내려 갈아타라고 한다
+        let two = try XCTUnwrap(planner.routes(from: "池袋", to: "浅草").first { $0.transferCount == 1 })
+        let legs = TripGuide(route: two).legs
+        let first = StationSignJudge(leg: legs[0], route: two)
+        XCTAssertEqual(first.judge(rows: [legs[0].alighting.station.ja]), .alight(station: legs[0].alighting.station.ja, transfer: true))
+    }
+
+    /// 오키나와를 고르면 오키나와만 나온다. 이 도시에 없는 이름일 때만 다른 도시에서 찾는다.
+    func testPickerStaysInTheChosenCity() {
+        for query in ["역", "공항", "나하", "s", "m"] {
+            let here = network.find(query, in: "okinawa")
+            guard !network.search(query, region: "okinawa").isEmpty else { continue }
+            XCTAssertEqual(Set(here.places.map(\.region)).union(here.spots.map(\.region)), ["okinawa"], query)
+        }
+        XCTAssertFalse(network.search("나하", region: "okinawa").isEmpty)
+        XCTAssertEqual(network.find("신주쿠", in: "okinawa").places.first?.ja, "新宿")
+        XCTAssertEqual(network.find("도톤보리", in: "tokyo").spots.first?.region, "osaka")
+        XCTAssertTrue(network.find("", in: "okinawa").places.isEmpty)
+    }
+
+    /// 도시를 옮기면 상관없는 길은 비우고, 그 도시가 낀 길은 둔다.
+    func testMovingCityClearsTheOldRoute() throws {
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: "city-move-test"))
+        defer { defaults.removePersistentDomain(forName: "city-move-test") }
+        defaults.set("tokyo/新宿", forKey: "planner.from")
+        defaults.set("tokyo/東京", forKey: "planner.to")
+        Region.move(to: "tokyo", defaults: defaults)
+        XCTAssertEqual(defaults.string(forKey: "planner.from"), "tokyo/新宿")
+        Region.move(to: "okinawa", defaults: defaults)
+        XCTAssertEqual(defaults.string(forKey: Region.homeKey), "okinawa")
+        XCTAssertNil(defaults.string(forKey: "planner.from"))
+        XCTAssertNil(defaults.string(forKey: "planner.to"))
+    }
+
     /// 가장 싼 길은 빠른 길 후보에 없어도 따로 찾아 보이고, 요금을 모르는 길이 섞이면 싸다고 말하지 않는다.
     func testCheapestRouteIsOffered() throws {
-        // 新宿 → 東京: JR 253엔, 메트로 209엔
-        let routes = planner.routes(from: "新宿", to: "東京")
-        XCTAssertEqual(routes.compactMap(\.fare?.ic).min(), 209)
-        for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原")] {
-            let routes = planner.routes(from: from, to: to)
-            let fares = routes.compactMap(\.fare?.ic)
-            for r in routes where RoutePlanner.isCheapest(r, in: routes) {
-                XCTAssertEqual(fares.count, routes.count, "\(from) → \(to)")
-                XCTAssertEqual(r.fare?.ic, fares.min(), "\(from) → \(to)")
+        for basis in FareBasis.allCases {
+            use(basis)
+            // 新宿 → 東京: 메트로가 JR 보다 싸다. 표 210엔, 교통카드 209엔
+            XCTAssertEqual(planner.routes(from: "新宿", to: "東京").compactMap(\.fare?.yen).min(), basis == .ticket ? 210 : 209)
+            for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原")] {
+                let routes = planner.routes(from: from, to: to)
+                let fares = routes.compactMap(\.fare?.yen)
+                for r in routes where RoutePlanner.isCheapest(r, in: routes) {
+                    XCTAssertEqual(fares.count, routes.count, "\(from) → \(to)")
+                    XCTAssertEqual(r.fare?.yen, fares.min(), "\(from) → \(to)")
+                }
             }
         }
     }
 
+    /// 설정에서 고르지 않았으면 표가 기본이고, 고르면 큰 금액이 따라 바뀐다.
+    func testFareBasisDefaultsToTicket() {
+        use(nil)
+        let fare = Fare(ic: 209, ticket: 210)
+        XCTAssertEqual(FareBasis.current, .ticket)
+        XCTAssertEqual(fare.yen, 210)
+        use(.card)
+        XCTAssertEqual(fare.yen, 209)
+    }
+
+    /// 시험 동안만 기본 요금을 바꾼다. 끝나면 쓰던 값으로 돌린다.
+    private func use(_ basis: FareBasis?) {
+        let before = UserDefaults.standard.string(forKey: FareBasis.key)
+        addTeardownBlock { UserDefaults.standard.set(before, forKey: FareBasis.key) }
+        UserDefaults.standard.set(basis?.rawValue, forKey: FareBasis.key)
+    }
+
     /// 더 비싼 길에는 더 내고 무엇을 얻는지 말한다. 시간은 어림이라 비슷하면 비슷하다고 한다.
     func testTradeoffSaysWhatTheExtraYenBuys() throws {
-        var seen = Set<Bool>()
-        for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原"), ("新宿", "六本木"), ("上野", "六本木"), ("渋谷", "大手町")] {
-            let routes = planner.routes(from: from, to: to)
-            let low = routes.compactMap(\.fare?.ic).min()
-            // 추천(맨 앞)은 더 비싸기만 한 길이 아니다
-            if let first = routes.first { XCTAssertNotEqual(RoutePlanner.tradeoff(for: first, in: routes)?.isWorthConsidering, false, "\(from) → \(to)") }
-            for r in routes {
-                let t = RoutePlanner.tradeoff(for: r, in: routes)
-                guard let yen = r.fare?.ic, let low, yen > low else { XCTAssertNil(t, "\(from) → \(to)"); continue }
-                let note = try XCTUnwrap(t, "\(from) → \(to)")
-                XCTAssertEqual(note.baseYen + note.extraYen, yen)
-                let base = try XCTUnwrap(routes.filter { $0.fare?.ic == low }.min { $0.estimatedMinutes < $1.estimatedMinutes })
-                let saved = base.estimatedMinutes - r.estimatedMinutes
-                switch note.gain {
-                case .faster(let minutes): XCTAssertEqual(minutes, saved); XCTAssertGreaterThan(saved, 5)
-                case .fewerTransfers(let n): XCTAssertEqual(n, base.transferCount - r.transferCount); XCTAssertGreaterThan(n, 0)
-                case .sameTime: XCTAssertGreaterThanOrEqual(r.transferCount, base.transferCount)
-                case .slower: XCTAssertLessThan(saved, -5)
+        for basis in FareBasis.allCases {
+            use(basis)
+            var seen = Set<Bool>()
+            for (from, to) in [("新宿", "東京"), ("渋谷", "上野"), ("池袋", "浅草"), ("品川", "秋葉原"), ("新宿", "六本木"), ("上野", "六本木"), ("渋谷", "大手町")] {
+                let routes = planner.routes(from: from, to: to)
+                let low = routes.compactMap(\.fare?.yen).min()
+                // 추천(맨 앞)은 더 비싸기만 한 길이 아니다
+                if let first = routes.first { XCTAssertNotEqual(RoutePlanner.tradeoff(for: first, in: routes)?.isWorthConsidering, false, "\(from) → \(to)") }
+                for r in routes {
+                    let t = RoutePlanner.tradeoff(for: r, in: routes)
+                    guard let yen = r.fare?.yen, let low, yen > low else { XCTAssertNil(t, "\(from) → \(to)"); continue }
+                    let note = try XCTUnwrap(t, "\(from) → \(to)")
+                    XCTAssertEqual(note.baseYen + note.extraYen, yen)
+                    let base = try XCTUnwrap(routes.filter { $0.fare?.yen == low }.min { $0.estimatedMinutes < $1.estimatedMinutes })
+                    let saved = base.estimatedMinutes - r.estimatedMinutes
+                    switch note.gain {
+                    case .faster(let minutes): XCTAssertEqual(minutes, saved); XCTAssertGreaterThan(saved, 5)
+                    case .fewerTransfers(let n): XCTAssertEqual(n, base.transferCount - r.transferCount); XCTAssertGreaterThan(n, 0)
+                    case .sameTime: XCTAssertGreaterThanOrEqual(r.transferCount, base.transferCount)
+                    case .slower: XCTAssertLessThan(saved, -5)
+                    }
+                    seen.insert(note.isWorthConsidering)
                 }
-                seen.insert(note.isWorthConsidering)
             }
+            XCTAssertFalse(seen.isEmpty, "더 비싼 길이 하나도 없어 확인하지 못했다")
         }
-        XCTAssertFalse(seen.isEmpty, "더 비싼 길이 하나도 없어 확인하지 못했다")
     }
 
     /// 안 갈아타고 갈 수 있으면 그 길이 목록에 있고, 갈아타면 어디서 무엇으로인지 말한다.
@@ -701,6 +788,21 @@ final class TripGuideTests: XCTestCase {
             XCTAssertEqual(Route(id: route.id), route, "\(a)→\(b)")
         }
         XCTAssertNil(Route(id: "nope:1,2"))
+    }
+
+    /// 저장된 안내를 되살릴 때 방향을 길찾기와 같은 규칙으로 읽는다.
+    /// 예전에는 역 번호가 건너뛰는 구간(갈래)을 거꾸로 읽어, 다이내믹 아일랜드를 눌러 앱이 다시 열릴 때
+    /// 노선 끝 너머의 역을 찾다 죽었다.
+    func testRestoredRideNeverPointsOffTheLine() throws {
+        for line in RailNetwork.shared.lines where !line.circular && line.stations.count > 2 {
+            let last = line.stations.count - 1
+            // 번호가 건너뛰어도 올라가면 +1, 내려가면 -1
+            for (a, b, step) in [(0, 2, 1), (0, last, 1), (last, 0, -1), (last, last - 2, -1)] {
+                let route = try XCTUnwrap(Route(id: "\(line.id):\(a),\(b)"), line.id)
+                XCTAssertEqual(route.segments[0].step, step, "\(line.id) \(a)→\(b)")
+                _ = route.segments[0].boardJudge()   // 죽지 않아야 한다
+            }
+        }
     }
 }
 
