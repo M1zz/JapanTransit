@@ -5428,6 +5428,26 @@
           }
         }
       }
+    },
+    "%@에는 없는 이름이에요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No such name in %@"
+          }
+        }
+      }
+    },
+    "다른 도시의 역은 설정에서 도시를 바꾸면 찾을 수 있어요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To find stations in another city, change the city in Settings"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"

@@ -276,7 +276,7 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertEqual(first.judge(rows: [legs[0].alighting.station.ja]), .alight(station: legs[0].alighting.station.ja, transfer: true))
     }
 
-    /// 오키나와를 고르면 오키나와만 나온다. 이 도시에 없는 이름일 때만 다른 도시에서 찾는다.
+    /// 오키나와를 고르면 오키나와만 나온다. 이 도시에 없는 이름을 찾아도 다른 도시는 나오지 않는다.
     func testPickerStaysInTheChosenCity() {
         for query in ["역", "공항", "나하", "s", "m"] {
             let here = network.find(query, in: "okinawa")
@@ -284,8 +284,9 @@ final class RoutePlannerTests: XCTestCase {
             XCTAssertEqual(Set(here.places.map(\.region)).union(here.spots.map(\.region)), ["okinawa"], query)
         }
         XCTAssertFalse(network.search("나하", region: "okinawa").isEmpty)
-        XCTAssertEqual(network.find("신주쿠", in: "okinawa").places.first?.ja, "新宿")
-        XCTAssertEqual(network.find("도톤보리", in: "tokyo").spots.first?.region, "osaka")
+        XCTAssertTrue(network.find("신주쿠", in: "okinawa").places.isEmpty)
+        XCTAssertTrue(network.find("신주쿠", in: "okinawa").spots.isEmpty)
+        XCTAssertTrue(network.find("도톤보리", in: "tokyo").spots.isEmpty)
         XCTAssertTrue(network.find("", in: "okinawa").places.isEmpty)
     }
 

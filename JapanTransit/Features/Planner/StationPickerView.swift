@@ -78,7 +78,7 @@ struct StationPickerView: View {
     }
 
     private var list: some View {
-        // 고른 도시만 보인다: 노선 → 역. 도쿄를 고른 채 도톤보리를 찾듯 이 도시에 없는 이름일 때만 다른 도시에서 찾는다.
+        // 고른 도시만 보인다: 노선 → 역. 찾을 때도 이 도시에서만 찾는다.
         let (spots, places) = network.find(query, in: region)
         return List {
             if query.isEmpty {
@@ -123,7 +123,11 @@ struct StationPickerView: View {
         // 역도 가고 싶은 곳도 못 찾으면 빈 목록 대신 그렇다고 말한다
         .overlay {
             if !query.isEmpty, spots.isEmpty, places.isEmpty {
-                ContentUnavailableView.search(text: query)
+                ContentUnavailableView {
+                    Label("\(Region.named(region)?.name ?? "")에는 없는 이름이에요", systemImage: "magnifyingglass")
+                } description: {
+                    Text("다른 도시의 역은 설정에서 도시를 바꾸면 찾을 수 있어요")
+                }
             }
         }
         .scrollContentBackground(.hidden)

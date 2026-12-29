@@ -459,11 +459,10 @@ extension Region {
 // MARK: - Search
 
 extension RailNetwork {
-    /// 역 고르기의 검색: 고른 도시에서만 찾고, 역도 관광지도 하나도 없을 때만 다른 도시까지 넓힌다.
+    /// 역 고르기의 검색: 고른 도시에서만 찾는다. 다른 도시는 설정에서 도시를 바꿔야 나온다.
     func find(_ query: String, in region: String) -> (spots: [Spot], places: [Place]) {
         guard !query.isEmpty else { return ([], []) }
-        let here = (spots: searchSpots(query, region: region), places: search(query, region: region))
-        return here.spots.isEmpty && here.places.isEmpty ? (searchSpots(query), search(query)) : here
+        return (searchSpots(query, region: region), search(query, region: region))
     }
 
     /// Matches Korean (신주쿠), Japanese (新宿, しんじゅく, シンジュク), English
