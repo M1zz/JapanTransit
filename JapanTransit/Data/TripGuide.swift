@@ -159,9 +159,8 @@ extension Route {
             guard bits.count == 2, let line = network.line(String(bits[0])) else { return nil }
             let indices = bits[1].split(separator: ",").compactMap { Int($0) }
             guard indices.count >= 2, indices.allSatisfy({ line.stations.indices.contains($0) }) else { return nil }
-            let count = line.stations.count
-            let step = (indices[1] - indices[0] + count) % count == 1 ? 1 : -1
-            segments.append(RouteSegment(line: line, indices: indices, step: step))
+            segments.append(RouteSegment(line: line, indices: indices,
+                                         step: RouteSegment.step(from: indices[0], to: indices[1], on: line)))
         }
         guard !segments.isEmpty else { return nil }
         self.init(segments: segments)

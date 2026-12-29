@@ -86,12 +86,15 @@ struct RouteDetailView: View {
     private var summary: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
-                stat("\(route.estimatedMinutes)", String(localized: "분"))
                 Text(route.transferCount == 0 ? "갈아타지 않아요" : "환승 \(route.transferCount)번")
-                    .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Theme.inkSoft)
+                    .font(.title2.weight(.heavy))
+                    .foregroundStyle(Theme.ink)
                 Spacer()
+                Text("약 \(route.estimatedMinutes)분")
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(Theme.inkSoft)
             }
+            if let fare = route.fare { FareLine(fare: fare) }
             RouteStrip(route: route, height: 10)
             Button { TripSession.shared.start(route) } label: {
                 Label("이 길로 안내 시작", systemImage: "location.north.line.fill")
@@ -104,17 +107,6 @@ struct RouteDetailView: View {
             .accessibilityInputLabels([Text("안내 시작"), Text("이 길로 안내 시작")])
         }
         .card()
-    }
-
-    private func stat(_ value: String, _ unit: String) -> some View {
-        HStack(alignment: .firstTextBaseline, spacing: 3) {
-            Text(value)
-                .font(.system(.title, design: .rounded, weight: .heavy))
-                .monospacedDigit()
-            Text(unit).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.inkSoft)
-        }
-        .foregroundStyle(Theme.ink)
-        .accessibilityElement(children: .combine)
     }
 }
 

@@ -22,6 +22,15 @@ enum JapanTransitSpec: LeeoAppSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
         .newDesign(),
+        .init(id: "fares.tokyo.subway", status: .building,
+              title: NSLocalizedString("도쿄 지하철과 JR 요금을 금액으로", comment: "Roadmap item"),
+              detail: NSLocalizedString("도쿄메트로, 도에이, 수도권 JR로 가는 길마다 요금을 보여 드려요.", comment: "Roadmap item detail")),
+        .init(id: "sign.alight", status: .building,
+              title: NSLocalizedString("여기서 내려도 되는지 비춰서 확인", comment: "Roadmap item"),
+              detail: NSLocalizedString("타고 가는 동안 역 이름 표지판을 비추면 내릴지, 그대로 갈지 알려 드려요.", comment: "Roadmap item detail")),
+        .init(id: "fares.more", status: .planned,
+              title: NSLocalizedString("사철과 다른 도시 요금도", comment: "Roadmap item"),
+              detail: NSLocalizedString("도쿄의 사철과 오사카 같은 다른 도시의 요금도 차례로 넣어요.", comment: "Roadmap item detail")),
         .init(id: "lasttrain.reminder", status: .shipped("2026.51.1"),
               title: NSLocalizedString("막차 전에 알림", comment: "Roadmap item"),
               detail: NSLocalizedString("밤 10시 30분에 돌아갈 열차를 확인하라고 알려 드려요.", comment: "Roadmap item detail")),

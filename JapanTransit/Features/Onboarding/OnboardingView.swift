@@ -332,7 +332,7 @@ private struct CameraStep: View {
 
 // MARK: - 3단계: 내 길로 시작
 
-/// 지금 있는 도시를 고르면(설정과 같은 값) 도착역 고르기에서 그 도시 역이 맨 위에 온다.
+/// 지금 있는 도시를 고르면(설정과 같은 값) 도착역 고르기에 그 도시 역만 나온다.
 private struct StartStep: View {
     @AppStorage(Region.homeKey) private var home = Region.tokyo.id
     @ScaledMetric private var chipMin: CGFloat = 110
@@ -341,7 +341,7 @@ private struct StartStep: View {
         VStack(alignment: .leading, spacing: 20) {
             StepSymbol(name: "mappin.and.ellipse")
             StepTitle(title: "어느 도시에 있어요?",
-                      message: "고른 도시의 역이 맨 위에 와요. 이제 갈 곳을 골라 보세요.")
+                      message: "고른 도시의 역만 보여요. 이제 갈 곳을 골라 보세요.")
             LazyVGrid(columns: [GridItem(.adaptive(minimum: chipMin), spacing: 8)], spacing: 8) {
                 ForEach(RailNetwork.shared.regions) { r in
                     let on = r.id == home

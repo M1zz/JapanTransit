@@ -7,6 +7,7 @@ struct SettingsView: View {
     @AppStorage(Region.homeKey) private var region = Region.tokyo.id
     @AppStorage(TripActivitySettings.enabledKey) private var liveActivity = true
     @AppStorage(TouristMode.key) private var touristMode = true
+    @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -15,12 +16,22 @@ struct SettingsView: View {
                 // 응원: 무료 앱이라 요금제 줄은 없다. 판매 중인 팁이 있어야 칸이 선다
                 TipSection()
 
+                Section {
+                    Picker("기본 요금", selection: $fareBasis) {
+                        Label("표", systemImage: FareBasis.ticket.symbol).tag(FareBasis.ticket)
+                        Label("교통카드", systemImage: FareBasis.card.symbol).tag(FareBasis.card)
+                    }
+                    .font(.body)
+                } footer: {
+                    PaperHeader("길마다 크게 보이는 금액이에요. 가장 싼 길도 이 금액으로 골라요")
+                }
+
                 // 도시를 지방별로 묶는다: 홋카이도(삿포로 · 하코다테), 간토(도쿄 · 요코하마 …)
                 ForEach(RailNetwork.shared.regionsByArea, id: \.area) { group in
                     Section {
                         ForEach(group.regions) { r in
                             Button {
-                                region = r.id
+                                Region.move(to: r.id)
                             } label: {
                                 HStack(spacing: 8) {
                                     Text(r.name).font(.body.weight(.semibold)).foregroundStyle(Theme.ink)
@@ -40,7 +51,7 @@ struct SettingsView: View {
                                     ? String(localized: "지금 있는 도시") + " · " + group.area.name : group.area.name)
                     } footer: {
                         if group.area == RailNetwork.shared.regionsByArea.last?.area {
-                            PaperHeader("역을 고를 때 이 도시 노선이 맨 위에 와요. 다른 도시 역을 고르면 저절로 바뀌어요")
+                            PaperHeader("역을 고를 때 이 도시만 보여요. 다른 도시에서 출발하면 저절로 바뀌어요")
                         }
                     }
                 }
