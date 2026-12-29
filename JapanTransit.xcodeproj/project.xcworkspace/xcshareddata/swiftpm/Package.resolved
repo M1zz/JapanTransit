@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/M1zz/LeeoKit.git",
       "state" : {
-        "revision" : "96f2bf9344f46a6efbbd0475c175877aa0b18b78",
-        "version" : "3.97.1"
+        "revision" : "a44d1bd7c285126b8d2f9138a2ac5e37fe8d587d",
+        "version" : "4.4.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/M1zz/TrainBoardKit",
       "state" : {
-        "branch" : "camera-zoom-and-front",
-        "revision" : "45df6573da3a481088d86a5f08a9fda3fc25c17b"
+        "revision" : "2f8c54a42eb9049ffe30eb75d29711f3cd474ff8",
+        "version" : "1.3.0"
       }
     }
   ],

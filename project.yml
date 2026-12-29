@@ -14,12 +14,11 @@ options:
 packages:
   TrainBoardKit:
     url: https://github.com/M1zz/TrainBoardKit
-    # 임시: 확대 · 앞 카메라를 실기기로 확인하는 동안만 가지를 본다. 확인되면 v1.3.0 태그로 바꾼다
-    branch: camera-zoom-and-front
+    from: 1.3.0
   # 팁(개발자 응원하기) 화면에만 쓴다. bootstrap · 피드백 · 분석은 켜지 않았다.
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.97.1
+    from: 4.4.0
 settings:
   base:
     SWIFT_VERSION: "5.0"
