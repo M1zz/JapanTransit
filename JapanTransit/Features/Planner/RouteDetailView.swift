@@ -12,7 +12,9 @@ struct RouteDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
+                // 컷의 호흡: 요약 → 미리 보기 제목 → 가는 길 순서로 드러난다
                 summary
+                    .leeoStagger(0)
                     .padding(.bottom, 16)
                 if LastTrain.isNear() || ProcessInfo.processInfo.arguments.contains("-lateNight") {
                     LastTrainNotice()
@@ -35,22 +37,27 @@ struct RouteDetailView: View {
                 .accessibilityElement(children: .combine)
                 .accessibilityAddTraits(.isHeader)
                 .padding(.bottom, 10)
+                .leeoStagger(1)
                 }
                 ForEach(Array(route.segments.enumerated()), id: \.element.id) { i, seg in
                     if i > 0 {
                         let prev = route.segments[i - 1]
                         TransferBlock(from: prev, to: seg,
                                       staysOnTrain: route.staysOnTrain(between: prev, and: seg))
+                            .leeoStagger(2)
                     } else {
                         StopNode(station: seg.boarding, line: seg.line, title: String(localized: "타는 곳"), kind: .start,
                                  below: (seg.line.swiftColor, .ride))
+                            .leeoStagger(2)
                     }
                     let next = i + 1 < route.segments.count ? route.segments[i + 1] : nil
                     RideBlock(segment: seg, through: next.flatMap { route.staysOnTrain(between: seg, and: $0) ? $0 : nil }) { scanning = seg }
+                        .leeoStagger(2)
                 }
                 if let last = route.segments.last {
                     StopNode(station: last.alighting, line: last.line, title: String(localized: "내리는 곳"), kind: .end,
                              above: (last.line.swiftColor, .ride))
+                        .leeoStagger(2)
                     let exits = RailNetwork.shared.exits(at: last.line.placeID(last.alighting), preferring: last.line.id)
                     if !exits.isEmpty {
                         ExitSigns(hints: exits, station: last.alighting)

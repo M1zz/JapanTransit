@@ -81,6 +81,8 @@ struct PlannerView: View {
             Group {
                 if newDesign { board } else { legacyPage }
             }
+            // 피사계 심도: 설정 · 역 고르기 시트가 뜬 동안 길찾기 화면이 뒤로 물러난다
+            .leeoDepth(showSettings || picking != nil)
             .navigationDestination(for: Route.self) { RouteDetailView(route: $0) }
             .onAppear {
                 // 스크린샷·시험용: `-openFirstRoute` 로 띄우면 첫 경로를 바로 연다.
