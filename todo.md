@@ -19,3 +19,6 @@
 - [x] 앱 안에서 사진으로 확인: 카메라 창의 사진 단추로 찍어 둔 전광판 · 표지판을 읽는다
 - [ ] 실제 전광판(発車標) 사진으로 시험, 다른 노선 · 다른 회사 표지판 사진, 현장 확인
 - [ ] 앞 카메라로 전광판 · 표지판 글자가 읽히는지 아이폰에서 확인 (TrainBoardKit v1.3.0 은 태그했다)
+- [ ] 새 여섯 언어(ja, zh-Hans, zh-Hant, es, fr, de) 스크린샷: 원본 화면(`docs/screenshots/raw/<언어>/`)을 찍고 `make_marketing_screenshots.py` · `make_creative_assets.py` 를 돌린다(문구는 넣어 둠). 워치 그림 3장(416×496)도 언어마다
+- [ ] 새 언어 원본 화면을 찍은 뒤 소개 페이지 그림 다시 만들기(sitegen, 지금은 영어 화면으로 대신함). 소개 페이지 ko · en 글의 옛 숫자(9개 도시 59개 노선, 187곳)도 고치기
+- [ ] `Localizable.xcstrings` 번역 구멍 4개 (`DeployBar --doctor 일본길찾기`)

@@ -1,0 +1,160 @@
+{
+  "title": "Japan Transit: ¿es este mi tren? Compruébalo con la cámara",
+  "description": "Busca el lugar al que quieres ir y verás en qué estación bajar y qué dirección tomar, tal como aparece en los letreros. En el andén, enfoca el tren con la cámara para saber si es el tuyo. Tokio, Osaka y 18 ciudades más.",
+  "hero": {
+    "headline": "El metro de Japón:\n¿es este mi tren?",
+    "lead": "Los paneles de salidas de Japón no muestran tu parada. Solo indican el tipo de tren y dónde termina. Japan Transit te enseña el camino y, en el andén, te basta con enfocar el tren con la cámara para saber si es el que debes tomar.",
+    "cta": "Descárgala gratis en el App Store",
+    "note": "Todas las funciones son gratuitas. Sin cuenta y sin anuncios."
+  },
+  "problem": {
+    "title": "El panel no te dice si ese exprés para en tu estación",
+    "text": "Trenes locales, exprés y rápidos se turnan en el mismo andén, y los destinos son nombres que nunca has oído. Es fácil subirse y ver pasar de largo tu parada, o acabar en un tren que exige billete de asiento reservado. Japan Transit te dice qué tren tomar antes de salir, y un vistazo con la cámara lo confirma en el andén."
+  },
+  "features": [
+    {
+      "title": "Solo busca adónde quieres ir",
+      "text": "Busca lugares como Big Sight, Senso-ji o Dotonbori y verás en qué estación bajar y cuánto hay que caminar. Incluye más de 250 lugares de interés.\nEncuentra estaciones por su nombre en inglés o en japonés, o por su número de estación.",
+      "shot": "place"
+    },
+    {
+      "title": "Los trenes confusos, avisados de antemano",
+      "text": "La dirección que debes tomar aparece en japonés, exactamente como en los letreros de la estación. Se señalan los exprés que no paran en tu estación, los trenes con suplemento por asiento reservado, las estaciones que se saltan los fines de semana y los trenes que se dividen por el camino.\nEn Tokyo Metro, el metro Toei y las líneas JR del área de Tokio también verás la tarifa, y puedes buscar aparte la ruta más barata.",
+      "shot": "express"
+    },
+    {
+      "title": "¿No sabes el nombre de la estación? Usa el mapa",
+      "text": "Mira estaciones y lugares juntos en el mapa para elegir de dónde sales y adónde vas. Encuentra las estaciones cercanas con un toque.\nLas líneas y los lugares están guardados en la app, así que funciona aunque no tengas datos.",
+      "shot": "map"
+    }
+  ],
+  "steps": {
+    "title": "Tres pasos",
+    "items": [
+      {
+        "title": "Busca adónde quieres ir",
+        "text": "Usa el nombre de un lugar o de una estación, o elígelo en el mapa."
+      },
+      {
+        "title": "Abre la ruta",
+        "text": "La dirección, los transbordos y los trenes que debes evitar aparecen igual que en los letreros."
+      },
+      {
+        "title": "Enfoca el tren",
+        "text": "Toca `Comprobar tren con la cámara` y enfoca el panel de salidas o el frontal del tren. Verde, sube. Rojo, no subas."
+      }
+    ]
+  },
+  "reference": {
+    "title": "Ciudades principales",
+    "rows": [
+      [
+        "Tokio",
+        "Tokyo Metro, Toei, JR Yamanote, Chuo, Sobu, Saikyo, Rinkai, Yurikamome, Tokyo Monorail, Keikyu, Keisei"
+      ],
+      [
+        "Yokohama",
+        "Blue Line, Green Line, Minatomirai"
+      ],
+      [
+        "Osaka",
+        "Osaka Metro, JR Osaka Loop Line"
+      ],
+      [
+        "Kioto",
+        "Karasuma, Tozai"
+      ],
+      [
+        "Kobe",
+        "Seishin-Yamate, Kaigan, Hokushin"
+      ],
+      [
+        "Nagoya",
+        "Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori, Kamiiida"
+      ],
+      [
+        "Fukuoka",
+        "Airport Line, Hakozaki, Nanakuma"
+      ],
+      [
+        "Sapporo",
+        "Namboku, Tozai, Toho"
+      ],
+      [
+        "Sendai",
+        "Namboku, Tozai"
+      ]
+    ],
+    "note": "En total, 185 líneas en 20 ciudades, entre ellas Hiroshima, Nara y Okinawa. Las rutas se calculan dentro de una misma ciudad y los tiempos se estiman a partir de la distancia entre estaciones."
+  },
+  "pricing": {
+    "title": "Todas las funciones son gratuitas",
+    "free": {
+      "name": "Gratis",
+      "items": [
+        "Indicaciones en 185 líneas de 20 ciudades",
+        "Busca estaciones a partir de más de 250 lugares o elígelas en el mapa",
+        "Direcciones de andén iguales a los letreros y dónde hacer transbordo",
+        "Avisos sobre exprés, trenes con asiento reservado y paradas que se saltan los fines de semana",
+        "Tarifas del metro de Tokio y de las líneas JR del área de Tokio",
+        "Comprueba el tren con la cámara",
+        "Funciona sin conexión"
+      ]
+    },
+    "pro": {
+      "name": "Propina (opcional)",
+      "items": [
+        "Si la app te ayudó en tu viaje, puedes enviarle una pequeña propina al desarrollador",
+        "Las propinas no desbloquean nada. Todas las funciones están disponibles sin ellas"
+      ]
+    },
+    "note": "Sin suscripción, sin anuncios y sin cuenta."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Cómo uso la comprobación con la cámara?",
+        "a": "Abre una ruta, toca `Comprobar tren con la cámara` en el tramo que vas a tomar y llena la pantalla con el panel de salidas o con el destino del frontal del tren. Verde significa que es tu tren. Rojo significa que va en sentido contrario o que no para en tu estación."
+      },
+      {
+        "q": "A la cámara le cuesta leer el texto.",
+        "a": "El texto oscuro, lejano o en ángulo cuesta de leer. Acércate y enfoca de frente. Toma el resultado como una orientación y, si tienes dudas, mira también los letreros de la estación."
+      },
+      {
+        "q": "No sé qué estación queda más cerca de donde voy.",
+        "a": "Busca el nombre del lugar en el selector de estaciones. Verás las estaciones cercanas y el tiempo a pie. Cambia a `Mapa` en la parte superior para ver lugares y estaciones juntos."
+      },
+      {
+        "q": "No aparecen rutas a otras ciudades.",
+        "a": "Por ahora las rutas conectan metros y trenes dentro de una misma ciudad. Los viajes entre ciudades, como de Tokio a Osaka en Shinkansen, todavía no están incluidos."
+      },
+      {
+        "q": "El tiempo de viaje no coincide con la realidad.",
+        "a": "Los tiempos se estiman a partir de la distancia entre estaciones. Para los horarios reales y el estado del servicio, sigue la información de la estación."
+      },
+      {
+        "q": "¿Por qué la app pide la ubicación y la cámara?",
+        "a": "La ubicación se usa solo para buscar estaciones cerca de ti, y la cámara solo para leer los paneles de salidas y el frontal de los trenes. Ambas se quedan en tu dispositivo y nunca se guardan ni se envían. Aunque no las permitas, puedes elegir las estaciones tú mismo y obtener indicaciones."
+      },
+      {
+        "q": "¿Funciona sin internet?",
+        "a": "Sí. Las líneas y los lugares están guardados en la app, así que las indicaciones y la comprobación con la cámara funcionan sin conexión."
+      },
+      {
+        "q": "Falta una estación o una línea.",
+        "a": "Escríbenos con la estación y la línea y la añadiremos en una próxima actualización. Avísanos también si ves datos de estaciones incorrectos."
+      }
+    ]
+  },
+  "closing": {
+    "headline": "En tu próximo viaje a Japón,\nsube al tren sin dudar",
+    "cta": "Descárgala gratis en el App Store"
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "languages": "Idioma",
+    "privacy": "Política de privacidad",
+    "contact": "¿Dudas o datos de estaciones incorrectos? Escribe a {email}."
+  }
+}

@@ -22,7 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "docs" / "screenshots" / "raw"
 OUT = ROOT / "docs" / "screenshots" / "marketing"
 W, H = 1242, 2688
-LOCALES = ["ko", "en-US"]
+LOCALES = ["ko", "en-US", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 
 # (파일 이름, 원본 화면, 배치) — 순서가 스토어 순서이고 shots[] 순서와 같다
 SLIDES = [
@@ -48,6 +48,48 @@ SHOTS = {
         ("Will this express stop for me?", "See which trains stop at your station and which need an extra fare"),
         ("Airport to city, made easy", "The fastest route and the no-transfer route, side by side"),
         ("Stations and sights on one map", "Tokyo, Osaka, Kyoto and 6 more cities"),
+    ],
+    "ja": [
+        ("行きたい場所を検索するだけ", "ビッグサイトと入れると、降りる駅と歩く時間までわかります"),
+        ("乗る方面は案内表示のまま", "ホームでは電車にかざすだけで、乗ってよいかわかります"),
+        ("この急行、乗っても大丈夫？", "降りる駅に止まる電車と、別料金がかかる電車を分けて表示します"),
+        ("空港から市内まで", "おすすめのルートと乗り換えなしのルートを並べて表示します"),
+        ("駅も観光スポットも地図でひと目", "東京、大阪、京都など20都市"),
+    ],
+    "zh-Hans": [
+        ("只要搜想去的地方", "输入 Big Sight，下车站和步行时间一目了然"),
+        ("乘车方向和指示牌一样", "在站台上对准列车，就知道能不能上车"),
+        ("这班急行能坐吗？", "分开显示停靠你那一站的车和需要另外付费的车"),
+        ("从机场到市区", "推荐路线和不用换乘的路线并排显示"),
+        ("车站和景点，一张地图看全", "东京、大阪、京都等20个城市"),
+    ],
+    "zh-Hant": [
+        ("只要搜想去的地方", "輸入 Big Sight，下車站和步行時間一目了然"),
+        ("搭車方向和指示牌一樣", "在月台上對準列車，就知道能不能上車"),
+        ("這班急行能搭嗎？", "分開顯示停靠你那一站的車和需要另外付費的車"),
+        ("從機場到市區", "推薦路線和不用轉乘的路線並排顯示"),
+        ("車站和景點，一張地圖看全", "東京、大阪、京都等20個城市"),
+    ],
+    "es": [
+        ("Busca un lugar y sabrás dónde bajar", "Escribe Big Sight y verás la estación y cuánto hay que caminar"),
+        ("La dirección, como en el letrero", "En el andén, enfoca el tren y sabrás si es el tuyo"),
+        ("¿Me sirve este exprés?", "Mira qué trenes paran en tu estación y cuáles llevan suplemento"),
+        ("Del aeropuerto al centro", "La ruta recomendada y la ruta sin transbordos, una junto a otra"),
+        ("Estaciones y lugares en un mapa", "Tokio, Osaka, Kioto y 17 ciudades más"),
+    ],
+    "fr": [
+        ("Cherchez un lieu, trouvez l’arrêt", "Saisissez Big Sight pour voir la station et le temps de marche"),
+        ("La direction, comme sur le panneau", "Sur le quai, pointez la caméra vers le train pour savoir si c’est le bon"),
+        ("Cet express s’arrête-t-il ?", "Voyez quels trains desservent votre station et lesquels ont un supplément"),
+        ("De l’aéroport au centre-ville", "L’itinéraire conseillé et celui sans correspondance, côte à côte"),
+        ("Stations et lieux sur un seul plan", "Tokyo, Osaka, Kyoto et 17 autres villes"),
+    ],
+    "de": [
+        ("Ziel suchen, Ausstieg sehen", "Gib Big Sight ein und sieh die Station und den Fußweg"),
+        ("Die Richtung wie auf dem Schild", "Am Bahnsteig Kamera auf den Zug halten und sehen, ob er passt"),
+        ("Hält dieser Express bei mir?", "Sieh, welche Züge an deiner Station halten und welche Aufpreis kosten"),
+        ("Vom Flughafen in die Stadt", "Die empfohlene Route und die ohne Umstieg im Vergleich"),
+        ("Stationen und Ziele auf einer Karte", "Tokio, Osaka, Kyoto und 17 weitere Städte"),
     ],
 }
 

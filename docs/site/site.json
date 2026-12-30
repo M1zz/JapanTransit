@@ -1,5 +1,5 @@
 {
-  "name": {"en": "Japan Transit", "ko": "일본길찾기"},
+  "name": {"en": "Japan Transit", "ko": "일본길찾기", "ja": "日本路線ナビ", "zh-Hans": "日本地铁指南", "zh-Hant": "日本地鐵指南"},
   "url": "https://m1zz.github.io/JapanTransit/",
   "appStoreId": "6827173470",
   "email": "leeo@kakao.com",
@@ -7,9 +7,15 @@
   "year": 2026,
   "color": {"light": "#345698", "dark": "#8FAEEE", "darkBg": "#0E131E"},
   "shots": ["route", "place", "express", "map"],
-  "shotsFallback": "ko",
+  "shotsFallback": "en-US",
   "locales": [
     {"code": "ko", "path": "", "name": "한국어"},
-    {"code": "en", "path": "en/", "shots": "en-US", "name": "English"}
+    {"code": "en", "path": "en/", "shots": "en-US", "name": "English"},
+    {"code": "ja", "path": "ja/", "name": "日本語"},
+    {"code": "zh-Hans", "path": "zh-Hans/", "name": "简体中文"},
+    {"code": "zh-Hant", "path": "zh-Hant/", "name": "繁體中文"},
+    {"code": "es", "path": "es/", "name": "Español"},
+    {"code": "fr", "path": "fr/", "name": "Français"},
+    {"code": "de", "path": "de/", "name": "Deutsch"}
   ]
 }

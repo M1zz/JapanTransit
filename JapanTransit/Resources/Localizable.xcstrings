@@ -17610,6 +17610,12 @@
             "state" : "translated",
             "value" : "Diesen Namen gibt es in %@ nicht"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@에는 없는 이름이에요"
+          }
         }
       }
     },
@@ -17655,6 +17661,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stationen anderer Städte findest du, wenn du die Stadt in den Einstellungen änderst"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다른 도시의 역은 설정에서 도시를 바꾸면 찾을 수 있어요"
           }
         }
       }
@@ -17702,6 +17714,12 @@
             "state" : "translated",
             "value" : "Mit Foto prüfen"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진으로 확인하기"
+          }
         }
       }
     },
@@ -17747,6 +17765,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zurück zur Kamera"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "카메라로 돌아가기"
           }
         }
       }

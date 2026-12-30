@@ -29,7 +29,7 @@ SPEC = {
 
 # 문구: 헤더는 한 가지 약속(소개 페이지 첫 문장과 같은 말), 검색 결과는 스크린샷 1장과 같은 이야기.
 #   header: [눈썹글, 헤드라인] · search: [눈썹글, 헤드라인, 보조 한 줄]. 눈썹글은 검색창에 칠 말.
-LOCALES = ["ko", "en-US"]
+LOCALES = ["ko", "en-US", "ja", "zh-Hans", "zh-Hant", "es", "fr", "de"]
 COPY = {
     "ko": {
         "header": ("일본 지하철 여행", "이 열차, 타도 될까요?"),
@@ -37,6 +37,30 @@ COPY = {
     },    "en-US": {
         "header": ("Japan subway travel", "Is this my train?"),
         "search": ("Japan subway navigation", "Search a place,<br>get your stop", "Your stop and platform, just like the signs"),
+    },
+    "ja": {
+        "header": ("日本の電車と地下鉄", "この電車で合ってる？"),
+        "search": ("日本の乗換ガイド", "行きたい場所を<br>検索するだけ", "降りる駅と乗る方面を案内表示のまま"),
+    },
+    "zh-Hans": {
+        "header": ("日本地铁旅行", "这班车，能坐吗？"),
+        "search": ("日本地铁换乘指南", "只要搜<br>想去的地方", "下车站和乘车方向，和指示牌一样"),
+    },
+    "zh-Hant": {
+        "header": ("日本地鐵旅行", "這班車，能搭嗎？"),
+        "search": ("日本地鐵轉乘指南", "只要搜<br>想去的地方", "下車站和搭車方向，和指示牌一樣"),
+    },
+    "es": {
+        "header": ("Viajar en metro por Japón", "¿Es este mi tren?"),
+        "search": ("Guía del metro de Japón", "Busca un lugar,<br>halla tu parada", "Tu parada y tu andén, como en los letreros"),
+    },
+    "fr": {
+        "header": ("Le métro au Japon", "Est-ce mon train ?"),
+        "search": ("Guide du métro au Japon", "Cherchez un lieu,<br>trouvez l’arrêt", "L’arrêt et le quai, comme sur les panneaux"),
+    },
+    "de": {
+        "header": ("U-Bahn fahren in Japan", "Ist das mein Zug?"),
+        "search": ("Japans U-Bahn-Guide", "Ziel suchen,<br>Ausstieg sehen", "Ausstieg und Richtung wie auf den Schildern"),
     },
 }
 
