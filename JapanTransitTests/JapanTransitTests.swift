@@ -239,6 +239,36 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertEqual(mixed.fare, Fare(ic: 155 + 178, ticket: 160 + 180))
     }
 
+    /// 실제 역 표지판 사진에서 읽은 글자로: 긴자선 渋谷 → 上野 를 타고 가며 上野広小路 와 上野 의 표지판을 비춘다.
+    /// 벽 표지판에는 이 역, 다음 역, 가는 쪽(方面), 노선 안내까지 한꺼번에 적혀 있다.
+    func testRealStationSignPhotos() throws {
+        struct File: Decodable {
+            struct Sign: Decodable { let source: String; let station: String; let boxes: [[Box]] }
+            enum Box: Decodable {
+                case text(String), number(Double)
+                init(from decoder: Decoder) throws {
+                    let c = try decoder.singleValueContainer()
+                    if let text = try? c.decode(String.self) { self = .text(text) } else { self = .number(try c.decode(Double.self)) }
+                }
+                var number: Double { if case .number(let n) = self { n } else { 0 } }
+                var text: String { if case .text(let t) = self { t } else { "" } }
+            }
+            let signs: [Sign]
+        }
+        let url = try XCTUnwrap(Bundle(for: RoutePlannerTests.self).url(forResource: "real-signs", withExtension: "json"))
+        let file = try JSONDecoder().decode(File.self, from: Data(contentsOf: url))
+        let route = try XCTUnwrap(planner.routes(from: "渋谷", to: "上野").first { $0.segments.count == 1 })
+        let judge = StationSignJudge(leg: TripGuide(route: route).legs[0], route: route)
+        XCTAssertEqual(file.signs.count, 3)
+        for sign in file.signs {
+            let boxes = sign.boxes.map { b in
+                TrainBoardJudge.TextBox(text: b[0].text, minY: b[3].number - b[1].number / 2, maxY: b[3].number + b[1].number / 2, minX: b[2].number)
+            }
+            XCTAssertEqual(judge.judge(boxes: boxes)?.station, sign.station, sign.source)
+        }
+        XCTAssertEqual(judge.verdict(at: judge.track.firstIndex(of: "上野")!), .alight(station: "上野", transfer: false))
+    }
+
     /// 역 표지판을 비추면: 내릴 역, 아직, 지나옴, 반대 방향을 가려 말한다.
     func testStationSignSaysWhetherToGetOff() throws {
         // 긴자선 渋谷(G01) → 上野(G16): 表参道 · 赤坂見附 · 銀座 를 지나간다
@@ -254,6 +284,14 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertEqual(judge.judge(rows: ["稲荷町"]), .passed(station: "稲荷町", back: 1))
         // 한쪽만 보이면 어느 역인지 모른다
         XCTAssertEqual(judge.judge(rows: ["上野", "稲荷町"]), .unclear)
+        // 가는 쪽을 적은 줄(方面)은 이 역 이름이 아니다
+        XCTAssertEqual(judge.judge(rows: ["上野", "田原町 浅草方面"]), .alight(station: "上野", transfer: false))
+        // 노선 이름 속의 역 이름은 세지 않는다
+        XCTAssertEqual(judge.judge(rows: ["上野", "銀座線案内"]), .alight(station: "上野", transfer: false))
+        // 이 역과 다음 역만 적힌 표지판: 크게 적힌 쪽이 이 역
+        let big = TrainBoardJudge.TextBox(text: "上野", minY: 0.8, maxY: 0.9, minX: 0.3)
+        let small = TrainBoardJudge.TextBox(text: "稲荷町", minY: 0.82, maxY: 0.87, minX: 0.7)
+        XCTAssertEqual(judge.judge(boxes: [big, small]), .alight(station: "上野", transfer: false))
         XCTAssertNil(judge.judge(rows: ["新宿", "出口"]))
         // 갈아탈 수 있는 역: 내리지 말라고만 하지 않고 그대로 가라고 말한다
         guard case .stay(_, _, let yen)? = judge.judge(rows: ["表参道"]) else { return XCTFail() }

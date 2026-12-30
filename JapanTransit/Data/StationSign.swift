@@ -4,7 +4,7 @@ import TrainBoardKit
 // MARK: - 역 이름 표지판: 여기서 내려도 되나
 
 /// 타고 가는 동안 역 이름 표지판(駅名標)을 비추면 내릴지 말지를 답한다.
-/// 표지판에는 이 역과 앞뒤 역 이름이 함께 적혀 있다: 이어진 세 역이 보이면 가운데가 이 역이다.
+/// 표지판에는 이 역과 앞뒤 역 이름이 함께 적혀 있다: 이어진 세 역이 보이면 가운데가, 둘이면 크게 적힌 쪽이 이 역이다.
 struct StationSignJudge {
     enum Verdict: Equatable {
         /// 내릴 역. `transfer`: 내려서 갈아탄다.
@@ -68,23 +68,41 @@ struct StationSignJudge {
 
     /// 한 화면에서 읽은 줄들로 판정한다. 이 노선의 역 이름이 없으면 nil.
     func judge(rows: [String]) -> Verdict? {
-        var found = Set<Int>()
+        judge(texts: rows.map { ($0, 0) })
+    }
+
+    /// 카메라가 읽은 글자 조각으로 판정한다. 글자 크기를 알아 줄만 볼 때보다 더 가린다.
+    func judge(boxes: [TrainBoardJudge.TextBox]) -> Verdict? {
+        judge(texts: boxes.map { ($0.text, $0.maxY - $0.minY) })
+    }
+
+    /// `height`: 글자 높이(모르면 0). 벽 표지판은 이 역을 가장 크게, 다음 역을 작게 적는다.
+    private func judge(texts: [(text: String, height: Double)]) -> Verdict? {
+        var found: [Int: Double] = [:]
         // 긴 이름부터 찾아 지운다: 上野広小路 를 읽고 그 안의 上野 를 또 세지 않게
         let byLength = track.indices.sorted { track[$0].count > track[$1].count }
-        for var row in rows.map(TrainBoardJudge.normalize) {
+        for (text, height) in texts {
+            var row = TrainBoardJudge.normalize(text)
+            // "田原町 浅草方面" 은 열차가 가는 쪽을 적은 줄이다. 이 역 이름이 아니다
+            guard !row.contains("方面") else { continue }
             for i in byLength {
                 let name = TrainBoardJudge.normalize(track[i])
+                // "銀座線案内" 의 銀座 는 노선 이름이다
+                row = row.replacingOccurrences(of: name + "線", with: " ")
                 guard row.contains(name) else { continue }
-                found.insert(i)
+                found[i] = max(found[i] ?? 0, height)
                 row = row.replacingOccurrences(of: name, with: " ")
             }
         }
-        let seen = found.sorted()
+        let seen = found.keys.sorted()
         switch seen.count {
         case 0: return nil
         case 1: return verdict(at: seen[0])
         case 3 where seen[2] - seen[0] == 2: return verdict(at: seen[1])
-        default: return .unclear
+        default:
+            // 이 역과 다음 역만 적힌 표지판: 눈에 띄게 큰 쪽이 이 역이다
+            let bySize = found.sorted { $0.value > $1.value }
+            return bySize[0].value > bySize[1].value * 1.3 ? verdict(at: bySize[0].key) : .unclear
         }
     }
 

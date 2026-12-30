@@ -5448,6 +5448,26 @@
           }
         }
       }
+    },
+    "사진으로 확인하기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check with a photo"
+          }
+        }
+      }
+    },
+    "카메라로 돌아가기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to the camera"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
