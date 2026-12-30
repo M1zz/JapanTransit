@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Japan Transit";
+"NSCameraUsageDescription" = "Liest Anzeigetafel und Zugfront, um dir zu sagen, ob du in diesen Zug einsteigen kannst.";
+"NSLocationWhenInUseUsageDescription" = "Wird verwendet, um die nächstgelegene Station zu finden.";

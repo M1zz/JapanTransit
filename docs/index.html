@@ -11,6 +11,12 @@
   <link rel="canonical" href="https://m1zz.github.io/JapanTransit/en/">
   <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/JapanTransit/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/JapanTransit/en/">
+  <link rel="alternate" hreflang="ja" href="https://m1zz.github.io/JapanTransit/ja/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/JapanTransit/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/JapanTransit/zh-Hant/">
+  <link rel="alternate" hreflang="es" href="https://m1zz.github.io/JapanTransit/es/">
+  <link rel="alternate" hreflang="fr" href="https://m1zz.github.io/JapanTransit/fr/">
+  <link rel="alternate" hreflang="de" href="https://m1zz.github.io/JapanTransit/de/">
   <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/JapanTransit/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Japan Transit: Is this my train? Check it with your camera">
@@ -24,7 +30,7 @@
   <style>:root{--accent:#345698}@media (prefers-color-scheme:dark){:root{--accent:#8FAEEE}}</style>
   <script>document.documentElement.classList.add("js")</script>
   <script>(function () {
-    var P = {"ko": "ko/", "en": "en/"}, here = "en", want;
+    var P = {"ko": "ko/", "en": "en/", "ja": "ja/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "es": "es/", "fr": "fr/", "de": "de/"}, here = "en", want;
     try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
     function match(tag) {
       var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
@@ -40,7 +46,7 @@
       var ls = navigator.languages || [navigator.language];
       for (var i = 0; i < ls.length && !want; i++) want = match(ls[i]);
     }
-    if (want && want !== here) location.replace(P[want] + location.hash);
+    if (want && want !== here) location.replace(P[want] + location.search + location.hash);
   })();</script>
 </head>
 <body>
@@ -146,7 +152,13 @@
 
   <footer>
     <nav id="languages" class="langs" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
-<a href="en/" hreflang="en" lang="en" aria-current="page">English</a></nav>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a>
+<a href="ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+<a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="es/" hreflang="es" lang="es">Español</a>
+<a href="fr/" hreflang="fr" lang="fr">Français</a>
+<a href="de/" hreflang="de" lang="de">Deutsch</a></nav>
     <p><a href="en/privacy.html">Privacy Policy</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Leeo</p>
   </footer>
 
@@ -158,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
 </body>
 </html>

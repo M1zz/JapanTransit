@@ -1,0 +1,160 @@
+{
+  "title": "Japan Transit: Ist das mein Zug? Mit der Kamera prüfen",
+  "description": "Such dein Ziel und sieh, an welcher Station du aussteigst und welche Richtung du nimmst, genau wie auf den Schildern. Am Bahnsteig hältst du die Kamera auf den Zug und weißt, ob er der richtige ist. Tokio, Osaka und 18 weitere Städte.",
+  "hero": {
+    "headline": "Japans U-Bahn:\nIst das mein Zug?",
+    "lead": "Auf Japans Abfahrtstafeln steht deine Haltestelle nicht. Dort siehst du nur die Zugart und die Endstation. Japan Transit zeigt dir den Weg, und am Bahnsteig hältst du die Kamera auf den Zug und erfährst, ob du einsteigen kannst.",
+    "cta": "Kostenlos im App Store laden",
+    "note": "Alle Funktionen sind kostenlos. Kein Konto, keine Werbung."
+  },
+  "problem": {
+    "title": "Die Tafel verrät nicht, ob der Express an deiner Station hält",
+    "text": "Lokalzüge, Express- und Schnellzüge wechseln sich am selben Bahnsteig ab, und die Ziele sind Namen, die du nie gehört hast. Schnell sitzt man in einem Zug, der an der eigenen Station durchfährt, oder in einem, für den man eine Platzreservierung braucht. Japan Transit sagt dir vor der Abfahrt, welchen Zug du nimmst, und ein Blick durch die Kamera bestätigt es am Bahnsteig."
+  },
+  "features": [
+    {
+      "title": "Such einfach dein Ziel",
+      "text": "Such nach Orten wie Big Sight, Senso-ji oder Dotonbori und sieh, an welcher Station du aussteigst und wie weit du läufst. Über 250 Sehenswürdigkeiten sind enthalten.\nStationen findest du über den englischen oder japanischen Namen oder über die Stationsnummer.",
+      "shot": "place"
+    },
+    {
+      "title": "Tückische Züge vorab erkannt",
+      "text": "Die Richtung erscheint auf Japanisch, genau so, wie sie auf den Schildern im Bahnhof steht. Expresszüge, die an deiner Station durchfahren, Züge mit Aufpreis für reservierte Plätze, Stationen, die am Wochenende ausgelassen werden, und Züge, die unterwegs geteilt werden, sind markiert.\nFür Tokyo Metro, die Toei-U-Bahn und die JR-Linien im Raum Tokio siehst du außerdem den Fahrpreis und findest die günstigste Route extra.",
+      "shot": "express"
+    },
+    {
+      "title": "Stationsname unbekannt? Nimm die Karte",
+      "text": "Sieh dir Stationen und Sehenswürdigkeiten zusammen auf der Karte an und wähle Start und Ziel. Stationen in deiner Nähe findest du mit einem Tipp.\nLinien und Sehenswürdigkeiten sind in der App gespeichert, sie funktioniert also auch ohne mobile Daten.",
+      "shot": "map"
+    }
+  ],
+  "steps": {
+    "title": "Drei Schritte",
+    "items": [
+      {
+        "title": "Ziel suchen",
+        "text": "Über den Namen einer Sehenswürdigkeit oder Station oder direkt auf der Karte."
+      },
+      {
+        "title": "Route öffnen",
+        "text": "Richtung, Umstiege und Züge, die du meiden solltest, erscheinen wie auf den Schildern."
+      },
+      {
+        "title": "Kamera auf den Zug",
+        "text": "Tippe auf `Mit Kamera prüfen` und halte die Kamera auf die Abfahrtstafel oder die Zugfront. Grün heißt einsteigen, Rot heißt stehen bleiben."
+      }
+    ]
+  },
+  "reference": {
+    "title": "Wichtige Städte",
+    "rows": [
+      [
+        "Tokio",
+        "Tokyo Metro, Toei, JR Yamanote, Chuo, Sobu, Saikyo, Rinkai, Yurikamome, Tokyo Monorail, Keikyu, Keisei"
+      ],
+      [
+        "Yokohama",
+        "Blue Line, Green Line, Minatomirai"
+      ],
+      [
+        "Osaka",
+        "Osaka Metro, JR Osaka Loop Line"
+      ],
+      [
+        "Kyoto",
+        "Karasuma, Tozai"
+      ],
+      [
+        "Kobe",
+        "Seishin-Yamate, Kaigan, Hokushin"
+      ],
+      [
+        "Nagoya",
+        "Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori, Kamiiida"
+      ],
+      [
+        "Fukuoka",
+        "Airport Line, Hakozaki, Nanakuma"
+      ],
+      [
+        "Sapporo",
+        "Namboku, Tozai, Toho"
+      ],
+      [
+        "Sendai",
+        "Namboku, Tozai"
+      ]
+    ],
+    "note": "Insgesamt 185 Linien in 20 Städten, darunter Hiroshima, Nara und Okinawa. Routen bleiben innerhalb einer Stadt, und Fahrzeiten werden aus der Entfernung zwischen den Stationen geschätzt."
+  },
+  "pricing": {
+    "title": "Alle Funktionen sind kostenlos",
+    "free": {
+      "name": "Kostenlos",
+      "items": [
+        "Routen auf 185 Linien in 20 Städten",
+        "Stationen über mehr als 250 Sehenswürdigkeiten finden oder auf der Karte wählen",
+        "Richtungen wie auf den Schildern und alle Umstiege",
+        "Hinweise auf Expresszüge, Züge mit Platzreservierung und Wochenend-Durchfahrten",
+        "Fahrpreise für Tokios U-Bahn und die JR-Linien im Raum Tokio",
+        "Zug mit der Kamera prüfen",
+        "Funktioniert offline"
+      ]
+    },
+    "pro": {
+      "name": "Trinkgeld (freiwillig)",
+      "items": [
+        "Wenn dir die App auf der Reise geholfen hat, kannst du dem Entwickler ein kleines Trinkgeld geben",
+        "Trinkgeld schaltet nichts frei. Alle Funktionen gibt es auch ohne"
+      ]
+    },
+    "note": "Kein Abo, keine Werbung, kein Konto."
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Wie nutze ich den Kamera-Check?",
+        "a": "Öffne eine Route, tippe beim Abschnitt, den du fährst, auf `Mit Kamera prüfen` und hol die Abfahrtstafel oder die Zielanzeige an der Zugfront groß ins Bild. Grün heißt, es ist dein Zug. Rot heißt, er fährt in die falsche Richtung oder hält nicht an deiner Station."
+      },
+      {
+        "q": "Die Kamera kann den Text schlecht lesen.",
+        "a": "Dunkler, weit entfernter oder schräg aufgenommener Text ist schwer zu lesen. Geh näher ran und halte die Kamera gerade darauf. Das Ergebnis ist eine Orientierung. Achte im Zweifel zusätzlich auf die Schilder im Bahnhof."
+      },
+      {
+        "q": "Ich weiß nicht, welche Station meinem Ziel am nächsten liegt.",
+        "a": "Such in der Stationsauswahl den Namen der Sehenswürdigkeit. Du siehst die Stationen in der Nähe und den Fußweg. Wechsle oben zu `Karte`, um Sehenswürdigkeiten und Stationen zusammen zu sehen."
+      },
+      {
+        "q": "Routen in andere Städte werden nicht angezeigt.",
+        "a": "Derzeit verbinden Routen U-Bahnen und Züge innerhalb einer Stadt. Fahrten zwischen Städten, etwa von Tokio nach Osaka mit dem Shinkansen, sind noch nicht enthalten."
+      },
+      {
+        "q": "Die Fahrzeit weicht von der Realität ab.",
+        "a": "Fahrzeiten werden aus der Entfernung zwischen den Stationen geschätzt. Für tatsächliche Fahrpläne und die Betriebslage gelten die Informationen im Bahnhof."
+      },
+      {
+        "q": "Warum fragt die App nach Standort und Kamera?",
+        "a": "Der Standort wird nur genutzt, um Stationen in deiner Nähe zu finden, die Kamera nur, um Abfahrtstafeln und Zugfronten zu lesen. Beides bleibt auf deinem Gerät und wird nie gespeichert oder gesendet. Auch ohne beides kannst du Stationen selbst auswählen und dir den Weg zeigen lassen."
+      },
+      {
+        "q": "Funktioniert die App ohne Internet?",
+        "a": "Ja. Linien und Sehenswürdigkeiten sind in der App gespeichert, deshalb funktionieren Routen und Kamera-Check auch offline."
+      },
+      {
+        "q": "Eine Station oder Linie fehlt.",
+        "a": "Schick uns Station und Linie per E-Mail, dann ergänzen wir sie in einem der nächsten Updates. Melde uns gern auch falsche Stationsangaben."
+      }
+    ]
+  },
+  "closing": {
+    "headline": "Auf deiner nächsten Japanreise\nsteigst du sicher ein",
+    "cta": "Kostenlos im App Store laden"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "languages": "Sprache",
+    "privacy": "Datenschutzerklärung",
+    "contact": "Fragen oder falsche Stationsangaben? Schreib an {email}."
+  }
+}

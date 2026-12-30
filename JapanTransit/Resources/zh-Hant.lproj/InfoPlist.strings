@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "日本地鐵指南";
+"NSCameraUsageDescription" = "辨識月台看板和車頭標示，告訴你這班車能不能搭。";
+"NSLocationWhenInUseUsageDescription" = "用於尋找最近的車站。";

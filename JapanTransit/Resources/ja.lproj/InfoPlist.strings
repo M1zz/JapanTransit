@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "日本路線ナビ";
+"NSCameraUsageDescription" = "電光掲示板や列車前面の表示を読み取り、乗ってよい列車かどうかをお知らせします。";
+"NSLocationWhenInUseUsageDescription" = "最も近い駅を探すために使います。";
