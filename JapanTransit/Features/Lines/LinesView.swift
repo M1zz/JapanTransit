@@ -9,6 +9,8 @@ struct LinesView: View {
     /// 아이폰 듀오를 폈을 때 결과 쪽 판에 펼친 노선. 없거나 다른 도시면 그 도시 첫 노선.
     @State private var shownLine: RailLine?
     @Environment(\.foldLayout) private var fold
+    /// 다가가기: 누른 노선 줄이 그대로 그 노선의 역 순서가 된다
+    @Namespace private var camera
 
     private var groups: [(String, [RailLine])] {
         var order: [String] = []
@@ -88,6 +90,7 @@ struct LinesView: View {
                                     }
                                 }
                                 .padding(.vertical, 2)
+                                .leeoPushInSource(id: line.id, in: camera)
                             }
                             // 펼친 화면에서 결과 쪽에 열린 노선
                             .listRowBackground(fold.isUnfolded && line == shown ? Theme.indigo.opacity(0.12) : nil)
@@ -116,7 +119,7 @@ struct LinesView: View {
             .toolbar(ProcessInfo.processInfo.arguments.contains("-hideTabBar") ? .hidden : .automatic, for: .tabBar)
             // 도시는 설정에서 고른다 (길찾기 ▸ 톱니바퀴)
             .navigationTitle("\(Region.named(region)?.name ?? "") 노선")
-            .navigationDestination(for: RailLine.self) { LineDetailView(line: $0) }
+            .navigationDestination(for: RailLine.self) { LineDetailView(line: $0).leeoPushIn(id: $0.id, in: camera) }
         }
     }
 }
