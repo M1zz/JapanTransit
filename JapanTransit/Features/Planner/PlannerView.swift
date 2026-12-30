@@ -23,6 +23,8 @@ struct PlannerView: View {
     @AppStorage(NewDesign.key) private var newDesign = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
+    /// 출발역과 도착역을 같은 역으로 골랐는가 — 방금 고른 칸을 살짝 흔들어 알린다.
+    private var sameStation: Bool { from != nil && from?.id == to?.id }
 
     private var routes: [Route] {
         guard let from, let to else { return [] }
@@ -158,8 +160,10 @@ struct PlannerView: View {
             Section {
                 PlannerStationRow(eyebrow: String(localized: "출발"), placeholder: String(localized: "출발역 고르기"), place: from,
                                   line: routes.first?.segments.first?.line) { picking = .from }
+                    .leeoShake(trigger: fromJa, when: sameStation)
                 PlannerStationRow(eyebrow: String(localized: "도착"), placeholder: String(localized: "도착역 고르기"), place: to,
                                   line: routes.first?.segments.last?.line) { picking = .to }
+                    .leeoShake(trigger: toJa, when: sameStation)
             }
             if from != nil, to != nil {
                 Section {
@@ -323,6 +327,7 @@ struct PlannerView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+        .leeoShake(trigger: field == .from ? fromJa : toJa, when: sameStation)
         .accessibilityLabel(place.map { "\(eyebrow): \($0.name)" } ?? (field == .from ? String(localized: "출발역 고르기") : String(localized: "도착역 고르기")))
         // 음성 제어: 고른 역 이름이 바뀌어도 "출발역" · "도착역" 으로 부른다
         .accessibilityInputLabels(field == .from ? [Text("출발역"), Text("출발")] : [Text("도착역"), Text("도착")])

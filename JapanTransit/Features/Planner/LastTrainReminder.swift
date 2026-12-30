@@ -1,5 +1,6 @@
 import SwiftUI
 import UserNotifications
+import LeeoKit
 
 /// 막차 전 알림: 일본 밤 10시 30분에 "돌아갈 열차를 확인하세요" 를 한 번 보낸다.
 /// 앱은 막차 시각을 모르므로(→ LastTrain) 시각을 말하지 않고, 전광판을 볼 때라고만 알린다.
@@ -46,6 +47,8 @@ struct LastTrainReminderRow: View {
     let destination: String
     @State private var isOn = false
     @State private var isDenied = false
+    /// 알림이 꺼져 있어 켜지 못한 횟수 — 그때마다 카드를 살짝 흔든다.
+    @State private var denials = 0
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
@@ -60,6 +63,7 @@ struct LastTrainReminderRow: View {
                 .foregroundStyle(Theme.inkSoft)
         }
         .card(padding: 16)
+        .leeoShake(trigger: denials)
         .task { isOn = await LastTrainReminder.isScheduled() }
     }
 
@@ -70,6 +74,7 @@ struct LastTrainReminderRow: View {
             let scheduled = await LastTrainReminder.schedule(to: destination)
             isOn = scheduled
             isDenied = !scheduled
+            if !scheduled { denials += 1 }
         }
     }
 }
