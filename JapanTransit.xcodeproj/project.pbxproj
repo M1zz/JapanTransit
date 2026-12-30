@@ -30,6 +30,7 @@
 		388AE91ED06151A747B86364 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AD7208729D46BE9D1C726D00 /* Localizable.xcstrings */; };
 		3C796A0BD7180FFE177416DD /* TripGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8A800A87D0C8753A8B5066 /* TripGuide.swift */; };
 		3F07F79EDC23E5903F1CBAFE /* StationSpotlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0B2B0C38CD039914DB7E14 /* StationSpotlight.swift */; };
+		3FEBD1C98436F5B568F0E7E6 /* real-signs.json in Resources */ = {isa = PBXBuildFile; fileRef = 46B192BC94A7EB3A91C09293 /* real-signs.json */; };
 		42AEEDE031CF4D1F781EBB56 /* RouteGuides.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE91888496DCB140AAB708A5 /* RouteGuides.swift */; };
 		48103807C35CC08CF8DDB5E2 /* ShakeForCameraTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA3C734FDDD0209B69F2F93 /* ShakeForCameraTip.swift */; };
 		4F9632A275D4C9C0A66C86B1 /* RouteStressTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E076E45AD8B568A6189932F9 /* RouteStressTests.swift */; };
@@ -152,6 +153,7 @@
 		39308FE571003909DBBA685E /* MapPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPickerView.swift; sourceTree = "<group>"; };
 		39E68FD158AF2439CA13D784 /* JapanTransitUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JapanTransitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		44414911648E00217DBEE397 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46B192BC94A7EB3A91C09293 /* real-signs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "real-signs.json"; sourceTree = "<group>"; };
 		4805C2DACBC370EF45B5E615 /* spots */ = {isa = PBXFileReference; lastKnownFileType = folder; name = spots; path = data/spots; sourceTree = SOURCE_ROOT; };
 		487FA3D6A5EE047A7C3DD0C7 /* JapanTransitWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JapanTransitWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		49DC0D02DC72605A48EA063A /* TransitIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitIntents.swift; sourceTree = "<group>"; };
@@ -259,6 +261,14 @@
 				53E8002144E771EFC16356B9 /* InfoPlist.strings */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		15C6FFE0CA47210FD69F6221 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				46B192BC94A7EB3A91C09293 /* real-signs.json */,
+			);
+			path = Fixtures;
 			sourceTree = "<group>";
 		};
 		1E433B1AE0E6DEA83FE945C7 /* Products */ = {
@@ -479,6 +489,7 @@
 				5313C50CE2DF9582464F6905 /* LastTrainReminderTests.swift */,
 				D432F796F6D2D7842F5559E9 /* PreflightTests.swift */,
 				E076E45AD8B568A6189932F9 /* RouteStressTests.swift */,
+				15C6FFE0CA47210FD69F6221 /* Fixtures */,
 			);
 			path = JapanTransitTests;
 			sourceTree = "<group>";
@@ -680,6 +691,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5078D88E73A749D9A5383DBE /* Boards in Resources */,
+				3FEBD1C98436F5B568F0E7E6 /* real-signs.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1209,7 +1221,7 @@
 			repositoryURL = "https://github.com/M1zz/TrainBoardKit";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.3.0;
+				minimumVersion = 1.5.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

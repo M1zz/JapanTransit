@@ -14,7 +14,8 @@ struct GuideView: View {
     /// 타고 가는 동안 지금 역 바로잡기
     @State private var fixingHere = false
     /// 타고 가는 동안 역 표지판을 비추는 카메라 창을 열었는가 (배터리를 아끼려고 누를 때만 켠다)
-    @State private var checkingSign = false
+    // 시험 · 스크린샷용: `-checkSign` 으로 켜면 표지판 확인 창을 연 채 시작한다
+    @State private var checkingSign = ProcessInfo.processInfo.arguments.contains("-checkSign")
     @AppStorage(NewDesign.key) private var newDesign = false
 
     var body: some View {

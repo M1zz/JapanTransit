@@ -39,8 +39,8 @@ struct StationSignScanner: View {
         }
         .task {
             let judge = judge
-            camera.onRows = { rows in
-                let v = judge.judge(rows: rows)
+            camera.onBoxes = { boxes in
+                let v = judge.judge(boxes: boxes)
                 DispatchQueue.main.async { update(v) }
             }
             await camera.start()

@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/M1zz/TrainBoardKit",
       "state" : {
-        "revision" : "2f8c54a42eb9049ffe30eb75d29711f3cd474ff8",
-        "version" : "1.3.0"
+        "revision" : "3ca7379bb0e4dcf48ea5d11b16f263d6d3e99dfc",
+        "version" : "1.5.0"
       }
     }
   ],
