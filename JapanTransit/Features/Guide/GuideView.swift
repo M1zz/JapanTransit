@@ -1,5 +1,6 @@
 import SwiftUI
 import TipKit
+import LeeoKit
 
 /// 길 안내: 지금 할 일 하나만 크게. 타는 곳 → 타고 가기 → 갈아타기 → 나가기를
 /// 한 단계씩 넘긴다. 타고 가는 동안은 남은 정거장과 내릴 역을 보여 주고,
@@ -181,6 +182,8 @@ struct GuideView: View {
                         Text(minutes <= 1 ? "곧" : "약 \(minutes)분")
                             .font(.headline.weight(.heavy))
                             .foregroundStyle(line.swiftColor)
+                            // 남은 분이 줄 때 숫자가 굴러서 바뀐다
+                            .leeoRolling(minutes)
                     }
                 }
                 if left > 0 { stopsStrip(left: left, color: line.swiftColor) }

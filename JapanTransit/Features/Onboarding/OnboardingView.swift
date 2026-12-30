@@ -197,6 +197,8 @@ private struct TryBoardStep: View {
                     .accessibilityHidden(true)
                 if isPicked {
                     resultRow(segment: segment)
+                        // 다 읽으면 판정이 흐릿했다가 선명해진다
+                        .animation(.easeOut(duration: 0.3), value: reading)
                         .padding(12)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .background((color ?? Theme.inkSoft).opacity(0.15))
@@ -237,6 +239,7 @@ private struct TryBoardStep: View {
                 }
             }
             .accessibilityElement(children: .combine)
+            .transition(.leeoBlur)
         }
     }
 
@@ -321,12 +324,15 @@ private struct CameraStep: View {
                 Label("카메라를 쓸 수 있어요", systemImage: "checkmark.circle.fill")
                     .font(.headline)
                     .foregroundStyle(.green)
+                    .transition(.leeoBlur)
             default:
                 Label("설정 ▸ 일본길찾기 ▸ 카메라에서 언제든 켤 수 있어요", systemImage: "info.circle")
                     .font(.callout.weight(.semibold))
                     .foregroundStyle(Theme.inkSoft)
             }
         }
+        // 허용하면 결과 줄이 흐릿했다가 선명해진다
+        .animation(.easeOut(duration: 0.3), value: status)
     }
 }
 
