@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "日本地铁指南";
+"NSCameraUsageDescription" = "识别显示屏和车头的文字，告诉您这趟车能不能上。";
+"NSLocationWhenInUseUsageDescription" = "用于查找离您最近的车站。";

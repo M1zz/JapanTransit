@@ -74,6 +74,11 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    NavigationLink { FirstRideView() } label: {
+                        Label("일본 전철 처음 타기", systemImage: "figure.walk.arrival")
+                    }
+                }
+                Section {
                     // 새 디자인 미리 써 보기 스위치가 여기 있다
                     NavigationLink { LeeoRoadmapView<JapanTransitSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "sparkles")

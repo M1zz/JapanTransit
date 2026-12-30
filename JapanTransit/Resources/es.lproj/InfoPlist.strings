@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Japan Transit";
+"NSCameraUsageDescription" = "Lee el panel de salidas y el frente del tren para decirte si es el tren al que debes subir.";
+"NSLocationWhenInUseUsageDescription" = "Se usa para encontrar la estación más cercana.";

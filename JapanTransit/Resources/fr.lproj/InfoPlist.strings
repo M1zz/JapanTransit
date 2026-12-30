@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Japan Transit";
+"NSCameraUsageDescription" = "Lit le panneau des départs et l’avant du train pour vous dire si c’est le bon train.";
+"NSLocationWhenInUseUsageDescription" = "Sert à trouver la station la plus proche de vous.";
