@@ -15,6 +15,7 @@
 		0B44007B3DEC7E082D5DE58E /* JapanTransitSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7952A9ECDBD2CDE3CD2B624D /* JapanTransitSpec.swift */; };
 		0DB53E9B0A2CE02DBA057FFC /* Shake.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE9823C375C371DA874957A6 /* Shake.swift */; };
 		102E39D3C0761B5AB4B89E72 /* LastTrainReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A0CF32FEFB3D04BB7E339A /* LastTrainReminder.swift */; };
+		142E30052A2E996415B6C8A5 /* Pro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B69E06395474B82F7730963 /* Pro.swift */; };
 		17B695E5EC01F3A86863D645 /* spots in Resources */ = {isa = PBXBuildFile; fileRef = 4805C2DACBC370EF45B5E615 /* spots */; };
 		190426973C769A26A4886452 /* RouteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 851DA975B85EC05B380C81CD /* RouteDetailView.swift */; };
 		1A08CD220BAA5F6840661D00 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A02F88BF7013DE7380F26A44 /* Assets.xcassets */; };
@@ -182,6 +183,7 @@
 		6834FC7750DBADC2BBCE4FFB /* BoardTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardTestView.swift; sourceTree = "<group>"; };
 		69DBD9B18972F6A05EF84DDA /* NewDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewDesign.swift; sourceTree = "<group>"; };
 		6ACDAC8A7DEA5E3BEA243639 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6B69E06395474B82F7730963 /* Pro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pro.swift; sourceTree = "<group>"; };
 		6EF75739630CB9F0464CA269 /* JapanTransitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JapanTransitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6F7AE3A93318796FF7AA73EE /* CameraControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraControls.swift; sourceTree = "<group>"; };
 		6FA3C734FDDD0209B69F2F93 /* ShakeForCameraTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShakeForCameraTip.swift; sourceTree = "<group>"; };
@@ -379,6 +381,7 @@
 			children = (
 				ACE5B2738F3684EC1CEA09BA /* JapanTransitApp.swift */,
 				7952A9ECDBD2CDE3CD2B624D /* JapanTransitSpec.swift */,
+				6B69E06395474B82F7730963 /* Pro.swift */,
 				7D0B2B0C38CD039914DB7E14 /* StationSpotlight.swift */,
 				49DC0D02DC72605A48EA063A /* TransitIntents.swift */,
 			);
@@ -787,6 +790,7 @@
 				F68FC6DA4FCBCBA2E0B827CB /* OnboardingView.swift in Sources */,
 				5D5750E131E5FFB4E6ACAD03 /* PlannerBoard.swift in Sources */,
 				3534EA86D8372C7FAD0F5D42 /* PlannerView.swift in Sources */,
+				142E30052A2E996415B6C8A5 /* Pro.swift in Sources */,
 				CB5402643D9C2447B58A8981 /* RailNetwork.swift in Sources */,
 				A64F446CF6AAE75C597A18FD /* RideSnapshot.swift in Sources */,
 				190426973C769A26A4886452 /* RouteDetailView.swift in Sources */,

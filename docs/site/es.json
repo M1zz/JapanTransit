@@ -5,7 +5,7 @@
     "headline": "El metro de Japón:\n¿es este mi tren?",
     "lead": "Los paneles de salidas de Japón no muestran tu parada. Solo indican el tipo de tren y dónde termina. Japan Transit te enseña el camino y, en el andén, te basta con enfocar el tren con la cámara para saber si es el que debes tomar.",
     "cta": "Descárgala gratis en el App Store",
-    "note": "Todas las funciones son gratuitas. Sin cuenta y sin anuncios."
+    "note": "Las rutas y la guía son gratis. Sin cuenta y sin anuncios."
   },
   "problem": {
     "title": "El panel no te dice si ese exprés para en tu estación",
@@ -88,7 +88,7 @@
     "note": "En total, 185 líneas en 20 ciudades, entre ellas Hiroshima, Nara y Okinawa. Las rutas se calculan dentro de una misma ciudad y los tiempos se estiman a partir de la distancia entre estaciones."
   },
   "pricing": {
-    "title": "Todas las funciones son gratuitas",
+    "title": "Las rutas y la guía son gratis",
     "free": {
       "name": "Gratis",
       "items": [
@@ -102,13 +102,14 @@
       ]
     },
     "pro": {
-      "name": "Propina (opcional)",
+      "name": "Pro",
       "items": [
-        "Si la app te ayudó en tu viaje, puedes enviarle una pequeña propina al desarrollador",
-        "Las propinas no desbloquean nada. Todas las funciones están disponibles sin ellas"
+        "Añade todas las paradas que quieras y sigue la guía durante todo el día",
+        "Elige mensual, anual o de por vida",
+        "También puedes dejar una propina. Las propinas no desbloquean nada"
       ]
     },
-    "note": "Sin suscripción, sin anuncios y sin cuenta."
+    "note": "Sin anuncios y sin cuenta."
   },
   "faq": {
     "title": "Preguntas frecuentes",

@@ -43,7 +43,7 @@
         <h1>El metro de Japón:<br>¿es este mi tren?</h1>
         <p class="lead">Los paneles de salidas de Japón no muestran tu parada. Solo indican el tipo de tren y dónde termina. Japan Transit te enseña el camino y, en el andén, te basta con enfocar el tren con la cámara para saber si es el que debes tomar.</p>
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">Descárgala gratis en el App Store</a></div>
-        <p class="muted small">Todas las funciones son gratuitas. Sin cuenta y sin anuncios.</p>
+        <p class="muted small">Las rutas y la guía son gratis. Sin cuenta y sin anuncios.</p>
       </div>
       <div class="phone"><img src="../img/es/route.jpg" alt="El metro de Japón: ¿es este mi tren?" width="600" height="1303" decoding="async"></div>
     </section>
@@ -96,7 +96,7 @@
 
 
     <section class="reveal" id="pricing">
-      <h2>Todas las funciones son gratuitas</h2>
+      <h2>Las rutas y la guía son gratis</h2>
       <div class="plans">
         <div class="card plan free">
           <h3>Gratis</h3>
@@ -104,12 +104,12 @@
           
         </div>
         <div class="card plan pro">
-          <h3>Propina (opcional)</h3>
-          <ul><li>Si la app te ayudó en tu viaje, puedes enviarle una pequeña propina al desarrollador</li><li>Las propinas no desbloquean nada. Todas las funciones están disponibles sin ellas</li></ul>
+          <h3>Pro</h3>
+          <ul><li>Añade todas las paradas que quieras y sigue la guía durante todo el día</li><li>Elige mensual, anual o de por vida</li><li>También puedes dejar una propina. Las propinas no desbloquean nada</li></ul>
           
         </div>
       </div>
-      <p class="muted">Sin suscripción, sin anuncios y sin cuenta.</p>
+      <p class="muted">Sin anuncios y sin cuenta.</p>
     </section>
 
     <section class="reveal" id="faq">
@@ -154,6 +154,5 @@
     const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
     if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

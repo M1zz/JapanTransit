@@ -7,6 +7,8 @@ struct DayPlanView: View {
     @AppStorage(Region.homeKey) private var home = Region.tokyo.id
     @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
     @State private var isPicking = false
+    @State private var showsPro = false
+    @ObservedObject private var pro = Pro.store
     /// 줄마다 그곳까지 가는 첫 번째 길. 길 찾기가 무거워 일정이 바뀔 때만 다시 찾는다.
     @State private var routes: [UUID: Route] = [:]
 
@@ -21,7 +23,7 @@ struct DayPlanView: View {
                 }
                 .onDelete { store.plan.remove(at: $0) }
                 .onMove { store.plan.move(from: $0, to: $1) }
-                Button { isPicking = true } label: {
+                Button { if Pro.canAddStop(to: plan) { isPicking = true } else { showsPro = true } } label: {
                     Label(plan.stops.isEmpty ? "출발역 고르기" : "갈 곳 더하기", systemImage: "plus.circle.fill")
                         .font(.body.weight(.semibold))
                         .frame(minHeight: 44)
@@ -50,6 +52,7 @@ struct DayPlanView: View {
         .sheet(isPresented: $isPicking) {
             StationPickerView(purpose: plan.stops.isEmpty ? .departure : .arrival, region: home) { store.plan.add($0.id) }
         }
+        .sheet(isPresented: $showsPro) { ProPaywall(lead: .dayPlan) }
         .task(id: "\(plan.stops.map(\.place))\(fareBasis.rawValue)") { findRoutes() }
     }
 

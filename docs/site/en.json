@@ -5,7 +5,7 @@
     "headline": "Japan's subway:\nis this my train?",
     "lead": "Departure boards in Japan don't show your stop. They show the train type and where it ends. Japan Transit shows you the way, and on the platform you point your camera at the train to see if it's the one to board.",
     "cta": "Download Free on the App Store",
-    "note": "Every feature is free. No account, no ads."
+    "note": "Directions and guidance are free. No account, no ads."
   },
   "problem": {
     "title": "The board won't tell you if that express stops at your station",
@@ -31,28 +31,64 @@
   "steps": {
     "title": "Three steps",
     "items": [
-      {"title": "Search where you want to go", "text": "Use a sight or station name, or pick it on the map."},
-      {"title": "Open the route", "text": "The direction to take, where to transfer and trains to avoid appear just like the signs."},
-      {"title": "Point at the train", "text": "Tap `Check with Camera` and point at the departure board or the front of the train. Green means board, red means don't."}
+      {
+        "title": "Search where you want to go",
+        "text": "Use a sight or station name, or pick it on the map."
+      },
+      {
+        "title": "Open the route",
+        "text": "The direction to take, where to transfer and trains to avoid appear just like the signs."
+      },
+      {
+        "title": "Point at the train",
+        "text": "Tap `Check with Camera` and point at the departure board or the front of the train. Green means board, red means don't."
+      }
     ]
   },
   "reference": {
     "title": "Cities",
     "rows": [
-      ["Tokyo", "Tokyo Metro, Toei Subway, JR Yamanote, Chuo, Sobu and Saikyo lines, Rinkai Line, Yurikamome, Tokyo Monorail, Keikyu, Keisei"],
-      ["Yokohama", "Blue Line, Green Line, Minatomirai Line"],
-      ["Osaka", "All 9 Osaka Metro lines, JR Osaka Loop Line"],
-      ["Kyoto", "Karasuma Line, Tozai Line"],
-      ["Kobe", "Seishin-Yamate Line, Kaigan Line, Hokushin Line"],
-      ["Nagoya", "Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori and Kamiiida lines"],
-      ["Fukuoka", "Airport Line, Hakozaki Line, Nanakuma Line"],
-      ["Sapporo", "Namboku, Tozai and Toho lines"],
-      ["Sendai", "Namboku Line, Tozai Line"]
+      [
+        "Tokyo",
+        "Tokyo Metro, Toei Subway, JR Yamanote, Chuo, Sobu and Saikyo lines, Rinkai Line, Yurikamome, Tokyo Monorail, Keikyu, Keisei"
+      ],
+      [
+        "Yokohama",
+        "Blue Line, Green Line, Minatomirai Line"
+      ],
+      [
+        "Osaka",
+        "All 9 Osaka Metro lines, JR Osaka Loop Line"
+      ],
+      [
+        "Kyoto",
+        "Karasuma Line, Tozai Line"
+      ],
+      [
+        "Kobe",
+        "Seishin-Yamate Line, Kaigan Line, Hokushin Line"
+      ],
+      [
+        "Nagoya",
+        "Higashiyama, Meijo, Meiko, Tsurumai, Sakura-dori and Kamiiida lines"
+      ],
+      [
+        "Fukuoka",
+        "Airport Line, Hakozaki Line, Nanakuma Line"
+      ],
+      [
+        "Sapporo",
+        "Namboku, Tozai and Toho lines"
+      ],
+      [
+        "Sendai",
+        "Namboku Line, Tozai Line"
+      ]
     ],
     "note": "59 lines in all. Routes stay within one city, and travel times are estimated from the distance between stations."
   },
   "pricing": {
-    "title": "Every feature is free",
+    "title": "Directions and guidance are free",
     "free": {
       "name": "Free",
       "items": [
@@ -65,25 +101,50 @@
       ]
     },
     "pro": {
-      "name": "Tip (optional)",
+      "name": "Pro",
       "items": [
-        "If the app helped on your trip, you can send the developer a small tip",
-        "Tips don't unlock anything. Every feature works without one"
+        "Add as many stops as you like and get guided through the whole day",
+        "Choose monthly, yearly or lifetime",
+        "You can also leave a tip. Tips don't unlock anything"
       ]
     },
-    "note": "No subscription, no ads, no account."
+    "note": "No ads, no account."
   },
   "faq": {
     "title": "FAQ",
     "items": [
-      {"q": "How do I use the camera check?", "a": "Open a route, tap `Check with Camera` on the leg you're boarding, and fill the screen with the departure board or the destination on the front of the train. Green means it's your train. Red means it's going the wrong way or won't stop at your station."},
-      {"q": "The camera has trouble reading the text.", "a": "Dark, distant or angled text is hard to read. Get closer and point straight at it. Treat the result as a guide, and check the station signs too if you're unsure."},
-      {"q": "I don't know which station is closest to where I'm going.", "a": "Search the sight's name on the station picker. You'll see the nearby stations and the walk time. Switch to `Map` at the top to see sights and stations together."},
-      {"q": "Routes to other cities don't show up.", "a": "For now, routes connect subways and trains within one city. Trips between cities, like Tokyo to Osaka on the Shinkansen, aren't covered yet."},
-      {"q": "The travel time is different from reality.", "a": "Travel times are estimated from the distance between stations. Follow the station's own information for actual timetables and service status."},
-      {"q": "Why does the app ask for location and camera?", "a": "Location is used only to find stations near you, and the camera only to read departure boards and train fronts. Both stay on your device and are never saved or sent. You can still choose stations yourself and get directions without either."},
-      {"q": "Does it work without internet?", "a": "Yes. Lines and sights are stored in the app, so directions and the camera check both work offline."},
-      {"q": "A station or line is missing.", "a": "Email us the station and line and we'll add it in a future update. Please tell us about wrong station info too."}
+      {
+        "q": "How do I use the camera check?",
+        "a": "Open a route, tap `Check with Camera` on the leg you're boarding, and fill the screen with the departure board or the destination on the front of the train. Green means it's your train. Red means it's going the wrong way or won't stop at your station."
+      },
+      {
+        "q": "The camera has trouble reading the text.",
+        "a": "Dark, distant or angled text is hard to read. Get closer and point straight at it. Treat the result as a guide, and check the station signs too if you're unsure."
+      },
+      {
+        "q": "I don't know which station is closest to where I'm going.",
+        "a": "Search the sight's name on the station picker. You'll see the nearby stations and the walk time. Switch to `Map` at the top to see sights and stations together."
+      },
+      {
+        "q": "Routes to other cities don't show up.",
+        "a": "For now, routes connect subways and trains within one city. Trips between cities, like Tokyo to Osaka on the Shinkansen, aren't covered yet."
+      },
+      {
+        "q": "The travel time is different from reality.",
+        "a": "Travel times are estimated from the distance between stations. Follow the station's own information for actual timetables and service status."
+      },
+      {
+        "q": "Why does the app ask for location and camera?",
+        "a": "Location is used only to find stations near you, and the camera only to read departure boards and train fronts. Both stay on your device and are never saved or sent. You can still choose stations yourself and get directions without either."
+      },
+      {
+        "q": "Does it work without internet?",
+        "a": "Yes. Lines and sights are stored in the app, so directions and the camera check both work offline."
+      },
+      {
+        "q": "A station or line is missing.",
+        "a": "Email us the station and line and we'll add it in a future update. Please tell us about wrong station info too."
+      }
     ]
   },
   "closing": {

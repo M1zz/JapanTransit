@@ -29,9 +29,6 @@
   <link rel="stylesheet" href="../sitegen.css">
   <style>:root{--accent:#345698}@media (prefers-color-scheme:dark){:root{--accent:#8FAEEE}}</style>
   <script>document.documentElement.classList.add("js")</script>
-<!-- seo:app -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Japan Transit: Subway Guide", "description": "Search the place you want to visit and get your stop and the platform direction exactly as the signs show it. On the platform, point your camera at the train to see if it's the right one. Tokyo, Osaka and 7 more cities.", "url": "https://m1zz.github.io/JapanTransit/en/", "inLanguage": "en", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/90/52/ba9052da-0ce8-577a-0bbc-d0cae9b82508/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg", "downloadUrl": "https://apps.apple.com/us/app/japan-transit-subway-guide/id6827173470", "author": {"@type": "Person", "name": "hyunho lee"}, "offers": {"@type": "Offer", "price": 0.0, "priceCurrency": "USD"}}</script>
-<!-- /seo:app -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +43,7 @@
         <h1>Japan's subway:<br>is this my train?</h1>
         <p class="lead">Departure boards in Japan don't show your stop. They show the train type and where it ends. Japan Transit shows you the way, and on the platform you point your camera at the train to see if it's the one to board.</p>
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">Download Free on the App Store</a></div>
-        <p class="muted small">Every feature is free. No account, no ads.</p>
+        <p class="muted small">Directions and guidance are free. No account, no ads.</p>
       </div>
       <div class="phone"><img src="../img/en/route.jpg" alt="Japan&#x27;s subway: is this my train?" width="600" height="1303" decoding="async"></div>
     </section>
@@ -99,7 +96,7 @@
 
 
     <section class="reveal" id="pricing">
-      <h2>Every feature is free</h2>
+      <h2>Directions and guidance are free</h2>
       <div class="plans">
         <div class="card plan free">
           <h3>Free</h3>
@@ -107,12 +104,12 @@
           
         </div>
         <div class="card plan pro">
-          <h3>Tip (optional)</h3>
-          <ul><li>If the app helped on your trip, you can send the developer a small tip</li><li>Tips don't unlock anything. Every feature works without one</li></ul>
+          <h3>Pro</h3>
+          <ul><li>Add as many stops as you like and get guided through the whole day</li><li>Choose monthly, yearly or lifetime</li><li>You can also leave a tip. Tips don't unlock anything</li></ul>
           
         </div>
       </div>
-      <p class="muted">No subscription, no ads, no account.</p>
+      <p class="muted">No ads, no account.</p>
     </section>
 
     <section class="reveal" id="faq">
@@ -157,6 +154,5 @@
     const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
     if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

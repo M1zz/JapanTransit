@@ -26,10 +26,21 @@ struct JapanTransitApp: App {
         return .xxLarge
     }
 
+    /// App Store 심사 그림용: `-reviewShot <상품 ID>` 로 켜면 요금제 화면을 바로 연다.
+    private static var reviewShot: Bool {
+        #if DEBUG
+        UserDefaults.standard.string(forKey: "reviewShot") != nil
+        #else
+        false
+        #endif
+    }
+
     var body: some Scene {
         WindowGroup {
             Group {
-                if showOnboarding {
+                if Self.reviewShot {
+                    ProPaywall()
+                } else if showOnboarding {
                     OnboardingView { completed in
                         UserDefaults.standard.set(true, forKey: Onboarding.seenKey)
                         Onboarding.track(completed: completed)
@@ -46,8 +57,8 @@ struct JapanTransitApp: App {
                 .dynamicTypeSize(Self.smallestText...)
                 // 아이폰 듀오: 접힘을 재서 아래로 흘리고, 시트 · 알림창이 접힌 선을 비키게 한다.
                 .foldAware()
-                // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다 (무료 앱이라 LeeoStore 대신 혼자)
-                .task { await JapanTransitSpec.tipJar.startStandalone() }
+                // 산 요금제를 읽고 상품과 팁을 불러온다
+                .task { await Pro.store.loadProducts() }
                 // 아이폰 검색에 역 이름을 싣는다 (→ StationSpotlight)
                 .task(priority: .utility) { await StationSpotlight.refresh() }
         }

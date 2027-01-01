@@ -21,8 +21,6 @@ struct PlannerView: View {
     @State private var showSettings = false
     @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
     @AppStorage(NewDesign.key) private var newDesign = false
-    /// 하루 일정 미리 써 보기 (기본 꺼짐, → DayPlan)
-    @AppStorage(DayPlan.previewKey) private var dayPlan = false
     @State private var showDayPlan = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
@@ -136,7 +134,7 @@ struct PlannerView: View {
                 header
                 TripResumeBar()
                 ticket
-                if dayPlan { dayPlanRow.card() }
+                dayPlanRow.card()
                 if from != nil, to != nil {
                     results
                 } else if !fold.isUnfolded {
@@ -172,7 +170,7 @@ struct PlannerView: View {
                                   line: routes.first?.segments.last?.line) { picking = .to }
                     .leeoShake(trigger: toJa, when: sameStation)
             }
-            if dayPlan { Section { dayPlanRow } }
+            Section { dayPlanRow }
             if from != nil, to != nil {
                 Section {
                     if routes.isEmpty {

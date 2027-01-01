@@ -5,7 +5,7 @@
     "headline": "Le métro au Japon :\nest-ce mon train ?",
     "lead": "Au Japon, les panneaux de départ n’affichent pas votre arrêt. Ils indiquent seulement le type de train et son terminus. Japan Transit vous montre le chemin et, sur le quai, il suffit de pointer la caméra vers le train pour savoir si c’est celui qu’il faut prendre.",
     "cta": "Télécharger gratuitement sur l’App Store",
-    "note": "Toutes les fonctions sont gratuites. Sans compte et sans publicité."
+    "note": "Les itinéraires et le guidage sont gratuits. Sans compte et sans publicité."
   },
   "problem": {
     "title": "Le panneau ne dit pas si cet express s’arrête à votre station",
@@ -88,7 +88,7 @@
     "note": "Au total, 185 lignes dans 20 villes, dont Hiroshima, Nara et Okinawa. Les itinéraires restent à l’intérieur d’une même ville et les durées sont estimées à partir de la distance entre les stations."
   },
   "pricing": {
-    "title": "Toutes les fonctions sont gratuites",
+    "title": "Les itinéraires et le guidage sont gratuits",
     "free": {
       "name": "Gratuit",
       "items": [
@@ -102,13 +102,14 @@
       ]
     },
     "pro": {
-      "name": "Pourboire (facultatif)",
+      "name": "Pro",
       "items": [
-        "Si l’app vous a aidé pendant votre voyage, vous pouvez laisser un petit pourboire au développeur",
-        "Le pourboire ne débloque rien. Toutes les fonctions restent disponibles sans lui"
+        "Ajoutez autant d’étapes que vous voulez et laissez-vous guider toute la journée",
+        "Formule mensuelle, annuelle ou à vie",
+        "Vous pouvez aussi laisser un pourboire. Il ne débloque rien"
       ]
     },
-    "note": "Sans abonnement, sans publicité, sans compte."
+    "note": "Sans publicité, sans compte."
   },
   "faq": {
     "title": "Questions fréquentes",

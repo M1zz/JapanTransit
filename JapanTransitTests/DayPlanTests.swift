@@ -1,4 +1,5 @@
 import XCTest
+import LeeoKit
 @testable import JapanTransit
 
 /// 하루 일정: 한 구간을 마치면 다음 곳으로 넘어가고, 고치거나 지워도 지금 자리를 잃지 않는다.
@@ -77,5 +78,26 @@ final class DayPlanTests: XCTestCase {
         for _ in 0..<(TripSession.shared.guide?.steps.count ?? 0) { TripSession.shared.next() }
         XCTAssertNil(TripSession.shared.guide)
         XCTAssertTrue(DayPlanStore.shared.plan.isFinished)
+    }
+
+    /// 무료로는 출발역과 갈 곳 하나까지, Pro 면 끝없이. 팁은 아무것도 열지 않는다.
+    @MainActor
+    func testOnlyTheThirdStopNeedsPro() {
+        let policy = JapanTransitSpec.paywall!.gate
+        func allows(_ count: Int, pro: Bool) -> Bool {
+            LeeoGate(policy: policy, hasPro: pro, isTrialActive: false)
+                .evaluate(ProFeature.dayPlan.rawValue, current: count).isAllowed
+        }
+        XCTAssertTrue(allows(0, pro: false))
+        XCTAssertTrue(allows(1, pro: false))
+        XCTAssertFalse(allows(2, pro: false))
+        XCTAssertTrue(allows(2, pro: true))
+        XCTAssertTrue(allows(20, pro: true))
+    }
+
+    func testTipsNeverUnlockPro() {
+        let config = JapanTransitSpec.paywall!
+        XCTAssertEqual(config.entitlementIDs, Set(ProProduct.all))
+        XCTAssertTrue(config.entitlementIDs.isDisjoint(with: config.tipJar?.productIDs ?? []))
     }
 }

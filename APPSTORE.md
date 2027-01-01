@@ -55,6 +55,9 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 계정도 광고도 없습니다
 회원가입, 광고, 추적이 없습니다. 위치와 카메라는 기기 안에서만 쓰고 저장하거나 보내지 않습니다. 앱을 고치는 데 쓰는 익명 사용 통계만 보냅니다.
 
+Pro로 하루를 이어서
+갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내합니다. 갈 곳 하나까지는 무료이고, 여러 곳을 잇는 것은 Pro입니다. 월 구독, 연 구독, 평생 이용 가운데 고를 수 있습니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 언제든 해지할 수 있습니다.
+
 이 앱은 철도 회사의 공식 앱이 아닙니다. 요금은 각 회사가 공표한 요금표로 셈합니다.
 
 문의: leeo@kakao.com
@@ -130,6 +133,9 @@ Available in English, Korean, Japanese, Simplified and Traditional Chinese, Span
 
 Your privacy
 No account and no ads. Location and camera are used only on your device and are never saved or sent.
+
+Your whole day with Pro
+Add the places you want to visit in order, and when you reach one, the app guides you on to the next. One destination is free, and linking several is part of Pro. Choose monthly, yearly or lifetime. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and you can cancel any time in your App Store account settings.
 
 This app is not an official app of any railway company. Fares are calculated from the fare tables each company publishes.
 
@@ -207,6 +213,9 @@ ICカードの使い方、きっぷの買い方、改札の通り方、列車種
 アカウントも広告もありません
 会員登録、広告、トラッキングはありません。位置情報とカメラは端末内だけで使い、保存も送信もしません。送信するのは、アプリの改善に使う匿名の利用統計だけです。
 
+Proで一日をつなげて案内
+行きたい場所を順番に入れておくと、着くたびに次の場所まで続けて案内します。行き先ひとつまでは無料で、複数をつなげるのがProです。月額、年額、買い切りから選べます。サブスクリプションは期間終了の24時間前までに解約しないと自動で更新され、App Storeのアカウント設定からいつでも解約できます。
+
 このアプリは鉄道会社の公式アプリではありません。運賃は各社が公表している運賃表をもとに計算しています。
 
 お問い合わせ: leeo@kakao.com
@@ -282,6 +291,9 @@ Apple Watch 会显示还剩几站，并在下车前一站轻点手腕提醒你�
 
 无需账号，没有广告
 无需注册，没有广告，也不做跟踪。位置和相机只在设备上使用，不会保存或发送。应用只发送用于改进的匿名使用统计。
+
+用Pro连起一整天
+把想去的地方按顺序放好，每到一处就接着引导您去下一处。一个目的地免费，连接多个目的地属于Pro。可选月度订阅、年度订阅或终身使用。如未在到期前至少24小时取消，订阅会自动续订，您可以随时在App Store账户设置中取消。
 
 本应用不是任何铁路公司的官方应用。票价根据各公司公布的票价表计算。
 
@@ -359,6 +371,9 @@ IC卡怎麼用、車票怎麼買、怎麼進出剪票口、列車種類有什麼
 不需帳號，沒有廣告
 不需註冊，沒有廣告，也不做追蹤。位置和相機只在裝置上使用，不會儲存或傳送。App 只會傳送用於改進的匿名使用統計。
 
+用Pro串起一整天
+把想去的地方依序放好，每到一處就接著引導您前往下一處。一個目的地免費，串連多個目的地屬於Pro。可選月訂閱、年訂閱或終身使用。若未在到期前至少24小時取消，訂閱會自動續訂，您可以隨時在App Store帳號設定中取消。
+
 本 App 不是任何鐵路公司的官方 App。車資依各公司公布的票價表計算。
 
 聯絡我們: leeo@kakao.com
@@ -434,6 +449,9 @@ Disponible en español, inglés, francés, alemán, japonés, coreano y chino si
 
 Tu privacidad
 Sin cuenta, sin anuncios y sin rastreo. La ubicación y la cámara se usan solo en tu dispositivo y nunca se guardan ni se envían. La app solo envía estadísticas de uso anónimas para mejorar.
+
+Todo tu día con Pro
+Añade en orden los lugares que quieres visitar y, al llegar a uno, la app te guía hasta el siguiente. Un destino es gratis; enlazar varios forma parte de Pro. Elige entre mensual, anual o de por vida. La suscripción se renueva automáticamente si no la cancelas al menos 24 horas antes de que termine el periodo, y puedes cancelarla cuando quieras en los ajustes de tu cuenta del App Store.
 
 Esta app no es la aplicación oficial de ninguna compañía ferroviaria. Las tarifas se calculan a partir de las tablas publicadas por cada compañía.
 
@@ -511,6 +529,9 @@ Disponible en français, anglais, espagnol, allemand, japonais, coréen et chino
 Votre vie privée
 Pas de compte, pas de publicité, pas de suivi. La position et la caméra ne sont utilisées que sur votre appareil et ne sont jamais enregistrées ni envoyées. L’app n’envoie que des statistiques d’utilisation anonymes pour s’améliorer.
 
+Toute votre journée avec Pro
+Ajoutez dans l’ordre les lieux à visiter : à chaque arrivée, l’app vous guide vers le suivant. Une destination est gratuite, en enchaîner plusieurs fait partie de Pro. Choisissez la formule mensuelle, annuelle ou à vie. L’abonnement se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période, et vous pouvez le résilier à tout moment dans les réglages de votre compte App Store.
+
 Cette app n’est l’application officielle d’aucune compagnie ferroviaire. Les tarifs sont calculés à partir des grilles publiées par chaque compagnie.
 
 Contact : leeo@kakao.com
@@ -586,6 +607,9 @@ Verfügbar auf Deutsch, Englisch, Französisch, Spanisch, Japanisch, Koreanisch 
 
 Deine Privatsphäre
 Kein Konto, keine Werbung, kein Tracking. Standort und Kamera werden nur auf deinem Gerät genutzt und nie gespeichert oder gesendet. Die App sendet lediglich anonyme Nutzungsstatistiken, um besser zu werden.
+
+Dein ganzer Tag mit Pro
+Trag deine Ziele der Reihe nach ein. Sobald du eines erreichst, führt dich die App zum nächsten. Ein Ziel ist kostenlos, mehrere zu verbinden gehört zu Pro. Wähle monatlich, jährlich oder dauerhaft. Das Abo verlängert sich automatisch, wenn du es nicht mindestens 24 Stunden vor Ablauf kündigst. Kündigen kannst du jederzeit in den Einstellungen deines App Store-Accounts.
 
 Diese App ist keine offizielle App einer Bahngesellschaft. Die Fahrpreise werden aus den veröffentlichten Preistabellen der Gesellschaften berechnet.
 

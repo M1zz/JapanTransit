@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 import LeeoKit
 
@@ -13,8 +14,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
-                // 응원: 무료 앱이라 요금제 줄은 없다. 판매 중인 팁이 있어야 칸이 선다
-                TipSection()
+                PlanSection()
 
                 Section {
                     Picker("기본 요금", selection: $fareBasis) {
@@ -102,17 +102,19 @@ struct SettingsView: View {
     }
 }
 
-/// 설정 맨 위 ▸ 요금제와 응원(개발자 응원하기). 팁 상품은 앱이 뜬 뒤에 오므로 `LeeoTipJar` 를 따로 지켜보고,
-/// 팔 팁이 없으면 머리만 남은 빈 칸을 세우지 않는다.
-private struct TipSection: View {
-    @ObservedObject private var tipJar = JapanTransitSpec.tipJar
+/// 설정 맨 위 ▸ 요금제와 응원. 줄은 LeeoKit 이 그린다.
+private struct PlanSection: View {
+    @ObservedObject private var store = Pro.store
+    @State private var managing = false
 
     var body: some View {
-        if tipJar.isAvailable {
-            Section {
-                LeeoTipJarLink<JapanTransitSpec>(tipJar: tipJar)
-            } header: {
-                PaperHeader(LeeoTipText.planSection)
+        LeeoPlanSection<JapanTransitSpec>(tiers: ["Pro"], plan: store.hasPro ? .japanTransitPro : nil,
+                                          tipJar: store.tipJar) {
+            ProPaywall()
+        } manage: {
+            if !store.purchasedProductIDs.isDisjoint(with: [ProProduct.monthly, ProProduct.yearly]) {
+                Button("구독 관리") { managing = true }
+                    .manageSubscriptionsSheet(isPresented: $managing)
             }
         }
     }

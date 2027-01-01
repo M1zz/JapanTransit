@@ -43,7 +43,7 @@
         <h1>日本地铁，<br>这班车能坐吗？</h1>
         <p class="lead">日本车站的发车显示屏上不会出现你要下车的站名，只显示列车种类和终点站。日本地铁指南帮你查好路线，到了站台再用相机对准列车，就能知道眼前这班车能不能坐。</p>
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">在 App Store 免费下载</a></div>
-        <p class="muted small">所有功能免费。无需注册，没有广告。</p>
+        <p class="muted small">路线查询和引导免费。无需注册，没有广告。</p>
       </div>
       <div class="phone"><img src="../img/zh-Hans/route.jpg" alt="日本地铁， 这班车能坐吗？" width="600" height="1303" decoding="async"></div>
     </section>
@@ -96,7 +96,7 @@
 
 
     <section class="reveal" id="pricing">
-      <h2>所有功能免费</h2>
+      <h2>路线查询和引导免费</h2>
       <div class="plans">
         <div class="card plan free">
           <h3>免费</h3>
@@ -104,12 +104,12 @@
           
         </div>
         <div class="card plan pro">
-          <h3>小费（自愿）</h3>
-          <ul><li>如果这个应用在旅途中帮到了你，可以给开发者一点小费</li><li>小费不会解锁任何功能，不给也能使用全部功能</li></ul>
+          <h3>Pro</h3>
+          <ul><li>按顺序添加任意多个目的地，一整天连续引导</li><li>可选月度、年度或终身</li><li>也可以给小费。小费不会解锁任何功能</li></ul>
           
         </div>
       </div>
-      <p class="muted">没有订阅，没有广告，无需注册。</p>
+      <p class="muted">没有广告，无需注册。</p>
     </section>
 
     <section class="reveal" id="faq">
@@ -154,6 +154,5 @@
     const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
     if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

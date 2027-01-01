@@ -43,7 +43,7 @@
         <h1>Le métro au Japon :<br>est-ce mon train ?</h1>
         <p class="lead">Au Japon, les panneaux de départ n’affichent pas votre arrêt. Ils indiquent seulement le type de train et son terminus. Japan Transit vous montre le chemin et, sur le quai, il suffit de pointer la caméra vers le train pour savoir si c’est celui qu’il faut prendre.</p>
         <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6827173470?pt=121139664&ct=web-landing">Télécharger gratuitement sur l’App Store</a></div>
-        <p class="muted small">Toutes les fonctions sont gratuites. Sans compte et sans publicité.</p>
+        <p class="muted small">Les itinéraires et le guidage sont gratuits. Sans compte et sans publicité.</p>
       </div>
       <div class="phone"><img src="../img/fr/route.jpg" alt="Le métro au Japon : est-ce mon train ?" width="600" height="1303" decoding="async"></div>
     </section>
@@ -96,7 +96,7 @@
 
 
     <section class="reveal" id="pricing">
-      <h2>Toutes les fonctions sont gratuites</h2>
+      <h2>Les itinéraires et le guidage sont gratuits</h2>
       <div class="plans">
         <div class="card plan free">
           <h3>Gratuit</h3>
@@ -104,12 +104,12 @@
           
         </div>
         <div class="card plan pro">
-          <h3>Pourboire (facultatif)</h3>
-          <ul><li>Si l’app vous a aidé pendant votre voyage, vous pouvez laisser un petit pourboire au développeur</li><li>Le pourboire ne débloque rien. Toutes les fonctions restent disponibles sans lui</li></ul>
+          <h3>Pro</h3>
+          <ul><li>Ajoutez autant d’étapes que vous voulez et laissez-vous guider toute la journée</li><li>Formule mensuelle, annuelle ou à vie</li><li>Vous pouvez aussi laisser un pourboire. Il ne débloque rien</li></ul>
           
         </div>
       </div>
-      <p class="muted">Sans abonnement, sans publicité, sans compte.</p>
+      <p class="muted">Sans publicité, sans compte.</p>
     </section>
 
     <section class="reveal" id="faq">
@@ -154,6 +154,5 @@
     const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
     if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
-<script defer src="https://m1zz.github.io/visit.js"></script>
 </body>
 </html>

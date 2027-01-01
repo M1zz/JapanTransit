@@ -1,9 +1,8 @@
 import Foundation
-import LeeoKit
 import Observation
 
 /// 하루 일정: 갈 곳을 차례로 적어 두면 한 구간씩 길 안내로 잇는다.
-/// 미리 써 보기 동안은 누구나 쓴다(설정 ▸ 앞으로 만들 기능). 정식으로 낼 때 Pro 에 둔다.
+/// 출발역과 갈 곳 하나까지는 무료, 그 뒤로 이어 넣는 것은 Pro 다 (→ Pro).
 struct DayPlan: Codable, Equatable {
     struct Stop: Codable, Equatable, Identifiable {
         let id: UUID
@@ -15,8 +14,6 @@ struct DayPlan: Codable, Equatable {
             self.place = place
         }
     }
-
-    static let previewKey = LeeoPreview.key("dayplan")
 
     private(set) var stops: [Stop] = []
     /// 지금 있는 줄. 없으면(아직 안 떠났으면) 첫 줄이다.

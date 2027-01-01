@@ -15,18 +15,32 @@ enum JapanTransitSpec: LeeoAppSpec {
         privacyURL: URL(string: AppLanguage.isKorean ? "https://m1zz.github.io/JapanTransit/privacy.html" : "https://m1zz.github.io/JapanTransit/en/privacy.html")!,
         supportURL: URL(string: AppLanguage.isKorean ? "https://m1zz.github.io/JapanTransit/support.html" : "https://m1zz.github.io/JapanTransit/en/support.html")!
     )
-    static let monetization = LeeoMonetization.free
+    /// 무료로 쓰다가 Pro 를 월 · 연 구독이나 평생으로 산다. 한 칸뿐이다 (→ Pro.swift).
+    static let monetization = LeeoMonetization.freemiumSubscription(
+        LeeoSubscriptionConfig(
+            productIDs: ProProduct.all,
+            // 자체 약관이 없으므로 애플 표준 사용권 계약(EULA)을 건다. 구독을 파는 앱의 심사 필수 항목이다.
+            termsURL: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!,
+            gate: LeeoGatePolicy(
+                freeLimits: [ProFeature.dayPlan.rawValue: ProFeature.freeStops],
+                tiers: [LeeoTier(id: "pro", name: "Pro", productIDs: ProProduct.all,
+                                 features: Set(ProFeature.allCases.map(\.rawValue)))]),
+            // 팁: 소모성 상품 셋, 작은 것부터. ⚠️ 기능을 여는 상품이 아니다.
+            tipJar: LeeoTipJarConfig(productIDs: [
+                "com.leeo.japantransit.tip.small",
+                "com.leeo.japantransit.tip.medium",
+                "com.leeo.japantransit.tip.large",
+            ])))
     /// 익명 사용 통계 — 하루 한 번 연 날 · 사용현황을 피드백 허브로 (→ LeeoKit.bootstrap)
     static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: JapanTransitSpec.self)
     /// 앞으로 만들 것 (설정 ▸ 앞으로 만들 기능). 사용자가 기다릴 만한 것만 적는다.
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
         .newDesign(),
-        // 미리 써 보기 (기본 꺼짐, → DayPlan). 정식으로 낼 때 Pro 에 둔다: 월 2,200원 · 연 7,700원 · 평생 17,000원 (2027-01-01).
+        // 다음 배포에서 Pro 로 나간다. 내보낼 때 .shipped("버전") 으로 옮긴다.
         .init(id: "dayplan", status: .building,
               title: NSLocalizedString("하루 일정을 이어서 안내", comment: "Roadmap item"),
-              detail: NSLocalizedString("갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내해요.", comment: "Roadmap item detail"),
-              preview: true),
+              detail: NSLocalizedString("갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내해요.", comment: "Roadmap item detail")),
         .init(id: "fares.tokyo.subway", status: .shipped("2026.53.1"),
               title: NSLocalizedString("도쿄 지하철과 JR 요금을 금액으로", comment: "Roadmap item"),
               detail: NSLocalizedString("도쿄메트로, 도에이, 수도권 JR로 가는 길마다 요금을 보여 드려요.", comment: "Roadmap item detail")),
@@ -43,13 +57,8 @@ enum JapanTransitSpec: LeeoAppSpec {
               title: NSLocalizedString("아이폰 검색에서 역을 바로 찾아요", comment: "Roadmap item"),
               detail: NSLocalizedString("역 이름을 검색해 누르면 그 역까지 가는 길이 열려요.", comment: "Roadmap item detail")),
     ]}
-    /// 무료 앱이라 LeeoStore 가 없다 — 팁만 혼자 받는다(앱을 열 때 `startStandalone()`, → JapanTransitApp).
-    /// 소모성 상품 셋, 작은 것부터. ⚠️ 기능을 여는 상품이 아니다.
-    @MainActor static let tipJar = LeeoTipJar(config: LeeoTipJarConfig(productIDs: [
-        "com.leeo.japantransit.tip.small",
-        "com.leeo.japantransit.tip.medium",
-        "com.leeo.japantransit.tip.large",
-    ]))
+    /// 팁 상품을 불러오고 끝나지 않은 팁을 세는 일은 스토어가 한다.
+    @MainActor static var tipJar: LeeoTipJar { Pro.store.tipJar! }
 }
 
 /// 팁을 부탁할 만한 순간 — 카메라로 "타세요" 를 확인한 열차 수. 비출 때마다가 아니라 한 번 비추기에 한 번 센다.
