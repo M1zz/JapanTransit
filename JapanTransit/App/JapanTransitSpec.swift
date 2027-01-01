@@ -41,6 +41,11 @@ enum JapanTransitSpec: LeeoAppSpec {
         .init(id: "dayplan", status: .building,
               title: NSLocalizedString("하루 일정을 이어서 안내", comment: "Roadmap item"),
               detail: NSLocalizedString("갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내해요.", comment: "Roadmap item detail")),
+        // 미리 써 보기 (기본 꺼짐, → DayPlanView). 정식으로 낼 때 Pro 에 둔다.
+        .init(id: "dayplan.days", status: .building,
+              title: NSLocalizedString("여행 날짜마다 일정 따로", comment: "Roadmap item"),
+              detail: NSLocalizedString("며칠 치 일정을 미리 짜 두고 그날 것만 꺼내 안내받아요.", comment: "Roadmap item detail"),
+              preview: true),
         .init(id: "fares.tokyo.subway", status: .shipped("2026.53.1"),
               title: NSLocalizedString("도쿄 지하철과 JR 요금을 금액으로", comment: "Roadmap item"),
               detail: NSLocalizedString("도쿄메트로, 도에이, 수도권 JR로 가는 길마다 요금을 보여 드려요.", comment: "Roadmap item detail")),

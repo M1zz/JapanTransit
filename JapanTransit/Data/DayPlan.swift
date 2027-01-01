@@ -64,22 +64,65 @@ struct DayPlan: Codable, Equatable {
     }
 }
 
-/// 기기에 남는 하루 일정 하나.
+/// 기기에 남는 일정. 날마다 하나씩이고, 화면과 안내는 고른 날(`plan`)만 본다.
 @MainActor @Observable
 final class DayPlanStore {
     static let shared = DayPlanStore()
-    private static let key = "dayplan.v1"
+    /// 날을 나누기 전에 쓰던 자리. 그 일정은 첫째 날이 된다.
+    private static let singleKey = "dayplan.v1"
+    private static let key = "dayplan.days.v1"
 
-    var plan: DayPlan {
+    private struct Saved: Codable, Equatable {
+        var days = [DayPlan()]
+        var selected = 0
+    }
+
+    private var saved: Saved {
         didSet {
-            guard plan != oldValue else { return }
-            defaults.set(try? JSONEncoder().encode(plan), forKey: Self.key)
+            guard saved != oldValue else { return }
+            defaults.set(try? JSONEncoder().encode(saved), forKey: Self.key)
         }
     }
     @ObservationIgnored private let defaults: UserDefaults
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
-        plan = defaults.data(forKey: Self.key).flatMap { try? JSONDecoder().decode(DayPlan.self, from: $0) } ?? DayPlan()
+        func read<T: Decodable>(_ type: T.Type, _ key: String) -> T? {
+            defaults.data(forKey: key).flatMap { try? JSONDecoder().decode(type, from: $0) }
+        }
+        var start = read(Saved.self, Self.key) ?? Saved(days: [read(DayPlan.self, Self.singleKey) ?? DayPlan()])
+        if !start.days.indices.contains(start.selected) { start = Saved(days: start.days.isEmpty ? [DayPlan()] : start.days) }
+        saved = start
+    }
+
+    var plan: DayPlan {
+        get { saved.days[saved.selected] }
+        set { saved.days[saved.selected] = newValue }
+    }
+
+    var dayCount: Int { saved.days.count }
+    /// 고른 날. 0 이 첫째 날이다.
+    var day: Int {
+        get { saved.selected }
+        set { if saved.days.indices.contains(newValue) { saved.selected = newValue } }
+    }
+
+    /// 맨 뒤에 하루를 더하고 그날을 고른다.
+    func addDay() {
+        saved = Saved(days: saved.days + [DayPlan()], selected: saved.days.count)
+    }
+
+    /// 고른 날을 지우고 그 앞날을 고른다. 하루는 늘 남는다.
+    func removeDay() {
+        guard dayCount > 1 else { return }
+        var next = saved
+        next.days.remove(at: next.selected)
+        next.selected = max(0, next.selected - 1)
+        saved = next
+    }
+
+    /// 안내하는 사이 다른 날을 골라도 그 줄이 있는 날에 도착을 적는다.
+    func arrive(at stop: UUID) {
+        for i in saved.days.indices { saved.days[i].arrive(at: stop) }
     }
 }

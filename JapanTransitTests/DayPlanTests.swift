@@ -80,6 +80,32 @@ final class DayPlanTests: XCTestCase {
         XCTAssertTrue(DayPlanStore.shared.plan.isFinished)
     }
 
+    /// 날을 나누기 전에 짜 둔 일정은 첫째 날로 남고, 날마다 따로 적힌다.
+    func testEachDayKeepsItsOwnPlan() throws {
+        let name = "dayplan.days.test"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: name))
+        defer { defaults.removePersistentDomain(forName: name) }
+        let old = plan("a", "b")
+        defaults.set(try JSONEncoder().encode(old), forKey: "dayplan.v1")
+
+        let store = DayPlanStore(defaults: defaults)
+        XCTAssertEqual(store.plan, old)
+        store.addDay()
+        XCTAssertEqual(store.day, 1)
+        XCTAssertTrue(store.plan.stops.isEmpty)
+        store.plan.add("c")
+        store.arrive(at: old.stops[1].id)
+
+        let again = DayPlanStore(defaults: defaults)
+        XCTAssertEqual(again.plan.stops.map(\.place), ["c"])
+        again.day = 0
+        XCTAssertTrue(again.plan.isFinished, "다른 날을 보고 있어도 안내하던 날에 도착이 적힌다")
+        again.removeDay()
+        again.removeDay()
+        XCTAssertEqual(again.dayCount, 1, "하루는 늘 남는다")
+        XCTAssertEqual(again.plan.stops.map(\.place), ["c"])
+    }
+
     /// 무료로는 출발역과 갈 곳 하나까지, Pro 면 끝없이. 팁은 아무것도 열지 않는다.
     @MainActor
     func testOnlyTheThirdStopNeedsPro() {

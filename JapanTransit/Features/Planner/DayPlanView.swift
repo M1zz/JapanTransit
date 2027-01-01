@@ -6,6 +6,8 @@ struct DayPlanView: View {
     @Bindable private var store = DayPlanStore.shared
     @AppStorage(Region.homeKey) private var home = Region.tokyo.id
     @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
+    /// 날짜마다 일정 따로 미리 써 보기 (기본 꺼짐)
+    @AppStorage(LeeoPreview.key("dayplan.days")) private var daysOn = false
     @State private var isPicking = false
     @State private var showsPro = false
     @ObservedObject private var pro = Pro.store
@@ -45,7 +47,8 @@ struct DayPlanView: View {
         }
         .scrollContentBackground(.hidden)
         .background(Theme.paper.ignoresSafeArea())
-        .navigationTitle("하루 일정")
+        .navigationTitle(daysOn ? Text("\(store.day + 1)일째") : Text("하루 일정"))
+        .toolbarTitleMenu { if daysOn { dayMenu } }
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar)
         .toolbar { if plan.stops.count > 1 { EditButton() } }
@@ -54,6 +57,18 @@ struct DayPlanView: View {
         }
         .sheet(isPresented: $showsPro) { ProPaywall(lead: .dayPlan) }
         .task(id: "\(plan.stops.map(\.place))\(fareBasis.rawValue)") { findRoutes() }
+    }
+
+    /// 제목을 누르면 날을 고르고, 더하고, 지운다.
+    @ViewBuilder
+    private var dayMenu: some View {
+        Picker("날 고르기", selection: $store.day) {
+            ForEach(0..<store.dayCount, id: \.self) { Text("\($0 + 1)일째").tag($0) }
+        }
+        Button("다음 날 더하기", systemImage: "plus") { store.addDay() }
+        if store.dayCount > 1 {
+            Button("이 날 지우기", systemImage: "trash", role: .destructive) { store.removeDay() }
+        }
     }
 
     private func row(_ stop: DayPlan.Stop, index: Int) -> some View {

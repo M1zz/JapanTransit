@@ -80,7 +80,7 @@ final class TripSession: NSObject {
     func next() {
         guard let guide else { return }
         if stepIndex + 1 >= guide.steps.count {
-            if let planStop { DayPlanStore.shared.plan.arrive(at: planStop) }
+            if let planStop { DayPlanStore.shared.arrive(at: planStop) }
             return end()
         }
         stepIndex += 1
