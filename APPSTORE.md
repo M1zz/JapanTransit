@@ -138,7 +138,7 @@ Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/st
 
 ### 키워드
 
-tokyo,osaka,kyoto,metro,railway,station,offline,map,narita,haneda,shinjuku,shibuya,route,travel,trip
+tokyo,osaka,kyoto,metro,railway,station,offline,map,narita,haneda,shinjuku,shibuya,fare,navigation
 
 ### 지원 URL
 
