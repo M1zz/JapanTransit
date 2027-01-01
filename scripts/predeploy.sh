@@ -17,8 +17,8 @@ SCHEME="JapanTransit"
 PROJECT_FLAG="-project"
 PROJECT="JapanTransit.xcodeproj"
 
-# 시험은 **이번에 새로 만든 시뮬레이터**에서 돈다. 여러 앱이 같이 쓰는 기기에는 다른 언어나 엉킨 상태가 남아
-# 접근성 점검이 "Invalid target app" 으로 죽는다(2027-01-01). 기종은 가장 최신 iOS 런타임의 iPhone 이고,
+# 시험은 **이번에 새로 만든 시뮬레이터**에서 돈다. 여러 앱이 같이 쓰는 기기에는 다른 언어와 앞 시험의 상태가
+# 남는다. 기종은 가장 최신 iOS 런타임의 iPhone 이고,
 # 끝나면(실패해도) 만든 기기만 지운다.
 PICK="$(xcrun simctl list devices available --json | python3 -c '
 import json, re, sys
@@ -48,13 +48,21 @@ echo "📱 시뮬레이터 준비 ($PICK)"
 xcrun simctl boot "$DEST_ID"
 xcrun simctl bootstatus "$DEST_ID" >/dev/null
 
-echo "🧪 전체 테스트 실행 ($SCHEME)"
-xcodebuild test \
-  "$PROJECT_FLAG" "$PROJECT" \
-  -scheme "$SCHEME" \
-  -destination "$DEST" \
-  -parallel-testing-enabled NO \
-  -quiet
+echo "🔨 시험 빌드 ($SCHEME)"
+xcodebuild build-for-testing "$PROJECT_FLAG" "$PROJECT" -scheme "$SCHEME" -destination "$DEST" -quiet
+
+# 화면 시험이 먼저다. 단위 시험이 한 번 돌고 나면 그 시뮬레이터를 껐다 켤 때까지 접근성 점검이 모두
+# "Invalid target app" (-902) 으로 죽는다 (2027-01-01, 새 기기에서 한 단계씩 돌려 확인).
+for TESTS in JapanTransitUITests JapanTransitTests; do
+  echo "🧪 $TESTS"
+  xcodebuild test-without-building \
+    "$PROJECT_FLAG" "$PROJECT" \
+    -scheme "$SCHEME" \
+    -destination "$DEST" \
+    -parallel-testing-enabled NO \
+    -only-testing:"$TESTS" \
+    -quiet
+done
 
 echo ""
 echo "✅ 게이트 통과: 배포 가능"
