@@ -21,6 +21,9 @@ struct PlannerView: View {
     @State private var showSettings = false
     @AppStorage(FareBasis.key) private var fareBasis = FareBasis.ticket
     @AppStorage(NewDesign.key) private var newDesign = false
+    /// 하루 일정 미리 써 보기 (기본 꺼짐, → DayPlan)
+    @AppStorage(DayPlan.previewKey) private var dayPlan = false
+    @State private var showDayPlan = false
     private var from: Place? { network.place(fromJa) }
     private var to: Place? { network.place(toJa) }
     /// 출발역과 도착역을 같은 역으로 골랐는가 — 방금 고른 칸을 살짝 흔들어 알린다.
@@ -84,6 +87,7 @@ struct PlannerView: View {
             // 피사계 심도: 설정 · 역 고르기 시트가 뜬 동안 길찾기 화면이 뒤로 물러난다
             .leeoDepth(showSettings || picking != nil)
             .navigationDestination(for: Route.self) { RouteDetailView(route: $0) }
+            .navigationDestination(isPresented: $showDayPlan) { DayPlanView() }
             .onAppear {
                 // 스크린샷·시험용: `-openFirstRoute` 로 띄우면 첫 경로를 바로 연다.
                 let args = ProcessInfo.processInfo.arguments
@@ -132,6 +136,7 @@ struct PlannerView: View {
                 header
                 TripResumeBar()
                 ticket
+                if dayPlan { dayPlanRow.card() }
                 if from != nil, to != nil {
                     results
                 } else if !fold.isUnfolded {
@@ -167,6 +172,7 @@ struct PlannerView: View {
                                   line: routes.first?.segments.last?.line) { picking = .to }
                     .leeoShake(trigger: toJa, when: sameStation)
             }
+            if dayPlan { Section { dayPlanRow } }
             if from != nil, to != nil {
                 Section {
                     if routes.isEmpty {
@@ -207,6 +213,28 @@ struct PlannerView: View {
                 .accessibilityLabel("설정")
             }
         }
+    }
+
+    /// 하루 일정으로 가는 한 줄. 돌고 있는 일정이 있으면 다음에 갈 곳을 함께 보인다.
+    private var dayPlanRow: some View {
+        Button { showDayPlan = true } label: {
+            HStack(spacing: 10) {
+                Label("하루 일정", systemImage: "list.number")
+                    .font(.body.weight(.bold))
+                    .foregroundStyle(Theme.ink)
+                Spacer(minLength: 8)
+                if let next = DayPlanStore.shared.plan.next.flatMap({ network.place($0.place) }) {
+                    Text(next.name).font(.body).foregroundStyle(Theme.inkSoft)
+                }
+                Image(systemName: "chevron.forward")
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(Theme.inkSoft)
+                    .accessibilityHidden(true)
+            }
+            .frame(minHeight: 44)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
     }
 
     private var header: some View {

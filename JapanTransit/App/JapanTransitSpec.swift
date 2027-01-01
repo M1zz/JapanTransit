@@ -22,6 +22,11 @@ enum JapanTransitSpec: LeeoAppSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
         .newDesign(),
+        // 미리 써 보기 (기본 꺼짐, → DayPlan). 정식으로 낼 때 Pro 에 둔다: 월 2,200원 · 연 7,700원 · 평생 17,000원 (2027-01-01).
+        .init(id: "dayplan", status: .building,
+              title: NSLocalizedString("하루 일정을 이어서 안내", comment: "Roadmap item"),
+              detail: NSLocalizedString("갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내해요.", comment: "Roadmap item detail"),
+              preview: true),
         .init(id: "fares.tokyo.subway", status: .building,
               title: NSLocalizedString("도쿄 지하철과 JR 요금을 금액으로", comment: "Roadmap item"),
               detail: NSLocalizedString("도쿄메트로, 도에이, 수도권 JR로 가는 길마다 요금을 보여 드려요.", comment: "Roadmap item detail")),

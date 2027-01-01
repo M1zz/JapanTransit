@@ -22,12 +22,15 @@ final class TripSession: NSObject {
     @ObservationIgnored private var activity: Activity<TripActivityAttributes>?
     @ObservationIgnored private let location = CLLocationManager()
     @ObservationIgnored private var started = Date.now
+    /// 하루 일정의 한 구간이면 그 도착 줄 (→ DayPlan). 안내를 끝까지 마치면 일정이 다음 곳으로 넘어간다.
+    @ObservationIgnored private var planStop: UUID?
 
     private struct Saved: Codable {
         let routeID: String
         let step: Int
         let clock: RideClock?
         let started: Date
+        var planStop: UUID?
     }
     private static let savedKey = TripActivitySettings.savedKey
     private static let alertID = UNUserNotificationCenterBridge.alightID
@@ -59,8 +62,9 @@ final class TripSession: NSObject {
 
     // MARK: Moving through the trip
 
-    func start(_ route: Route) {
+    func start(_ route: Route, planStop: UUID? = nil) {
         end()
+        self.planStop = planStop
         guide = TripGuide(route: route)
         stepIndex = 0
         started = .now
@@ -75,7 +79,10 @@ final class TripSession: NSObject {
 
     func next() {
         guard let guide else { return }
-        if stepIndex + 1 >= guide.steps.count { return end() }
+        if stepIndex + 1 >= guide.steps.count {
+            if let planStop { DayPlanStore.shared.plan.arrive(at: planStop) }
+            return end()
+        }
         stepIndex += 1
         enter()
     }
@@ -99,6 +106,7 @@ final class TripSession: NSObject {
         activity = nil
         Self.endAllActivities()
         guide = nil
+        planStop = nil
         clock = nil
         isShowing = false
         UserDefaults.standard.removeObject(forKey: Self.savedKey)
@@ -225,7 +233,7 @@ final class TripSession: NSObject {
 
     private func save() {
         guard let guide else { return }
-        let saved = Saved(routeID: guide.route.id, step: stepIndex, clock: clock, started: started)
+        let saved = Saved(routeID: guide.route.id, step: stepIndex, clock: clock, started: started, planStop: planStop)
         UserDefaults.standard.set(try? JSONEncoder().encode(saved), forKey: Self.savedKey)
     }
 
@@ -254,6 +262,7 @@ final class TripSession: NSObject {
             clock = savedClock
         }
         started = saved.started
+        planStop = saved.planStop
         isShowing = true
         if TripActivitySettings.isEnabled {
             activity = Activity<TripActivityAttributes>.activities.first
