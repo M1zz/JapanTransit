@@ -3,6 +3,40 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. 코드 블록 안의 글만 올라간다.
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+앱을 더 쉽게 찾을 수 있게 스토어 소개를 다듬었어요
+
+### App Store (en-US)
+
+Updated our App Store page so it's easier to find
+
+### 앱스토어 (일본어)
+
+見つけやすいようにストアの紹介を見直しました
+
+### 앱스토어 (중국어 간체)
+
+优化了商店介绍，让你更容易找到我们
+
+### 앱스토어 (중국어 번체)
+
+調整了商店介紹，讓你更容易找到我們
+
+### 앱스토어 (스페인어)
+
+Mejoramos la ficha para que nos encuentres
+
+### 앱스토어 (프랑스어)
+
+Fiche App Store revue pour mieux nous trouver
+
+### 앱스토어 (독일어)
+
+Store-Seite überarbeitet, leichter zu finden
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
