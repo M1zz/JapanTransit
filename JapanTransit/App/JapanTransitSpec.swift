@@ -37,8 +37,7 @@ enum JapanTransitSpec: LeeoAppSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐, → NewDesign). 모두에게 낼 때 이 줄과 옛 짜임 가지를 지운다.
         .newDesign(),
-        // 다음 배포에서 Pro 로 나간다. 내보낼 때 .shipped("버전") 으로 옮긴다.
-        .init(id: "dayplan", status: .building,
+        .init(id: "dayplan", status: .shipped("2026.53.2"),
               title: NSLocalizedString("하루 일정을 이어서 안내", comment: "Roadmap item"),
               detail: NSLocalizedString("갈 곳을 차례로 넣어 두면 한 곳에 닿을 때마다 다음 길을 이어서 안내해요.", comment: "Roadmap item detail")),
         // 미리 써 보기 (기본 꺼짐, → DayPlanView). 정식으로 낼 때 Pro 에 둔다.

@@ -3,6 +3,64 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 DeployBar 가 배포할 때 이 파일의 `## <버전>` 절을 읽어 간다. 코드 블록 안의 글만 올라간다.
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+갈 곳을 차례로 넣는 하루 일정이 나왔어요
+한 곳에 닿으면 다음 곳을 이어서 안내해요
+두 곳까지 무료, 더 넣으려면 Pro예요
+날짜마다 일정을 따로 짜는 기능도 먼저 써 보세요
+
+### App Store (en-US)
+
+Plan a day with your stops in order
+Reach one and the next route begins
+Two stops are free, add more with Pro
+Try separate plans for each trip day
+
+### 앱스토어 (일본어)
+
+行きたい場所を順に入れる一日の予定が登場
+着いたら次の場所へ続けて案内します
+2か所まで無料、それ以上はProで使えます
+日ごとに予定を分ける機能を先に試せます
+
+### 앱스토어 (중국어 간체)
+
+新增一日行程，按顺序添加想去的地方
+到达一站后，继续指引前往下一站
+两个地点以内免费，更多地点需要Pro
+可抢先试用按日期分开安排行程
+
+### 앱스토어 (중국어 번체)
+
+新增一日行程，依序加入想去的地方
+抵達一處後，接著帶你前往下一處
+兩個地點以內免費，更多地點需要Pro
+可搶先試用依日期分開安排行程
+
+### 앱스토어 (스페인어)
+
+Organiza tu día con paradas en orden
+Al llegar a una, te guía a la siguiente
+Dos paradas gratis y más con Pro
+Prueba un plan distinto para cada día
+
+### 앱스토어 (프랑스어)
+
+Planifiez la journée, étape par étape
+À l’arrivée, le trajet suivant démarre
+Deux étapes gratuites, plus avec Pro
+Essayez un programme pour chaque jour
+
+### 앱스토어 (독일어)
+
+Plane den Tag mit Zielen der Reihe nach
+Am Ziel geht es direkt zum nächsten
+Zwei Ziele gratis, mehr mit Pro
+Teste eigene Pläne für jeden Reisetag
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
