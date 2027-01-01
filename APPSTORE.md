@@ -58,6 +58,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 이 앱은 철도 회사의 공식 앱이 아닙니다. 요금은 각 회사가 공표한 요금표로 셈합니다.
 
 문의: leeo@kakao.com
+이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -133,6 +134,7 @@ No account and no ads. Location and camera are used only on your device and are 
 This app is not an official app of any railway company. Fares are calculated from the fare tables each company publishes.
 
 Contact: leeo@kakao.com
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -208,6 +210,7 @@ ICカードの使い方、きっぷの買い方、改札の通り方、列車種
 このアプリは鉄道会社の公式アプリではありません。運賃は各社が公表している運賃表をもとに計算しています。
 
 お問い合わせ: leeo@kakao.com
+利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -283,6 +286,7 @@ Apple Watch 会显示还剩几站，并在下车前一站轻点手腕提醒你�
 本应用不是任何铁路公司的官方应用。票价根据各公司公布的票价表计算。
 
 联系我们: leeo@kakao.com
+使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -358,6 +362,7 @@ IC卡怎麼用、車票怎麼買、怎麼進出剪票口、列車種類有什麼
 本 App 不是任何鐵路公司的官方 App。車資依各公司公布的票價表計算。
 
 聯絡我們: leeo@kakao.com
+使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -433,6 +438,7 @@ Sin cuenta, sin anuncios y sin rastreo. La ubicación y la cámara se usan solo 
 Esta app no es la aplicación oficial de ninguna compañía ferroviaria. Las tarifas se calculan a partir de las tablas publicadas por cada compañía.
 
 Contacto: leeo@kakao.com
+Condiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -508,6 +514,7 @@ Pas de compte, pas de publicité, pas de suivi. La position et la caméra ne son
 Cette app n’est l’application officielle d’aucune compagnie ferroviaire. Les tarifs sont calculés à partir des grilles publiées par chaque compagnie.
 
 Contact : leeo@kakao.com
+Conditions d’utilisation (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
@@ -583,6 +590,7 @@ Kein Konto, keine Werbung, kein Tracking. Standort und Kamera werden nur auf dei
 Diese App ist keine offizielle App einer Bahngesellschaft. Die Fahrpreise werden aus den veröffentlichten Preistabellen der Gesellschaften berechnet.
 
 Kontakt: leeo@kakao.com
+Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### 키워드
 
