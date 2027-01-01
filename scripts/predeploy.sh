@@ -17,38 +17,43 @@ SCHEME="JapanTransit"
 PROJECT_FLAG="-project"
 PROJECT="JapanTransit.xcodeproj"
 
-# 시뮬레이터는 **가장 최신 iOS 런타임의 iPhone** 으로 고른다.
-# `grep iPhone | head -1` 로 고르면 구버전 런타임 기기가 먼저 잡혀
-# "Unable to find a destination matching..." (exit 70) 로 죽는다.
-DEST_ID="$(xcrun simctl list devices available --json | python3 -c '
+# 시험은 **이번에 새로 만든 시뮬레이터**에서 돈다. 여러 앱이 같이 쓰는 기기에는 다른 언어나 엉킨 상태가 남아
+# 접근성 점검이 "Invalid target app" 으로 죽는다(2027-01-01). 기종은 가장 최신 iOS 런타임의 iPhone 이고,
+# 끝나면(실패해도) 만든 기기만 지운다.
+PICK="$(xcrun simctl list devices available --json | python3 -c '
 import json, re, sys
 best = None
 for runtime, devices in json.load(sys.stdin)["devices"].items():
     m = re.search(r"iOS-(\d+)-(\d+)", runtime)
-    if not m:
-        continue
-    version = (int(m.group(1)), int(m.group(2)))
-    for d in devices:
-        if d.get("isAvailable") and "iPhone" in d.get("name", ""):
-            if best is None or version > best[0]:
-                best = (version, d["udid"])
-print(best[1] if best else "")
+    phones = [d for d in devices if "iPhone" in d.get("name", "")]
+    if m and phones:
+        version = (int(m.group(1)), int(m.group(2)))
+        if best is None or version > best[0]:
+            best = (version, phones[0]["deviceTypeIdentifier"], runtime)
+print(*best[1:] if best else "")
 ')"
-if [ -z "$DEST_ID" ]; then
+if [ -z "$PICK" ]; then
   echo "❌ 사용 가능한 iPhone 시뮬레이터가 없습니다"
   xcrun simctl list devices available | head -30
   exit 1
 fi
+DEST_ID="$(xcrun simctl create JapanTransit-predeploy $PICK)"
+trap 'xcrun simctl shutdown "$DEST_ID" >/dev/null 2>&1 || true; xcrun simctl delete "$DEST_ID"' EXIT
 DEST="platform=iOS Simulator,id=$DEST_ID"
 
 echo "🛤  노선 데이터 확인"
 python3 scripts/check_lines.py
+
+echo "📱 시뮬레이터 준비 ($PICK)"
+xcrun simctl boot "$DEST_ID"
+xcrun simctl bootstatus "$DEST_ID" >/dev/null
 
 echo "🧪 전체 테스트 실행 ($SCHEME)"
 xcodebuild test \
   "$PROJECT_FLAG" "$PROJECT" \
   -scheme "$SCHEME" \
   -destination "$DEST" \
+  -parallel-testing-enabled NO \
   -quiet
 
 echo ""

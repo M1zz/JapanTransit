@@ -12,7 +12,8 @@ final class AccessibilityAuditTests: XCTestCase {
     override func setUp() {
         continueAfterFailure = false
         app = XCUIApplication()
-        app.launchArguments = ["-skipOnboarding", "-systemTextSize"]
+        // 언어를 정해 둔다: 시뮬레이터에 남은 언어(스크린샷을 찍고 난 프랑스어 등)를 따르면 이름으로 찾는 단추가 없다
+        app.launchArguments = ["-skipOnboarding", "-systemTextSize", "-AppleLanguages", "(ko)", "-AppleLocale", "ko_KR"]
         XCUIDevice.shared.appearance = .light
     }
 
