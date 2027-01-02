@@ -101,6 +101,8 @@ struct RootView: View {
         .onChange(of: router.showPlannerRequest) { tab = .planner }
         // 모든 사용자가 한 번은 감사를 받는다
         .leeoCelebrations(appName: JapanTransitSpec.displayName)
+        // 보낸 의견에 답장이 오면 앱을 열 때 알려 준다
+        .leeoFeedbackReplyNotice(JapanTransitSpec.self)
         // 열차를 확인하고 탄 뒤 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견)
         .leeoSatisfactionCheck(JapanTransitSpec.self)
         // 길 안내 중이면 어디서든 그 화면을 다시 띄운다 (앱을 다시 열거나 알림을 눌러도)
